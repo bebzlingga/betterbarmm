@@ -1,5 +1,6 @@
 import { finances, row } from '@betterbarmm/lgu-data/fiscal'
-import { ntaShares } from '@betterbarmm/lgu-data/nta'
+import { lguProvinces } from '@betterbarmm/lgu-data'
+import { ntaCoverage, ntaShares } from '@betterbarmm/lgu-data/nta'
 
 /* What all of BARMM's local governments reported receiving as NTA, year by
    year. The old Maguindanao province, filed apart before its 2022 split, is
@@ -24,10 +25,14 @@ for (const year of ntaShares.years) {
 	NTA_TREND.push({
 		year,
 		total: Object.values(ntaShares.units).reduce((t, u) => t + (u.province?.[year] ?? 0) + (u.lgu?.[year] ?? 0), 0),
-		units: Object.keys(ntaShares.units).length,
+		units: Object.values(ntaShares.units).filter((u) => u.province?.[year] != null || u.lgu?.[year] != null).length,
 		allocated: true,
 	})
 }
+
+/* Units DBM pays only through their barangays, by name. */
+const NO_OWN = lguProvinces.flatMap((p) => p.municipalities.filter((m) => ntaCoverage().withoutOwnShare.includes(`${p.slug}/${m.slug}`)).map((m) => m.name))
+const LAST = ntaShares.years.at(-1)!
 
 export function RegionNtaTrend() {
 	const top = Math.max(...NTA_TREND.map((y) => y.total))
@@ -67,7 +72,14 @@ export function RegionNtaTrend() {
 				</span>
 				<span className='text-[0.6875rem] text-[var(--ink-3)]'>
 					Reported to BLGF by {Math.min(...NTA_TREND.map((y) => y.units))}–{Math.max(...NTA_TREND.filter((y) => !y.allocated).map((y) => y.units))}{' '}
-					units a year; FY {finances.years.at(-1)} is preliminary. FY {ntaShares.years.join(' and ')}, lighter, are DBM&rsquo;s allocation to all {NTA_TREND.at(-1)!.units}. The 2022 jump is the Mandanas ruling.
+					units a year; FY {finances.years.at(-1)} is preliminary. FY {ntaShares.years.join(' and ')}, lighter, are DBM&rsquo;s allocation to the{' '}
+					{NTA_TREND.at(-1)!.units} provinces, cities and municipalities with a share of their own
+					{ntaShares.budgetStatus[LAST] === 'proposed' ? ` (FY ${LAST} under the national budget it proposed)` : ''}. Barangays are left
+					out, so these are smaller than the regional total on the{' '}
+					<a href='/nta' className='rule-link'>
+						NTA page
+					</a>
+					{NO_OWN.length ? `; ${NO_OWN.join(' and ')} have no municipal share of their own yet` : ''}. The 2022 jump is the Mandanas ruling.
 				</span>
 			</figcaption>
 		</figure>

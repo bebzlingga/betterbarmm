@@ -24,11 +24,22 @@ export type LgsfProject = {
 	nca: number | null
 }
 
-export const lgsf = file as {
+const raw = file as {
 	name: string
 	generatedAt: string
 	source: { label: string; href: string }[]
 	note: string
 	programs: { code: string; name: string }[]
 	projects: LgsfProject[]
+}
+
+/* DBM leaves a few rows' project blank (five FY 2023 Growth Equity Fund
+   grants), so every page that lists projects gets a label rather than an empty line. */
+export const lgsf = {
+	...raw,
+	projects: raw.projects.map((p) =>
+		p.project?.trim()
+			? p
+			: { ...p, project: `${raw.programs.find((one) => one.code === p.program)?.name ?? p.program} grant (DBM gives no project name)` },
+	),
 }

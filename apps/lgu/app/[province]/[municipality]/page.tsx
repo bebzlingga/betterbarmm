@@ -20,7 +20,7 @@ import {
 	LguMasthead,
 	LguSourceNote,
 } from '../../_components/lgu-parts'
-import { lguData, personName } from '@betterbarmm/lgu-data'
+import { currentHolder, lguData, personName } from '@betterbarmm/lgu-data'
 import { barangayOfficials, unitRosters } from '@betterbarmm/lgu-data/barangay-officials'
 import { LguFinances } from '../../_components/lgu-finances'
 import { AuditFindings } from '../../_components/audit-findings'
@@ -31,7 +31,7 @@ import { LgsfReceived } from '../../_components/lgsf-received'
 import { LocatorMap } from '../../_components/locator-map'
 import { Official } from '../../_components/official'
 import { barangayCounts, barangayPopulation } from '@betterbarmm/lgu-data/barangay-population'
-import { ntaShares } from '@betterbarmm/lgu-data/nta'
+import { NTA_YEAR, ntaShares } from '@betterbarmm/lgu-data/nta'
 import { houseSeat, houseSeats } from '@betterbarmm/lgu-data/house-seats'
 import { AmongTowns, BarangayCards, CensusChart, ChartCard, NtaSplit, RankedBars, type FigureCard } from '../../_components/lgu-figures'
 export function generateStaticParams() {
@@ -118,8 +118,9 @@ export default async function UnitPage({
 		province.municipalities.length > 1 && unit.population != null && province.population
 			? Math.round((unit.population / province.population) * 1000) / 10
 			: null
-	// The year's allotment: the latest DBM year that has begun, else the earliest.
-	const ntaYear = ntaShares.years.filter((year) => year <= new Date().getFullYear()).at(-1) ?? ntaShares.years[0]
+	// The workspace's one NTA year (NTA_YEAR), labelled when its national budget is only proposed.
+	const ntaYear = NTA_YEAR
+	const ntaProposed = ntaShares.budgetStatus[ntaYear] === 'proposed'
 	const nta = ntaShares.units[key]
 	const ntaOwn = nta?.lgu?.[String(ntaYear)] ?? null
 	const ntaBarangays = nta?.barangays?.[String(ntaYear)] ?? null
@@ -142,7 +143,7 @@ export default async function UnitPage({
 			detail: change != null ? `${change > 0 ? '+' : ''}${change}% since the 2020 census` : 'PSA census',
 			tone: 'accent',
 		},
-		...(unit.areaKm2 != null ? [{ label: 'Land area', value: formatArea(unit.areaKm2), detail: 'PSA' }] : []),
+		...(unit.areaKm2 != null ? [{ label: 'Land area', value: formatArea(unit.areaKm2), detail: 'As Wikidata records it' }] : []),
 		...(density(unit) != null ? [{ label: 'Density', value: formatNumber(density(unit)), detail: 'People per km²' }] : []),
 		{
 			label: 'Barangays',
@@ -152,24 +153,25 @@ export default async function UnitPage({
 		},
 		...(share != null ? [{ label: `Share of ${province.name}`, value: `${share}%`, detail: 'Of its people' }] : []),
 		...(ntaOwn != null
-			? [{ label: `FY ${ntaYear} tax allotment`, value: peso(ntaOwn), detail: 'DBM allocation', tone: 'brass' as const }]
+			? [{ label: `FY ${ntaYear} tax allotment`, value: peso(ntaOwn), detail: ntaProposed ? 'DBM allocation, proposed national budget' : 'DBM allocation', tone: 'brass' as const }]
 			: []),
-		{ label: 'PSGC code', value: unit.psgc ?? 'Not yet assigned', detail: null },
+		{ label: 'PSGC code', value: unit.psgcCurrent ?? unit.psgc ?? 'Not yet assigned', detail: null },
 	]
 
-	// Who governs it now: the top of the current canvass for mayor and vice-mayor,
-	// and the council's winners at its seats.
+	// Who governs it now: the mayor and vice-mayor in office (a recorded successor after a
+	// death or a move, else the top of the current canvass), and the council's winners.
 	const termId = lguData.officials?.currentTermId
 	const current = termId ? unit.officials?.[termId] : undefined
 	const termLabel = termId ? `${termId.replace('-', '–')} term` : ''
 	const officials = (
 		[
-			['Mayor', current?.mayor],
-			['Vice-Mayor', current?.viceMayor],
+			['Mayor', 'mayor'],
+			['Vice-Mayor', 'viceMayor'],
 		] as const
-	).flatMap(([position, contest]) => {
-		const top = contest?.ranked[0]
-		return top ? [{ position, name: personName(top.name), party: top.party ?? null }] : []
+	).flatMap(([position, office]) => {
+		const now = currentHolder(current, office)
+		if (!now) return []
+		return [{ position, name: now.name ? personName(now.name) : 'Not yet on record', party: now.party }]
 	})
 	const council = (current?.council ?? []).flatMap((contest) => winners(contest))
 	const councilName = unit.isCity ? 'Sangguniang Panlungsod' : 'Sangguniang Bayan'
@@ -184,7 +186,8 @@ export default async function UnitPage({
 					unitClass(unit),
 					unit.isCapital && province.kind === 'Province' ? 'provincial capital' : null,
 					province.name === unit.name ? 'Bangsamoro' : province.name,
-					unit.psgc ? `PSGC ${unit.psgc}` : null,
+					// PSA's current code; the older `psgc` stays the join key underneath.
+					unit.psgcCurrent ? `PSGC ${unit.psgcCurrent}` : null,
 				]
 					.filter(Boolean)
 					.join(' · ')}
@@ -213,7 +216,7 @@ export default async function UnitPage({
 					{unit.name} in figures
 				</h2>
 				<p className='mt-2 max-w-[46rem] text-[0.875rem] leading-6 text-[var(--ink-3)]'>
-					PSA&rsquo;s census counts and land areas, and the tax allotment DBM sets for it. Each chart says where it is from.
+					PSA&rsquo;s census counts, its land area as Wikidata records it, and the tax allotment DBM sets for it. Each chart says where it is from.
 				</p>
 				<div className='mt-8 grid gap-4 lg:grid-cols-2'>
 					{unit.population != null && unit.population2020 != null ? (
@@ -248,7 +251,7 @@ export default async function UnitPage({
 					{ntaOwn != null ? (
 						<ChartCard
 							title={`National Tax Allotment, FY ${ntaYear}`}
-							note={`What DBM allocates to ${unit.name} and, separately, to its barangays.`}
+							note={`What DBM allocates to ${unit.name} and, separately, to its barangays${ntaProposed ? `, under the FY ${ntaYear} national budget it proposed` : ''}.`}
 							source={
 								<a href={ntaShares.source[0]?.href} target='_blank' rel='noreferrer' className='rule-link'>
 									{ntaShares.source[0]?.label}
@@ -340,6 +343,21 @@ export default async function UnitPage({
 									<Official key={official.position} name={official.name} party={official.party} role={official.position} />
 								))}
 							</ul>
+							{/* What changed since the canvass, or where the term's record came from when it is not COMELEC's. */}
+							{current?.note || current?.source ? (
+								<p className='mt-3 text-[0.75rem] leading-5 text-[var(--ink-3)]'>
+									{current.note}
+									{[...(current.noteSources ?? []), ...(current.source ? [current.source] : [])].map((one, index) => (
+										<span key={one.href}>
+											{index === 0 ? ' Source: ' : ', '}
+											<a href={one.href} target='_blank' rel='noreferrer' className='rule-link'>
+												{one.label}
+											</a>
+										</span>
+									))}
+									{(current.noteSources?.length ?? 0) > 0 || current.source ? '.' : null}
+								</p>
+							) : null}
 							{council.length > 0 ? (
 								<div className='mt-8'>
 									<h3 className='text-[0.875rem] font-semibold text-[var(--ink)]'>{councilName}</h3>

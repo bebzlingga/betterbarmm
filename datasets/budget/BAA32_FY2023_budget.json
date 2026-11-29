@@ -8732,8 +8732,8 @@
         "by_province": [
           {
             "province": "Basilan",
-            "count": 189,
-            "total": 3785160000.0,
+            "count": 79,
+            "total": 1285650000.0,
             "projects": [
               {
                 "project": "Construction of Sampinit - Masola Road Phase 2, Sumisip",
@@ -9129,7 +9129,14 @@
                 "project": "Construction of Rock causeway, Brgy. Balanting - Saluping Proper, Tabuan Lasa.",
                 "amount": 8000000.0,
                 "source_page": 109
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu I",
+            "count": 60,
+            "total": 1371960000.0,
+            "projects": [
               {
                 "project": "Construction of Sitio Upper Latih Road, Brgy. Latih - Brgy. Maligay, Patikul",
                 "amount": 30000000.0,
@@ -9429,7 +9436,14 @@
                 "project": "Construction of Rock Causeway Phase 2 (Sec 1 and 2), Bayabas Drive, Brgy Alat, Jolo",
                 "amount": 9000000.0,
                 "source_page": 112
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu Ii",
+            "count": 50,
+            "total": 1127550000.0,
+            "projects": [
               {
                 "project": "Construction of Landing Road, Tambunbubu, Banguingui",
                 "amount": 27000000.0,
@@ -9684,8 +9698,8 @@
           },
           {
             "province": "Tawi-tawi",
-            "count": 522,
-            "total": 10806355000.0,
+            "count": 91,
+            "total": 1469350000.0,
             "projects": [
               {
                 "project": "Concreting of Access Road to New Municipal Government Center, Brgy. Nalil, Bongao",
@@ -10141,7 +10155,14 @@
                 "project": "Construction of Concrete Footbridge, Tukkai - Tindahan, Brgy. Tukkai, South Ubian",
                 "amount": 10000000.0,
                 "source_page": 120
-              },
+              }
+            ]
+          },
+          {
+            "province": "Maguindanao I",
+            "count": 86,
+            "total": 1836520000.0,
+            "projects": [
               {
                 "project": "Concreting of Poblacion Dalican - Sibuto Road Phase 3, DOS",
                 "amount": 9900000.0,
@@ -10571,7 +10592,14 @@
                 "project": "Construction of Boat Landing Phase 2, Tuka Maror, Bongo Island, Parang",
                 "amount": 5000000.0,
                 "source_page": 125
-              },
+              }
+            ]
+          },
+          {
+            "province": "Maguindanao Ii",
+            "count": 102,
+            "total": 2224655000.0,
+            "projects": [
               {
                 "project": "Construction of Tomicor Road, Ampatuan",
                 "amount": 40000000.0,
@@ -11081,7 +11109,14 @@
                 "project": "Construction Of Fish Landing, Brgy. Sambulawan, Datu Salibo",
                 "amount": 3000000.0,
                 "source_page": 131
-              },
+              }
+            ]
+          },
+          {
+            "province": "Lanao Del Sur I",
+            "count": 101,
+            "total": 2119680000.0,
+            "projects": [
               {
                 "project": "Concreting of Ranao Ibaning - Mansilano Road Phase 3 , Amai Manabilang",
                 "amount": 30000000.0,
@@ -11586,7 +11621,14 @@
                 "project": "Improvement of MPW - BARMM LDS 1 Main Office Building, Marawi City",
                 "amount": 10000000.0,
                 "source_page": 137
-              },
+              }
+            ]
+          },
+          {
+            "province": "Lanao Del Sur Ii",
+            "count": 102,
+            "total": 1919050000.0,
+            "projects": [
               {
                 "project": "Construction of Ingud-Saldaroro Road, Binidayan",
                 "amount": 45000000.0,
@@ -12096,7 +12138,14 @@
                 "project": "Construction of Slope Protection, Pagayawan , Madalum",
                 "amount": 35000000.0,
                 "source_page": 142
-              },
+              }
+            ]
+          },
+          {
+            "province": "Special Geographic Area (63 Barangays)",
+            "count": 40,
+            "total": 1237100000.0,
+            "projects": [
               {
                 "project": "Concreting of Brgy. Manarapan - Brgy. Langogan, Carmen",
                 "amount": 32000000.0,

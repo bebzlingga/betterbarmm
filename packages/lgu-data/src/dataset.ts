@@ -16,9 +16,11 @@ import dataset from '../../../datasets/lgu/barmm-lgu.json'
      PSA total that still counts Sulu will be larger than the totals
      in this directory. 108 units rather than 127.
 
-   · Maguindanao is split. PSGC still publishes the undivided province;
-     the division into del Norte and del Sur was ratified in 2022, and
-     is applied here by municipality.
+   · Maguindanao is split. The division into del Norte and del Sur was
+     ratified in 2022, and PSGC has listed the two provinces since its
+     2023 edition (19087, 19088). The directory's `psgc` is still the
+     older nine-digit code, kept because the other datasets join on it;
+     `psgcCurrent` is the code PSA uses now, for display.
 
    · Cotabato City is listed as an area of its own. PSA and COMELEC both
      file it inside Maguindanao del Norte, so PSA's provincial figure of
@@ -27,8 +29,10 @@ import dataset from '../../../datasets/lgu/barmm-lgu.json'
      counted 383,383 people larger than it is.
 
    · The Special Geographic Area's 8 municipalities were ratified in
-     April 2024 and are newer than the PSGC edition underneath this,
-     so they are transcribed from the Parliament and PSA announcements.
+     April 2024 and are transcribed from the Parliament and PSA
+     announcements, so they have no old code; PSGC now lists them
+     (19999xx), which is their `psgcCurrent`, and their barangays carry
+     PSGC's spelling.
      Their 2024 census figures (214,703 in all) are PSA's, as republished
      by citypopulation.de, which lists the area municipality by municipality.
 
@@ -64,10 +68,27 @@ export type Contest = {
 	ranked: Candidate[]
 }
 
+/** Who holds an office now, where that is no longer the contest's winner. */
+export type Incumbent = {
+	/** Null where the office passed by law but who took it is not on record. */
+	name: string | null
+	party: string | null
+	since: string
+	how: string
+	source: { label: string; href: string }
+}
+
 export type UnitOfficials = {
 	mayor?: Contest
 	viceMayor?: Contest
 	council?: Contest[]
+	/** Where the term's record came from, when it is not COMELEC's Certificate of Canvass. */
+	source?: { label: string; href: string }
+	/** What a reader should know about the term: how complete the count is, what changed since. */
+	note?: string
+	noteSources?: { label: string; href: string }[]
+	/** Successions since the election. The contests stay as canvassed. */
+	incumbents?: { mayor?: Incumbent; viceMayor?: Incumbent }
 }
 
 export type ProvinceOfficials = {
@@ -115,7 +136,10 @@ export type Barangay = {
 }
 
 export type LguUnit = {
+	/** The pre-2023 nine-digit PSGC code: a join key, not for display. Null in the Special Geographic Area. */
 	psgc: string | null
+	/** PSA's current ten-digit PSGC code, for display. Set by datasets/lgu/scripts/set_psgc_current.py. */
+	psgcCurrent?: string
 	name: string
 	slug: string
 	isCity: boolean
@@ -142,6 +166,8 @@ export type LguUnit = {
 
 export type LguProvince = {
 	psgc: string | null
+	/** PSA's current ten-digit PSGC code, for display. */
+	psgcCurrent?: string
 	name: string
 	slug: string
 	kind: 'Province' | 'City' | 'Special area'
@@ -186,6 +212,21 @@ export type LguDataset = {
 /** The winners of a contest — the top `seats` by votes. */
 export function winners(contest: Contest): Candidate[] {
 	return contest.seats == null ? [] : contest.ranked.slice(0, contest.seats)
+}
+
+/**
+ * Who holds the mayorship or vice-mayorship now: a recorded succession if there
+ * is one, else the contest's winner. A null name is an office that passed by
+ * law to someone not yet on record.
+ */
+export function currentHolder(
+	record: UnitOfficials | undefined,
+	office: 'mayor' | 'viceMayor',
+): { name: string | null; party: string | null; incumbent?: Incumbent } | undefined {
+	const incumbent = record?.incumbents?.[office]
+	if (incumbent) return { name: incumbent.name, party: incumbent.party, incumbent }
+	const top = record?.[office]?.ranked[0]
+	return top ? { name: top.name, party: top.party ?? null } : undefined
 }
 
 /** Everyone else, in the order they finished. */
@@ -246,6 +287,9 @@ const SUFFIX = /^(JR\.?|SR\.?|II|III|IV|V)$/i
  * A table of names in capitals, surname first, reads as a printout.
  */
 export function personName(raw: string): string {
+	// COMELEC's fixed-width name field can swallow the party code: "MIDTIMBANG, DATU
+	// GUIADZALI(PFP", "SAKUL, BABA IND)". Never let a code reach the reader as a name.
+	raw = raw.replace(/\s*(\([A-Z0-9 .-]*\)?|\b[A-Z0-9-]+\))\s*$/, '')
 	const [last, rest = ''] = raw.split(/,\s*/, 2)
 	const words = rest.split(/\s+/).filter(Boolean)
 	const suffix = words.filter((word) => SUFFIX.test(word))

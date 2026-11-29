@@ -7,11 +7,13 @@ import {
 	fundReleases,
 	funds,
 	incomeClass,
+	partYear,
 	procurement,
 	row,
 	sglg,
 	type Table,
 } from '@betterbarmm/lgu-data/fiscal'
+import { lgsf } from '@betterbarmm/lgu-data/lgsf'
 import { LguStat } from './lgu-parts'
 
 /* ============================================================
@@ -151,6 +153,9 @@ export function LguFinances({
 	const years = yearsOf(finances, unitKey)
 	const latest = years.at(-1)
 	const f = latest ? row(finances, unitKey, latest)! : null
+	// A statement that covers only some quarters is labelled, not passed off as the year.
+	const part = latest ? partYear(unitKey, latest) : null
+	const partLabel = part ? ` (partial year: ${part.quarters} of 4 quarters)` : ''
 	const drrmYears = yearsOf(funds.disasterFund, unitKey)
 	const sefYears = yearsOf(funds.educationFund, unitKey)
 	const classes = incomeClass.units[unitKey]
@@ -158,8 +163,15 @@ export function LguFinances({
 	const won = awards.units[unitKey] ?? []
 	const certificates = funds.borrowing.units[unitKey] ?? []
 	const bids = procurement.units[unitKey] ?? {}
-	const releases = Object.entries(fundReleases.units[unitKey] ?? {}).flatMap(([year, list]) =>
+	const named = Object.entries(fundReleases.units[unitKey] ?? {}).flatMap(([year, list]) =>
 		list.map((release) => ({ year, ...release })),
+	)
+	// A support-fund release the page already lists under "Support fund received" (lgsf.json, by project) is shown
+	// there only: one charged to the LGSF, or its SARO twin of the same year and amount.
+	const lgsfYears = new Set(lgsf.projects.filter((p) => p.unit === unitKey).map((p) => String(p.year)))
+	const isLgsf = (r: (typeof named)[number]) => /Local Government Support Fund/.test(`${r.fund ?? ''} ${r.purpose}`)
+	const releases = named.filter(
+		(r) => !(lgsfYears.has(r.year) && (isLgsf(r) || named.some((o) => o !== r && o.year === r.year && o.amount === r.amount && isLgsf(o)))),
 	)
 
 	if (!f && !classes && !Object.keys(seals).length && !won.length) {
@@ -186,11 +198,22 @@ export function LguFinances({
 			{f && latest ? (
 				<>
 					<div className='mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:gap-x-8 lg:grid-cols-4'>
-						<LguStat value={peso(f.operatingIncome)} label={`Operating income, FY ${latest}`} />
-						<LguStat value={peso(f.nta)} label='Of which, National Tax Allotment' />
-						<LguStat value={peso(f.operatingExpenditures)} label='Operating spending' />
+						<LguStat value={peso(f.operatingIncome)} label={`Operating income, FY ${latest}${partLabel}`} />
+						<LguStat
+							value={peso(f.nta)}
+							label={`Of which, National Tax Allotment${partLabel}`}
+							note={part ? `DBM allocated ${peso(part.allocated)} for the whole year` : undefined}
+						/>
+						<LguStat value={peso(f.operatingExpenditures)} label={`Operating spending${partLabel}`} />
 						<LguStat value={peso(f.cashEnd)} label='Cash at year end' />
 					</div>
+					{part ? (
+						<p className='mt-6 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
+							<strong className='font-semibold text-[var(--ink)]'>Partial year.</strong> {name}&rsquo;s FY {latest} statement
+							records {peso(part.received)} of National Tax Allotment against DBM&rsquo;s {peso(part.allocated)} for the year,
+							about {part.quarters} of 4 quarters, so its FY {latest} figures cover only part of the year.
+						</p>
+					) : null}
 
 
 					<Block

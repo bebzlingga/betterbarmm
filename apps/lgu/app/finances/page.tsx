@@ -9,7 +9,7 @@ import { StatsExplorer, type StatsData, type StatsUnit } from '../_components/st
 export const metadata: Metadata = {
 	title: 'LGU finances — Local government directory',
 	description:
-		'Every BARMM province, city and municipality ranked on what it collects and spends: local taxes, revenue per person, the NTA and how much of its income it is, spending, capital outlay and borrowing, FY 2016 to 2025.',
+		'Every BARMM province, city and municipality ranked on what it collects and spends: local taxes, the NTA and how much of its income it is, operating income and spending, capital outlay and borrowing, FY 2016 to 2025, with DBM’s NTA allocation for the years after.',
 }
 
 /* The SRE lines the ranking reads, and the order they travel in. */

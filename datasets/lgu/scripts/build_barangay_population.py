@@ -4,56 +4,80 @@ each barangay the directory lists, keyed "<area>/<town>" and then by the
 barangay's own key in barmm-lgu.json (its PSGC code, or its name where it has
 none, as the barangay officials are keyed).
 
-The counts are datasets/preparedness/population.json, which is keyed by the
-current 10-digit PSGC. The directory files barangays under the older 9-digit
-codes, and Maguindanao's split and Cotabato City renumbered theirs, so the
-code alone misses a third of them. Each town is found by name in the hazard
-table's barangay list (datasets/preparedness/exposure.json, which names every
-barangay's town), and each barangay inside it by the last seven digits of its
-code, then by name. A barangay neither finds is left out and counted in
-"unmatched".
+PSA prints the 2024 count beside every barangay in its PSGC publication; the
+psgc R package (MIT, github.com/yng-me/psgc) bundles those releases. Each
+directory barangay is found in the latest release by PSA's own correspondence
+code (the older nine-digit code the directory stores), and failing that by
+name inside its town's current code (set_psgc_current.py's `psgcCurrent`) —
+the Special Geographic Area, and the barangays Marawi gained after the older
+edition. Never by name across the province: that once gave both of Shariff
+Saydona Mustapha's barangays called Pagatin the same count. A barangay neither
+finds is left out and counted in "unmatched".
 
-    python3 -I datasets/lgu/scripts/build_barangay_population.py
+    curl -sL -o <scratch>/sysdata.rda https://raw.githubusercontent.com/yng-me/psgc/main/R/sysdata.rda
+    python3 -I datasets/lgu/scripts/build_barangay_population.py --rda <scratch>/sysdata.rda
 """
-import json, pathlib, re
+import argparse, json, pathlib, re
+
+import rdata
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 OUT = ROOT / 'datasets/lgu/barangay-population.json'
-lgu = json.loads((ROOT / 'datasets/lgu/barmm-lgu.json').read_text())
-counts = json.loads((ROOT / 'datasets/preparedness/population.json').read_text())
-exposure = json.loads((ROOT / 'datasets/preparedness/exposure.json').read_text())['barangays']
 
-town = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'\bcity of\b|\bcity\b', '', (s or '').lower()))
 place = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'\(pob\.?\)|poblacion', '', s.lower()))
 
-towns = {}
-for b in exposure:
-    towns.setdefault((b['prov'], town(b['town'])), []).append(b)
 
-units, unmatched = {}, []
-for area in lgu['provinces']:
-    for unit in area['municipalities']:
-        listed = towns.get((area['slug'], town(unit['name'])), [])
-        by_code = {b['psgc'][-7:]: b['psgc'] for b in listed}
-        by_name = {place(b['name']): b['psgc'] for b in listed}
-        found = {}
-        for b in unit['barangays']:
-            code = by_code.get((b['psgc'] or 'none')[-7:]) or by_name.get(place(b['name']))
-            n = counts['population'].get(code) if code else None
-            if n is None:
-                unmatched.append(f"{area['slug']}/{unit['slug']}: {b['name']}")
-            else:
-                found[b['psgc'] or b['name']] = n
-        units[f"{area['slug']}/{unit['slug']}"] = found
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--rda', type=pathlib.Path, required=True)
+    data = rdata.read_rda(ap.parse_args().rda)
+    release = list(data['psgc_releases'].keys())[-1]
+    rows = data['psgc_releases'][release]
+    bgys = rows[(rows['geographic_level'] == 'Bgy') & rows['psgc_code'].astype(str).str.startswith('19')]
+    by_old = {str(r.correspondence_code): str(r.psgc_code) for r in bgys.itertuples() if isinstance(r.correspondence_code, str)}
+    by_name = {(str(r.psgc_code)[:7], place(str(r.area_name))): str(r.psgc_code) for r in bgys.itertuples()}
+    pop = data['psgc_population'][release]
+    pop = pop[(pop['year'].astype(int) == 2024) & pop['population'].notna()]
+    counts = {str(c): int(n) for c, n in zip(pop['psgc_code'], pop['population'])}
 
-OUT.write_text(json.dumps({
-    'name': 'Population of BARMM barangays, 2024, by town',
-    'generatedAt': counts['generatedAt'],
-    'source': counts['source'],
-    'note': f"PSA's 2024 census count for {sum(len(u) for u in units.values())} of the directory's "
-            f"{sum(len(u['barangays']) for a in lgu['provinces'] for u in a['municipalities'])} barangays. "
-            "The rest are spelled or filed under another town in the newer PSGC, or (three in Marawi) not in it.",
-    'unmatched': unmatched,
-    'units': units,
-}, ensure_ascii=False, indent=1) + '\n')
-print(f'wrote {OUT.relative_to(ROOT)}: {len(unmatched)} unmatched')
+    lgu = json.loads((ROOT / 'datasets/lgu/barmm-lgu.json').read_text())
+    units, unmatched, short = {}, [], []
+    for area in lgu['provinces']:
+        for unit in area['municipalities']:
+            prefix = unit['psgcCurrent'][:7]
+            found, seen = {}, set()
+            for b in unit['barangays']:
+                code = by_old.get(b['psgc'] or '') or by_name.get((prefix, place(b['name'])))
+                if code is None or code[:7] != prefix or code in seen or code not in counts:
+                    unmatched.append(f"{area['slug']}/{unit['slug']}: {b['name']}")
+                    continue
+                seen.add(code)
+                found[b['psgc'] or b['name']] = counts[code]
+            units[f"{area['slug']}/{unit['slug']}"] = found
+            # Every barangay found: its counts must add up to PSA's own figure for the town.
+            if len(found) == len(unit['barangays']) and sum(found.values()) != counts.get(unit['psgcCurrent']):
+                short.append(f"{unit['name']}: {sum(found.values())} vs {counts.get(unit['psgcCurrent'])}")
+
+    total = sum(len(u['barangays']) for a in lgu['provinces'] for u in a['municipalities'])
+    matched = sum(len(u) for u in units.values())
+    OUT.write_text(json.dumps({
+        'name': 'Population of BARMM barangays, 2024, by town',
+        'generatedAt': __import__('datetime').date.today().isoformat(),
+        'source': {
+            'label': 'PSA, 2024 Census of Population (POPCEN), by barangay, as printed in the PSGC',
+            'href': 'https://psa.gov.ph/classification/psgc',
+            'via': f'psgc R package, release {release}',
+            'viaHref': 'https://github.com/yng-me/psgc',
+        },
+        'note': f"PSA's 2024 census count for {matched} of the directory's {total} barangays, matched by PSA's "
+                "correspondence code, or by name inside the town's current PSGC code."
+                + ('' if matched == total else ' The rest are not found in the release.'),
+        'unmatched': unmatched,
+        'units': units,
+    }, ensure_ascii=False, indent=1) + '\n')
+    print(f'wrote {OUT.relative_to(ROOT)} from {release}: {matched}/{total}, {len(unmatched)} unmatched')
+    print('towns whose barangays do not sum to PSA\'s figure:', short or 'none')
+
+
+if __name__ == '__main__':
+    main()

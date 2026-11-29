@@ -17,11 +17,13 @@ import {
 	personName,
 	townHistory,
 	winners,
+	currentHolder,
 	type Contest,
+	type UnitOfficials,
 } from '@betterbarmm/lgu-data'
 import { unitRosters } from '@betterbarmm/lgu-data/barangay-officials'
 import { lgsf } from '@betterbarmm/lgu-data/lgsf'
-import { areaNta, ntaShares } from '@betterbarmm/lgu-data/nta'
+import { areaNta, ntaShares, ntaYearLabel } from '@betterbarmm/lgu-data/nta'
 import { cityGuide } from '@betterbarmm/travel-data/cities'
 import type { Entry } from './corpus'
 
@@ -34,6 +36,12 @@ const term = officialsTerms.find((t) => t.status === 'current') ?? officialsTerm
 
 const named = (contest: Contest | undefined) =>
 	contest ? winners(contest).map((c) => `${personName(c.name)}${c.party ? ` (${c.party})` : ''}`) : []
+
+/** Who holds a town office now: a recorded successor (a death, a move to Parliament), else the canvass winner. */
+const holding = (record: UnitOfficials, office: 'mayor' | 'viceMayor') => {
+	const one = currentHolder(record, office)
+	return one?.name ? [`${personName(one.name)}${one.party ? ` (${one.party})` : ''}`] : []
+}
 
 /** Elected officials, one row per province and per city or town. */
 function officials(): Entry[] {
@@ -65,9 +73,10 @@ function officials(): Entry[] {
 			if (!u) continue
 			const council = (u.council ?? []).flatMap((c) => winners(c)).map((c) => personName(c.name))
 			const parts = [
-				named(u.mayor).length ? `Mayor ${named(u.mayor).join(', ')}` : null,
-				named(u.viceMayor).length ? `Vice mayor ${named(u.viceMayor).join(', ')}` : null,
+				holding(u, 'mayor').length ? `Mayor ${holding(u, 'mayor').join(', ')}` : null,
+				holding(u, 'viceMayor').length ? `Vice mayor ${holding(u, 'viceMayor').join(', ')}` : null,
 				council.length ? `Councilors: ${council.join(', ')}` : null,
+				u.note ?? null,
 			].filter(Boolean)
 			if (!parts.length) continue
 			rows.push({
@@ -118,7 +127,7 @@ function nta(): Entry[] {
 			kind: 'NTA allocation',
 			rollup: true,
 			title: `BARMM National Tax Allotment, FY ${years.join(' and FY ')}`,
-			note: years.map((y) => `FY ${y}: ${peso(ntaShares.region[y]!)} for all BARMM local governments, barangays included`).join('. ').concat('. DBM allocation, from its COMPASS portal.'),
+			note: years.map((y) => `${ntaYearLabel(y)}: ${peso(ntaShares.region[y]!)} for all BARMM local governments, barangays included`).join('. ').concat('. DBM allocation, from its COMPASS portal.'),
 			href: `${LGU}/nta`,
 			text: 'nta national tax allotment ira total barmm region all local governments allocation dbm compass how much',
 		},
@@ -132,7 +141,7 @@ function nta(): Entry[] {
 			space: 'lgu',
 			kind: 'NTA allocation',
 			rollup: true,
-			title: `${province.name} total NTA, FY ${last}`,
+			title: `${province.name} total NTA, ${ntaYearLabel(last)}`,
 			note: `${peso(now.total)} for ${province.name}${now.province ? `: provincial government ${peso(now.province)},` : ':'} cities and municipalities ${peso(now.lgus)}, barangays ${peso(now.barangays)}. FY ${years.at(-2)}: ${peso(before.total)}. DBM allocation.`,
 			href: `${LGU}/nta`,
 			text: `${province.name} total nta national tax allotment ira province whole all towns barangays split allocation`.toLowerCase(),

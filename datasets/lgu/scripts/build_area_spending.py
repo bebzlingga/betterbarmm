@@ -12,15 +12,16 @@ carries a location at all.
 Two things make it harder than summing a column:
 
   The region was redrawn inside the span. Maguindanao I and II become
-  Del Norte and Del Sur, Lanao del Sur is printed as one province and as two
-  districts in different years, Sulu stops appearing after FY 2022 when the
-  Supreme Court removed it, and the Special Geographic Area is named two ways.
-  Each Act's own spelling is kept in `printedAs` so a figure can be traced back
-  to the page it came from.
+  Del Norte and Del Sur, Lanao del Sur is printed as two districts (Lanao I
+  and II, then Lanao del Sur I and II), Sulu stops appearing after FY 2025
+  when the Supreme Court removed it, and the Special Geographic Area is
+  printed first as "63 Barangays". Each Act's own spelling is kept in
+  `printedAs` so a figure can be traced back to the page it came from.
 
-  FY 2023 tagged almost nothing. That Act names a province on 3 areas where the
-  others name 7 to 10, so its row is mostly blank — a gap in what was printed,
-  not a year nothing was built. The page says so rather than drawing a zero.
+  Every Act tags all its projects. The `province` field is set from the Act's
+  own headings by datasets/budget/scripts/fix_project_provinces.py; run that
+  first if the line items are re-extracted, or whole districts land in the
+  area printed before them.
 
     python3 datasets/lgu/scripts/build_area_spending.py
 """
@@ -50,7 +51,7 @@ AS_IT_STANDS = {
 # Sulu was removed from the region by the Supreme Court in 2024 and stops
 # appearing in the Acts; it is kept with that said rather than dropped, because
 # a reader looking for the years it was funded should find them.
-LEFT = {'Sulu': 'Removed from BARMM by the Supreme Court; last appears in the FY 2022 Act.'}
+LEFT = {'Sulu': 'Removed from BARMM by the Supreme Court; last appears in the FY 2025 Act.'}
 
 years = list(range(2020, 2027))
 totals = collections.defaultdict(lambda: collections.defaultdict(float))
@@ -88,8 +89,8 @@ for area in sorted(totals, key=lambda a: -sum(totals[a].values())):
                             'projects': counts[area].get(fy, 0)} for fy in years},
     })
 
-# A year where the Acts tagged almost nothing is a gap in the record, and the
-# page has to be able to say which years those are rather than drawing a floor.
+# How many areas each Act lists projects under — a check that no year has
+# collapsed into a few areas, as FY 2023 once did when headings were missed.
 tagged = {str(fy): sum(1 for a in areas if a['years'][str(fy)]['projects']) for fy in years}
 
 out = {

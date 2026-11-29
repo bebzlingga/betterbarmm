@@ -31,7 +31,8 @@ import {
 	sectors,
 } from '@betterbarmm/budget-data'
 import { areaHref, lguIndex, lguProvinces } from '@betterbarmm/lgu-data'
-import { awards, coaAudits, finances, funds, incomeClass, latestYear, procurement, row, sglg } from '@betterbarmm/lgu-data/fiscal'
+import { awards, finances, funds, incomeClass, latestYear, procurement, row, sglg } from '@betterbarmm/lgu-data/fiscal'
+import { auditsFor } from '@betterbarmm/lgu-data/coa'
 import { discoverBarmmTopics } from '@betterbarmm/primer-data'
 import { dishes, itineraries, places, travelAreas } from '@betterbarmm/travel-data'
 import actIndex from '../../../datasets/bills/bangsamoro_registry/baa/official_index.json'
@@ -976,7 +977,8 @@ function local(): Entry[] {
 		const drrm = row(funds.disasterFund, key, year)
 		const seals = Object.keys(sglg.units[key] ?? {})
 		const won = awards.units[key] ?? []
-		const audit = Object.entries(coaAudits.units[key] ?? {}).at(-1)
+		// The full COA set (datasets/coa/audit-reports.json, Sulu left out), newest year first.
+		const audit = auditsFor(key).find((report) => report.opinion)
 		const awarded = procurement.units[key]?.[String(year)]?.awarded
 		const loans = (funds.borrowing.units[key] ?? []).length
 		const parts = [
@@ -993,7 +995,7 @@ function local(): Entry[] {
 			won.length ? `${won.length} other national or regional award${won.length === 1 ? '' : 's'}` : null,
 			awarded ? `PhilGEPS contracts awarded FY ${year} ${n(awarded)}` : null,
 			loans ? `${loans} DOF borrowing certificate${loans === 1 ? '' : 's'} since 2022` : null,
-			audit ? `COA opinion FY ${audit[0]}: ${audit[1].opinion}` : null,
+			audit ? `COA opinion FY ${audit.year}: ${audit.opinion}` : null,
 		]
 		return {
 			space: 'lgu',

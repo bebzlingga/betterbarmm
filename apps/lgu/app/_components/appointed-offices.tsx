@@ -4,8 +4,11 @@
    (Secs. 481, 513, 523–549). Shared by Devolution and What each
    level does, so the two pages cannot disagree.
 
-   The IRR's lists (arts. 229–231) are shorter for a municipality;
-   where the two differ the Code prevails, and this follows it.
+   The IRR lists the same offices (arts. 119, 131 and 144 for a
+   municipality, city and province). Its municipal list omits the
+   general services officer, but its art. 251 makes that post
+   mandatory in every province, city and municipality, so the table
+   marks it required at all three.
    ============================================================ */
 
 /** R required, O optional, — not provided for at that level. */
@@ -29,7 +32,7 @@ const OFFICES: { office: string; province: Need; city: Need; municipality: Need;
 	{ office: 'Information officer', province: 'R', city: 'R', municipality: 'R', cite: 's. 540' },
 	{ office: 'Cooperatives development officer', province: 'R', city: 'R', municipality: 'R', cite: 's. 541' },
 	{ office: 'Veterinarian', province: 'R', city: 'R', municipality: 'O', cite: 's. 543' },
-	{ office: 'General services officer', province: 'R', city: 'R', municipality: 'R', cite: 's. 544' },
+	{ office: 'General services officer', province: 'R', city: 'R', municipality: 'R', cite: 's. 544 · IRR art. 251' },
 	{ office: 'Nutrition action officer', province: 'R', city: 'R', municipality: 'R', cite: 's. 548' },
 	{ office: 'Tourism officer', province: 'R', city: 'O', municipality: 'O', cite: 's. 546', note: 'required where there are major tourism industries' },
 	{ office: 'ICT officer', province: 'O', city: 'O', municipality: 'O', cite: 's. 545' },

@@ -10151,8 +10151,8 @@
         "by_province": [
           {
             "province": "Basilan",
-            "count": 130,
-            "total": 2120990000.0,
+            "count": 52,
+            "total": 952310000.0,
             "projects": [
               {
                 "project": "Concreting of Lamitan City Diversion Road (Brgy. Matatag - Brgy. Cabobo - Brgy. Bulanting), Lamitan City",
@@ -10413,7 +10413,14 @@
                 "project": "Construction of Fish Landing, Sitio Pangasaan, Brgy.  Tairan, Lantawan",
                 "amount": 5000000.0,
                 "source_page": 127
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu I",
+            "count": 40,
+            "total": 589080000.0,
+            "projects": [
               {
                 "project": "Concreting of Road at Brgy. Kagay - Brgy. Kuppong (Phase 1), Indanan",
                 "amount": 15000000.0,
@@ -10613,7 +10620,14 @@
                 "project": "Construction of Concrete Footbridge with Solar Lights, Sitio Tundo-Lihdung, Brgy. Kulasi, Maimbung",
                 "amount": 10000000.0,
                 "source_page": 130
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu Ii",
+            "count": 38,
+            "total": 579600000.0,
+            "projects": [
               {
                 "project": "Concreting of Road at Brgy. Pang - Sitio Tabuh Samal, Brgy. Masjid Punjungan (Phase 3), Kalingalan Caluang",
                 "amount": 21000000.0,
@@ -11814,8 +11828,8 @@
           },
           {
             "province": "Lanao Del Sur I",
-            "count": 197,
-            "total": 2639160000.0,
+            "count": 106,
+            "total": 1346860000.0,
             "projects": [
               {
                 "project": "Construction of Road at Bgry. Buadidingan, Ditsa-an Ramain - Brgy. Pualas, Buadipuso Buntong (Phase 1), Ditsa-an Ramain",
@@ -12346,7 +12360,14 @@
                 "project": "Construction of Slope Protection, Brgy. Dilimbayan, Saguiaran",
                 "amount": 14000000.0,
                 "source_page": 148
-              },
+              }
+            ]
+          },
+          {
+            "province": "Lanao Del Sur Ii",
+            "count": 91,
+            "total": 1292300000.0,
+            "projects": [
               {
                 "project": "Concreting of Road at Brgy. Linao, Bayang - Brgy. Dimapaok, Lumbaca Unayan (Gap Section), Bayang",
                 "amount": 10000000.0,

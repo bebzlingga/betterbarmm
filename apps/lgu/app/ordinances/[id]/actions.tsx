@@ -16,6 +16,7 @@ export function OrdinanceActions({
 	title,
 	question,
 	source,
+	sourceArchived = false,
 	elsewhere = null,
 	stacked = false,
 }: {
@@ -23,6 +24,8 @@ export function OrdinanceActions({
 	title: string
 	question: string
 	source: string
+	/** True where `source` is the Internet Archive's copy because the LGU took its own down. */
+	sourceArchived?: boolean
 	/** Where to read it when the site has no copy of its own: opened in a new tab instead of the dialog. */
 	elsewhere?: string | null
 	/** One button under another, full width: for the side panel rather than the masthead. */
@@ -91,7 +94,7 @@ export function OrdinanceActions({
 							<p className='border-t border-[var(--rule)] px-4 py-2.5 text-[0.75rem] text-[var(--ink-3)] sm:px-5'>
 								BetterBARMM&rsquo;s copy, kept in case the LGU takes it down; large scans are reduced to save data.{' '}
 								<a href={source} target='_blank' rel='noreferrer' className='rule-link'>
-									The LGU&rsquo;s own file
+									{sourceArchived ? <>The LGU&rsquo;s own file, as the Internet Archive kept it</> : <>The LGU&rsquo;s own file</>}
 								</a>
 							</p>
 						</div>

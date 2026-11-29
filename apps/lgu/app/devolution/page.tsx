@@ -21,10 +21,11 @@ export const metadata: Metadata = {
    the Code, not an inventory of what any town runs today; the
    offices are what the Code requires, not who is in them.
 
-   Where the Code and the IRR disagree the Code prevails, and the
-   page follows it: the Devolution Committee's chair, and the
-   offices a municipality must fill, which the IRR's lists keep
-   shorter.
+   Where the Code and the IRR disagree the Code prevails. On the
+   Devolution Committee they agree (Code s. 592, IRR art. 684); on
+   the general services officer the IRR's municipal list (art. 119)
+   leaves the post out, and its art. 251 makes it mandatory in
+   every province, city and municipality, as the table shows.
    ============================================================ */
 
 type Field = { field: string; what?: string }
@@ -212,16 +213,16 @@ export default function DevolutionPage() {
 						<p>
 							It supervises the transfer of powers, functions, assets and liabilities. Its technical working group had
 							6 months to assess whether units could carry the devolved functions and 3 months more to submit a
-							devolution plan. An initial ₱10,000,000 was set aside for its work. The implementing rules name the
-							Interior and Local Government Minister as its chair; where the rules and the Code differ, the Code
-							prevails.
+							devolution plan. An initial ₱10,000,000, charged to the appropriations of the Office of the Chief
+							Minister, was set aside for its work, including a public information campaign on the Code.
 						</p>
 					</Topic>
-					<Topic id='what-moves' cite='IRR arts. 367, 372'>
+					<Topic id='what-moves' cite='IRR arts. 684, 685'>
 						<p>
-							A service does not move alone. The personnel, assets, equipment and records that belong to it go down
-							with it. The Ministry of the Interior and Local Government monitors each unit and certifies how far its
-							devolution has gone.
+							A service does not move alone. The records, equipment and other assets that belong to it go down with
+							it, and the devolution plan sets out the transfer of any personnel. A ministry’s provincial office may
+							keep what it needs for the powers the region retains, as the Devolution Committee decides; everything
+							in a ministry’s municipal office goes to the municipal government.
 						</p>
 					</Topic>
 					<Topic id='the-people' cite='Secs. 588, 596'>
@@ -239,7 +240,7 @@ export default function DevolutionPage() {
 					<p className={`mt-5 ${P}`}>
 						Three places do not wait. Marawi City, Cotabato City and the province of Basilan, with its component
 						municipalities and Lamitan City, keep the full devolution they already held before the Code (Sec. 19;
-						IRR art. 372). The Bangsamoro Government may still open its own offices there to deliver its own
+						IRR art. 374). The Bangsamoro Government may still open its own offices there to deliver its own
 						services.
 					</p>
 				</Section>
@@ -321,13 +322,14 @@ export default function DevolutionPage() {
 						</p>
 					</Topic>
 
-					<Topic id='appointed-offices' cite='Secs. 481, 513, 523–549'>
+					<Topic id='appointed-offices' cite='Secs. 481, 513, 523–549 · IRR arts. 119, 131, 144'>
 						<p>
 							Every province, city and municipality elects a chief executive, a vice and a council. Under them sit
-							the appointed department heads below. The Code also requires a disaster risk reduction and
-							management officer, a youth development officer and a persons with disability affairs officer in a
-							province and a municipality, and a senior citizens affairs officer in a municipality, where a fourth to
-							sixth class municipality may name a focal person for persons with disability instead. An architect, a
+							the appointed department heads below. The Code and its rules also require a disaster risk reduction
+							and management officer, a youth development officer and a persons with disability affairs officer in
+							every province, city and municipality, and a senior citizens affairs officer in every city and
+							municipality; a fourth to sixth class municipality may name a focal person for persons with disability
+							instead. An architect, a
 							population officer and a human resources officer are among the posts it may add.
 						</p>
 					</Topic>

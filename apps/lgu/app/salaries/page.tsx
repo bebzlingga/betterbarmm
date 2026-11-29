@@ -22,7 +22,9 @@ export const metadata: Metadata = {
    ============================================================ */
 
 /* Step 1 of the 2026 salary schedule, EO 64 s. 2024, third tranche (also
-   DBM NBC 601 and Annex A-1 of LBC 172): the most an LGU may pay in 2026. */
+   DBM NBC 601 and Annex A-1 of LBC 172), at the full schedule. The grades
+   are the law's minimums (IRR art. 187): a sanggunian may pay above them,
+   from the next term and within the payroll cap. */
 const SG_2026: Record<number, number> = {
 	10: 26_917,
 	14: 38_764,
@@ -37,8 +39,8 @@ const SG_2026: Record<number, number> = {
 type Pay = {
 	position: string
 	level: string
+	/** The minimum salary grade the Code and IRR art. 187 fix for the post. */
 	grade: number
-	atLeast?: boolean
 	/** Representation allowance a month; the transportation allowance is the same again. LBC 157, 1st class. */
 	ra: number
 	cite: string
@@ -46,15 +48,15 @@ type Pay = {
 }
 
 const ELECTED: Pay[] = [
-	{ level: 'Province', position: 'Governor', grade: 30, atLeast: true, ra: 12_500, cite: 's. 517' },
+	{ level: 'Province', position: 'Governor', grade: 30, ra: 12_500, cite: 's. 517' },
 	{ level: 'Province', position: 'Vice-Governor', grade: 28, ra: 11_500, cite: 's. 519' },
-	{ level: 'Province', position: 'Sangguniang Panlalawigan member', grade: 27, atLeast: true, ra: 9_500, cite: 's. 522' },
-	{ level: 'City', position: 'City Mayor', grade: 30, atLeast: true, ra: 11_500, cite: 's. 505' },
-	{ level: 'City', position: 'City Vice-Mayor', grade: 26, ra: 10_000, cite: 's. 507', note: 'SG 28 in a highly urbanised city' },
+	{ level: 'Province', position: 'Sangguniang Panlalawigan member', grade: 27, ra: 9_500, cite: 's. 522' },
+	{ level: 'City', position: 'City Mayor', grade: 30, ra: 11_500, cite: 's. 505' },
+	{ level: 'City', position: 'City Vice-Mayor', grade: 26, ra: 10_000, cite: 's. 507', note: 'SG 28 in a highly urbanised city; none of the region’s three is one' },
 	{ level: 'City', position: 'Sangguniang Panlungsod member', grade: 25, ra: 8_500, cite: 's. 510', note: 'SG 27 in a highly urbanised city' },
-	{ level: 'Municipality', position: 'Municipal Mayor', grade: 27, atLeast: true, ra: 9_000, cite: 's. 485' },
+	{ level: 'Municipality', position: 'Municipal Mayor', grade: 27, ra: 9_000, cite: 's. 485' },
 	{ level: 'Municipality', position: 'Municipal Vice-Mayor', grade: 25, ra: 8_550, cite: 's. 487' },
-	{ level: 'Municipality', position: 'Sangguniang Bayan member', grade: 24, atLeast: true, ra: 7_650, cite: 's. 490' },
+	{ level: 'Municipality', position: 'Sangguniang Bayan member', grade: 24, ra: 7_650, cite: 's. 490' },
 ]
 
 /* What every salaried official may also receive, at the ceiling DBM sets; the
@@ -119,10 +121,10 @@ const HEADLINE = [
 const millions = (value: number) => `₱${(value / 1e6).toFixed(2)}M`
 
 const BARANGAY: { position: string; pay: string }[] = [
-	{ position: 'Punong Barangay', pay: 'At least ₱5,000 a month, and up to ₱38,764 (the first step of SG 14 in 2026)' },
+	{ position: 'Punong Barangay', pay: 'At least ₱5,000 a month, and up to the first step of SG 14 at the rate for the income class of its city or municipality — ₱38,764 at the full 2026 schedule, as a first class city pays it; less in a municipality or a lower class' },
 	{
 		position: 'Sangguniang Barangay members, the secretary, the treasurer and the SK chairperson',
-		pay: 'At least ₱3,000 a month, and up to ₱26,917 (the first step of SG 10 in 2026)',
+		pay: 'At least ₱3,000 a month, and up to the first step of SG 10 at the rate for the income class of its city or municipality — ₱26,917 at the full 2026 schedule; less in a municipality or a lower class',
 	},
 	{ position: 'Barangay tanods and purok leaders', pay: 'At least ₱1,000 a month' },
 	{
@@ -211,9 +213,9 @@ export default function SalariesPage() {
 							prefix: '₱',
 							detail: (
 								<>
-									A month at SG {row.grade}.{' '}
-									<span className='font-semibold text-[var(--ink)]'>{millions(yearly(row))} a year</span> at most, with
-									allowances and bonuses.
+									A month at step 1 of SG {row.grade}, the least the post’s grade pays.{' '}
+									<span className='font-semibold text-[var(--ink)]'>{millions(yearly(row))} a year</span> with
+									allowances and bonuses at their ceilings.
 								</>
 							),
 						}
@@ -222,7 +224,7 @@ export default function SalariesPage() {
 
 			<DocLayout
 				toc={TOC}
-				summary='The Bangsamoro Local Governance Code sets the salary grade of every elected local official and the least a barangay official must be paid. The peso amount follows the national salary schedule: in 2026 a governor or city mayor may be paid up to ₱210,718 a month, a municipal mayor up to ₱148,940. Each local government fixes its own rates by ordinance, within a cap on how much of its income may go to salaries.'
+				summary='The Bangsamoro Local Governance Code sets the salary grade of every elected local official and the least a barangay official must be paid. The peso amount follows the national salary schedule: in 2026 the first step of a governor’s or city mayor’s grade is ₱210,718 a month, a municipal mayor’s ₱148,940. Each local government fixes its own rates by ordinance, within its income class’s share of that schedule and a cap on how much of its income may go to salaries.'
 			>
 				<Section id='introduction'>
 					<p className={P}>
@@ -241,9 +243,10 @@ export default function SalariesPage() {
 
 				<Section id='elected'>
 					<p className={P}>
-						The most each elected post may be paid in 2026: its salary grade on the national schedule, and its
-						representation and transportation allowance (RATA) at the rate for a first class unit. The yearly
-						figure adds the two bonuses, PERA and the other yearly grants below, each at its ceiling.
+						What each elected post is paid in 2026 at step 1 of its salary grade on the national schedule, the
+						grade being the least the law allows for the post, and its representation and transportation
+						allowance (RATA) at the rate for a first class unit. The yearly figure adds the two bonuses, PERA and
+						the other yearly grants below, each at its ceiling.
 					</p>
 					<div className='mt-6 overflow-x-auto'>
 						<table className='w-full min-w-[44rem] border-collapse text-left text-[0.875rem]'>
@@ -253,7 +256,7 @@ export default function SalariesPage() {
 									<th className={`${TH} text-right`}>Salary grade</th>
 									<th className={`${TH} text-right`}>Salary a month</th>
 									<th className={`${TH} text-right`}>RATA a month</th>
-									<th className={`${TH} text-right`}>A year, at most</th>
+									<th className={`${TH} text-right`}>A year, at step 1</th>
 								</tr>
 							</thead>
 							<tbody>
@@ -266,7 +269,7 @@ export default function SalariesPage() {
 											</span>
 										</td>
 										<td className={`${TD} whitespace-nowrap text-right`}>
-											{row.atLeast ? 'At least ' : ''}SG {row.grade}
+											At least SG {row.grade}
 										</td>
 										<td className={`${TD} num whitespace-nowrap text-right font-semibold text-[var(--ink)]`}>
 											{peso(SG_2026[row.grade])}
@@ -284,7 +287,7 @@ export default function SalariesPage() {
 						Salary is step 1 of the 2026 schedule (Executive Order 64, s. 2024, third tranche); a unit may move to it
 						only after a year on the 2025 rates, so many still pay less. RATA is the representation and the
 						transportation allowance together, at the first class rate (DBM LBC 157); a city counts as a component
-						city. A year, at most, is 14 months’ salary, 12 of RATA and PERA, the ₱5,000 cash gift, a ₱5,000 PEI and
+						city. A year, at step 1, is 14 months’ salary, 12 of RATA and PERA, the ₱5,000 cash gift, a ₱5,000 PEI and
 						the ₱7,000 medical allowance; it leaves out the clothing allowance and any Performance-Based Bonus.
 					</p>
 				</Section>

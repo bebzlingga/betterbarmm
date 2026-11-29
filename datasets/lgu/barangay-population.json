@@ -1,26 +1,14 @@
 {
  "name": "Population of BARMM barangays, 2024, by town",
- "generatedAt": "2026-10-23",
+ "generatedAt": "2026-11-30",
  "source": {
   "label": "PSA, 2024 Census of Population (POPCEN), by barangay, as printed in the PSGC",
   "href": "https://psa.gov.ph/classification/psgc",
-  "via": "psgc R package, release Q2_2026",
+  "via": "psgc R package, release Q3_2026",
   "viaHref": "https://github.com/yng-me/psgc"
  },
- "note": "PSA's 2024 census count for 2174 of the directory's 2185 barangays. The rest are spelled or filed under another town in the newer PSGC, or (three in Marawi) not in it.",
- "unmatched": [
-  "lanao-del-sur/marawi: Angoyao",
-  "lanao-del-sur/marawi: Sultan Corobong",
-  "lanao-del-sur/marawi: Sultan Panoroganan",
-  "special-geographic-area/ligawasan: Bagoinged",
-  "special-geographic-area/ligawasan: Rajamuda",
-  "special-geographic-area/malidegao: Gokotan",
-  "special-geographic-area/nabalawag: Dungguan",
-  "special-geographic-area/pahamuddin: Kadilingan",
-  "special-geographic-area/pahamuddin: Lower Baquer",
-  "special-geographic-area/tugunan: Macabual",
-  "special-geographic-area/tugunan: Panicupan"
- ],
+ "note": "PSA's 2024 census count for 2185 of the directory's 2185 barangays, matched by PSA's correspondence code, or by name inside the town's current PSGC code.",
+ "unmatched": [],
  "units": {
   "basilan/akbar": {
    "150708001": 2219,
@@ -1043,7 +1031,10 @@
    "153617142": 3375,
    "153617143": 3912,
    "153617144": 2062,
-   "153617145": 2318
+   "153617145": 2318,
+   "Angoyao": 2013,
+   "Sultan Corobong": 2062,
+   "Sultan Panoroganan": 2170
   },
   "lanao-del-sur/marogong": {
    "153631001": 1311,
@@ -2026,7 +2017,7 @@
    "153837008": 1227,
    "153837009": 2508,
    "153837010": 2374,
-   "153837011": 2736,
+   "153837011": 2400,
    "153837012": 1596,
    "153837013": 3096,
    "153837014": 2118,
@@ -2351,7 +2342,7 @@
    "Tumbras": 3330
   },
   "special-geographic-area/kapalawan": {
-   "Kibayao": 7049,
+   "Kib-Ayao": 7049,
    "Kitulaan": 5638,
    "Langogan": 2416,
    "Manarapan": 4078,
@@ -2360,16 +2351,19 @@
    "Tupig": 3953
   },
   "special-geographic-area/ligawasan": {
+   "Bagoaingud": 2823,
    "Barungis": 2487,
    "Bulol": 4729,
    "Buliok": 4937,
-   "Gli-Gli": 3357,
-   "Kabasalan": 6371
+   "Gligli": 3357,
+   "Kabasalan": 6371,
+   "Rajah Muda": 3618
   },
   "special-geographic-area/malidegao": {
    "Balungis": 3891,
    "Batulawan": 6646,
    "Fort Pikit": 7578,
+   "Gokoton": 4666,
    "Nabundas": 5591,
    "Nalapaan": 2374,
    "Nunguan": 5681
@@ -2380,11 +2374,12 @@
    "Kadingilan": 2276,
    "Kudarangan": 3412,
    "Nabalawag": 3475,
-   "Olandang": 3582
+   "Olandang": 3582,
+   "Dunguan": 3010
   },
   "special-geographic-area/old-kaabakan": {
    "Buluan": 1390,
-   "Nangaan": 3491,
+   "Nanga-an": 3491,
    "Sanggadong": 808,
    "Simbuhay": 1781,
    "Simone": 2347,
@@ -2396,20 +2391,24 @@
    "Buricain": 1569,
    "Datu Binasing": 1699,
    "Datu Mantil": 1125,
+   "Kadingilan": 1695,
    "Lower Pangangkalan": 1088,
    "Libungan Torreta": 2122,
    "Matilac": 1752,
    "Patot": 2201,
    "Upper Pangangkalan": 871,
+   "Lower Baguer": 1172,
    "Simsiman": 2445
   },
   "special-geographic-area/tugunan": {
    "Balong": 4516,
    "Bualan": 2246,
    "Lagunde": 5462,
+   "Macabual": 4311,
    "Macasendeg": 2445,
    "Manaulanan": 7790,
    "Pamalian": 2981,
+   "Panicupan": 2173,
    "Tapodoc": 1797
   }
  }

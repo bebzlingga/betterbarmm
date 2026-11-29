@@ -136,7 +136,8 @@ export default function LgsfPage() {
 						<a href='https://compass.dbm.gov.ph/lgsf' target='_blank' rel='noreferrer' className='rule-link'>
 							DBM COMPASS, Local Government Support Fund
 						</a>
-						, FY 2022–2026. BARMM&rsquo;s local governments appear only under Financial Assistance to LGUs, the
+						, FY 2023–2026 (the portal goes back to FY 2022, but its only FY 2022 rows under BARMM are Isabela
+						City&rsquo;s). BARMM&rsquo;s local governments appear only under Financial Assistance to LGUs, the
 						Growth Equity Fund and the Green, Green, Green Program. Sulu, in BARMM until 2024, is left out, as is
 						Isabela City, which DBM files under BARMM but is in Region IX.
 					</p>

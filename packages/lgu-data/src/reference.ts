@@ -38,10 +38,16 @@ export type OfficePost = {
  * component city's 10, and a province's board is sized by district — so the
  * counts that are fixed are stated and the ones that are not are described.
  *
- * Every elective local official serves three years from noon on 30 June after
- * the election and may not serve more than three in a row (Code s. 43, IRR
- * art. 185), so that much is true of every post below and is not repeated on
- * each one.
+ * Every elective provincial, city and municipal official serves three years
+ * from noon on 30 June after the election, and no elective local official may
+ * serve more than three terms in a row in the same post (Code s. 48, IRR
+ * art. 186), so that much is true of every post below and is not repeated on
+ * each one. Barangay and SK terms are the exception: the Code makes them start
+ * and run as long as their counterparts' outside the region, so national law
+ * sets them.
+ *
+ * Salary grades are the law's minimums: a sanggunian may pay more, within the
+ * personnel-services cap and only from the next term (IRR art. 187).
  */
 export const ELECTED_POSTS: Record<'province' | 'city' | 'municipality' | 'barangay', OfficePost[]> =
 	{
@@ -49,17 +55,17 @@ export const ELECTED_POSTS: Record<'province' | 'city' | 'municipality' | 'baran
 			{
 				title: 'Governor',
 				note: 'Chief executive of the province.',
-				detail: 'Salary grade 30. Must be 23 on election day. (IRR art. 187, Code s. 42)',
+				detail: 'At least salary grade 30. Must be 23 on election day. (IRR art. 187, Code s. 42)',
 			},
 			{
 				title: 'Vice-Governor',
 				note: 'Presides over the Sangguniang Panlalawigan, the provincial board.',
-				detail: 'Salary grade 28. Must be 23 on election day. (IRR art. 187, Code s. 42)',
+				detail: 'At least salary grade 28. Must be 23 on election day. (IRR art. 187, Code s. 42)',
 			},
 			{
 				title: 'Sangguniang Panlalawigan members',
 				note: 'The provincial board. Members are elected by district, so a province with more districts seats more of them.',
-				detail: 'Must be 23 on election day. (Code s. 42)',
+				detail: 'At least salary grade 27. Must be 23 on election day. (IRR art. 187, Code s. 42)',
 			},
 		],
 		city: [
@@ -67,34 +73,34 @@ export const ELECTED_POSTS: Record<'province' | 'city' | 'municipality' | 'baran
 				title: 'City Mayor',
 				note: 'Chief executive of the city.',
 				detail:
-					'Salary grade 30 in a highly urbanised city. Must be 23 on election day there, 21 in a component city. (IRR art. 187, Code s. 42)',
+					'At least salary grade 30, in every city. Must be 21 on election day in a component city, 23 in a highly urbanised one. (IRR arts. 182, 187)',
 			},
 			{
 				title: 'City Vice-Mayor',
 				note: 'Presides over the Sangguniang Panlungsod.',
-				detail: 'Salary grade 28. Must be 23 on election day, 21 in a component city. (IRR art. 187, Code s. 42)',
+				detail: 'At least salary grade 26 in a component city, 28 in a highly urbanised one — none of the region’s three cities is. Must be 21 on election day in a component city, 23 in a highly urbanised one. (IRR arts. 182, 187)',
 			},
 			{
 				title: 'Sangguniang Panlungsod members',
 				note: 'The city council — 10 regular members in each of the region’s three cities, plus the ex officio seats for the barangay and youth federation presidents.',
-				detail: 'Must be 18 on election day, 23 in a highly urbanised city. (Code s. 42)',
+				detail: 'At least salary grade 25 in a component city, 27 in a highly urbanised one. Must be 18 on election day, 23 in a highly urbanised city. (IRR arts. 182, 187)',
 			},
 		],
 		municipality: [
 			{
 				title: 'Municipal Mayor',
 				note: 'Chief executive of the municipality.',
-				detail: 'Salary grade 27. Must be 21 on election day. (IRR art. 187, Code s. 42)',
+				detail: 'At least salary grade 27. Must be 21 on election day. (IRR art. 187, Code s. 42)',
 			},
 			{
 				title: 'Municipal Vice-Mayor',
 				note: 'Presides over the Sangguniang Bayan.',
-				detail: 'Salary grade 25. Must be 21 on election day. (IRR art. 187, Code s. 42)',
+				detail: 'At least salary grade 25. Must be 21 on election day. (IRR art. 187, Code s. 42)',
 			},
 			{
 				title: 'Sangguniang Bayan members',
 				note: 'The municipal council — 8 regular members, plus the ex officio seats for the barangay and youth federation presidents.',
-				detail: 'Must be 18 on election day. (Code s. 42)',
+				detail: 'At least salary grade 24. Must be 18 on election day. (IRR art. 187, Code s. 42)',
 			},
 		],
 		barangay: [
@@ -102,18 +108,18 @@ export const ELECTED_POSTS: Record<'province' | 'city' | 'municipality' | 'baran
 				title: 'Punong Barangay',
 				note: 'The barangay captain, and its chief executive.',
 				detail:
-					'Paid an honorarium, not a salary: at least ₱5,000 a month, up to the first step of salary grade 14. Must be 18. (Code s. 424, IRR art. 45)',
+					'Paid an honorarium, not a salary: at least ₱5,000 a month, up to the first step of salary grade 14 at the rate for its city’s or municipality’s income class. Must be 18. (Code s. 424, IRR art. 45)',
 			},
 			{
 				title: '7 Sangguniang Barangay members',
 				note: 'The barangay council, elected at large across the barangay.',
-				detail: 'At least ₱3,000 a month, up to the first step of salary grade 10. Must be 18. (Code s. 424, IRR art. 45)',
+				detail: 'At least ₱3,000 a month, up to the first step of salary grade 10 at the rate for its city’s or municipality’s income class. Must be 18. (Code s. 424, IRR art. 45)',
 			},
 			{
 				title: 'SK Chairperson and 7 SK members',
-				note: 'The Sangguniang Kabataan — the youth council, elected by and from residents aged 15 to 30.',
+				note: 'The Sangguniang Kabataan — the youth council, elected by the Katipunan ng Kabataan, residents aged 15 to 30, from among those aged 18 to 24.',
 				detail:
-					'The chairperson sits on the barangay council and is paid as its members are. Must be 18 to 24 on election day. The SK gets 10% of the barangay’s general fund. (Code s. 42, IRR arts. 45, 83, 624)',
+					'The chairperson sits on the barangay council and is paid as its members are. Must be 18 to 24 on election day. The SK gets 10% of the barangay’s general fund. (Code s. 42, IRR arts. 45, 82, 182, 624)',
 			},
 		],
 	}
@@ -130,8 +136,9 @@ export type ServiceGroup = {
  * particular town currently offers — the directory has no way to verify the
  * second, and saying so is the difference between a reference and a brochure.
  *
- * Devolution runs on a five-year transition (IRR art. 367); Marawi, Cotabato
- * City and Basilan are already certified as fully devolved (IRR art. 372).
+ * Devolution runs on a five-year transition (IRR art. 368); Marawi, Cotabato
+ * City and Basilan, with its municipalities and Lamitan City, keep the full
+ * devolution status they already had (IRR art. 374).
  */
 export const SERVICES: Record<'province' | 'cityMunicipality' | 'barangay', ServiceGroup[]> = {
 	province: [
@@ -165,7 +172,7 @@ export const SERVICES: Record<'province' | 'cityMunicipality' | 'barangay', Serv
 			items: [
 				'Provincial land use planning',
 				'Upgrading and modernisation of tax information and collection',
-				'Settling boundary disputes between the municipalities in it — 60 days to try, then the Regional Trial Court',
+				'Settling boundary disputes between the municipalities in it — 60 days to settle them amicably, then up to 60 more to try and decide, with appeal to the Regional Trial Court',
 			],
 		},
 	],
@@ -202,7 +209,7 @@ export const SERVICES: Record<'province' | 'cityMunicipality' | 'barangay', Serv
 				'Building permits and zoning enforcement',
 				'Civil registry — birth, marriage and death certificates',
 				'Real property assessment and tax collection',
-				'Reclassifying farmland — capped at 15% of the town’s agricultural land, 10% or 5% in smaller classes',
+				'Reclassifying farmland — up to 10% of the agricultural land in a component city or a 1st- to 3rd-class municipality, 5% in a 4th- to 6th-class municipality, 15% in an independent component or highly urbanised city',
 			],
 		},
 		{
@@ -239,7 +246,7 @@ export const SERVICES: Record<'province' | 'cityMunicipality' | 'barangay', Serv
 				'A tax of up to 1% on stores with gross sales under ₱50,000 in a city or ₱30,000 in a municipality',
 				'Its share of the real property tax — 25% of what the province collects on property in it',
 				'10% of its general fund set aside for the Sangguniang Kabataan',
-				'Its own annual budget, reviewed by the city or municipal council within 90 days',
+				'Its own annual budget, reviewed by the city or municipal council within 60 days',
 			],
 		},
 	],
@@ -266,49 +273,49 @@ export const LOCAL_CHARGES: Charge[] = [
 		what: 'Community tax certificate — the cedula',
 		rate: '₱20, plus ₱1 for every ₱1,000 of income, up to ₱5,000 in all',
 		when: 'Accrues 1 January, due by the last day of February. 24% a year on what is late.',
-		basis: 'IRR arts. 452, 454',
+		basis: 'IRR arts. 452, 456',
 	},
 	{
 		what: 'Real property tax — the amilyar',
 		rate: 'Up to 1% of assessed value in a province, up to 2% in a city, plus 1% for the Special Education Fund',
-		when: 'In full by 31 March, or in four instalments due 31 March, 30 June, 30 September and 31 December. Up to 20% off for paying early.',
-		basis: 'IRR arts. 530, 531, 540, 541',
+		when: 'In four instalments, due 31 March, 30 June, 30 September and 31 December. Paying ahead can earn up to 20% off.',
+		basis: 'IRR arts. 530, 533, 548, 549',
 	},
 	{
 		what: 'Business tax',
 		rate: 'Graduated by gross sales — a retailer pays 2% on the first ₱400,000 and 1% above it',
 		when: 'Within the first 20 days of January, or of each quarter.',
-		basis: 'IRR arts. 439, 444',
+		basis: 'IRR arts. 439, 462',
 	},
 	{
 		what: 'Professional tax',
 		rate: 'Up to ₱1,300 a year, and it covers practice anywhere in the country',
 		when: 'By 31 January, or before you begin to practice.',
-		basis: 'IRR art. 447',
+		basis: 'IRR art. 435',
 	},
 	{
 		what: 'Transfer of land',
 		rate: 'Up to 0.5% of the price or the fair market value, whichever is higher',
 		when: 'Within 60 days of the deed, or of the death of the owner.',
-		basis: 'IRR art. 437',
+		basis: 'IRR art. 430',
 	},
 	{
 		what: 'Barangay clearance',
 		rate: 'A reasonable fee the barangay council sets by ordinance',
 		when: 'On application. The barangay also collects a store tax of up to 1% from the smallest shops.',
-		basis: 'IRR art. 457',
+		basis: 'IRR art. 447',
 	},
 	{
 		what: 'Filing a complaint at the barangay',
-		rate: 'Free — the katarungang pambarangay charges no filing fee',
-		when: 'Mediation runs 15 days, then 15 more before the pangkat.',
-		basis: 'IRR arts. 64, 65, 78',
+		rate: 'A minimal filing fee, if a barangay ordinance sets one — nothing else may be charged',
+		when: 'Mediation by the lupon chairperson runs 15 days; then the pangkat has 15 days, extendible by 15 more.',
+		basis: 'IRR arts. 63, 65',
 	},
 	{
 		what: 'Paying any local tax late',
 		rate: 'A surcharge of up to 25%, plus up to 2% a month, capped at 36 months',
 		when: 'Runs from the day the tax fell due.',
-		basis: 'IRR art. 459',
+		basis: 'IRR art. 463',
 	},
 ]
 

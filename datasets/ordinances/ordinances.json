@@ -708,7 +708,7 @@
    "level": "province",
    "province": "La Union",
    "region": "Region I (Ilocos Region)",
-   "number": "Ordinance No. 071-2015",
+   "number": "Ordinance No. 071-2015 (from the file name; the text does not print it)",
    "year": 2015,
    "enacted": "2015-06-11",
    "title": "The Gender and Development Code of the Province of La Union",
@@ -4289,7 +4289,7 @@
    "level": "municipality",
    "province": "Bohol",
    "region": "Region VII (Central Visayas)",
-   "number": "Municipal Ordinance No. (blank in the text)",
+   "number": "Municipal Ordinance, number not printed",
    "year": 2007,
    "enacted": null,
    "title": "Ordinance enacting a market code of the Municipality of Trinidad, Bohol",
@@ -6036,8 +6036,7 @@
      "BLGC s. 436: Subject matter for amicable settlement; exceptions",
      "BLGC s. 440: Form of settlement",
      "BLGC s. 445: Effect of amicable settlement and arbitration award",
-     "BAA No. 64: Indigenous Peoples' rights and the Ministry of Indigenous Peoples' Affairs",
-     "BAA No. 90: Renaming Datu Blah T. Sinsuat to West Upi"
+     "BAA No. 64: Indigenous Peoples' rights and the Ministry of Indigenous Peoples' Affairs"
     ]
    }
   },

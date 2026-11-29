@@ -61,8 +61,10 @@ export type BarangayOfficialsFile = {
 	/**
 	 * Unit slug → barangay PSGC code, or its name where it has no code.
 	 *
-	 * The Special Geographic Area's barangays have no code: its municipalities
-	 * were ratified in 2024 and PSA has not issued them yet. Names are unique
+	 * The Special Geographic Area's barangays carry no code in the directory:
+	 * they joined after the older nine-digit edition its `psgc` keys come from.
+	 * PSA has since coded them (1999901001 on), but the rosters stay keyed by
+	 * name, in PSGC's spelling (set_psgc_current.py renames both). Names are unique
 	 * inside a unit, so they key cleanly — except in Shariff Saydona Mustapha,
 	 * which has two barangays called Pagatin and where both do have codes.
 	 */

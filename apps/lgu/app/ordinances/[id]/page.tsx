@@ -87,7 +87,7 @@ export default async function OrdinancePage({ params }: { params: Promise<{ id: 
 	const question = `Explain ${o.lgu}'s ordinance "${o.shortTitle}" (${o.number}) in plain words: what it requires, who it covers and its penalties. What would a BARMM LGU change to adopt it under the Bangsamoro Local Governance Code?`.slice(0, 590)
 	// The site's own copy when it has one (publish_pdfs.py), else the LGU's or the Internet Archive's, opened in a new tab.
 	const hosted = fs.existsSync(path.join(process.cwd(), 'public', 'ordinances', `${o.id}.pdf`))
-	const actions = { id: o.id, title: `${o.shortTitle} · ${o.lgu}`, question, source: o.pdf, elsewhere: hosted ? null : (o.archived ?? o.pdf) }
+	const actions = { id: o.id, title: `${o.shortTitle} · ${o.lgu}`, question, source: o.archived ?? o.pdf, sourceArchived: Boolean(o.archived), elsewhere: hosted ? null : (o.archived ?? o.pdf) }
 
 	const siblings = ordinances.filter((one) => one.category === o.category)
 	const at = siblings.findIndex((one) => one.id === o.id)
@@ -249,7 +249,7 @@ function Highlights({ items }: { items: NonNullable<Ordinance['highlights']> }) 
 				{items.map((h, i) => (
 					<li
 						key={h.label}
-						className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] lg:p-7'
+						className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 lg:p-7'
 					>
 						<span className='text-[0.65625rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>Highlight {String(i + 1).padStart(2, '0')}</span>
 						<span className='num mt-3 text-[clamp(1.75rem,2.6vw,2.375rem)] font-extrabold leading-none tracking-[-0.045em] text-[var(--accent)] [font-family:var(--font-display)]'>{h.value}</span>
@@ -385,7 +385,7 @@ function Step({ o, dir }: { o: Ordinance; dir: 'prev' | 'next' }) {
 	return (
 		<Link
 			href={`/ordinances/${o.id}`}
-			className={`group flex min-w-0 items-center gap-5 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 transition duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)] sm:p-7 ${dir === 'next' ? 'flex-row-reverse text-right' : ''}`}
+			className={`group flex min-w-0 items-center gap-5 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 transition duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] sm:p-7 ${dir === 'next' ? 'flex-row-reverse text-right' : ''}`}
 		>
 			<span className='grid size-11 shrink-0 place-items-center rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)] transition group-hover:bg-[var(--accent)] group-hover:text-white'>
 				<Arrow size={18} weight='bold' aria-hidden='true' />
@@ -427,7 +427,7 @@ function YourLgu({ a, lgu }: { a: NonNullable<Ordinance['barmm']>; lgu: string }
 						<VerdictTag verdict={a.verdict} />
 						<p className='mt-3 text-[0.9375rem] leading-7 text-[var(--ink-2)]'>{VERDICT_MEANS[a.verdict]}</p>
 					</div>
-					<div className='rounded-2xl bg-[var(--paper)] p-5 shadow-[0_12px_30px_-24px_rgba(0,0,0,0.4)]'>
+					<div className='rounded-2xl bg-[var(--paper)] p-5'>
 						<p className='flex items-center gap-1.5 font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>
 							<UsersThreeIcon size={14} weight='duotone' aria-hidden='true' />
 							May suit

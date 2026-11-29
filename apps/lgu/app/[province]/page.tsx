@@ -92,15 +92,15 @@ export default async function ProvincePage({ params }: { params: Promise<{ provi
 		.join(' and ')
 	// Two sentences of the directory's own facts; the figures sit just below.
 	const lead = [
-		`${province.name} is a ${province.kind === 'Province' ? 'province' : 'part'} of BARMM${capital ? ` with its capital at ${capital.name}` : ''}, and elects ${area?.seats ?? '—'} of the 80 members of the Bangsamoro Parliament.`,
+		`${province.name} is a ${province.kind === 'Province' ? 'province' : 'part'} of BARMM${capital ? ` with its capital at ${capital.name}` : ''}, and elects ${area?.seats ?? '—'} of the 32 district seats in the Bangsamoro Parliament, which has 80 members in all with its party-list and sectoral seats.`,
 		province.population != null
 			? `It had ${formatNumber(province.population)} people at the 2024 census, in ${units} and ${formatNumber(province.barangayCount)} barangays.`
 			: `It has ${units} and ${formatNumber(province.barangayCount)} barangays.`,
 	].join(' ')
 
 	// Who governs it now: the top of the current term's canvass for each
-	// single-seat office. The board's seat counts are not on record, so its
-	// winners cannot be told from the rest and it is left to Local officials.
+	// single-seat office, and the board's winners by district at the seat
+	// counts in board-seats.
 	const termId = lguData.officials?.currentTermId
 	const current = termId ? province.officials?.[termId] : undefined
 	const termLabel = termId ? `${termId.replace('-', '–')} term` : ''
@@ -183,7 +183,10 @@ export default async function ProvincePage({ params }: { params: Promise<{ provi
 					</section>
 
 					<section className='mt-20'>
-						<LgsfReceived unitKey={province.slug} name={`the provincial government of ${province.name}`} />
+						<LgsfReceived
+							unitKey={province.slug}
+							name={province.kind === 'Province' ? `the provincial government of ${province.name}` : `the ${province.name} itself, which has no provincial government`}
+						/>
 					</section>
 
 					{province.kind === 'Province' ? (

@@ -45,13 +45,13 @@ export const lguLadder: LguRung[] = [
 		level: 'The region',
 		what: 'BARMM — an autonomous regional government, not a local government unit.',
 		elects: ['Members of Parliament (80 seats)'],
-		note: 'Voters elect the Bangsamoro Parliament; the Parliament then chooses the Chief Minister from among its own members. Nobody votes for a Chief Minister directly. The first regular election for these seats is September 14, 2026.',
+		note: 'Voters elect the Bangsamoro Parliament; the Parliament then chooses the Chief Minister from among its own members. Nobody votes for a Chief Minister directly. The first regular election for these seats was held on September 14, 2026; the elected Parliament convened on October 30, 2026 and chose Abdulraof Macacua as Chief Minister.',
 	},
 	{
 		level: 'The province',
-		what: 'Basilan, Lanao del Sur, Maguindanao del Norte, Maguindanao del Sur, Tawi-Tawi — plus the Special Geographic Area.',
+		what: 'Basilan, Lanao del Sur, Maguindanao del Norte, Maguindanao del Sur, Tawi-Tawi.',
 		elects: ['Governor', 'Vice-Governor', 'Sangguniang Panlalawigan members'],
-		note: 'The provincial board is the Sangguniang Panlalawigan. Its members are elected by district, which is why a province with more districts sends more board members. Cotabato City elects none of them: it is an independent component city and answers to no province.',
+		note: 'The provincial board is the Sangguniang Panlalawigan. Its members are elected by district, which is why a province with more districts sends more board members. Cotabato City elects none of them: it is an independent component city and answers to no province. Neither does the Special Geographic Area: its 8 municipalities elect their own mayors, vice-mayors and councils, but there is no province above them yet — until Congress creates one, they are a cluster under the Chief Minister’s general supervision (IRR arts. 141, 691–693).',
 	},
 	{
 		level: 'The city or municipality',

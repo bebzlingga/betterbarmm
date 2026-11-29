@@ -1,12 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { auditMeta, auditReports } from '@betterbarmm/lgu-data/coa'
+import { auditMeta, auditReports, priorActed, suluAuditsExcluded } from '@betterbarmm/lgu-data/coa'
 import { AuditReportCard, OPINION } from '../_components/audit-findings'
 import { LguMasthead } from '../_components/lgu-parts'
 
 export const metadata: Metadata = {
 	title: 'COA audits — Local government directory',
-	description: 'What the Commission on Audit found in BARMM towns and cities: each audit opinion, the main findings, and how much of the previous year’s advice was acted on.',
+	description: 'What the Commission on Audit found in BARMM’s municipalities and cities: each audit opinion, the main findings, and how much of the previous year’s advice was acted on.',
 }
 
 const H2 = 'dv-title'
@@ -18,9 +18,10 @@ export default async function AuditsPage({ searchParams }: { searchParams: Promi
 		.filter((r) => (!area || r.area === area) && (!opinion || r.opinion === opinion))
 		.sort((a, b) => b.year - a.year || (a.unitName ?? a.entity).localeCompare(b.unitName ?? b.entity))
 	const count = (o: string) => auditReports.filter((r) => r.opinion === o).length
-	const withPrior = auditReports.filter((r) => r.priorRecommendations?.implemented != null)
-	const acted = withPrior.reduce((s, r) => s + (r.priorRecommendations!.implemented ?? 0), 0)
-	const total = withPrior.reduce((s, r) => s + (r.priorRecommendations!.total ?? (r.priorRecommendations!.implemented ?? 0) + (r.priorRecommendations!.partial ?? 0) + (r.priorRecommendations!.notImplemented ?? 0)), 0)
+	// Every report that counts last year's recommendations, the six that leave "implemented" blank included (see priorActed).
+	const prior = auditReports.flatMap((r) => priorActed(r) ?? [])
+	const acted = prior.reduce((s, p) => s + p.implemented, 0)
+	const total = prior.reduce((s, p) => s + p.total, 0)
 	const label = (slug: string) => (slug === 'tawi-tawi' ? 'Tawi-Tawi' : slug.split('-').map((w) => (w === 'del' ? w : w[0]!.toUpperCase() + w.slice(1))).join(' '))
 	const href = (next: { area?: string; opinion?: string }) => {
 		const p = new URLSearchParams(Object.entries(next).filter((e): e is [string, string] => Boolean(e[1])))
@@ -37,12 +38,12 @@ export default async function AuditsPage({ searchParams }: { searchParams: Promi
 			<LguMasthead
 				kicker='The money · Bangsamoro'
 				name='COA audits'
-				note='Every year the Commission on Audit examines each local government’s books and says whether they can be trusted. Here is what it said about BARMM towns and cities, in the reports that could be read.'
+				note='Every year the Commission on Audit examines each local government’s books and says whether they can be trusted. Here is what it said about BARMM’s municipalities and cities, in the reports that could be read.'
 				figures={[
 						{ label: 'Reports read', value: String(auditReports.length) },
 						{ label: 'Qualified opinions', value: String(count('qualified')) },
 						{ label: 'Disclaimers', value: String(count('disclaimer')), detail: 'No opinion possible' },
-						{ label: 'Advice acted on', value: total ? `${Math.round((acted / total) * 100)}%` : '—', detail: 'Of last year’s, fully' },
+						{ label: 'Advice acted on', value: total ? `${Math.round((acted / total) * 100)}%` : '—', detail: `Of last year’s, fully: ${acted} of ${total}, in ${prior.length} reports` },
 					]} />
 			<section className='bb-container bb-section'>
 				<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper-2)] p-6 text-[0.875rem] leading-7 text-[var(--ink-2)]'>
@@ -50,7 +51,10 @@ export default async function AuditsPage({ searchParams }: { searchParams: Promi
 						<strong>What is here, and what is not.</strong> coa.gov.ph turns away automated readers, so these are the reports the Internet Archive
 						kept a copy of: {`${auditReports.length} executive summaries, almost all for FY 2020. `}The regional government&rsquo;s and ministries&rsquo;
 						reports, the provinces&rsquo;, Cotabato City&rsquo;s and later years could not be read yet. Findings are put in plain words; each links to
-						the report it came from.
+						the report it came from.{' '}
+						{suluAuditsExcluded
+							? `${suluAuditsExcluded} reports for municipalities of Sulu, which was in BARMM in FY 2020 but left it in 2024 after the Supreme Court’s ruling, are left out, as on every other money page.`
+							: null}
 					</p>
 				</div>
 

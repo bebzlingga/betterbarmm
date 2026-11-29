@@ -4,6 +4,7 @@ import { lguReferences } from '@betterbarmm/lgu-data'
 import { LguMasthead } from '../_components/lgu-parts'
 import { DocLayout } from '../_components/doc-layout'
 import type { TocItem } from '../_components/doc-toc'
+import { DIFFERENT, ONLY_BANGSAMORO, SAME } from '../_components/code-comparison'
 
 export const metadata: Metadata = {
 	title: 'Bangsamoro Local Governance Code',
@@ -192,14 +193,14 @@ const LEVELS: { level: string; points: Point[] }[] = [
 		points: [
 			{ title: 'Creation', body: 'New municipalities must meet RA 7160’s requisites, not the lower MMAA 25 ones. A tribal municipality may be created by the Parliament for non-Moro indigenous peoples who are a minority in their province, with at least 20,000 people, and is funded by the region until it qualifies for the NTA.' },
 			{ title: 'The council', body: 'Mayor, vice mayor and the sangguniang bayan: regular members, the liga and SK federation presidents, and three sectoral seats — women, agricultural or industrial workers, and one from the urban poor, indigenous communities or persons with disabilities (indigenous peoples where the thresholds are met). Settler communities get a further seat on the same thresholds.' },
-			{ title: 'Who must be appointed', body: 'A long list of offices, from treasurer, assessor and accountant to a disaster risk officer, youth development officer and persons with disability affairs officer — a focal person suffices for that last in 4th to 6th class municipalities. A tourism officer is mandatory where tourism is a major industry.' },
+			{ title: 'Who must be appointed', body: 'A long list of offices, from treasurer, assessor and accountant to a disaster risk officer, youth development officer and persons with disability affairs officer — a focal person suffices for that last in 4th to 6th class municipalities. A general services officer is mandatory too. A tourism officer is mandatory where tourism is a major industry.', cite: 'Secs. 481, 544' },
 		],
 	},
 	{
 		level: 'The city',
 		points: [
 			{ title: 'No new cities from the region', body: 'The old ARMM code’s rules on creating and abolishing cities are dropped, after the Supreme Court held that autonomous regions cannot create cities. A city does what both a municipality and a province do.' },
-			{ title: 'The council', body: 'Mayor, vice mayor and the sangguniang panlungsod, with the same three sectoral seats and settler seat as a municipality, and a list of mandatory offices that adds a legal officer, veterinarian and general services officer.' },
+			{ title: 'The council', body: 'Mayor, vice mayor and the sangguniang panlungsod, with the same three sectoral seats and settler seat as a municipality, and a list of mandatory offices that adds a legal officer and a veterinarian, both optional in a municipality. A general services officer is mandatory in both.', cite: 'Secs. 535, 543, 544' },
 		],
 	},
 	{
@@ -223,69 +224,6 @@ const IMPLEMENTATION: Point[] = [
 	{ title: 'Review before amendment', body: 'The Parliament’s Committee on Local Government oversees the Code and reviews it ten years after enactment and at least every three years after. It may only be amended on the results of that review.' },
 	{ title: 'The Devolution Committee', body: 'Convened within a month by the Chief Minister: the Senior Minister in the chair, the Minister of the Interior and Local Government as vice, the Cabinet, the chair of the Committee on Local Government with five Members, and one representative each of the provinces, municipalities and barangays. It assesses local capacity within six months and submits a devolution plan within the next three.' },
 	{ title: 'Implementing rules', body: 'MILG promulgates them in consultation with the region and local governments. They came on 30 September 2025: 696 articles.' },
-]
-
-type Difference = { subject: string; national: string; bangsamoro: string; basis: string }
-
-const DIFFERENCES: Difference[] = [
-	{
-		subject: 'Who supervises the unit',
-		national: 'The President supervises local government units through the DILG, and a province answers upward to Malacañang.',
-		bangsamoro: 'The Chief Minister supervises them through the Ministry of the Interior and Local Government. A complaint against a provincial or highly urbanised city official is filed with the Office of the Chief Minister, and a governor’s leave is approved there — not in Manila.',
-		basis: 'Code ss. 55, 196 · IRR art. 196',
-	},
-	{
-		subject: 'What a barangay captain is paid',
-		national: 'A punong barangay gets an honorarium of not less than ₱1,000 a month and a sangguniang barangay member ₱600 — figures set in 1991 and never raised.',
-		bangsamoro: 'Not less than ₱5,000 a month for the punong barangay, up to the first step of salary grade 14; not less than ₱3,000 for council members, the secretary, the treasurer and the SK chairperson. Where a barangay cannot afford it, the Bangsamoro Government subsidises the difference through MILG.',
-		basis: 'Code s. 424 · IRR art. 45',
-	},
-	{
-		subject: 'Political dynasties',
-		national: 'No prohibition. The constitutional ban has never been given a statute.',
-		bangsamoro: 'A candidate related within the second civil degree to an incumbent elective official of the same unit is disqualified. It does not bite until the May 2028 elections.',
-		basis: 'Code ss. 45(g), 595 · IRR arts. 184, 690',
-	},
-	{
-		subject: 'Training as a condition of office',
-		national: 'Encouraged, and attached to nothing.',
-		bangsamoro: 'Onboarding on taking office and continuing training within two years; skipping it is a ground for discipline and disqualification from the next election. Also from May 2028.',
-		basis: 'Code ss. 43, 595 · IRR art. 99',
-	},
-	{
-		subject: 'Who fills a vacant council seat',
-		national: 'The President appoints to a provincial board or a highly urbanised city council; the Governor to a component city or municipal council.',
-		bangsamoro: 'The Chief Minister appoints to a sangguniang panlalawigan or the council of a highly urbanised or independent component city. Below that the chain is the same.',
-		basis: 'Code s. 50 · IRR art. 192',
-	},
-	{
-		subject: 'What a violation costs',
-		national: 'The general penalty runs to a fine in the low thousands — the figures have not moved since 1991.',
-		bangsamoro: 'Imprisonment of one to six months or a fine of ₱40,000 to ₱1,200,000, or both, and dismissal with perpetual disqualification where the offender holds office.',
-		basis: 'Code s. 574 · IRR art. 415',
-	},
-	{
-		subject: 'Custom and tradition',
-		national: 'Customs and traditions may be resorted to in barangay dispute settlement, and little beyond that.',
-		bangsamoro: 'Where neither law nor jurisprudence applies, local custom and tradition may be resorted to as a general rule of interpretation, alongside the Code’s principle of moral governance.',
-		basis: 'Code ss. 2, 5 · IRR art. 5',
-	},
-	{
-		subject: 'The Special Geographic Area',
-		national: 'Nothing. The area was in North Cotabato when the code was written.',
-		bangsamoro: 'The 63 barangays that voted to join in 2019 are provided for directly, and until a province is constituted for them their eight municipalities may levy the real property tax and the professional tax, which ordinarily belong to a province.',
-		basis: 'Code ss. 600, 601 · IRR arts. 691–693',
-	},
-]
-
-const SAME = [
-	'A three-year term and a three-term limit, at every level including the barangay.',
-	'The levels themselves — province, city or municipality, barangay.',
-	'Doubt about a power is resolved in favour of the unit, and a tax ordinance against the unit that wrote it.',
-	'Automatic succession: the vice takes over, then the highest-ranking council member.',
-	'Recall on loss of confidence, on the same thresholds and once per term.',
-	'The katarungang pambarangay, its lupon of 10 to 20, and the certificate to file action.',
-	'Civil service coverage for appointive staff, and the Commission on Audit over the money.',
 ]
 
 /** A heading's anchor: lowercase words joined by hyphens. */
@@ -504,19 +442,19 @@ export default function GovernanceCodePage() {
 						<Points points={IMPLEMENTATION} />
 					</Section>
 
-					<Section id='differences' lead='Each row is the same question put to both codes, with the Bangsamoro answer cited to its section and implementing rule.'>
+					<Section id='differences' lead='Each row is the same question put to both codes. The same rows, in two columns, are on BLGC and LGC compared.'>
 						<Topic title='Where it differs'>
-							{DIFFERENCES.map((row) => (
+							{[...DIFFERENT, ...ONLY_BANGSAMORO].map((row) => (
 								<div key={row.subject} className='border-t border-[var(--rule)] py-5'>
 									<p className='font-semibold text-[var(--ink)]'>{row.subject}</p>
 									<p className='mt-2 text-[var(--ink-3)]'>
 										<span className='text-[0.8125rem]'>RA 7160 · </span>
-										{row.national}
+										{row.national ?? 'Nothing on this.'}
 									</p>
 									<p className='mt-3 rounded-2xl bg-[color-mix(in_srgb,var(--accent)_6%,var(--paper))] px-5 py-4'>
 										<span className='text-[0.8125rem] text-[var(--accent)]'>BAA 49 · </span>
 										{row.bangsamoro}
-										<span className='mt-1 block text-[0.8125rem] text-[var(--ink-3)]'>{row.basis}</span>
+										{row.basis ? <span className='mt-1 block text-[0.8125rem] text-[var(--ink-3)]'>{row.basis}</span> : null}
 									</p>
 								</div>
 							))}
@@ -544,6 +482,10 @@ export default function GovernanceCodePage() {
 							<a href={lguReferences.nationalCode.href} target='_blank' rel='noreferrer' className='rule-link'>
 								{lguReferences.nationalCode.label}
 							</a>
+							. The two codes in two columns are on{' '}
+							<Link href='/codes-compared' className='rule-link'>
+								BLGC and LGC compared
+							</Link>
 							. What each level does day to day is on{' '}
 							<Link href='/what-each-level-does' className='rule-link'>
 								What each level does

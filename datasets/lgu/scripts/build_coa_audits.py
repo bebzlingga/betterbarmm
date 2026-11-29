@@ -115,7 +115,9 @@ data = {
         'full Statement of Financial Position is in the PDF; an Executive Summary does not break liabilities down. '
         'Observation counts are the summary’s numbered list; the full report can hold more. Each record links the '
         'COA URL (href) and the archived copy it was read from. Maguindanao towns before the 2022 split sit under '
-        'the province they are in now. Sulu is left out.'
+        'the province they are in now. Sulu is left out. Superseded for the pages and the Brain by '
+        'datasets/coa/audit-reports.json, which holds every BARMM LGU executive summary the Archive kept (51 outside '
+        'Sulu, most FY 2020) with their findings; this file feeds only the recognition block, which is switched off.'
     ),
     'years': years,
     'units': dict(sorted(units.items())),

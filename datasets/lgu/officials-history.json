@@ -1251,7 +1251,7 @@
    "2007-2010": {
     "kind": "roll",
     "governor": {
-     "name": "JAINUDDIN, JUM",
+     "name": "AKBAR, JUM",
      "party": "LP"
     },
     "board": [
@@ -3108,7 +3108,7 @@
         "percentage": 0.35
        },
        {
-        "name": "MOHAIMEN",
+        "name": "MOHAIMEN, HADJI",
         "party": "PDR",
         "votes": 3818,
         "percentage": 0.35
@@ -4545,7 +4545,7 @@
      "seats": 1,
      "ranked": [
       {
-       "name": "MAGUNDADATU, MARIAM",
+       "name": "MANGUDADATU, MARIAM",
        "party": "NP",
        "votes": 253764,
        "percentage": 55.77
@@ -6383,7 +6383,7 @@
      "seats": 1,
      "ranked": [
       {
-       "name": "MAGUNDADATU, MARIAM",
+       "name": "MANGUDADATU, MARIAM",
        "party": "NP",
        "votes": 253764,
        "percentage": 55.77
@@ -8246,7 +8246,7 @@
      "seats": 1,
      "ranked": [
       {
-       "name": "SALI, MANG",
+       "name": "SALI, YSHMAEL",
        "party": "TOP",
        "votes": 106225,
        "percentage": 58.31
@@ -24281,7 +24281,7 @@
        "percentage": 16.3
       },
       {
-       "name": "DIRANGAREN",
+       "name": "DIRANGAREN, BAI",
        "party": "IND",
        "votes": 5,
        "percentage": 0.02
@@ -26546,7 +26546,7 @@
         "percentage": 3.15
        },
        {
-        "name": "KUIT",
+        "name": "KUIT, SULTAN",
         "party": "PDP",
         "votes": 138,
         "percentage": 3.04
@@ -26731,7 +26731,7 @@
         "percentage": 4.83
        },
        {
-        "name": "KUIT",
+        "name": "KUIT, SULTAN",
         "party": "LP",
         "votes": 1744,
         "percentage": 3.81
@@ -26803,7 +26803,7 @@
         "percentage": 1.28
        },
        {
-        "name": "ALAMADA",
+        "name": "ALAMADA, HADJI",
         "party": "IND",
         "votes": 476,
         "percentage": 1.04
@@ -26916,7 +26916,7 @@
         "percentage": 3.31
        },
        {
-        "name": "KUIT",
+        "name": "KUIT, SULTAN",
         "party": "IND",
         "votes": 2166,
         "percentage": 2.97
@@ -27927,7 +27927,7 @@
      "seats": 1,
      "ranked": [
       {
-       "name": "AMPATUAN",
+       "name": "AMPATUAN, BAI",
        "party": "UNA",
        "votes": 4613,
        "percentage": 100.0
@@ -28076,7 +28076,7 @@
      "seats": 1,
      "ranked": [
       {
-       "name": "AMPATUAN",
+       "name": "AMPATUAN, BAI",
        "party": "NP",
        "votes": 5884,
        "percentage": 96.07
@@ -28098,7 +28098,7 @@
       "seats": 8,
       "ranked": [
        {
-        "name": "AMPATUAN-SAMAMA",
+        "name": "AMPATUAN-SAMAMA, BAI",
         "party": "NP",
         "votes": 8201,
         "percentage": 13.77
@@ -29212,7 +29212,7 @@
         "percentage": 4.97
        },
        {
-        "name": "NANDO",
+        "name": "NANDO, SULTAN",
         "party": "LP",
         "votes": 4232,
         "percentage": 4.82
@@ -29960,7 +29960,7 @@
         "percentage": 4.02
        },
        {
-        "name": "KAMAONG",
+        "name": "KAMAONG, BAI",
         "party": "PDPLBN",
         "votes": 1446,
         "percentage": 3.77
@@ -33932,7 +33932,7 @@
       "seats": 8,
       "ranked": [
        {
-        "name": "LAUBAN",
+        "name": "LAUBAN, BAI",
         "party": "IND",
         "votes": 1050,
         "percentage": 12.18
@@ -33968,7 +33968,7 @@
         "percentage": 7.56
        },
        {
-        "name": "ABUBACAR",
+        "name": "ABUBACAR, DATU",
         "party": "IND",
         "votes": 604,
         "percentage": 7.01
@@ -34111,13 +34111,13 @@
         "percentage": 12.19
        },
        {
-        "name": "ABUBACAR",
+        "name": "ABUBACAR, DATU",
         "party": "LP",
         "votes": 6837,
         "percentage": 12.14
        },
        {
-        "name": "LAUBAN",
+        "name": "LAUBAN, BAI",
         "party": "LP",
         "votes": 6709,
         "percentage": 11.91
@@ -34260,7 +34260,7 @@
         "percentage": 13.71
        },
        {
-        "name": "ABUBACAR",
+        "name": "ABUBACAR, DATU",
         "party": "PDPLBN",
         "votes": 6485,
         "percentage": 12.51
@@ -36537,7 +36537,7 @@
         "percentage": 7.71
        },
        {
-        "name": "PAGLAS",
+        "name": "PAGLAS, BAI",
         "party": "LP",
         "votes": 3298,
         "percentage": 7.63
@@ -44583,7 +44583,7 @@
        "percentage": 20.09
       },
       {
-       "name": "PLATON",
+       "name": "PLATON, ATTY.",
        "party": "LP",
        "votes": 2466,
        "percentage": 17.57
@@ -44894,7 +44894,7 @@
        "percentage": 22.57
       },
       {
-       "name": "PLATON",
+       "name": "PLATON, ATTY.",
        "party": "LP",
        "votes": 1788,
        "percentage": 11.69
@@ -47091,7 +47091,7 @@
      "sex": "M"
     },
     "viceMayor": {
-     "name": "TUMBAS, MUSLIMEEN G)",
+     "name": "TUMBAS, MUSLIMEEN G.",
      "party": "LAKAS-CMD",
      "sex": "M"
     }
@@ -49115,7 +49115,7 @@
        "percentage": 66.93
       },
       {
-       "name": "PLATON",
+       "name": "PLATON, ATTY",
        "party": "NP",
        "votes": 9113,
        "percentage": 30.75
@@ -54121,7 +54121,7 @@
         "percentage": 0.44
        },
        {
-        "name": "AMSARI",
+        "name": "AMSARI, SULTAN",
         "party": "LAKAS",
         "votes": 280,
         "percentage": 0.42
@@ -68753,7 +68753,7 @@
        "percentage": 47.21
       },
       {
-       "name": "DATUCALI",
+       "name": "DATUCALI, SULTAN",
        "party": "IND",
        "votes": 67,
        "percentage": 2.99
@@ -69285,7 +69285,7 @@
        "percentage": 30.07
       },
       {
-       "name": "UTTO",
+       "name": "UTTO, BAI",
        "party": "NP",
        "votes": 1426,
        "percentage": 16.96
@@ -100272,7 +100272,7 @@
        "percentage": 84.63
       },
       {
-       "name": "ADAPUN",
+       "name": "ADAPUN, DATU",
        "party": "IND",
        "votes": 1000,
        "percentage": 14.88
@@ -101771,7 +101771,7 @@
         "percentage": 5.85
        },
        {
-        "name": "MOHAMMAD",
+        "name": "MOHAMMAD, DATU",
         "party": "UMMAH",
         "votes": 4960,
         "percentage": 5.61

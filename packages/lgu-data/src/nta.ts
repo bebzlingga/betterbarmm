@@ -3,11 +3,12 @@
 
    The NTA (the IRA before the Mandanas ruling) is each LGU's
    share of national taxes — for most BARMM towns, nearly all of
-   the money they have. DBM sets every share but publishes only the
-   BARMM total by level, so the per-LGU figure here is what each
-   treasurer reported receiving to the Bureau of Local Government
-   Finance. For FY 2025 it agrees with DBM's provincial and city
-   totals to the peso.
+   the money they have. Two records, never mixed: `nta` below is what
+   each treasurer reported receiving to the Bureau of Local Government
+   Finance, year by year (for FY 2025 it agrees with DBM's provincial
+   and city totals to the peso); `ntaShares` is the allocation DBM
+   sets for every LGU and its barangays, which its COMPASS portal
+   publishes unit by unit.
 
    It is the LGU's own share. Barangay NTA is paid to the barangays
    and is not in it. A missing year is a town that did not report,
@@ -49,8 +50,8 @@ export function ntaFor(provinceSlug: string, unitSlug?: string): NtaUnit | null 
 import sharesFile from '../../../datasets/lgu/nta-shares.json'
 
 /**
- * DBM's NTA allocation by LGU, from its COMPASS portal: FY 2026 and the
- * FY 2027 figure. An allocation, not a receipt — the BLGF figures in
+ * DBM's NTA allocation by LGU, from its COMPASS portal: the year in force
+ * and the next. An allocation, not a receipt — the BLGF figures in
  * `finances` are what treasurers reported receiving.
  */
 export const ntaShares = sharesFile as {
@@ -59,8 +60,12 @@ export const ntaShares = sharesFile as {
 	source: { label: string; href: string }[]
 	note: string
 	years: number[]
+	/** Whether each year's national budget is law: "proposed" until the General Appropriations Act is signed. */
+	budgetStatus: Record<string, 'enacted' | 'proposed'>
 	/** DBM's BARMM total, barangays included. */
 	region: Record<string, number>
+	/** How many barangays DBM lists with a share, by year. */
+	barangaysListed: Record<string, number>
 	units: Record<string, NtaUnit>
 }
 
@@ -86,4 +91,30 @@ export function areaNta(areaSlug: string, year: number) {
 		barangays += unit.barangays?.[y] ?? 0
 	}
 	return { province, lgus, barangays, total: province + lgus + barangays }
+}
+
+/**
+ * The one NTA year every page headlines: the latest DBM has set. Chosen from
+ * the data, not the clock, so a static build cannot drift a year behind its
+ * neighbours; the label says whether that year's budget is law yet.
+ */
+export const NTA_YEAR = ntaShares.years.at(-1)!
+
+/** "FY 2027, proposed national budget" or "FY 2026": how a figure for `year` is labelled. */
+export function ntaYearLabel(year: number = NTA_YEAR): string {
+	return ntaShares.budgetStatus[String(year)] === 'proposed' ? `FY ${year}, proposed national budget` : `FY ${year}`
+}
+
+/** What DBM's regional total for a year is made of: units with a share of their own, and barangays. */
+export function ntaCoverage(year: number = NTA_YEAR) {
+	const y = String(year)
+	const entries = Object.entries(ntaShares.units)
+	const own = entries.filter(([key, unit]) => key.includes('/') && unit.lgu?.[y] != null)
+	return {
+		provinces: entries.filter(([, unit]) => unit.province?.[y] != null).length,
+		lgus: own.length,
+		barangays: ntaShares.barangaysListed[y] ?? 0,
+		/** Units DBM pays only through their barangays: no share of their own. */
+		withoutOwnShare: entries.filter(([key, unit]) => key.includes('/') && unit.lgu?.[y] == null).map(([key]) => key),
+	}
 }

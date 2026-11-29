@@ -113,3 +113,19 @@ export function latestYear(table: Table, key: string): number | null {
 	const years = Object.keys(table.units[key] ?? {}).map(Number)
 	return years.length ? Math.max(...years) : null
 }
+
+import { ntaShare } from './nta'
+
+/**
+ * Whether a year's statement covers only part of the year. For every other
+ * LGU-year BLGF's NTA receipt equals DBM's allocation to the peso; a town
+ * that reported only some quarters (Datu Hoffer Ampatuan, a quarter of FY
+ * 2025; Buadiposo-Buntong, three) falls short of it. Null for a full year,
+ * or where DBM's allocation is not on file.
+ */
+export function partYear(key: string, year: number | string): { received: number; allocated: number; quarters: number } | null {
+	const received = Number(row(finances, key, year)?.nta) || 0
+	const allocated = ntaShare(key, Number(year))
+	if (!received || !allocated || received >= allocated * 0.95) return null
+	return { received, allocated, quarters: Math.max(1, Math.round((received / allocated) * 4)) }
+}

@@ -16,13 +16,14 @@ const FIELDS = [
 
 export function GET() {
 	const units = lguProvinces.flatMap((p) => [
-		...(p.kind === 'Province' ? [{ key: p.slug, area: p.name, name: p.name, type: 'Province', psgc: p.psgc, population: p.population }] : []),
+		...(p.kind === 'Province' ? [{ key: p.slug, area: p.name, name: p.name, type: 'Province', psgc: p.psgcCurrent ?? p.psgc, psgcOld: p.psgc, population: p.population }] : []),
 		...p.municipalities.map((m) => ({
 			key: `${p.slug}/${m.slug}`,
 			area: p.name,
 			name: m.name,
 			type: m.isCity ? 'City' : 'Municipality',
-			psgc: m.psgc,
+			psgc: m.psgcCurrent ?? m.psgc,
+			psgcOld: m.psgc,
 			population: m.population,
 		})),
 	])
@@ -31,12 +32,12 @@ export function GET() {
 			const sre = row(finances, u.key, year)
 			if (!sre) return []
 			const dependency = row(funds.dependency, u.key, year)?.ntaDependency
-			return [[u.area, u.name, u.type, u.psgc, u.population, year, ...FIELDS.map(([f]) => sre[f] as number | null), typeof dependency === 'number' ? dependency : null]]
+			return [[u.area, u.name, u.type, u.psgc, u.psgcOld, u.population, year, ...FIELDS.map(([f]) => sre[f] as number | null), typeof dependency === 'number' ? dependency : null]]
 		}),
 	)
 	return csvResponse(
 		'barmm-lgu-finances',
-		['province or area', 'name', 'type', 'psgc', 'population', 'year', ...FIELDS.map(([, label]) => label), 'NTA share of regular income'],
+		['province or area', 'name', 'type', 'psgc', 'psgc before 2023', 'population', 'year', ...FIELDS.map(([, label]) => label), 'NTA share of regular income'],
 		rows,
 	)
 }

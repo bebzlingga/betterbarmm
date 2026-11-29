@@ -11,6 +11,7 @@ import {
 	sameUnit,
 	unitClass,
 	winners,
+	currentHolder,
 	type Contest,
 	type LguProvince,
 	type LguUnit,
@@ -332,6 +333,12 @@ const winner = (contest: Contest | undefined) => {
 	return one ? personName(one.name) : null
 }
 
+/** Who holds a town office now: a recorded successor (a death, a resignation), else the canvass winner. */
+const holderName = (record: Parameters<typeof currentHolder>[0], office: 'mayor' | 'viceMayor') => {
+	const one = currentHolder(record, office)
+	return one?.name ? personName(one.name) : null
+}
+
 const currentTerm = () => lguData.officials?.currentTermId ?? ''
 
 function lguUnitHref(province: LguProvince, unit: LguUnit) {
@@ -390,8 +397,8 @@ export function buildRegion(): MapRegion {
 		const leaders = [
 			own?.governor && { role: 'Governor', name: winner(own.governor) },
 			own?.viceGovernor && { role: 'Vice governor', name: winner(own.viceGovernor) },
-			city?.mayor && { role: 'Mayor', name: winner(city.mayor) },
-			city?.viceMayor && { role: 'Vice mayor', name: winner(city.viceMayor) },
+			city?.mayor && { role: 'Mayor', name: holderName(city, 'mayor') },
+			city?.viceMayor && { role: 'Vice mayor', name: holderName(city, 'viceMayor') },
 		].filter((one): one is { role: string; name: string } => Boolean(one && one.name))
 
 		return {
@@ -470,11 +477,14 @@ export function buildUnit(areaSlug: string, unitSlug: string): MapUnitDetail | n
 	const term = currentTerm()
 	const own = unit.officials?.[term]
 	const officials = [
-		{ role: unit.isCity ? 'City mayor' : 'Mayor', contest: own?.mayor },
-		{ role: unit.isCity ? 'City vice mayor' : 'Vice mayor', contest: own?.viceMayor },
-	].flatMap(({ role, contest }) => {
-		const one = top(contest)
-		return one ? [{ role, name: personName(one.name), party: one.party, votes: one.votes }] : []
+		{ role: unit.isCity ? 'City mayor' : 'Mayor', office: 'mayor' as const },
+		{ role: unit.isCity ? 'City vice mayor' : 'Vice mayor', office: 'viceMayor' as const },
+	].flatMap(({ role, office }) => {
+		const now = currentHolder(own, office)
+		if (!now?.name) return []
+		// Votes belong to the canvass winner; a successor took the office by law, not by those votes.
+		const won = now.incumbent ? undefined : top(own?.[office])
+		return [{ role, name: personName(now.name), party: now.party ?? null, votes: won?.votes ?? null }]
 	})
 	const council = (own?.council ?? []).flatMap((contest) => winners(contest).map((one) => personName(one.name)))
 

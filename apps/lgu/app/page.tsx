@@ -9,7 +9,7 @@ import {
 } from '@betterbarmm/lgu-data'
 import Link from 'next/link'
 import { rosterCoverage } from '@betterbarmm/lgu-data/barangay-officials'
-import { ntaShares } from '@betterbarmm/lgu-data/nta'
+import { NTA_YEAR, ntaShares } from '@betterbarmm/lgu-data/nta'
 import { CARD, CARD_FOOT, LguFigures, SectionTitle } from './_components/lgu-parts'
 import { Hero } from './_components/hero'
 import { RegionMap } from './_components/region-map'
@@ -27,7 +27,7 @@ function capitalOf(province: LguProvince): string | null {
 const ABOUT: Record<string, string> = {
 	basilan: 'An island province off Zamboanga. The City of Isabela sits on the island but belongs to Region IX, not BARMM.',
 	'lanao-del-sur': 'The province around Lake Lanao, the largest lake in Mindanao, with Marawi on its northern shore. The most populous area of the region.',
-	'maguindanao-del-norte': 'The northern half of the former Maguindanao, divided by plebiscite in 2022. PSGC still lists the old province, so the split is applied town by town.',
+	'maguindanao-del-norte': 'The northern half of the former Maguindanao, divided by plebiscite in 2022, with Datu Odin Sinsuat its capital. Cotabato City sits inside it on PSA’s map but answers to no province.',
 	'maguindanao-del-sur': 'The southern half of the former Maguindanao, divided by plebiscite in 2022, along the upper Pulangi valley.',
 	'tawi-tawi': 'The southernmost province of the Philippines, a chain of islands reaching toward Sabah, with Bongao its capital.',
 	'cotabato-city': 'An independent component city that answers to no province, and the seat of the Bangsamoro Government. It voted to join BARMM in 2019.',
@@ -88,9 +88,10 @@ function Areas() {
 
 export default function LguHomePage() {
 	const regionRoster = rosterCoverage(lguProvinces.flatMap((province) => province.municipalities))
-	// DBM's NTA allocation to all of BARMM's local governments, barangays included.
-	const ntaYear = ntaShares.years[0]!
+	// DBM's NTA allocation to all of BARMM's local governments, barangays included, for the workspace's one NTA year.
+	const ntaYear = NTA_YEAR
 	const ntaTotal = ntaShares.region[ntaYear]!
+	const proposed = ntaShares.budgetStatus[ntaYear] === 'proposed'
 
 	return (
 		<>
@@ -131,7 +132,12 @@ export default function LguHomePage() {
 						{ label: 'Barangays', value: '', count: lguData.totals.barangays, icon: HouseLineIcon },
 						{ label: 'Captains on record', value: '', count: regionRoster.listed, icon: IdentificationBadgeIcon },
 						{ label: 'People, 2024 census', value: '', count: lguData.totals.population, icon: UsersThreeIcon },
-						{ label: `NTA to its LGUs, FY ${ntaYear}`, value: `₱${(ntaTotal / 1e9).toFixed(1)}B`, icon: CoinsIcon },
+						{
+							label: `NTA to its LGUs, FY ${ntaYear}`,
+							value: `₱${(ntaTotal / 1e9).toFixed(1)}B`,
+							detail: proposed ? 'DBM allocation, proposed national budget; barangays included' : 'DBM allocation; barangays included',
+							icon: CoinsIcon,
+						},
 					]}
 				/>
 			</section>

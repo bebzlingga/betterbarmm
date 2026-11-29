@@ -1,16 +1,22 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { areaHref, lguProvinces } from '@betterbarmm/lgu-data'
-import { areaNta, ntaShare, ntaShares } from '@betterbarmm/lgu-data/nta'
+import { NTA_YEAR, areaNta, ntaCoverage, ntaShare, ntaShares, ntaYearLabel } from '@betterbarmm/lgu-data/nta'
 import { LguMasthead } from '../_components/lgu-parts'
 
 export const metadata: Metadata = {
 	title: 'National Tax Allotment — Local government directory',
 	description:
-		'The National Tax Allotment DBM set for every BARMM province, city, municipality and its barangays for FY 2027: the regional total, the split by level, each province, and the 10 highest shares in each.',
+		`The National Tax Allotment DBM set for every BARMM province, city, municipality and its barangays for ${ntaYearLabel()}: the regional total, the split by level, each province, and the 10 highest shares in each.`,
 }
 
-const [PREV, YEAR] = [ntaShares.years.at(-2)!, ntaShares.years.at(-1)!]
+// The workspace's one NTA year (see NTA_YEAR), against the year before it.
+const YEAR = NTA_YEAR
+const PREV = ntaShares.years.at(-2)!
+const PROPOSED = ntaShares.budgetStatus[YEAR] === 'proposed'
+const COVER = ntaCoverage(YEAR)
+const OWN_UNITS = lguProvinces.flatMap((p) => p.municipalities.map((m) => ({ m, key: `${p.slug}/${m.slug}` }))).filter(({ key }) => !COVER.withoutOwnShare.includes(key))
+const NO_OWN = lguProvinces.flatMap((p) => p.municipalities.filter((m) => COVER.withoutOwnShare.includes(`${p.slug}/${m.slug}`)).map((m) => m.name))
 const peso = (v: number) => `₱${Math.round(v).toLocaleString('en-PH')}`
 const pct = (part: number, whole: number) => `${((part / whole) * 100).toFixed(1)}%`
 
@@ -59,14 +65,17 @@ export default function NtaPage() {
 				kicker='The money · Bangsamoro'
 				name='National Tax Allotment'
 				chart
-				note={`Every local government’s share of national taxes, as the Department of Budget and Management set it for FY ${YEAR}. It is an allocation, not what each treasury has received, and for most of BARMM’s local governments it is nearly all of their income.`}
+				note={`Every local government’s share of national taxes, as the Department of Budget and Management set it for FY ${YEAR}${PROPOSED ? `, under the national budget it proposed (Congress had not yet passed the FY ${YEAR} budget)` : ''}. It is an allocation, not what each treasury has received, and for most of BARMM’s local governments it is nearly all of their income.`}
 			>
 				<div className='mt-14 lg:mt-16'>
-					<p className='bb-label'>BARMM, FY {YEAR}</p>
+					<p className='bb-label'>BARMM, {ntaYearLabel(YEAR)}</p>
 					<p className='num mt-2 text-[2.25rem] font-bold leading-none text-[var(--accent)] sm:text-[3.5rem]'>{peso(TOTAL)}</p>
 					<p className='mt-3 text-[0.9375rem] leading-7 text-[var(--ink-2)]'>
-						For 5 provinces, 3 cities, {lguProvinces.flatMap((p) => p.municipalities).filter((m) => !m.isCity).length} municipalities and{' '}
-						{lguProvinces.flatMap((p) => p.municipalities).reduce((t, m) => t + m.barangays.length, 0).toLocaleString('en-PH')} barangays.{' '}
+						DBM&rsquo;s total covers {COVER.provinces} provincial governments, {OWN_UNITS.filter(({ m }) => m.isCity).length} cities,{' '}
+						{OWN_UNITS.filter(({ m }) => !m.isCity).length} municipalities with a share of their own, and the{' '}
+						{COVER.barangays.toLocaleString('en-PH')} barangays it lists, of the directory&rsquo;s{' '}
+						{lguProvinces.reduce((t, p) => t + p.barangayCount, 0).toLocaleString('en-PH')}
+						{NO_OWN.length ? ` (${NO_OWN.join(' and ')} get theirs only through their barangays)` : ''}.{' '}
 						<strong className='font-semibold text-[var(--ink)]'>Up {pct(TOTAL - TOTAL_BEFORE, TOTAL_BEFORE)}</strong> from {peso(TOTAL_BEFORE)} in FY {PREV}.
 					</p>
 					<div className='mt-8'>

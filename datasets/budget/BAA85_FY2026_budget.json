@@ -8903,8 +8903,8 @@
           },
           {
             "province": "Lanao Del Sur I",
-            "count": 86,
-            "total": 1404010000.0,
+            "count": 50,
+            "total": 747080000.0,
             "projects": [
               {
                 "project": "Concreting of Road at Brgy. Bacong, Marantao - Brgy. Banga, Marawi City (Gap Section), Marawi City",
@@ -9155,7 +9155,14 @@
                 "project": "Rehabilitation of Dormitories and Hostel, MSU Main Campus, Marawi City",
                 "amount": 55000000.0,
                 "source_page": 149
-              },
+              }
+            ]
+          },
+          {
+            "province": "Lanao Del Sur Ii",
+            "count": 36,
+            "total": 656930000.0,
+            "projects": [
               {
                 "project": "Concreting of Road at Brgy. Macaronon - Brgy. Ragayan – Brgy. Poktan - Brgy. Samer (Phase 2), Butig",
                 "amount": 25000000.0,

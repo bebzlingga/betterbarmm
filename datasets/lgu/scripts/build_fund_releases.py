@@ -14,9 +14,9 @@ What the listings can and cannot say. Local Government Support Fund releases
 Support to Barangay Development Program …) are issued to the Bureau of the
 Treasury, almost always "for the recipient LGU per attached Schedule A" — and
 Schedule A is not published. Only a handful of SAROs/NCAs write the LGU's name
-into the purpose; those are what this file holds. The per-LGU LGSF figures sit
-in DBM's Power BI dashboard (dbm.gov.ph/index.php/local-government-support-fund),
-which has no export.
+into the purpose; those are what this file holds. The per-LGU LGSF figures are
+on DBM's COMPASS portal (compass.dbm.gov.ph/lgsf), read into lgsf.json by
+fetch_lgsf.py.
 
 A row counts only when (1) it is issued to the Department of Finance (Bureau
 of the Treasury) or to DBM itself — the two channels for money that goes to an
@@ -283,8 +283,8 @@ data = {
         'withdrawal. This is NOT the LGUs\' full Local Government Support Fund take: nearly every LGSF release '
         '(Financial Assistance to LGUs, SGLG Incentive Fund, Growth Equity Fund, Support to Barangay Development '
         'Program) is listed as "for the recipient LGU per attached Schedule A", and DBM does not publish Schedule A. '
-        'The per-LGU LGSF releases are only in DBM\'s Power BI dashboard, which offers no export and could not be '
-        'read. Releases to the Bangsamoro Government itself (Allocations to LGUs — BARMM) are regional, not local, '
+        'The per-LGU LGSF projects and releases, FY 2023 on, are in lgsf.json, read from DBM\'s COMPASS portal; a '
+        'town page lists those there, not twice. Releases to the Bangsamoro Government itself (Allocations to LGUs — BARMM) are regional, not local, '
         'and are left out, as is money national agencies spend in a place (a DPWH district office, a DepEd '
         'division, a hospital in Marawi). The NTA is in nta.json. Sulu is left out; pre-split Maguindanao is '
         'under "former". A release that names several LGUs for one amount is under "shared", not split. "fund" is what the purpose says it is chargeable against, null where it says nothing; '

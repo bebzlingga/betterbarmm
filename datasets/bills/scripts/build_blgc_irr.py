@@ -38,1384 +38,1793 @@ def A(n, heading, rule_no, rule, terms=''):
                      'rule': ' '.join(rule.split()), 'terms': ' '.join(terms.split())})
 
 # ------------------------------------------------- general provisions ----
-A('1', 'Title and authority of these Rules', 'I',
-  'These are the Implementing Rules and Regulations of the Bangsamoro Local '
-  'Governance Code of 2023. They were promulgated on 30 September 2025 by the '
-  'Ministry of the Interior and Local Government and run to 696 Articles. They '
-  'implement Bangsamoro Autonomy Act 49; they do not amend it, and where an '
-  'article and the Code disagree the Code prevails.',
-  'irr implementing rules regulations what is the irr when promulgated 2025 milg')
+A('1', 'Title of these Rules', 'I',
+  'These Rules are known and cited as the Rules and Regulations Implementing '
+  'the Bangsamoro Local Governance Code of 2023 (Bangsamoro Autonomy Act No. '
+  '49). They were promulgated on 30 September 2025 (8 Rabi Al-Awwal 1447 AH), '
+  'signed by the Chief Minister as concurrent Minister of the Interior and '
+  'Local Government, and run to 696 Articles. Under art. 696 they take effect '
+  '15 days after publication in the Bangsamoro Gazette.',
+  'irr implementing rules regulations what is the irr when promulgated 2025 milg '
+  'effectivity')
 
-A('2', 'Purpose of these Rules', 'I',
-  'The Rules are issued to carry out the Bangsamoro Local Governance Code of '
-  '2023 — to guide local government units, their officials and the ministries '
-  'in applying it, and to supply the procedures, forms and standards the Code '
-  'leaves to implementation.',
-  'purpose why an irr exists what is it for')
+A('2', 'Scope of these Rules', 'I',
+  'The Rules apply to all provinces, cities, municipalities and barangays, and '
+  'to such other political subdivisions as may be created by law, and to the '
+  'officials, ministries, offices, agencies and other government '
+  'instrumentalities, including government-owned and -controlled corporations, '
+  'within the Bangsamoro Autonomous Region in Muslim Mindanao, to the extent '
+  'provided in the Code.',
+  'who does the irr cover apply scope')
 
-A('4', 'Scope of these Rules', 'I',
-  'The Rules apply to all provinces, cities, municipalities and barangays of '
-  'the Bangsamoro Autonomous Region, to the Special Geographic Area, and to '
-  'every Bangsamoro ministry, office and agency dealing with them.',
-  'who does the irr cover apply scope special geographic area')
-
-A('5', 'Rules of interpretation', 'I',
-  'Doubt about a power of a local government unit is resolved in its favor, '
-  'and in favor of the lower unit. A tax ordinance is construed strictly '
-  'against the unit that enacted it and liberally in favor of the taxpayer. '
-  'Where neither the Code nor these Rules nor jurisprudence applies, the '
-  'customs and traditions of the place may be resorted to.',
+A('8', 'Rules of interpretation', 'I',
+  'A provision on a power of a constituent local government unit is liberally '
+  'interpreted in its favour; in case of doubt the question is resolved in '
+  'favour of devolution of powers and of the lower local government unit. In '
+  'case of doubt, a tax ordinance or revenue measure is construed strictly '
+  'against the LGU that enacted it and liberally in favour of the taxpayer, '
+  'while a tax exemption, incentive or relief is construed strictly against the '
+  'person claiming it. The general welfare provisions are liberally interpreted '
+  'to give constituent LGUs more powers. Where no legal provision or '
+  'jurisprudence applies to a controversy under the Code, the customs and '
+  'traditions of the place where it arises may be resorted to.',
   'how to read interpret doubt ambiguous favor taxpayer customs traditions')
 
 # ------------------------------------------------ creating a barangay ----
-A('16', 'Requirements for creating a barangay', 'III',
-  'A barangay may be created where the territory has at least 2,000 '
-  'inhabitants certified by the Philippine Statistics Authority, a contiguous '
-  'territory certified by the provincial or city assessor, and a donated lot of '
-  'at least 1,500 square meters for the barangay hall, health station and '
-  'multi-purpose court, covered by a deed of donation and a certificate of '
-  'title. The 2,000 requirement does not apply to a barangay created in an '
-  'indigenous cultural community or in a geographically isolated area.',
-  'how to create make a new barangay requirements population 2000 lot size split')
-
-A('17', 'Who may petition to create a barangay', 'III',
-  'The petition is filed by at least 50 registered voters of the territory, or '
-  'by the sangguniang bayan or sangguniang panlungsod concerned, with the '
-  'sangguniang panlalawigan and a copy to the Ministry of the Interior and '
-  'Local Government. It is filed in one original and four certified true '
-  'copies.',
-  'who files petition create barangay 50 voters where to file')
-
-A('18', 'Contents of the petition', 'III',
-  'The petition states the name proposed, the barangays or portions affected, '
-  'the technical description of the boundaries, and attaches the certifications '
-  'on population, territory, income and the donated lot, a map, and the '
-  'resolutions of the sanggunians concerned.',
-  'what goes in a petition contents requirements documents attachments')
-
-A('19', 'Plebiscite on the creation of a barangay', 'III',
-  'No barangay is created, divided, merged, abolished or has its boundary '
-  'substantially altered except by a vote of a majority in a plebiscite called '
-  'for the purpose in the political units directly affected. The plebiscite is '
-  'conducted by the Commission on Elections within 120 days of the effectivity '
-  'of the law or ordinance, unless that law or ordinance fixes another date.',
-  'plebiscite vote referendum how long 120 days comelec merge abolish')
-
-A('20', 'Return of the plebiscite', 'III',
-  'The board of canvassers submits the certificate of canvass and the '
-  'proclamation to the sanggunian concerned and to the Ministry of the Interior '
-  'and Local Government within seven days of the plebiscite.',
-  'result canvass return seven days after plebiscite')
-
-A('22', 'Beginning of corporate existence', 'III',
+A('11', 'Beginning of corporate existence', 'II',
   'A newly created local government unit begins its corporate existence on the '
-  'election and qualification of its chief executive and a majority of its '
-  'sanggunian, unless another time is fixed by the law or ordinance creating '
-  'it.',
+  'election and qualification of its chief executive and a majority of the '
+  'members of its sanggunian, or on their appointment by the Chief Minister, '
+  'unless another time is fixed by the law or ordinance creating it.',
   'when does a new lgu start exist begin corporate existence')
 
-A('24', 'Barangays in indigenous cultural communities', 'III',
-  'A barangay in an indigenous cultural community or an area of a tribal people '
-  'may be created without meeting the 2,000-inhabitant requirement, on the '
-  'endorsement of the tribal or traditional leaders concerned, provided the '
-  'other requirements are met.',
-  'tribal barangay indigenous ip icc smaller population exemption')
+A('16', 'Requirements for creating a barangay', 'III',
+  'A barangay may not be created unless it has: a population of at least 2,000 '
+  'inhabitants certified by the Philippine Statistics Authority, without '
+  'reducing the original barangay or barangays below that minimum; a land area '
+  'that is contiguous unless it comprises 2 or more islands, identified by '
+  'metes and bounds or by more or less permanent natural boundaries; and a '
+  'donated lot of at least 1,500 square meters for a permanent government '
+  'center such as the barangay hall, health center, daycare center and '
+  'multi-purpose hall. The technical description of the donated lot is '
+  'included in the ordinance or law creating the barangay; a lot donated by '
+  'someone other than the creating LGU or the Parliament is transferred to the '
+  'new barangay by Transfer Certificate of Title and a registered Deed of '
+  'Transfer.',
+  'how to create make a new barangay requirements population 2000 lot size split')
 
-A('27', 'Powers and functions of a barangay', 'IV',
-  'A barangay delivers agricultural support including the distribution of '
-  'planting materials and the operation of farm produce collection and buying '
-  'stations; health and social welfare services including maintenance of a '
-  'barangay health center and a day care center; services and facilities for '
-  'agriculture and fishery; maintenance of barangay roads, bridges and water '
-  'supply systems; an infrastructure of a multi-purpose hall, a multi-purpose '
-  'pavement, a plaza, a sports center and other facilities; information and '
-  'reading center; and the satellite or public market where viable.',
+A('17', 'Filing a petition to create a barangay', 'IV',
+  'Interested registered voters residing in the area, or the sanggunian '
+  'concerned, may file a petition or resolution with the sangguniang '
+  'panlungsod or sangguniang panlalawigan, or with the Parliament. A petition '
+  'is a verified petition filed in person by at least 50 registered voters, in '
+  '1 original and 4 certified true copies, with copies furnished to all '
+  'concerned LGUs. It attaches the technical description of the donated lot '
+  'for the permanent government center; a PSA certification of the proposed '
+  'barangay\'s population and that its creation will not reduce the original '
+  'barangay or barangays below the minimum; and a map of the original barangay '
+  'or barangays showing the area to be created, with a technical description '
+  'certified by MENRE assisted by the city or municipal assessor. A bill in '
+  'the Parliament carries the same documents (see also art. 18).',
+  'who files petition create barangay 50 voters where to file what goes in a '
+  'petition contents requirements documents attachments')
+
+A('20', 'Plebiscite on the creation of a barangay', 'IV',
+  'The Bangsamoro Electoral Office of the COMELEC conducts the plebiscite '
+  'within 120 days of the effectivity of the ordinance or law creating the '
+  'barangay, unless that ordinance or law fixes another date, and the creation '
+  'must be approved by a majority of the votes cast. No creation, division, '
+  'merger, abolition or substantial alteration of boundaries of an LGU takes '
+  'effect without that approval in the political units directly affected, and '
+  'for a barangay the BEO may run an information campaign at least 10 days '
+  'before the vote (see also art. 14). The plebiscite costs are borne by the '
+  'petitioning sanggunian or the Parliament (art. 19).',
+  'plebiscite vote referendum how long 120 days comelec beo merge abolish')
+
+A('22', 'Submission of the plebiscite result', 'IV',
+  'Within 7 days after the plebiscite, the city or municipality concerned '
+  'submits the Certificates of Canvass of Votes Cast, the Statement of '
+  'Affirmative and Negative Votes and Abstentions cast in every voting center, '
+  'and the provincial or city ordinance creating the barangay to the MILG, for '
+  'inclusion in the Official Masterlist of Barangays.',
+  'result canvass return seven days after plebiscite masterlist')
+
+A('24', 'Creation of tribal barangays', 'IV',
+  'Tribal barangays may be created by an act of the Parliament or an ordinance '
+  'of the sangguniang panlalawigan in communities of non-Moro indigenous '
+  'peoples who are a minority in their municipality or city but are natives '
+  'of it, even without meeting the usual requirements, provided the area is '
+  'contiguous and the NMIPs form the predominant population there. A tribal '
+  'barangay has the same governance structure as other barangays unless a law '
+  'of the Parliament provides otherwise. Until it qualifies for the NTA, it is '
+  'funded by the Bangsamoro Government or by the provincial government, '
+  'depending on which created it (art. 25).',
+  'tribal barangay indigenous ip nmip smaller population exemption')
+
+A('27', 'Powers, functions, services and facilities of a barangay', 'IV',
+  'Besides its existing functions, a barangay provides the basic services and '
+  'facilities devolved to it on agriculture; health; social services; '
+  'environmental services; infrastructure, public works and local facilities; '
+  'disaster risk reduction and management; public order; education, '
+  'information and sports; trade, investments and industry; tourism; labour and '
+  'employment; transportation and communications; cooperatives and social '
+  'enterprises; human rights; and culture and the arts. These include helping '
+  'distribute planting materials, farm produce collection and buying stations '
+  '(bagsakan), maintaining and operating barangay health stations and engaging '
+  'Barangay Health Workers, operating Child Development Centers, solid waste '
+  'collection and materials recovery facilities, barangay roads, foot bridges, '
+  'waterworks, multi-purpose halls, pavements, plazas, sports centers and, '
+  'where viable, markets, and a library or information and reading center.',
   'what does a barangay do services functions responsibilities duties')
 
 # ------------------------------------------------- barangay officials ----
-A('31', 'The officials of a barangay', 'V',
-  'A barangay has a punong barangay, seven sangguniang barangay members, a '
-  'sangguniang kabataan chairperson, a barangay secretary and a barangay '
-  'treasurer, all constituting the barangay government. The punong barangay and '
-  'the seven members are elected at large by the qualified voters; the SK '
-  'chairperson sits as an ex officio member of the sangguniang barangay.',
-  'kagawad how many barangay captain officials council members composition')
+A('31', 'Barangay officials', 'IV',
+  'The elective barangay officials are the punong barangay, 7 members of the '
+  'sangguniang barangay and the members of the sangguniang kabataan. The '
+  'appointive officials include the barangay secretary, the barangay '
+  'treasurer, the lupon tagapamayapa, Child Development Center teachers, '
+  'barangay health workers, purok leaders, local farm technicians and community '
+  'brigades. A purok is a division of the barangay of at least 20 households. '
+  'The barangay may organize barangay tanods and a Barangay Peacekeeping Action '
+  'Team, at 1 for every 200 inhabitants but never more than 30, and may create '
+  'other positions within the personal services limits of the Code.',
+  'kagawad how many barangay captain officials council members composition tanod '
+  'bantay limit maximum bpat purok')
 
-A('36', 'The sangguniang barangay', 'V',
-  'The sangguniang barangay is the legislative body of the barangay. It is '
-  'composed of the punong barangay as presiding officer, the seven elected '
-  'sangguniang barangay members, and the sangguniang kabataan chairperson. A '
-  'majority of all its members is a quorum, and it acts by ordinance or '
-  'resolution.',
-  'kagawad sangguniang barangay council quorum who presides ordinance resolution')
+A('36', 'Composition of the sangguniang barangay', 'V',
+  'The sangguniang barangay is composed of the punong barangay as presiding '
+  'officer, the 7 regular sangguniang barangay members elected at large, the '
+  'sangguniang kabataan chairperson, and a mandatory IP and/or settler '
+  'representative where applicable. A majority of all the members of a '
+  'sanggunian who have been elected and qualified, including the sectoral and '
+  'ex officio members, is a quorum (see also art. 160).',
+  'kagawad sangguniang barangay council quorum who presides ip settler '
+  'representative')
 
-A('45', 'Compensation and benefits of barangay officials', 'V',
-  'The punong barangay receives an honorarium of not less than ₱5,000 a month '
-  'and not more than the first step of Salary Grade 14. Each sangguniang '
-  'barangay member, the barangay secretary, the barangay treasurer and the '
-  'sangguniang kabataan chairperson receives not less than ₱3,000 a month and '
-  'not more than the first step of Salary Grade 10. Barangay tanods, members of '
-  'the barangay peacekeeping action team, purok leaders, day care teachers of '
-  'the child development center and barangay health workers receive not less '
-  'than ₱1,000 a month. Members of the lupong tagapamayapa receive an aggregate '
-  'of not more than ₱2,000 a month. Every one of them receives a year-end bonus '
-  'of at least ₱1,000. The rates are chargeable to the barangay funds and are '
-  'subject to the personal services limitation.',
+A('45', 'Compensation and benefits of barangay officials', 'VI',
+  'The punong barangay receives a monthly honorarium of at least ₱5,000 but '
+  'not more than the first step of Salary Grade 14 applicable to the income '
+  'classification of the city or municipality the barangay belongs to. The '
+  'sangguniang barangay members, barangay secretary, barangay treasurer, SK '
+  'chairperson and any mandatory IP/settler representative receive at least '
+  '₱3,000 a month but not more than the first step of Salary Grade 10 on the '
+  'same basis. Barangay tanods, BPAT members, purok leaders, CDC teachers, '
+  'barangay health workers, barangay nutrition scholars and local farm '
+  'technicians receive at least ₱1,000 a month. Lupon members are paid per '
+  'pangkat proceeding attended, but not more than ₱2,000 a month in all. The '
+  'sangguniang barangay sets the amounts, paid from barangay funds; where the '
+  'MILG finds the funds insufficient, the Bangsamoro Government subsidises '
+  'them through the MILG. Barangay officials also get a year-end bonus of at '
+  'least ₱1,000, insurance coverage under RA 6942, free medical care under the '
+  'Universal Health Care Act, free tuition for dependent children in public or '
+  'state colleges and universities, civil service eligibility by years of '
+  'service, and, for elective officials, preference in government appointments '
+  'after their tenure.',
   'salary sahod honorarium pay allowance how much does a barangay captain kagawad '
-  'tanod bhw day care teacher earn bonus')
-
-A('46', 'Number of barangay tanods', 'V',
-  'A barangay may have one barangay tanod for every 200 inhabitants, but not '
-  'more than 30 tanods in all, appointed by the punong barangay with the '
-  'concurrence of the majority of the sangguniang barangay.',
-  'how many tanod bantay limit maximum appointed')
-
-A('47', 'Other benefits of barangay officials', 'V',
-  'Barangay officials, including barangay tanods and members of the lupong '
-  'tagapamayapa, are entitled to insurance coverage, free medical care in '
-  'government hospitals and clinics, and a preference in the grant of '
-  'scholarships for themselves or a dependent, in addition to their honoraria.',
-  'benefits insurance philhealth free hospital scholarship for barangay officials')
-
-A('48', 'Term of barangay officials', 'V',
-  'Barangay officials serve a term of three years, and no barangay official may '
-  'serve for more than three consecutive terms in the same position. Voluntary '
-  'renunciation of the office for any length of time is not an interruption of '
-  'the continuity of service for the full term for which the official was '
-  'elected.',
-  'how long term limit three terms reelection barangay captain kagawad')
+  'tanod bhw day care teacher earn bonus benefits insurance philhealth free '
+  'hospital tuition scholarship')
 
 # ---------------------------------------- katarungang pambarangay ----
-A('50', 'The lupong tagapamayapa in every barangay', 'VI',
-  'Every barangay has a lupong tagapamayapa, composed of the punong barangay as '
-  'chairperson and not less than 10 and not more than 20 members. The lupon is '
-  'constituted every three years. This is the katarungang pambarangay — the '
-  'barangay justice system that settles disputes between neighbours without '
-  'going to court.',
+A('50', 'The lupong tagapamayapa in every barangay', 'VII',
+  'Every barangay has a lupong tagapamayapa (lupon) composed of the punong '
+  'barangay as chairperson and 10 to 20 members, without prejudice to the '
+  'participation of religious and traditional leaders, settlers, NMIPs, women, '
+  'persons with disability, youth and solo parents. The lupon is constituted '
+  'every 3 years. It brings together parties residing in the same city or '
+  'municipality for the amicable settlement of disputes (see art. 62).',
   'katarungang pambarangay lupon barangay justice settle dispute reklamo away '
   'how many members')
 
-A('51', 'Who may be a member of the lupon', 'VI',
-  'Any person who actually resides or works in the barangay, is not expressly '
-  'disqualified by law, and is of good standing — known for integrity, '
-  'impartiality, independence of mind, a sense of fairness and a reputation for '
-  'probity — may be appointed a member of the lupon.',
+A('51', 'Who may be a member of the lupon', 'VII',
+  'Any person actually residing or working in the barangay, not expressly '
+  'disqualified by law, and possessing integrity, impartiality, independence of '
+  'mind, a sense of fairness and a reputation for probity may be appointed a '
+  'member of the lupon.',
   'who can be a lupon member qualifications residence requirement')
 
-A('52', 'How the lupon is constituted', 'VI',
-  'The punong barangay prepares a notice naming the proposed members and posts '
-  'it in three conspicuous places in the barangay for at least three weeks. '
-  'After the posting and after considering any opposition or recommendation, '
-  'the punong barangay appoints the members with the concurrence of the '
-  'majority of the sangguniang barangay, and the appointees take their oath. '
-  'The list of members is posted in the barangay hall.',
-  'how is the lupon formed appointed posting three weeks notice oath')
+A('52', 'Appointment of the lupon', 'VII',
+  'Within the first 15 days of his or her term, the punong barangay prepares a '
+  'notice to constitute the lupon naming the proposed members who are willing '
+  'to serve, posted in 3 conspicuous places in the barangay for at least 3 '
+  'weeks. Within 10 days after the posting, taking any opposition or '
+  'recommendation into account, the punong barangay appoints the suitable '
+  'members in writing, signed by the punong barangay and attested by the '
+  'barangay secretary. The list of members stays posted in 3 conspicuous '
+  'places for their whole term. Where most inhabitants belong to indigenous '
+  'cultural communities, their traditional systems of settling disputes are '
+  'recognized.',
+  'how is the lupon formed appointed posting three weeks notice')
 
-A('53', 'Term of lupon members', 'VI',
-  'A lupon member holds office for three years from the taking of the oath, or '
-  'until a successor is appointed and qualified.',
-  'how long lupon member term three years')
+A('53', 'Oath and term of lupon members', 'VII',
+  'Each lupon member takes an oath or affirmation before the punong barangay '
+  'on appointment, and may take it before his or her holy book. A member holds '
+  'office until a new lupon is constituted in the third year after the '
+  'appointment, unless the term ends sooner by resignation, transfer of '
+  'residence or place of work, or withdrawal of the appointment by the punong '
+  'barangay with the concurrence of a majority of all the lupon members.',
+  'how long lupon member term three years oath')
 
-A('56', 'The pangkat ng tagapagkasundo', 'VI',
-  'Where mediation by the punong barangay fails, a conciliation panel called the '
-  'pangkat ng tagapagkasundo is constituted from the lupon. It has three '
-  'members chosen by the parties from the lupon; if the parties cannot agree, '
-  'the punong barangay draws them by lot. The pangkat elects its own '
-  'chairperson and secretary.',
+A('58', 'The pangkat ng tagapagkasundo', 'VII',
+  'For each dispute brought before the lupon, a conciliation panel called the '
+  'pangkat ng tagapagkasundo is constituted, with 3 members chosen by the '
+  'parties from the list of lupon members; if the parties cannot agree, the '
+  'members are determined by lots drawn by the lupon chairperson. The 3 elect '
+  'a chairperson and a clerk from among themselves; the clerk keeps the '
+  'minutes and submits an attested copy to the clerk of the lupon and to the '
+  'proper city or municipal court.',
   'pangkat conciliation panel three members how chosen lot')
 
-A('60', 'Subject matter for settlement', 'VI',
-  'All disputes between persons actually residing in the same city or '
-  'municipality must first be brought for amicable settlement before the lupon, '
-  'and no complaint involving such a dispute may be filed or accepted directly '
-  'in court or any government office without a certification that the '
-  'settlement has been attempted and has failed.',
+A('61', 'Legal advice to the lupon', 'VII',
+  'The provincial or city legal officer or prosecutor, or the municipal legal '
+  'officer, and the Shari\'ah public assistance officers give legal advice on '
+  'questions of law to the punong barangay or any lupon or pangkat member '
+  'whenever needed in administering the katarungang pambarangay.',
+  'legal advice lupon lawyer question of law prosecutor shariah')
+
+A('62', 'Disputes the lupon may not settle', 'VII',
+  'The lupon may bring together parties residing in the same city or '
+  'municipality to settle all disputes except: where one party is the '
+  'government or any of its subdivisions or instrumentalities; where one party '
+  'is a public officer or employee and the dispute relates to official '
+  'functions; offences punishable by imprisonment of more than 1 year or a fine '
+  'of more than ₱5,000; offences with no private offended party; real property '
+  'in different cities or municipalities, unless the parties agree to submit '
+  'to a lupon; parties residing in barangays of different cities or '
+  'municipalities, unless the barangays adjoin and the parties agree; '
+  'complaints by or against corporations, partnerships or juridical entities; '
+  'disputes under the Comprehensive Agrarian Reform Law; labour disputes; '
+  'actions to annul a judgment on a compromise; violence against women and '
+  'their children and related matters such as support, custody, visitation and '
+  'protection orders; the civil status of persons, the validity, nullity or '
+  'annulment of a marriage, and legal separation; future support; the '
+  'jurisdiction of courts; future legitime; and other disputes the Parliament '
+  'may determine. A court may refer a non-criminal case outside the lupon\'s '
+  'authority to the lupon at any time before trial. For when parties may go '
+  'directly to court, see art. 67.',
+  'exceptions when can i go straight to court skip the barangay not covered vawc '
+  'annulment')
+
+A('63', 'No collection of money for lupon services', 'VII',
+  'No money or its equivalent may be collected from the complainant or the '
+  'respondent for the services of the lupon or barangay officials, except a '
+  'minimal filing fee on filing the complaint as provided by a barangay '
+  'ordinance; a complaint is initiated upon payment of the appropriate filing '
+  'fee (art. 65). A barangay official or lupon member who collects any other '
+  'amount is liable to reprimand, suspension or removal from office after due '
+  'process. The funds needed for the katarungang pambarangay are provided in '
+  'the annual budget of the city or municipality concerned (art. 79).',
+  'how much does it cost to file at the barangay free bayad fee filing fee')
+
+A('64', 'Venue', 'VII',
+  'A dispute between residents of the same barangay is brought before the '
+  'lupon of that barangay. A dispute between residents of different barangays '
+  'in the same city or municipality is brought in the barangay where the '
+  'respondent, or any of the respondents, actually resides, at the '
+  'complainant\'s election. A dispute involving real property or an interest '
+  'in it is brought in the barangay where the property, or its larger portion, '
+  'is located. A dispute arising at the workplace where the parties are '
+  'employed or the institution where they study is brought in the barangay '
+  'where it is located. Objections to venue must be raised in the mediation '
+  'before the punong barangay, or they are waived.',
+  'which barangay do i file in venue where to complain different barangay')
+
+A('65', 'Procedure for amicable settlement', 'VII',
+  'Upon payment of the appropriate filing fee, anyone with a cause of action '
+  'within the lupon\'s authority may complain orally or in writing to the '
+  'lupon chairperson, who within the next working day summons the respondent, '
+  'with notice to the complainant, for them and their witnesses to appear for '
+  'mediation. If mediation fails within 15 days of the first meeting of the '
+  'parties, the chairperson sets a date to constitute the pangkat. The pangkat '
+  'convenes not later than 3 days after its constitution, on the day and hour '
+  'set by the lupon chairperson, may summon parties and witnesses, and must '
+  'reach a settlement within 15 days of convening, extendible at its '
+  'discretion for another period of not more than 15 days, except in clearly '
+  'meritorious cases. Prescriptive periods are interrupted when the complaint '
+  'is filed with the punong barangay and resume when the complainant receives '
+  'the certificate of repudiation or the certification to file action, but '
+  'the interruption may not exceed 60 days from the filing.',
+  'how to file a complaint reklamo summon next working day how long does '
+  'mediation take 15 days punong barangay pangkat extension conciliation hearing '
+  'prescription deadline to file case interrupted 60 days time limit')
+
+A('66', 'Form of settlement', 'VII',
+  'Every amicable settlement is in writing, in a language or dialect known to '
+  'the parties, signed by them and attested by the lupon chairperson or the '
+  'pangkat. Where the parties do not use the same language or dialect, it is '
+  'written in the language or dialect known to them. Parties may also agree in '
+  'writing at any stage to abide by an arbitration award, which is likewise in '
+  'writing (see also art. 68).',
+  'kasunduan written agreement settlement signed language arbitration award')
+
+A('67', 'Barangay conciliation before going to court', 'VII',
+  'No complaint, petition, action or proceeding on a matter within the '
+  'lupon\'s authority may be filed directly in court or any other government '
+  'office unless the parties have confronted each other before the lupon '
+  'chairperson or the pangkat and no settlement was reached, as certified by '
+  'the lupon or pangkat secretary and attested by the chairperson, or unless '
+  'the settlement has been repudiated. The parties may go directly to court '
+  'where the accused is detained; where a person is deprived of liberty '
+  'calling for habeas corpus; where the action is coupled with provisional '
+  'remedies such as preliminary injunction, attachment, delivery of personal '
+  'property or support pendente lite; and where the action may otherwise be '
+  'barred by the statute of limitations. Disputes between members of '
+  'indigenous cultural communities are settled by their customs and '
+  'traditions.',
   'do i need to go to the barangay first before filing a case court certificate to '
   'file action')
 
-A('61', 'Disputes the lupon may not settle', 'VI',
-  'The lupon has no authority over: a dispute where one party is the government '
-  'or a public officer sued in that capacity; an offence punishable by '
-  'imprisonment of more than one year or a fine of more than ₱5,000; an offence '
-  'with no private offended party; a dispute where the parties reside in '
-  'different cities or municipalities, unless they agree to submit to the lupon; '
-  'real property located in different cities or municipalities; a labour '
-  'dispute; a dispute arising from the Comprehensive Agrarian Reform Law; and a '
-  'case where urgent legal action is needed to prevent injustice, such as an '
-  'application for a temporary restraining order or support pendente lite. Any '
-  'party may go directly to court in these cases.',
-  'exceptions when can i go straight to court skip the barangay not covered')
-
-A('62', 'Where the dispute is brought', 'VI',
-  'A dispute between residents of the same barangay is brought before the lupon '
-  'of that barangay. A dispute between residents of different barangays in the '
-  'same city or municipality is brought before the lupon of the barangay where '
-  'the respondent, or any of the respondents, actually resides, at the '
-  'complainant’s election. A dispute over real property is brought before the '
-  'lupon of the barangay where the property is located. A dispute arising at a '
-  'workplace or an institution is brought before the lupon of the barangay where '
-  'it is located.',
-  'which barangay do i file in venue where to complain different barangay')
-
-A('63', 'How a complaint is brought', 'VI',
-  'The complaint is made orally or in writing to the lupon chairperson, who '
-  'within the next working day summons the respondent and the complainant, with '
-  'their witnesses, to appear before him for mediation.',
-  'how to file a complaint reklamo summon next working day')
-
-A('64', 'Mediation by the punong barangay', 'VI',
-  'The punong barangay has 15 days from the first meeting of the parties to '
-  'bring about a settlement. If mediation fails within that period, the pangkat '
-  'ng tagapagkasundo is constituted.',
-  'how long does mediation take 15 days punong barangay fails')
-
-A('65', 'Conciliation by the pangkat', 'VI',
-  'The pangkat convenes not later than three days after its constitution, on '
-  'the day agreed on by the parties. It has 15 days from that first meeting to '
-  'arrive at a settlement, extendible for another 15 days for a clear and '
-  'compelling reason, and no further.',
-  'how long pangkat 15 days extension conciliation hearing')
-
-A('66', 'Appearance of parties in person', 'VI',
+A('70', 'Appearance of parties in person', 'VII',
   'In all katarungang pambarangay proceedings the parties must appear in person '
-  'without the assistance of counsel or representative, except for a minor or an '
-  'incompetent, who may be assisted by a next of kin who is not a lawyer.',
+  'without the assistance of counsel or representative, except minors and '
+  'incompetents, who may be assisted by next of kin who are not lawyers.',
   'can i bring a lawyer abogado attorney representative barangay hearing')
 
-A('69', 'Form of the settlement or award', 'VI',
-  'The amicable settlement or the arbitration award is in writing, in a language '
-  'or dialect known to the parties, signed by them and attested by the lupon '
-  'chairperson or the pangkat chairperson.',
-  'kasunduan written agreement settlement signed language')
-
-A('70', 'Effect of an amicable settlement', 'VI',
-  'An amicable settlement or an arbitration award has, after the 10 days for '
-  'repudiation, the force and effect of a final judgment of a court, unless it '
-  'is repudiated or a petition to nullify it is filed.',
+A('72', 'Effect of an amicable settlement', 'VII',
+  'An amicable settlement or arbitration award has the force and effect of a '
+  'final judgment of a court once 10 days have passed from its date, unless '
+  'the settlement has been repudiated or a petition to nullify the award has '
+  'been filed in the proper city or municipal court. A compromise in a court '
+  'case referred to the lupon is instead submitted to that court and takes '
+  'effect as its judgment on approval.',
   'is the kasunduan binding final can it be enforced like a court decision')
 
-A('71', 'Repudiation of a settlement', 'VI',
-  'A party may repudiate a settlement within 10 days of it, by a sworn statement '
-  'filed with the lupon chairperson stating that consent was vitiated by fraud, '
-  'violence or intimidation. Repudiation is sufficient basis for the issuance of '
-  'a certification to file an action.',
-  'cancel back out of a kasunduan 10 days repudiate fraud forced signed')
-
-A('72', 'Execution of a settlement', 'VI',
-  'The settlement or award may be enforced by execution by the lupon within six '
-  'months of the date of the settlement. After that period it is enforced by '
-  'filing an action in the appropriate city or municipal trial court.',
+A('73', 'Execution of a settlement', 'VII',
+  'The amicable settlement or arbitration award may be enforced by execution by '
+  'the lupon within 6 months of the date of the settlement. After that, it may '
+  'be enforced by action in the appropriate city or municipal court.',
   'enforce implement the kasunduan not followed six months execution court')
 
-A('74', 'Suspension of the running of prescription', 'VI',
-  'While a dispute is before the lupon, the prescriptive periods for offences '
-  'and causes of action are interrupted from the filing of the complaint with '
-  'the punong barangay, and resume on receipt of the certificate of repudiation '
-  'or the certification to file an action — but the interruption may not exceed '
-  '60 days from the filing.',
-  'prescription deadline to file case interrupted 60 days time limit expired')
-
-A('76', 'Legal advice and the barangay legal aid', 'VI',
-  'No lupon or pangkat member may appear as counsel for a party in any '
-  'proceeding before the lupon, or in a case arising from a dispute he handled. '
-  'The Ministry of the Interior and Local Government and the Integrated Bar may '
-  'provide the lupon with legal advice and training.',
-  'conflict of interest lupon member lawyer training legal advice')
-
-A('78', 'Legal fees and the katarungang pambarangay fund', 'VI',
-  'Katarungang pambarangay proceedings are free — no filing fee is charged for a '
-  'complaint. The sangguniang barangay appropriates funds for the operation of '
-  'the lupon, including the honoraria of its members and the supplies and forms '
-  'it uses.',
-  'how much does it cost to file at the barangay free bayad fee')
+A('74', 'Repudiation of a settlement', 'VII',
+  'Any party may repudiate a settlement within 10 days of its date by filing '
+  'with the lupon chairperson a statement sworn before the chairperson that '
+  'consent was vitiated by fraud, violence or intimidation. The repudiation is '
+  'sufficient basis for issuing the certification for filing a complaint.',
+  'cancel back out of a kasunduan 10 days repudiate fraud forced signed')
 
 # ------------------------------------------- sangguniang kabataan ----
-A('80', 'The katipunan ng kabataan', 'VII',
-  'The katipunan ng kabataan is composed of all citizens of the Philippines '
-  'actually residing in the barangay for at least six months who are 15 to 30 '
-  'years old and are registered in the list kept by the Commission on Elections '
-  'or in the katipunan ng kabataan book of members.',
-  'kk youth who is a member age 15 to 30 sk')
-
-A('81', 'The sangguniang kabataan', 'VII',
-  'The sangguniang kabataan is composed of an SK chairperson and seven SK '
-  'members elected by the katipunan ng kabataan. It has an SK secretary and an '
-  'SK treasurer appointed by the chairperson with the concurrence of a majority '
-  'of the SK members.',
+A('80', 'Composition of the sangguniang kabataan', 'VIII',
+  'Every barangay has a sangguniang kabataan composed of a chairperson, 7 '
+  'members, a secretary and a treasurer. The chairperson and the 7 members are '
+  'elected at large by the registered members of the katipunan ng kabataan. '
+  'The secretary and treasurer are appointed by the chairperson from among the '
+  'SK members, subject to their concurrence.',
   'sk composition how many members seven chairman youth council')
 
-A('83', 'Qualifications of an SK official', 'VII',
-  'An elective SK official must be a Filipino citizen, a qualified voter of the '
-  'katipunan ng kabataan, a resident of the barangay for at least one year '
-  'immediately before the election, at least 18 and not more than 24 years old '
-  'on election day, able to read and write, not related within the second civil '
-  'degree of consanguinity or affinity to any incumbent elected national, '
-  'regional or local official, and must not have been convicted by final '
-  'judgment of an offence involving moral turpitude.',
+A('82', 'Composition of the katipunan ng kabataan', 'VIII',
+  'The katipunan ng kabataan is composed of all Filipino citizens actually '
+  'residing in the barangay for at least 6 months who are at least 15 but not '
+  'more than 30 years old and are registered in the list of the Bangsamoro '
+  'Electoral Office of the COMELEC or in the official barangay list kept by the '
+  'barangay secretary.',
+  'kk youth who is a member age 15 to 30 sk katipunan')
+
+A('86', 'Powers and functions of the sangguniang kabataan', 'VIII',
+  'With the concurrence of the katipunan ng kabataan, the SK formulates within '
+  '3 months of taking office a 3-year rolling Comprehensive Barangay Youth '
+  'Development Plan, the basis of the annual barangay youth investment '
+  'program. It approves the annual budget before the next fiscal year, '
+  'promulgates resolutions, initiates youth programs with government and '
+  'private partners, holds fund-raising activities whose tax-exempt proceeds '
+  'accrue to the SK general fund, creates committees, and submits annual and '
+  'end-of-term accomplishment and financial reports to the sangguniang '
+  'barangay. Within 60 days of taking office it adopts its internal rules, '
+  'appoints its secretary and treasurer, and sets its meeting schedule; the SK '
+  'chairperson delivers a State of the Barangay Youth Address during the '
+  'linggo ng kabataan.',
+  'what does the sk do functions powers youth programs cbydp sobya')
+
+A('88', 'Qualifications of elective SK officials', 'VIII',
+  'The SK chairperson and members must be Filipino citizens; qualified voters '
+  'of the katipunan ng kabataan; residents of the barangay for at least 1 year '
+  'immediately before the election; at least 18 but not more than 24 years old '
+  'on election day; able to read and write Filipino, English, the local '
+  'language or Arabic; not related within the second civil degree of '
+  'consanguinity or affinity to any incumbent elected national official, or '
+  'any incumbent elected regional, provincial, city, municipal or barangay '
+  'official in the locality; and never convicted of a crime involving moral '
+  'turpitude.',
   'sk chairman chairperson age requirement qualifications who can run 18 24 relative')
 
-A('86', 'Term of SK officials', 'VII',
-  'SK officials serve a term of three years and may not serve for more than '
-  'three consecutive terms in the same position.',
-  'sk term how long three years limit')
+A('89', 'Term of SK officials', 'VIII',
+  'Article 89 provides that the SK chairperson and members hold office for 3 '
+  'years unless sooner removed for cause, permanently incapacitated, deceased '
+  'or resigned, and that an official who passes 24 during the term may serve '
+  'the rest of it. The SK secretary and treasurer are coterminous with the '
+  'chairperson who appointed them. Under art. 186, the start and duration of '
+  'SK officials\' terms coincide with those of their counterparts outside the '
+  'region, so national law, not art. 89, sets how long they actually serve.',
+  'sk term how long three years over 24 age secretary treasurer')
 
-A('92', 'Powers and functions of the sangguniang kabataan', 'VII',
-  'The sangguniang kabataan promulgates resolutions necessary to carry out the '
-  'purposes of the katipunan ng kabataan, initiates programs for the youth of '
-  'the barangay, holds fund-raising activities whose proceeds accrue to the SK '
-  'general fund, creates bodies as the youth development plan requires, and '
-  'submits an annual report to the sangguniang barangay.',
-  'what does the sk do functions powers youth programs')
+A('94', 'Sangguniang kabataan funds', 'VIII',
+  'The SK is funded as provided in Section 350 of the Code and from other '
+  'sources; 10% of the general fund of the barangay is set aside for it (see '
+  'also art. 624). The SK has financial independence: its funds are deposited '
+  'in its own name in a government-owned bank in or nearest its area, with the '
+  'SK chairperson and treasurer as signatories. The funds are allocated in an '
+  'annual budget, and a supplemental budget if funds allow, in line with the '
+  'barangay investment program and the Comprehensive Barangay Youth '
+  'Development Plan. The sangguniang bayan or panlungsod reviews these budgets '
+  'within 45 days of receipt, failing which the annual budget is deemed '
+  'approved. Training appropriations may not exceed 15% of the SK fund.',
+  'sk budget pondo how much 10 percent of the barangay funds training limit '
+  'bank account')
 
-A('96', 'Funds of the sangguniang kabataan', 'VII',
-  'Ten per cent of the general fund of the barangay is set aside for the '
-  'sangguniang kabataan. Not more than 25 per cent of the SK funds may go to '
-  'honoraria and other personnel benefits, and not more than 15 per cent to '
-  'capacity-building and training. The funds are disbursed on an approved annual '
-  'barangay youth investment program.',
-  'sk budget pondo how much 10 percent of the barangay funds honoraria limit')
-
-A('99', 'Mandatory training of SK officials', 'VII',
-  'Every SK official must complete an eight-hour onboarding orientation within '
-  'three months of assuming office, and at least 32 hours of continuing training '
-  'on local governance, financial management and youth development over the '
-  'term. Failure without justifiable cause is a ground for administrative '
-  'action.',
+A('98', 'Mandatory and continuing training of SK officials', 'VIII',
+  'Every SK official, elected or appointed, and every member of the Local '
+  'Youth Development Council must complete the mandatory training programs '
+  'before assuming office, and attend the continuing training programs of the '
+  'Bangsamoro Youth Commission and the MILG during incumbency. Deliberate '
+  'failure to attend is sufficient ground for disqualification or disciplinary '
+  'action. The mandatory programme includes 8 hours of onboarding for newly '
+  'elected officials and the remaining 32 hours on Bangsamoro culture, history '
+  'and autonomy, conflict-sensitivity and peacebuilding, and the Bangsamoro '
+  'youth (see also art. 99).',
   'sk training required mandatory orientation hours 8 32')
 
-A('104', 'The pederasyon ng mga sangguniang kabataan', 'VII',
-  'The SK chairpersons of a municipality or city form a pederasyon presided over '
-  'by an elected president, who sits as an ex officio member of the sangguniang '
-  'bayan or sangguniang panlungsod. The presidents in a province form the '
-  'provincial pederasyon, whose president sits as an ex officio member of the '
-  'sangguniang panlalawigan.',
+A('101', 'The pederasyon ng mga sangguniang kabataan', 'VIII',
+  'The SK chairpersons of the barangays of a municipality or city form the '
+  'pambayang or panlungsod na pederasyon; the convenors of these form the '
+  'panlalawigang pederasyon; and the convenors of the provincial pederasyons '
+  'form the panrehiyong pederasyon for BARMM. Each pederasyon elects a '
+  'president, vice president and other officers 30 days after the SK '
+  'elections. The president at each level sits as an ex officio member of the '
+  'sangguniang bayan, panlungsod or panlalawigan without further appointment, '
+  'chairs its committee on youth, and sits on the local special bodies (see '
+  'also art. 103).',
   'sk federation pederasyon president ex officio member sanggunian')
 
 # ------------------------- creating a municipality, a city, a province ----
-A('109', 'Requirements for creating a municipality', 'VIII',
-  'A municipality may be created where the territory has an average annual '
-  'income of at least ₱2,500,000 for the last two consecutive years certified by '
-  'the Ministry of Finance, Budget and Management, a population of at least '
-  '25,000 certified by the Philippine Statistics Authority, and a contiguous '
-  'territory of at least 50 square kilometers certified by the Land Management '
-  'Bureau. The income requirement must be based on constant prices of the '
-  'preceding two years.',
-  'how to create a new municipality town requirements income population land area')
-
-A('110', 'Site requirement for a new municipality', 'VIII',
-  'The creation of a municipality requires a donated site of at least 15,000 '
-  'square meters for the municipal hall and its public facilities, including at '
-  'least 5,000 square meters each for a public market, a public plaza, a school '
-  'site and a public cemetery, covered by a deed of donation and a certificate '
-  'of title.',
-  'land needed for a new town site municipal hall market plaza cemetery square meters')
-
-A('111', 'Municipalities in indigenous and tribal areas', 'VIII',
-  'A municipality in an area of indigenous cultural communities or tribal '
-  'peoples may be created on a population of at least 20,000, instead of the '
-  '25,000 otherwise required.',
-  'tribal municipality indigenous smaller population 20000 exemption')
-
-A('112', 'Procedure for creating a municipality', 'VIII',
-  'The petition is filed with the Bangsamoro Parliament through the Ministry of '
-  'the Interior and Local Government, with the certifications on income, '
-  'population and territory attached. A municipality is created only by an Act '
-  'of the Bangsamoro Parliament and only after a majority vote in a plebiscite '
-  'in the political units directly affected.',
+A('108', 'Manner of creating a municipality', 'XI',
+  'A municipality may be created, divided, merged, abolished or have its '
+  'boundary substantially altered by an act of the Parliament, approved by '
+  'a majority of the votes cast in a plebiscite in the political units directly '
+  'affected, and only where the Code\'s criteria are met. The creation may not '
+  'reduce the land area, population and income of the original municipality '
+  'below the minimum requirements, and its costs are borne by the petitioners. '
+  'Once the law takes effect the Parliament sends it to the BEO, which holds '
+  'the plebiscite within 120 days or the period the law sets (art. 111).',
   'who creates a municipality parliament act petition plebiscite process')
 
-A('118', 'Powers and functions of a municipality', 'IX',
-  'A municipality delivers extension and on-site research services for '
-  'agriculture and fishery; a municipal health office and primary health care, '
-  'maternal and child care, and the purchase of medicines and medical supplies; '
-  'social welfare services including programs for children, the elderly and '
-  'persons with disability; information services; solid waste disposal and '
-  'environmental management; municipal buildings, roads and bridges, school '
-  'buildings, health centers, water supply systems, communal irrigation, '
-  'artesian wells, the public market, a slaughterhouse and a public cemetery; '
-  'public parks and a sports center; tourism facilities; and sites for police '
-  'and fire stations and a municipal jail.',
-  'what does a municipality town do services functions responsibilities mayor')
+A('109', 'Requisites for creating a municipality', 'XI',
+  'A municipality may not be created without: an average annual income of at '
+  'least ₱2,500,000 for the immediately preceding 2 consecutive years, '
+  'certified by the BLGF and counting general fund income exclusive of specific '
+  'funds, transfers and non-recurring income; a population of at least 25,000 '
+  'certified by the PSA; and a contiguous land area of at least 50 square '
+  'kilometers certified by MENRE. The territory need not be contiguous if it '
+  'comprises 2 or more islands, and the land area requirement does not apply '
+  'to a municipality made up of 1 or more islands. It also needs a map by the '
+  'provincial engineer and a deed of donation of a lot of at least 15,000 '
+  'square meters for a permanent government center, with sites of at least '
+  '5,000 square meters each for a market, a plaza or park, a school and a '
+  'cemetery.',
+  'how to create a new municipality requirements income population land area '
+  'land needed site municipal hall market plaza cemetery square meters')
 
-A('125', 'Requirements for converting into a city', 'X',
-  'A municipality or a cluster of barangays may be converted into a component '
-  'city where it has an average annual income of at least ₱100,000,000 for the '
-  'last two consecutive years based on constant prices, and either a contiguous '
-  'territory of at least 100 square kilometers or a population of at least '
-  '150,000, certified by the ministries and agencies concerned. The territorial '
-  'requirement need not be contiguous where it comprises two or more islands.',
-  'how to become a city conversion requirements income population cityhood')
+A('115', 'Creation of a tribal municipality', 'X',
+  'The Parliament may create a tribal municipality for non-Moro indigenous '
+  'peoples who are a minority in their province but natives of it, '
+  'notwithstanding the usual population requirement, provided the population '
+  'is at least 20,000, the NMIPs form the predominant population (as '
+  'certified by MIPA, art. 116) and the area is contiguous. The Bangsamoro '
+  'Government provides its finances until it qualifies for the NTA.',
+  'tribal municipality indigenous nmip smaller population 20000 exemption')
 
-A('134', 'Requirements for creating a province', 'XII',
-  'A province may be created where it has an average annual income of at least '
-  '₱200,000,000 for the last two consecutive years based on constant prices, and '
-  'either a contiguous territory of at least 2,000 square kilometers or a '
-  'population of at least 250,000. The territory need not be contiguous where it '
-  'comprises two or more islands or is separated by a chartered city.',
-  'how to create a new province requirements income land area population')
+A('118', 'Powers, functions, services and facilities of a municipality', 'XI',
+  'A municipality performs functions and delivers services and facilities on '
+  'agriculture; health; social services; environmental services; '
+  'infrastructure, public works and local facilities; disaster risk reduction '
+  'and management; public order; education, information and sports; trade, '
+  'investments and industry; tourism; labour and employment; transportation and '
+  'communications; housing, human settlements and urban development; '
+  'industrial research and development, science and technology; tax '
+  'information and modernization; cooperatives and social enterprises; human '
+  'rights; and culture and the arts. These include communal irrigation systems '
+  'and slaughterhouses; municipal roads, streets and bridges; seawalls and '
+  'dikes; school buildings; clinics and health centers; inter-barangay and '
+  'municipal waterworks, artesian wells, drainage and flood control; cultural '
+  'centers, public parks and sports facilities; a lot for the public cemetery; '
+  'a municipal solid waste management board and plan; and sites for fire and '
+  'police stations and municipal jails.',
+  'what does a municipality do services functions responsibilities mayor')
 
-A('143', 'Powers and functions of a province', 'XIII',
-  'A province delivers agricultural extension and on-site research; industrial '
-  'research and development; enforcement of forestry laws limited to community-'
-  'based forestry projects, pollution control and small-scale mining; provincial '
-  'health services including hospitals and tertiary health services; social '
-  'welfare services including rebel returnee and evacuee relief; provincial '
-  'buildings, roads and bridges, inter-municipal waterworks, drainage and flood '
-  'control; programs and projects for low-cost housing; investment support; '
-  'upgrading and modernisation of tax information and collection; tourism '
-  'development; and the dispersal of livestock and poultry.',
+A('126', 'Classes of cities', 'XIV',
+  'A city may be component, independent component or highly urbanized, and the '
+  'Code\'s criteria do not affect the classification of existing cities. A city '
+  'with at least 200,000 inhabitants certified by the PSA and a latest annual '
+  'income of at least ₱50,000,000 at 1991 constant prices, certified by the '
+  'city treasurer, is highly urbanized (art. 128). An independent component '
+  'city is one whose charter bars its voters from voting for provincial '
+  'officials (art. 127). Other cities are component cities of the province '
+  'where they are located (art. 129). The Rules set no income, population or '
+  'land-area requisites of their own for converting a municipality into a '
+  'city; art. 10 speaks of the Parliament creating or converting '
+  'municipalities and barangays.',
+  'how to become a city conversion requirements income population cityhood highly '
+  'urbanized component independent')
+
+A('141', 'Authority to create a province', 'XVII',
+  'A province may be created, converted, divided, merged, abolished or have its '
+  'boundaries substantially altered only by an Act of Congress, so the '
+  'requisites and procedures of the Local Government Code of 1991 apply. The '
+  'Rules set no income, land area or population requisite of their own for a '
+  'province.',
+  'how to create a new province requirements income land area population congress')
+
+A('143', 'Powers, functions, services and facilities of a province', 'XVII',
+  'A province performs functions and delivers services on agriculture; health; '
+  'social services; environmental services; infrastructure, public works and '
+  'local facilities; disaster risk reduction and management; public order; '
+  'education, information and sports; trade, investments and industry; '
+  'tourism; labour and employment; transportation and communication; housing, '
+  'human settlements and urban development; industrial research and '
+  'development, science and technology; tax information and modernization; and '
+  'cooperatives and social enterprises. These include inter-municipal '
+  'irrigation and soil and water conservation; livestock markets and animal '
+  'breeding stations; provincial and district hospitals and other tertiary '
+  'health services; enforcing forestry laws in community-based forestry '
+  'projects, communal forests and small watershed areas; pollution control '
+  'and regulation of small-scale mining; provincial roads and bridges, piers '
+  'and wharves, provincial buildings and jails; secondary, tertiary and '
+  'technical school buildings; inter-municipal waterworks, drainage, sewerage, '
+  'flood control and irrigation; and socialized housing support.',
   'what does a province do governor services functions responsibilities')
 
 # ------------------------------------------------- elective officials ----
-A('182', 'Qualifications of an elective local official', 'XXIII',
-  'An elective local official must be a citizen of the Philippines, a '
-  'registered voter in the barangay, municipality, city or province where he '
-  'intends to be elected, a resident there for at least one year immediately '
-  'before the election, and able to read and write Filipino, Arabic, English or '
-  'any local language or dialect. A candidate for governor, vice governor or '
-  'member of the sangguniang panlalawigan, or for mayor, vice mayor or member of '
-  'the sangguniang panlungsod of a highly urbanised city, must be at least 23 '
+A('182', 'Qualifications of an elective local official', 'XXI',
+  'An elective local official must be a citizen of the Philippines; a '
+  'registered voter in the province, city, municipality or barangay where he '
+  'intends to be elected or, for a member of the sangguniang panlalawigan, '
+  'panlungsod or bayan, in the district where he intends to be elected; a '
+  'resident of the LGU for at least 1 year immediately before election day; '
+  'and able to read and write Filipino or any other Philippine language or '
+  'dialect. A candidate for governor, vice governor or member of the '
+  'sangguniang panlalawigan, or for mayor, vice mayor or member of the '
+  'sangguniang panlungsod of a highly urbanised city, must be at least 23 '
   'years old on election day; for mayor or vice mayor of an independent '
   'component city, component city or municipality, at least 21; for member of '
   'the sangguniang panlungsod or sangguniang bayan, at least 18; for punong '
-  'barangay or sangguniang barangay member, at least 18.',
+  'barangay or sangguniang barangay member, at least 18. A candidate for the '
+  'sangguniang kabataan must be at least 18 but not more than 24 on election '
+  'day and a qualified voter of the katipunan ng kabataan.',
   'who can run for mayor governor kagawad age requirement qualifications candidate '
-  'residency')
+  'residency sk')
 
-A('183', 'Disqualifications from running for local office', 'XXIII',
+A('183', 'Disqualifications from running for local office, including relatives', 'XXI',
   'The following are disqualified from running for any elective local position: '
-  'a person sentenced by final judgment for an offence involving moral turpitude '
-  'or for an offence punishable by one year or more of imprisonment, within two '
-  'years after serving sentence; a person removed from office as a result of an '
-  'administrative case; a person convicted by final judgment for violating the '
-  'oath of allegiance to the Republic; a dual citizen; a fugitive from justice '
-  'in criminal or non-political cases here or abroad; a permanent resident of a '
-  'foreign country or one who has acquired the right to reside abroad and '
-  'continues to avail of it; and the insane or feeble-minded.',
-  'who cannot run disqualified banned convicted removed dual citizen green card')
-
-A('184', 'Relatives within the second civil degree', 'XXIII',
-  'No person related within the second civil degree of consanguinity or affinity '
-  'to an incumbent elective official of the same local government unit may run '
-  'for an elective position in that unit in the same election. A candidate '
-  'declares in the certificate of candidacy that he is not so related, and a '
-  'false declaration is a ground for the denial or cancellation of the '
-  'certificate.',
+  'those sentenced by final judgment for an offence involving moral turpitude '
+  'or punishable by 1 year or more of imprisonment, within 2 years after '
+  'serving sentence; those removed from office as a result of an administrative '
+  'case; those convicted by final judgment for violating the oath of allegiance '
+  'to the Republic; those with dual citizenship; fugitives from justice in '
+  'criminal or non-political cases here or abroad (a person convicted by final '
+  'judgment); permanent residents in a foreign country or those who have '
+  'acquired the right to reside abroad and continue to avail of it after the '
+  'Code took effect; the insane or feeble-minded; incumbent chief executives '
+  'who seek the immediately lower position; and incumbents who fail to comply '
+  'with Section 43 of the BLGC. Also disqualified are those related within the '
+  'second civil degree of consanguinity or affinity, full or half blood, '
+  'legitimate or illegitimate, including spouses, to any incumbent local '
+  'official running for an elective position: they may not be candidates in the '
+  'same election for a position in the same province, city, municipality or '
+  'barangay. The second civil degree covers a person’s brothers and sisters, '
+  'direct ascendants and direct descendants, including the adopted, and their '
+  'spouses. Every candidate must state in the certificate of candidacy that he '
+  'is not so related. Where candidates are not related to an incumbent but are '
+  'related to each other, the one seeking the lower office is disqualified, and '
+  'for the same position the BEO decides who may run by drawing lots.',
+  'who cannot run disqualified banned convicted removed dual citizen green card '
   'political dynasty relative running same family second degree brother wife son '
   'certificate of candidacy')
 
-A('185', 'Term of office of local officials', 'XXIII',
-  'Elective local officials serve a term of three years starting at noon on the '
-  '30th day of June following the election, and no such official may serve for '
-  'more than three consecutive terms in the same position. Voluntary renunciation '
-  'of the office for any length of time is not an interruption of the continuity '
-  'of service for the full term for which the official was elected.',
+A('186', 'Term of office of local officials', 'XXI',
+  'Local elective officials serve a term of 3 years, starting from noon of 30 '
+  'June 2022 immediately following the local elections. For barangay and '
+  'sangguniang kabataan officials, the start and length of the term coincide '
+  'with those of their counterparts outside the region. No elective local '
+  'official may serve more than 3 consecutive terms in the same position, and '
+  'voluntary renunciation of the office for any length of time is not an '
+  'interruption in the continuity of service for the full term.',
   'how long is a term three years term limit reelection mayor governor when do they '
-  'assume office june 30')
+  'assume office june 30 barangay captain kagawad sk')
 
-A('187', 'Salaries of local officials', 'XXIII',
-  'The salary of a local official is fixed by ordinance of the sanggunian '
-  'concerned, within the limits of the Salary Standardization Law and the '
-  'personal services limitation. A provincial governor is at Salary Grade 30, a '
-  'city mayor of a highly urbanised city at Salary Grade 30, a vice governor and '
-  'a city vice mayor at Salary Grade 28, a municipal mayor at Salary Grade 27 '
-  'and a municipal vice mayor at Salary Grade 25. The punong barangay and the '
-  'other barangay officials receive honoraria at the rates fixed in these Rules '
-  'and not salaries.',
+A('187', 'Minimum salaries of local elective officials', 'XXI',
+  'An elective local official receives at least the monthly pay of the salary '
+  'grade set under RA 6758, the Salary Standardization Law: governor SG-30, '
+  'vice governor SG-28, sangguniang panlalawigan member SG-27; city mayor '
+  'SG-30; city vice mayor SG-28 in a highly urbanised city and SG-26 in a '
+  'component city; sangguniang panlungsod member SG-27 in a highly urbanised '
+  'city and SG-25 in a component city; municipal mayor SG-28 within the MMA and '
+  'SG-27 outside it; municipal vice mayor SG-26 within the MMA and SG-25 '
+  'outside; sangguniang bayan member SG-25 within the MMA and SG-24 outside. '
+  'These grades are minimums. Pay above the minimum is set by the sanggunian, '
+  'takes effect only after the terms of those approving it have expired, may '
+  'not exceed the budgetary limitation on personal services, and may not '
+  'exceed the maximum for the position. Elective barangay officials receive '
+  'honoraria of not less than ₱5,000 a month for the punong barangay and '
+  '₱3,000 a month for sangguniang barangay members (see also art. 45).',
   'sahod salary of a mayor governor vice mayor how much do they earn salary grade')
 
-A('189', 'Practice of profession by a local official', 'XXIII',
-  'A governor, city mayor, municipal mayor, punong barangay, vice governor and '
-  'vice mayor may not practice their profession or engage in any occupation '
-  'other than the exercise of their functions. A sanggunian member may practice '
-  'a profession or engage in an occupation except during session hours, but a '
-  'sanggunian member who is also a lawyer may not appear as counsel in a civil '
-  'case where the local government unit is the adverse party, in a criminal case '
-  'where an officer of the government is accused of an offence committed in '
-  'office, or in an administrative proceeding before a government office; nor '
-  'may a doctor of medicine be so restricted from rendering free medical service '
-  'to the public.',
+A('412', 'Practice of profession by a local official', 'XXXXII',
+  'Governors and city and municipal mayors may not practise their profession or '
+  'engage in any occupation other than their functions as local chief '
+  'executives. Sanggunian members may practise their professions, engage in any '
+  'occupation or teach in schools except during session hours, but members who '
+  'are lawyers may not appear as counsel in a civil case where an LGU or any '
+  'government office is the adverse party; appear as counsel in a criminal case '
+  'where a national or local government officer or employee is accused of an '
+  'offence committed in relation to his office; collect any fee for appearing in '
+  'administrative proceedings involving their own LGU; or use government '
+  'property and personnel except in defending the government’s interest. '
+  'Doctors of medicine may practise even during official hours, but only in '
+  'emergencies and without monetary compensation. Separately, no elective local '
+  'official may be appointed or designated to any public office during his '
+  'tenure (see also art. 189).',
   'can a mayor practice law private practice business sideline lawyer doctor '
   'sanggunian member')
 
-A('191', 'Permanent vacancy in the office of the local chief executive', 'XXIV',
-  'If a governor, city or municipal mayor becomes permanently vacant, the vice '
-  'governor or vice mayor concerned becomes the governor or mayor. If the vice '
-  'governor or vice mayor also becomes permanently vacant, the highest-ranking '
-  'sanggunian member becomes the vice governor or vice mayor, and the second '
-  'highest-ranking member succeeds to the office vacated. Ranking is determined '
-  'by the proportion of votes obtained by each winning candidate to the total '
-  'number of registered voters in each district in the immediately preceding '
-  'election.',
-  'succession who takes over if the mayor dies resigns vacancy ranking')
-
-A('192', 'Permanent vacancy in the sanggunian', 'XXIV',
-  'A permanent vacancy in the sangguniang panlalawigan, panlungsod or bayan is '
-  'filled by appointment by the Chief Minister for the sangguniang panlalawigan '
-  'and the sangguniang panlungsod of a highly urbanised or independent component '
-  'city, and by the governor for the sangguniang panlungsod of a component city '
-  'and the sangguniang bayan. The appointee comes from the political party of '
-  'the sanggunian member who caused the vacancy, on the nomination of that '
-  'party. A permanent vacancy in the sangguniang barangay is filled by '
-  'appointment by the city or municipal mayor on the recommendation of the '
-  'sangguniang barangay.',
+A('193', 'Vacancies and succession of local elective officials', 'XXI',
+  'A permanent vacancy arises when an elective local official fills a higher '
+  'vacant office, refuses to assume office, fails to qualify, dies, is removed '
+  'from office, voluntarily resigns or is otherwise permanently incapacitated. '
+  'When the office of governor or mayor is permanently vacant, the vice '
+  'governor or vice mayor succeeds automatically, then the highest-ranking and '
+  'then the second highest-ranking sanggunian member; a vacant vice governor '
+  'or vice mayor post goes to the highest-ranking, then the second '
+  'highest-ranking sanggunian member; and a vacant punong barangay post to the '
+  'highest-ranking, then the second highest-ranking sangguniang barangay '
+  'member. Successors serve the unexpired term. Ranking is by the proportion of '
+  'votes each winning candidate obtained to the total registered voters in each '
+  'district in the immediately preceding local elections, and ties are broken by '
+  'drawing lots. A permanent sanggunian vacancy not covered by automatic '
+  'succession is filled by appointment: by the Chief Minister, through the '
+  'Senior Minister, for the sangguniang panlalawigan and the sangguniang '
+  'panlungsod of a highly urbanised or independent component city; by the '
+  'governor for the sangguniang panlungsod of a component city and the '
+  'sangguniang bayan; and by the city or municipal mayor, on the sangguniang '
+  'barangay’s recommendation, for the sangguniang barangay. (The article also '
+  'names the Chief Minister for “the sangguniang bayan of municipalities within '
+  'BARMM and other metropolitan political subdivisions as may be created by '
+  'law”.) Except for the sangguniang barangay, the political party of the member '
+  'who caused the vacancy nominates the replacement, and an appointment without '
+  'the party’s certificate of membership and nomination is void; where that '
+  'member belonged to no party, the vacancy is filled on the sanggunian’s '
+  'recommendation. Except for barangay elections, no candidate who lost may be '
+  'appointed within 1 year after the election. When the local chief executive '
+  'is temporarily away for physical reasons such as leave or travel, he may '
+  'designate an officer-in-charge in writing for limited administrative powers, '
+  'for no more than 3 days. If the incapacity is for a legal reason such as '
+  'suspension, or there is no designation, or it runs past 3 days, the vice '
+  'governor or vice mayor (or in their absence the highest-ranking sanggunian '
+  'member) automatically exercises the powers of the office, except the power '
+  'to appoint, suspend or dismiss employees, which may be exercised only if the '
+  'incapacity exceeds 30 working days.',
+  'succession who takes over if the mayor dies resigns vacancy ranking '
   'replacement appointed to fill a vacant council seat kagawad died resigned party '
-  'nomination')
-
-A('193', 'Temporary vacancy in the office of the local chief executive', 'XXIV',
-  'When a local chief executive is temporarily incapacitated — by leave of '
-  'absence, travel abroad or suspension from office — the vice governor or vice '
-  'mayor exercises the powers of the office, except the power to appoint, '
-  'suspend or dismiss employees, which may be exercised only if the incapacity '
-  'exceeds 30 working days.',
-  'acting mayor officer in charge oic when the mayor is away on leave suspended '
-  '30 days')
+  'nomination acting mayor officer in charge oic when the mayor is away on leave '
+  'suspended 30 days')
 
 # ----------------------------------------- discipline, appeal, recall ----
-A('195', 'Grounds for disciplinary action', 'XXV',
-  'An elective local official may be disciplined, suspended or removed for '
-  'disloyalty to the Republic; culpable violation of the Constitution or the '
-  'Bangsamoro Organic Law; dishonesty, oppression, misconduct in office, gross '
-  'negligence or dereliction of duty; commission of an offence involving moral '
-  'turpitude or punishable by at least prision mayor; abuse of authority; '
-  'unauthorised absence for 15 consecutive working days, except in the case of '
-  'a sanggunian member; acquisition of foreign citizenship or residence or the '
-  'status of an immigrant of another country; and any other ground provided by '
-  'law.',
+A('195', 'Grounds for disciplinary action', 'XXI',
+  'An elective local official may be censured, reprimanded, suspended or '
+  'removed from office, after due notice and hearing, for disloyalty to the '
+  'Republic; culpable violation of the Constitution; dishonesty, oppression, '
+  'misconduct in office, gross negligence or dereliction of duty; commission of '
+  'an offence involving moral turpitude or punishable by at least prision '
+  'mayor (6 years and 1 day to 12 years); abuse of authority; unauthorised '
+  'absence for 15 consecutive working days in the case of a local chief '
+  'executive, or 4 consecutive sessions in the case of a sanggunian member; '
+  'application for or acquisition of foreign citizenship or residence or the '
+  'status of an immigrant of another country; and other grounds under the '
+  'Code, RA 6713, RA 3019, the Administrative Code of 1987, the Revised Penal '
+  'Code, the Bangsamoro Administrative Code (BAA 13) and other laws. Removal on '
+  'these grounds is by order of the proper court or the disciplining authority, '
+  'whichever first acquires jurisdiction.',
   'how to remove a mayor complaint case against official grounds misconduct '
   'absent abuse')
 
-A('196', 'Where a complaint is filed', 'XXV',
-  'A verified complaint against an elective provincial, highly urbanised city or '
-  'independent component city official is filed with the Office of the Chief '
-  'Minister; against an elective municipal official, with the sangguniang '
-  'panlalawigan; and against an elective barangay official, with the '
-  'sangguniang panlungsod or sangguniang bayan concerned, whose decision is '
-  'final and executory.',
+A('261', 'Where a complaint against an elective official is filed', 'XXV',
+  'An administrative complaint against a local elective official must be '
+  'verified and filed with the Office of the Chief Minister (OCM) when it is '
+  'against an elective official of a province, a highly urbanised city or an '
+  'independent component city; with the sangguniang panlalawigan when it is '
+  'against an elective official of a component city or municipality; and with '
+  'the sangguniang panlungsod or bayan concerned when it is against an elective '
+  'barangay official. A complaint against any local elective official may also '
+  'be filed with the OCM where there is reasonable ground to believe a fair and '
+  'just resolution will not be obtained before the sanggunian with '
+  'jurisdiction, such as a conflict of interest or where the case would be '
+  'rendered moot.',
   'where do i file a complaint against a mayor barangay captain governor which '
   'office')
 
-A('198', 'Preventive suspension', 'XXV',
-  'Preventive suspension may be imposed after the issues are joined, when the '
-  'evidence of guilt is strong and there is great probability that continuance '
-  'in office would influence the witnesses or pose a threat to the records. A '
-  'single preventive suspension may not exceed 60 days, and where several '
-  'administrative cases are filed against an official he may not be preventively '
-  'suspended for more than 90 days within a single year on the same ground '
-  'existing and known at the time of the first suspension. The official is '
-  'reinstated automatically at the expiry of the period.',
+A('198', 'Preventive suspension', 'XXI',
+  'Preventive suspension is imposed by the OCM on an elective official of a '
+  'province or a highly urbanised or independent component city, by the '
+  'governor on an elective official of a component city or municipality, and by '
+  'the mayor on an elective barangay official. It may be imposed at any time '
+  'after the issues are joined, when the evidence of guilt is strong and, given '
+  'the gravity of the offence, there is great probability that the respondent’s '
+  'continuance in office could influence the witnesses or threaten the records '
+  'and other evidence. A single preventive suspension may not exceed 60 days, '
+  'and where several cases are filed an official may not be preventively '
+  'suspended for more than 90 days within a single year on grounds existing and '
+  'known at the time of the first suspension. When it expires the official is '
+  'deemed reinstated, and the proceedings must end within 120 days from formal '
+  'notice of the case. Abuse of the power is penalised as abuse of authority. No '
+  'preventive suspension may be imposed within 90 days before a local election, '
+  'and one already imposed is lifted when that period starts (see also art. '
+  '196).',
   'preventive suspension how long 60 days 90 days suspended mayor reinstated')
 
-A('199', 'Salary during suspension', 'XXV',
-  'An official preventively suspended receives no salary or compensation during '
-  'the suspension, but on exoneration and reinstatement is paid the full amount '
-  'of the salary and emoluments not received during the suspension.',
+A('199', 'Salary during suspension', 'XXI',
+  'An elective local official under preventive suspension receives no salary or '
+  'compensation during the suspension, but on later exoneration and '
+  'reinstatement is paid the full salary or compensation, including other '
+  'emoluments, that accrued during the suspension.',
   'is a suspended official paid back pay salary during suspension cleared')
 
-A('200', 'Time limit on the investigation', 'XXV',
-  'The investigation of an administrative complaint must be terminated within 90 '
-  'days of its start, and the office or body conducting it renders a decision in '
-  'writing within 30 days after the end of the investigation.',
-  'how long does an administrative case take 90 days decision 30 days')
+A('201', 'Time limits, decision and penalties in administrative cases', 'XXI',
+  'Within 7 days of the filing of a complaint, the OCM or the sanggunian '
+  'requires the respondent to answer within 15 days, and starts the '
+  'investigation within 10 days of the answer (see also art. 196). The '
+  'investigation must end within 90 days of its start, and the OCM or the '
+  'sanggunian renders a written decision within 30 days after it ends; if a '
+  'sanggunian fails to decide in that time, the recommended resolution becomes '
+  'the decision. The penalty of suspension may not exceed the respondent’s '
+  'unexpired term or 6 months for every administrative offence, and does not '
+  'bar the respondent’s candidacy as long as he meets the qualifications for '
+  'the office. The penalty of removal from office bars the respondent from '
+  'running for any elective position. Copies of all decisions go to the MILG.',
+  'how long does an administrative case take 90 days decision 30 days penalty for '
+  'a mayor found guilty suspension six months removal banned from running')
 
-A('201', 'Penalties in administrative cases', 'XXV',
-  'The penalty of suspension may not exceed the unexpired term of the official, '
-  'and in no case may it exceed six months for a single offence. The penalty of '
-  'removal is a bar to the candidacy of the official for any elective position. '
-  'An elective official may be removed from office only by order of a proper '
-  'court.',
-  'penalty for a mayor found guilty suspension six months removal banned from '
-  'running')
-
-A('204', 'Appeal from a decision', 'XXV',
-  'A decision in an administrative case may be appealed within 30 days of '
-  'receipt — to the sangguniang panlalawigan where the decision was rendered by '
-  'a sangguniang panlungsod or bayan over a barangay official, and to the Office '
-  'of the Chief Minister where it was rendered by a sangguniang panlalawigan or '
-  'a sangguniang panlungsod of a highly urbanised or independent component city. '
-  'The decision of the Office of the Chief Minister is final and executory.',
+A('202', 'Appeal from a decision in an administrative case', 'XXII',
+  'A decision in an administrative case rendered by the sangguniang panlungsod '
+  'of a component city or the sangguniang bayan may be appealed to the '
+  'sangguniang panlalawigan. One rendered by the sangguniang panlalawigan or '
+  'the sangguniang panlungsod of a highly urbanised or independent component '
+  'city may be appealed to the Office of the Chief Minister (OCM), whose '
+  'decisions are final and executory. An appeal to the OCM is taken within 30 '
+  'days of notice of the decision, or of the denial of a motion for '
+  'reconsideration (see also art. 203), by filing a notice of appeal with proof '
+  'of service on the sanggunian and the affected parties and paying the appeal '
+  'fee (art. 204).',
   'appeal an administrative decision 30 days where to appeal chief minister')
 
-A('206', 'Appeal fee and form', 'XXV',
-  'The appeal is filed in three legible copies with proof of service on the '
-  'adverse party, accompanied by an appeal fee of ₱3,000 and a memorandum of '
-  'appeal stating the grounds relied on. A decision becomes final and executory '
-  '15 days after receipt if no appeal is taken.',
+A('205', 'Appeal fee, memorandum and finality', 'XXII',
+  'The appellant pays the OCM an appeal fee of ₱3,000 within the same 30-day '
+  'period for filing the notice of appeal. The appeal memorandum is filed within '
+  '30 days of the notice of appeal (art. 208), verified and in 3 copies, with a '
+  'concise statement of the facts, issues and grounds, a certificate of '
+  'non-forum shopping, and a legible duplicate original or certified true copy '
+  'of the decision appealed (art. 209). The appeal is perfected on the filing of '
+  'the notice, payment of the fee and filing of the memorandum (art. 207). An '
+  'OCM decision becomes final 15 days after the parties receive it unless a '
+  'motion for reconsideration is filed in that period, and only 1 motion for '
+  'reconsideration per party is allowed (art. 216).',
   'appeal fee how much 3000 copies memorandum final 15 days')
 
-A('223', 'Recall of a local official', 'XXVI',
-  'An elective local official may be removed from office on the ground of loss '
-  'of confidence, by a recall election initiated by the registered voters of the '
-  'local government unit concerned. Recall is exercised only once during the '
-  'term of office of the official, and no recall may take place within one year '
-  'of the official assuming office or within one year immediately preceding a '
-  'regular local election.',
+A('223', 'Recall of a local official', 'XXIII',
+  'The registered voters of an LGU may recall its elective official for loss of '
+  'confidence. An official may be the subject of a recall election only once '
+  'during his term, and no recall may take place within 1 year from the date he '
+  'assumed office or within 1 year immediately before a regular local election '
+  '(see also art. 228).',
   'recall remove an official loss of confidence how often once per term one year')
 
-A('224', 'Petition for recall and the number of signatures required', 'XXVI',
-  'The recall petition must be signed by at least 25 per cent of the registered '
-  'voters where the unit has up to 20,000 voters; at least 20 per cent where it '
-  'has more than 20,000 but not more than 75,000, and in no case fewer than '
-  '5,000; at least 15 per cent where it has more than 75,000 but not more than '
-  '300,000, and in no case fewer than 15,000; and at least 10 per cent where it '
-  'has more than 300,000, and in no case fewer than 45,000.',
+A('224', 'Petition for recall and the number of signatures required', 'XXIII',
+  'The recall of a provincial, city, municipal or barangay official starts with '
+  'a petition of a registered voter, supported by the registered voters of the '
+  'LGU at the election in which the official was elected: at least 25% where '
+  'the voting population is less than 20,000; at least 20%, and never fewer '
+  'than 5,000, where it is at least 20,000 but not more than 75,000; at least '
+  '15%, and never fewer than 15,000, where it is more than 75,000 but not more '
+  'than 300,000; and at least 10%, and never fewer than 45,000, where it is '
+  'over 300,000. The petition is filed with the COMELEC through the BEO, which '
+  'certifies the sufficiency of the signatures within 15 days of filing; a '
+  'petition without the required number is automatically nullified.',
   'how many signatures to recall a mayor percentage requirement petition voters')
 
-A('226', 'The recall election', 'XXVI',
-  'The Commission on Elections sets the recall election within 30 days of the '
-  'certification of the sufficiency of the petition in the case of a barangay, '
-  'city or municipal official, and within 45 days in the case of a provincial '
-  'official. The official sought to be recalled is automatically a candidate, '
-  'and continues in office until a successor is elected and qualified.',
+A('225', 'The recall election', 'XXIII',
+  'After a valid petition is filed, the COMELEC or BEO sets the recall election '
+  'not later than 30 days after the petition procedure is completed for a '
+  'barangay, city or municipal official, and 45 days for a provincial official. '
+  'The official sought to be recalled is automatically a registered candidate. '
+  'The recall takes effect only when a successor, the candidate with the most '
+  'votes, is elected and proclaimed; if the official gets the most votes, '
+  'confidence in him is affirmed and he stays in office (see also art. 226). '
+  'The official may not resign while the recall process is in progress (art. '
+  '227).',
   'when is the recall election held 30 days 45 days is the official a candidate')
 
-A('228', 'Expenses of a recall election', 'XXVI',
-  'All expenses of the recall election are borne by the Commission on Elections '
-  'and are included in its annual budget; no part of them is charged to the '
-  'local government unit concerned.',
-  'who pays for a recall election cost comelec budget')
-
 # ----------------------------------------------- appointive officials ----
-A('229', 'Mandatory appointive officials of a province', 'XXVII',
-  'A province must have a secretary to the sanggunian, a treasurer, an assessor, '
-  'an accountant, an engineer, a budget officer, a planning and development '
-  'coordinator, a legal officer, an administrator, a health officer, a social '
-  'welfare and development officer, a general services officer, an agriculturist '
-  'and a veterinarian.',
+A('144', 'Officials of a province', 'XVII',
+  'A province has an elected governor, vice governor and sangguniang '
+  'panlalawigan members. It also has a secretary to the sangguniang '
+  'panlalawigan, a treasurer, an assessor, an accountant, an engineer, a budget '
+  'officer, a planning and development coordinator, a legal officer, an '
+  'administrator, a health officer, a social welfare and development officer, '
+  'a nutrition action officer, a general services officer, an agriculturist, a '
+  'veterinarian, a disaster risk reduction and management officer, a tourism '
+  'officer, an environment and natural resources officer, a cooperative '
+  'development officer, a persons with disability affairs officer, a youth '
+  'development officer and an information officer. It may appoint an '
+  'architect, a population officer, a human resources management officer, a '
+  'local economic investment promotion officer, a community-based training for '
+  'enterprise development officer and a communications technology officer. '
+  'New offices are subject to the limitations on personal services, and '
+  'qualified residents of the province are preferred in appointments.',
   'what offices must a province have required officials positions department heads')
 
-A('230', 'Mandatory appointive officials of a city', 'XXVII',
-  'A city must have a secretary to the sanggunian, a treasurer, an assessor, an '
-  'accountant, an engineer, a budget officer, a planning and development '
-  'coordinator, a legal officer, an administrator, a health officer, a social '
-  'welfare and development officer, a general services officer, a veterinarian '
-  'and an architect.',
+A('131', 'Officials of a city', 'XV',
+  'A city has an elected mayor, vice mayor and sangguniang panlungsod members. '
+  'Its appointed officials include a secretary to the sangguniang panlungsod, a '
+  'treasurer, an assessor, an accountant, a budget officer, a planning and '
+  'development coordinator, an engineer/building official, a health officer, a '
+  'civil registrar, an agriculturist, an environment and natural resources '
+  'officer, a social welfare and development officer, a nutrition action '
+  'officer, an information officer, an administrator, a disaster risk '
+  'reduction and management officer, a legal officer, a veterinarian, a general '
+  'services officer, a youth development officer, a cooperatives development '
+  'officer, a senior citizens affairs officer and a persons with disability '
+  'affairs officer. It may also have an architect, a human resources management '
+  'officer, a local economic investment promotion officer, a community-based '
+  'training for enterprise development officer, an information and '
+  'communications technology officer and a tourism officer; a tourism officer '
+  'is mandatory for a city with major tourism industries. New offices are '
+  'subject to the limitations on personal services.',
   'what offices must a city have required officials positions department heads')
 
-A('231', 'Mandatory appointive officials of a municipality', 'XXVII',
-  'A municipality must have a secretary to the sanggunian, a treasurer, an '
-  'assessor, an accountant, a budget officer, a planning and development '
-  'coordinator, an engineer, a health officer and a civil registrar. A municipal '
-  'administrator, a legal officer, an agriculturist, an environment and natural '
-  'resources officer, a social welfare and development officer, an architect and '
-  'an information officer are optional and may be appointed as the sanggunian '
-  'provides.',
+A('119', 'Officials of a municipality', 'XII',
+  'A municipality has an elected mayor, vice mayor and sangguniang bayan '
+  'members; for a newly created municipality, the Office of the Chief Minister '
+  'may appoint a caretaker. It also has a secretary to the sangguniang bayan, a '
+  'treasurer, an assessor, an accountant, a budget officer, a planning and '
+  'development coordinator, an engineer/building official, a health officer, a '
+  'nutrition action officer, a civil registrar, an agriculturist, an '
+  'environment and natural resources officer, a social welfare and development '
+  'officer, an information officer, an administrator, a disaster risk reduction '
+  'and management officer, a youth development officer, a cooperatives '
+  'development officer, a senior citizens affairs officer and a persons with '
+  'disability affairs officer (a 4th to 6th class municipality may designate a '
+  'focal person instead of the last). It may appoint a legal officer, a '
+  'population officer, an architect, a veterinarian, a human resources '
+  'management officer, a local economic investment promotion officer, a '
+  'community-based training for enterprise development officer, a local '
+  'women’s development officer, an information and communications technology '
+  'officer and a tourism officer; a tourism officer is mandatory for a '
+  'municipality with major tourism industries. New offices are subject to the '
+  'limitations on personal services, and qualified residents are preferred in '
+  'appointments.',
   'what offices must a municipality have required optional officials department '
   'heads town hall')
 
-A('233', 'Appointment of department heads', 'XXVII',
-  'Heads of departments and offices are appointed by the local chief executive '
-  'with the concurrence of the majority of all the sanggunian members, subject '
-  'to civil service law, rules and regulations. The sanggunian acts on the '
+A('132', 'Appointment of city department heads', 'XV',
+  'Unless the Code or other laws provide otherwise, the heads of departments '
+  'and offices of a city are appointed by the city mayor with the concurrence '
+  'of a majority of all the sangguniang panlungsod members, subject to civil '
+  'service law, rules and regulations. The sangguniang panlungsod acts on the '
   'appointment within 15 days of its submission, otherwise the appointment is '
   'deemed confirmed.',
   'who appoints department heads confirmation sanggunian 15 days deemed confirmed')
 
-A('236', 'The local administrator', 'XXVII',
-  'The local administrator develops plans and strategies for the management of '
-  'the unit, assists in the coordination of the work of all officials, and '
-  'recommends measures on personnel administration. The position is mandatory '
-  'for a province and a city and optional for a municipality.',
+A('241', 'The local administrator', 'XXIV',
+  'An administrator must be a citizen of the Philippines, a resident of the LGU, '
+  'of good moral character, a college graduate preferably in public '
+  'administration, law or a related course, with second level civil service '
+  'eligibility or its equivalent, and at least 5 years of management and '
+  'administration experience for a provincial or city administrator and 3 years '
+  'for a municipal administrator. The term is coterminous with the appointing '
+  'authority, and the post is mandatory for provincial, city and municipal '
+  'governments. The administrator develops and implements management and '
+  'administration plans approved by the governor or mayor, assists in '
+  'coordinating the work of all the LGU’s officials, maintains a sound '
+  'personnel programme based on merit, conducts continuing organisational '
+  'development, and advises the governor or mayor and the sanggunian on '
+  'management and administration.',
   'what does an administrator do duties mandatory optional')
 
-A('240', 'The local treasurer', 'XXVII',
-  'The treasurer takes custody of and is accountable for all local government '
-  'funds, takes charge of the disbursement of all funds and such other funds as '
-  'may be entrusted by law or ordinance, inspects the books of persons subject '
-  'to local taxes, maintains and updates the tax information system, and '
-  'certifies to the availability of funds whenever necessary. The treasurer is '
-  'appointed by the Minister of Finance, Budget and Management from a list of at '
-  'least three ranking eligible recommendees of the local chief executive.',
+A('231', 'The local treasurer', 'XXIV',
+  'The treasurer is appointed by the Secretary of Finance from a list of at '
+  'least 3 ranking, eligible recommendees of the governor or mayor, subject to '
+  'civil service law, and is under the administrative supervision of the '
+  'governor or mayor. The treasurer must be a citizen, a resident of the LGU, of '
+  'good moral character, a college graduate preferably in commerce, public '
+  'administration or law, eligible for local treasurers, with at least 5 years '
+  'of treasury or accounting experience for a city or provincial treasurer and '
+  '3 years for a municipal treasurer. The post is mandatory for provincial, city '
+  'and municipal governments. The treasurer advises on the disposition of local '
+  'funds, takes custody of and manages the LGU’s funds, takes charge of the '
+  'disbursement of all local government funds, inspects private commercial and '
+  'industrial establishments in relation to tax ordinances, maintains and '
+  'updates the tax information system, and reports collections to the MFBM. '
+  'The provincial treasurer exercises technical supervision over the treasury '
+  'offices of component cities and municipalities.',
   'what does the treasurer do duties who appoints the treasurer')
 
-A('243', 'The local assessor', 'XXVII',
-  'The assessor ensures that all laws and policies on the appraisal and '
-  'assessment of real property are properly executed, installs and maintains a '
-  'real property identification and accounting system, prepares and submits an '
-  'assessment roll of all real property, and conducts frequent physical surveys '
-  'to verify and determine whether all real property is properly listed in the '
-  'assessment rolls.',
+A('233', 'The local assessor', 'XXIV',
+  'An assessor must be a citizen, a resident of the LGU, of good moral '
+  'character, a college graduate preferably in real estate management, civil or '
+  'mechanical engineering, commerce or a related course, with a real estate '
+  'service licence and at least 5 years of real property assessment experience '
+  'for a city or provincial assessor and 3 years for a municipal assessor. The '
+  'post is mandatory for provincial, city and municipal governments. The '
+  'assessor ensures that the laws on the appraisal and assessment of real '
+  'property are properly executed, installs and maintains a real property '
+  'identification and accounting system and a tax mapping system, conducts '
+  'frequent physical surveys to verify that all real property is properly '
+  'listed in the assessment rolls, prepares the schedule of fair market values, '
+  'issues certified copies of assessment records on payment of a fee, and '
+  'reports all assessments every semester to the local chief executive and the '
+  'sanggunian.',
   'what does the assessor do duties property valuation tax declaration')
 
-A('248', 'The local health officer', 'XXVII',
-  'The health officer takes charge of the office on health services, supervises '
-  'the personnel and staff of that office, formulates measures and provides '
-  'technical assistance on health, and is the local government unit’s health and '
-  'sanitation authority. The position is mandatory for a province, a city and a '
-  'municipality.',
+A('239', 'The local health officer', 'XXIV',
+  'A health officer must be a citizen, a resident of the LGU, of good moral '
+  'character and a licensed medical practitioner, with at least 5 years of '
+  'practice for a provincial or city health officer and 3 years for a municipal '
+  'health officer. This article makes the post mandatory for provincial and '
+  'city governments; art. 119 also lists a municipal health officer among a '
+  'municipality’s officials. The health officer takes charge of the office on '
+  'health services and supervises its staff, formulates measures and gives '
+  'technical support on health services, executes and enforces public health '
+  'and nutrition laws and ordinances, directs sanitary inspection of '
+  'establishments, recommends health ordinances through the local health board, '
+  'and is in the frontline of health services during and after disasters. A '
+  'provincial health officer supervises the health officers of component cities '
+  'and municipalities.',
   'what does the health officer do municipal doctor duties mandatory')
 
-A('256', 'Qualifications and civil service coverage', 'XXVII',
-  'Appointive local officials and employees are covered by civil service law, '
-  'rules and regulations, and must possess the qualification standards for the '
-  'position, including the education, experience, training and eligibility the '
-  'Civil Service Commission prescribes.',
-  'civil service eligibility requirements for local government job qualification '
-  'standards')
-
-A('399', 'Appointments, nepotism and temporary employment', 'XLII',
-  'No person may be appointed in the local government service if he is related '
-  'within the fourth civil degree of consanguinity or affinity to the appointing '
-  'or recommending authority. A temporary appointment to a career position may '
-  'not exceed 12 months, and a casual appointment may not exceed six months. All '
-  'appointments are submitted to the Civil Service Commission for attestation '
-  'within 30 days of issuance, and an appointment not so submitted is '
-  'ineffective.',
+A('399', 'Appointments, eligibility, nepotism and temporary employment', 'XXXXI',
+  'Appointments in LGUs, except to positions that are policy-determining, '
+  'primarily confidential or highly technical, are made only by merit and '
+  'fitness, as far as practicable by competitive examination. The local chief '
+  'executive, or the presiding officer of the sanggunian where applicable, '
+  'appoints all officials and employees paid wholly or partly from local '
+  'funds. A permanent appointment goes to a person who meets all the '
+  'requirements of the position, including the civil service eligibility; where '
+  'no qualified eligible is available, a temporary appointment may be issued to '
+  'one who meets all requirements except eligibility, for no more than 12 '
+  'months. Appointments are submitted to the Civil Service Commission (CSC) for '
+  'attestation within 30 days of issuance, otherwise they become ineffective '
+  'after the 30 days lapse. No person may be appointed in the local career '
+  'service if related within the fourth civil degree of consanguinity or '
+  'affinity to the appointing or recommending authority. Emergency or casual '
+  'workers hired through job orders for projects authorised by the sanggunian '
+  'need no CSC attestation, but may be employed for no more than 6 months (see '
+  'also art. 398).',
   'nepotism relative hiring fourth degree temporary casual appointment how long '
-  'civil service attestation')
+  'civil service attestation eligibility requirements for local government job '
+  'qualification standards')
 
-A('406', 'Leave of absence of local officials and employees', 'XLII',
-  'Local officials and employees are entitled to 15 days of vacation leave and '
-  '15 days of sick leave with full pay for every year of service, cumulative and '
-  'commutable. A female employee is entitled to 105 days of maternity leave with '
-  'full pay, and a male employee to seven days of paternity leave for the first '
-  'four deliveries of his legitimate spouse. Leave of the local chief executive '
-  'is approved by the Chief Minister through the Ministry of the Interior and '
-  'Local Government.',
-  'vacation sick leave how many days maternity paternity who approves the mayor '
-  'leave')
+A('406', 'Leave of local officials and employees', 'XXXXI',
+  'Local elective officials have the same leave privileges as appointive local '
+  'officials, subject to CSC standards, including cumulation and commutation. '
+  'After 6 months of continuous satisfactory service, officials and employees '
+  'earn 15 days of vacation leave with full pay for each year of service, and '
+  'they also earn 15 days of sick leave with full pay each year, both counted '
+  'without Saturdays, Sundays and holidays. A married woman in the LGU’s '
+  'service is entitled to 105 days of maternity leave with pay. Who approves '
+  'the leave of an elective official is set by art. 190: the Chief Minister or '
+  'the Minister of the Interior and Local Government for governors and the '
+  'mayors of highly urbanised and independent component cities and of the '
+  'Special Geographic Area’s municipalities; the governor for mayors of '
+  'component cities and municipalities; and the city or municipal mayor for '
+  'punong barangays. An application not acted on within 5 working days is '
+  'deemed approved.',
+  'vacation sick leave how many days maternity who approves the mayor leave')
 
 # ------------------------------------------ prohibited acts, penalties ----
-A('407', 'Prohibited business and pecuniary interest', 'XLIII',
-  'A local official or employee may not engage in any business transaction with '
-  'the local government unit he serves, or with any of its offices, in which he '
-  'is pecuniarily interested; hold an interest in any cockpit or other game '
-  'licensed by the unit; purchase any real estate or other property forfeited in '
-  'favor of the unit for unpaid taxes at the public auction; be a surety for '
-  'any person contracting or doing business with the unit for which a surety is '
-  'required; or possess or use any public property for private purposes.',
+A('410', 'Prohibited business and pecuniary interest', 'XXXXII',
+  'A local government official or employee may not, directly or indirectly, '
+  'engage in any business transaction with the LGU he serves or supervises, or '
+  'with its boards, officials, agents or attorneys, by which money, property or '
+  'anything of value is to be paid out of the LGU’s resources to him or his '
+  'firm; hold an interest in any cockpit or other game licensed by an LGU; '
+  'purchase any real estate or other property forfeited in favour of an LGU for '
+  'unpaid taxes or assessments or by legal process; be a surety for any person '
+  'contracting or doing business with an LGU for which a surety is required; or '
+  'possess or use any public property of an LGU for private purposes. The '
+  'prohibitions of RA 6713, the Code of Conduct and Ethical Standards for '
+  'Public Officials and Employees, also apply.',
   'conflict of interest can a mayor do business with the town cockpit auction '
   'surety corruption prohibited')
 
-A('411', 'Penalty for prohibited business and pecuniary interest', 'XLIII',
-  'This article sets the penalty for a violation of the prohibition on business '
-  'and pecuniary interest at imprisonment of six months and one day to six '
-  'years, or a fine of not less than ₱3,000 and not more than ₱10,000, or both '
-  'at the discretion of the court. Section 574 of the Code itself sets the fine '
-  'for the same violation at not less than ₱40,000 and not more than ₱1,200,000. '
-  'The two do not agree, and the Code prevails over its implementing rules, so '
-  'the ₱40,000 to ₱1,200,000 range is the one in force.',
+A('411', 'Penalty for prohibited business and pecuniary interest', 'XXXXII',
+  'A local official, and any person dealing with him, who violates the '
+  'prohibitions on business and pecuniary interest is punished by imprisonment '
+  'of not less than 6 months and 1 day but not more than 6 years, or a fine of '
+  'not less than ₱3,000 but not more than ₱10,000, or both, at the discretion of '
+  'the court. (The article refers to the prohibitions “under ARTICLE 411”; they '
+  'are in art. 410.)',
   'penalty fine jail for conflict of interest prohibited business how much '
   'multa parusa')
 
-A('415', 'Penalty for other violations of the Code', 'XLIII',
-  'Unless otherwise provided, a person who violates a provision of the Code for '
-  'which no penalty is specifically fixed is punished by imprisonment of not '
-  'less than one month and not more than six months, or a fine of not less than '
-  '₱40,000 and not more than ₱1,200,000, or both at the discretion of the court. '
-  'Where the offender is a local official or employee, the penalty includes '
-  'dismissal from the service with disqualification from holding public office '
-  'and forfeiture of retirement benefits.',
-  'penalty fine for violating the code how much jail time general penalty multa')
+A('417', 'Liability for violating the Code', 'XXXXII',
+  'Any official or employee who acts in violation of the provisions of the Code '
+  'is administratively liable, without prejudice to the filing of a criminal or '
+  'civil case, and administrative action is without prejudice to any other '
+  'liability under national and regional laws (see also art. 418). The IRR '
+  'fixes specific penalties only for particular acts, for example a fine of '
+  '₱40,000 to ₱1,200,000, suspension or imprisonment of up to 1 year for a '
+  'treasurer or chief accountant who fails to post and publish the itemised '
+  'monthly collections and disbursements (art. 415).',
+  'penalty fine for violating the code how much jail time general penalty multa '
+  'administrative liability')
 
-A('404', 'Honoraria in the provisions carried over from national law', 'XLII',
-  'This article carries an older schedule of barangay honoraria — not less than '
-  '₱1,000 a month for the punong barangay and ₱600 a month for a sangguniang '
-  'barangay member. Article 45 of these same Rules, and Section 424 of the Code, '
-  'fix the floors at ₱5,000 for the punong barangay and ₱3,000 for the other '
-  'officials. The published IRR contradicts itself here; the Article 45 figures '
-  'are the ones consistent with the Code and control.',
-  'barangay honorarium conflicting rates 1000 600 which is correct contradiction')
+A('404', 'Compensation, and an older barangay honoraria schedule', 'XXXXI',
+  'The compensation of local officials and employees is set by the sanggunian, '
+  'subject to the budgetary limitations on personal services. No elective or '
+  'appointive local official or employee may receive additional, double or '
+  'indirect compensation unless a law specifically authorises it; pensions and '
+  'gratuities do not count as such. This article also carries an older floor '
+  'for barangay honoraria of not less than ₱1,000 a month for the punong '
+  'barangay and ₱600 a month for sangguniang barangay members. Articles 45 and '
+  '187 of the same Rules set the floors at ₱5,000 for the punong barangay and '
+  '₱3,000 for sangguniang barangay members; the published IRR contradicts '
+  'itself here, and the ₱5,000 and ₱3,000 figures are the ones repeated in 2 '
+  'articles.',
+  'barangay honorarium conflicting rates 1000 600 which is correct contradiction '
+  'double compensation')
 
 # --------------------------------------------- local special bodies ----
-A('268', 'The local development council', 'XXX',
-  'Every province, city, municipality and barangay has a local development '
-  'council that assists the sanggunian in setting the direction of economic and '
-  'social development and coordinates development efforts within its territory. '
-  'The council is headed by the local chief executive and meets at least once '
-  'every six months.',
+A('272', 'The local development council', 'XXVI',
+  'Each LGU has a comprehensive multi-sectoral development plan, such as a '
+  'physical framework plan, comprehensive development plan and investment '
+  'programme, initiated by its development council and approved by its '
+  'sanggunian. The provincial, city, municipal or barangay development council '
+  'assists the sanggunian in setting the direction of economic and social '
+  'development and coordinates development efforts within its territory. The '
+  'council is headed by the local chief executive (art. 273) and meets at least '
+  'once every 6 months or as often as necessary (art. 276).',
   'local development council ldc what is it who heads it meetings')
 
-A('269', 'Composition of the local development council', 'XXX',
-  'A city or municipal development council is composed of the mayor as '
-  'chairperson, all punong barangay of the unit, the chairperson of the '
-  'sanggunian committee on appropriations, the member of the House of '
-  'Representatives or a representative, and representatives of '
-  'non-governmental organizations operating in the unit who constitute not less '
-  'than one fourth of the members of the fully organized council.',
-  'who sits on the development council ngo representation one fourth composition')
+A('273', 'Composition of the local development council', 'XXVI',
+  'A city or municipal development council is headed by the mayor, with all the '
+  'punong barangays of the city or municipality, the chairperson of the '
+  'sanggunian’s committee on appropriations, the Member of Congress of the '
+  'district or a representative, a Member of the Parliament or a '
+  'representative, and representatives of non-governmental organisations '
+  'operating there, who make up not less than one-fourth of the fully organised '
+  'council. A provincial council is headed by the governor with all the mayors '
+  'of component cities and municipalities in place of the punong barangays; a '
+  'barangay council is headed by the punong barangay with the sangguniang '
+  'barangay members, NGO representatives (at least one-fourth), and '
+  'representatives of the Member of Congress and a Member of the Parliament. '
+  'As far as practicable, at least 40% of a council’s members are women. NGOs '
+  'choose their representatives within 60 days from the start of the council’s '
+  'organisation, and the sanggunian accredits them under MILG guidelines (art. '
+  '274).',
+  'who sits on the development council ngo representation one fourth composition '
+  'women 40 percent')
 
-A('271', 'Women in local special bodies', 'XXX',
-  'At least 40 per cent of the members of every local special body — the '
-  'development council, the school board, the health board, the peace and order '
-  'council and the disaster risk reduction and management council — must be '
-  'women, and the local chief executive ensures the representation of indigenous '
-  'peoples, youth and persons with disability in them.',
-  'women representation quota 40 percent gender in councils boards')
+A('269', 'Representation of indigenous peoples and settlers in local bodies', 'XXVI',
+  'Indigenous peoples are guaranteed mandatory representation in the local '
+  'policy-making bodies of an LGU when they make up at least 5% of its '
+  'population but not more than 50% of its local elective officials, or when a '
+  'native title recognised by the Ministry of Indigenous Peoples’ Affairs (MIPA) '
+  'lies within the LGU; the selection follows joint MIPA and MILG guidelines '
+  'that respect indigenous customs. Settler communities are guaranteed the same '
+  'on the same 5% and 50% test, under MILG guidelines (art. 270). Women are not '
+  'given a fixed share of every special body; the IRR asks that at least 40% of '
+  'the members of the development council and of the disaster risk reduction '
+  'and management council be women, as far as practicable (arts. 273 and 294).',
+  'indigenous peoples representation ip mandatory representative settlers women '
+  'quota 40 percent gender in councils boards')
 
-A('280', 'The local school board', 'XXX',
-  'A provincial, city or municipal school board is co-chaired by the local chief '
-  'executive and the schools division superintendent, with the chairperson of '
-  'the sanggunian committee on education, the treasurer, the representative of '
-  'the pederasyon ng mga sangguniang kabataan, the duly elected president of the '
-  'federation of parent-teacher associations, the duly elected representative of '
-  'the teachers’ organizations and the duly elected representative of the '
-  'non-academic personnel as members.',
-  'school board composition who sits deped superintendent pta teachers')
+A('282', 'The local school board', 'XXVI',
+  'Every province, city and municipality has a school board. A provincial '
+  'school board is co-chaired by the governor and the division superintendent '
+  'of schools, and a city board by the city mayor and the city superintendent; '
+  'their members are the Madaris division superintendent, the chairperson of '
+  'the sanggunian’s education committee, the treasurer, the pederasyon ng mga '
+  'sangguniang kabataan representative in the sanggunian, the elected president '
+  'of the federation of parents-teachers associations, and the elected '
+  'representatives of the teachers’ organisation and of the non-academic '
+  'personnel of public schools. A municipal school board is co-chaired by the '
+  'mayor and a representative of the MBHTE designated by the Minister, with the '
+  'same members plus a representative of Madaris from the public school '
+  'system. These duties may not be delegated, and as far as practicable the '
+  'student councils are represented.',
+  'school board composition who sits deped mbhte superintendent pta teachers madaris')
 
-A('282', 'The special education fund', 'XXX',
-  'The local school board determines the annual supplementary budget for the '
-  'operation and maintenance of public schools out of the proceeds of the '
-  'additional one per cent tax on real property constituting the Special '
-  'Education Fund. The fund may be spent on the construction and repair of '
-  'school buildings, educational research, the purchase of books and periodicals '
-  'and sports development.',
+A('287', 'The special education fund', 'XXVI',
+  'The proceeds of the additional 1% tax on real property accruing to the '
+  'Special Education Fund (SEF) are released automatically to the local school '
+  'boards; in a province they are divided equally between the provincial and '
+  'municipal school boards. The school board determines the annual supplemental '
+  'budgetary needs for the operation and maintenance of public schools, '
+  'reflected in a school board budget from its SEF share, and authorises the '
+  'treasurer to disburse from the SEF (art. 283). The budget is prepared by the '
+  'division superintendent, city superintendent or district supervisor, needs a '
+  'majority of all members to approve, and gives priority to the construction, '
+  'repair and maintenance of public elementary and secondary school buildings '
+  'and facilities, extension classes when necessary, and sports activities at '
+  'the division, district, municipal and barangay levels (art. 286).',
   'sef special education fund what can it be spent on 1 percent real property tax')
 
-A('286', 'The local health board', 'XXX',
-  'A provincial, city or municipal health board is chaired by the local chief '
-  'executive with the health officer as vice chairperson, and includes the '
-  'chairperson of the sanggunian committee on health, a representative of the '
-  'Ministry of Health and a representative of a non-governmental organization '
-  'involved in health services. It proposes the annual budgetary allocations for '
-  'the operation and maintenance of health facilities and services.',
+A('288', 'The local health board', 'XXVI',
+  'Every province, city and municipality has a health board chaired by the '
+  'governor or mayor, with the health officer as vice-chairperson and, as '
+  'members, the chairperson of the sanggunian’s committee on health, a '
+  'representative of the private sector or an NGO involved in health services, '
+  'and a representative of the Ministry of Health (MOH). Where an LGU does not '
+  'fully exercise its devolved health powers, the local chief executive and the '
+  'highest MOH health official in the locality co-chair the board. The board '
+  'proposes to the sanggunian, under MOH standards, the annual budgetary '
+  'allocations for the operation and maintenance of health facilities and '
+  'services, and advises the sanggunian on health matters (art. 289).',
   'health board composition who sits budget for health facilities')
 
-A('292', 'The local peace and order council', 'XXX',
-  'Every province, city and municipality has a peace and order council chaired '
-  'by the local chief executive, which formulates plans and recommends measures '
-  'to improve or enhance peace and order and public safety, monitors the '
-  'implementation of peace and order programs, and makes periodic assessments '
-  'of the prevailing peace and order situation.',
-  'peace and order council popc what does it do composition')
+A('293', 'The local peace and order council', 'XXVI',
+  'Every province, city and municipality has a peace and order council under '
+  'E.O. No. 309 (1988), as amended by E.O. No. 773 (2009), with the composition '
+  'and functions that order prescribes. A council may also create ad hoc bodies '
+  'to settle disputes or ridos in its LGU, composed of respected members of the '
+  'community such as traditional leaders, religious leaders, women and others '
+  'whose involvement makes a settlement more likely.',
+  'peace and order council popc what does it do composition rido')
 
-A('298', 'The local disaster risk reduction and management council', 'XXX',
+A('294', 'The local disaster risk reduction and management council', 'XXVI',
   'Every province, city and municipality has a disaster risk reduction and '
-  'management council chaired by the local chief executive, and every barangay '
-  'has a barangay disaster risk reduction and management committee chaired by '
-  'the punong barangay. The council approves the local disaster risk reduction '
-  'and management plan and administers the local disaster risk reduction and '
-  'management fund.',
-  'ldrrmc bdrrmc disaster council calamity who chairs plan fund')
+  'management council under RA 10121, with the composition and functions that '
+  'law prescribes and, as far as practicable, at least 40% women members. The '
+  'barangay disaster risk reduction and management committee has ceased to '
+  'exist; its powers and functions pass to the barangay development council, '
+  'which serves as the council in every barangay (art. 302). The local chief '
+  'executive chairs the council (art. 303), which approves, monitors and '
+  'evaluates the local disaster risk reduction and management plans, '
+  'integrates disaster risk reduction and climate change adaptation into local '
+  'plans and budgets, and recommends forced or pre-emptive evacuation (art. '
+  '304).',
+  'ldrrmc bdrrmc disaster council calamity who chairs plan evacuation')
 
-A('305', 'People’s and non-governmental organizations', 'XXX',
-  'Local government units promote the establishment and operation of people’s '
-  'organizations, non-governmental organizations and the private sector, and may '
-  'enter into joint ventures and cooperative arrangements with them to deliver '
-  'basic services, build capacity and improve the delivery of local facilities. '
-  'A local government unit may extend financial or other forms of assistance to '
-  'such organizations for economic, socially oriented and environmental '
-  'projects.',
+A('314', 'People’s and non-governmental organisations', 'XXIX',
+  'LGUs promote the establishment and operation of independent people’s '
+  'organisations, NGOs and the private sector as active partners in local '
+  'autonomy, and involve them directly in local special bodies, the delivery of '
+  'basic services, joint ventures, financial and other assistance, and '
+  'infrastructure projects. An LGU may, through its local chief executive and '
+  'with the concurrence of the sanggunian, give financial or other assistance '
+  'to such organisations for economic, socially oriented, environmental or '
+  'cultural projects within its territory (art. 315), and may enter into joint '
+  'ventures and cooperative arrangements with them to deliver basic services, '
+  'build capability and livelihood, and develop local enterprises (art. 319).',
   'ngo po civil society partnership joint venture assistance accreditation')
 
 # -------------------------------- land, roads, boundaries, devolution ----
-A('363', 'Naming of local government units and public places', 'XXXVIII',
-  'The sanggunian may change the name of a barangay, a public place, a street, a '
-  'structure or a local institution, subject to a plebiscite where a local '
-  'government unit is renamed. No change of name may be made more than once '
-  'every 10 years, and no public place, street or structure may be named after a '
-  'living person.',
+A('366', 'Naming of local government units and public places', 'XXXV',
+  'The sanggunian of a city or municipality may, in consultation with the '
+  'Bangsamoro Commission for the Preservation of Cultural Heritage (BCPCH), '
+  'change the names of its barangays (on the sangguniang barangay’s '
+  'recommendation), roads, streets and bridges, public schools, hospitals and '
+  'health facilities, and other public places it owns (arts. 364 and 365); the '
+  'Parliament or the sangguniang panlalawigan does the same for component '
+  'cities and municipalities and for provincial roads, schools and facilities '
+  '(art. 363). A name with historical, cultural or ethnic significance may be '
+  'changed only by unanimous vote of the sanggunian in consultation with the '
+  'BCPCH, and no change in the name of an LGU takes effect unless ratified in a '
+  'plebiscite. Naming after a living person is not allowed, a change needs a '
+  'justifiable reason, no change may be made more than once every 10 years, and '
+  'the whole length of a street has only one name. A public school is renamed '
+  'only on the local school board’s recommendation, and a public hospital or '
+  'health facility only on the local health board’s.',
   'rename a barangay street can you name something after a living person how often '
   '10 years')
 
-A('367', 'Devolution of basic services', 'XXXIX',
-  'The Bangsamoro Government devolves to local government units the '
-  'responsibility for the delivery of the basic services and facilities '
-  'enumerated in these Rules, together with the personnel, assets, equipment and '
-  'records pertaining to them, over a transition period of five years.',
-  'devolution transfer of services how long five years personnel assets')
+A('368', 'Period of devolution', 'XXXVI',
+  'Bangsamoro ministries, offices and agencies gradually devolve to LGUs the '
+  'powers, functions and responsibility for providing basic services and '
+  'facilities under the Code within 5 years after the Code took effect. The '
+  'transfer follows guidelines based on the Devolution Committee’s '
+  'comprehensive assessment of each LGU’s financial viability and technical '
+  'capacity (art. 369), and includes the records, equipment and other assets of '
+  'the offices concerned, with all the assets of the ministries’ municipal '
+  'offices going to the municipal government (art. 685).',
+  'devolution transfer of services how long five years assets equipment')
 
-A('372', 'Full devolution status', 'XXXIX',
-  'The Islamic City of Marawi, the City of Cotabato and the Province of Basilan '
-  'are recognized as having attained full devolution status, and the Ministry of '
-  'the Interior and Local Government monitors and certifies the devolution '
-  'status of the other local government units.',
-  'which lgus are fully devolved marawi cotabato city basilan status')
+A('374', 'Full devolution of Marawi, Cotabato City and Basilan', 'XXXVI',
+  'The cities of Marawi and Cotabato, and the province of Basilan with its '
+  'component municipalities and Lamitan City, continue to enjoy their full '
+  'devolution status. This does not prejudice the power of the Bangsamoro '
+  'Government to set up its offices in those LGUs to deliver its services.',
+  'which lgus are fully devolved marawi cotabato city basilan lamitan status')
 
-A('378', 'Eminent domain by a local government unit', 'XL',
-  'A local government unit may, through its chief executive and acting under an '
-  'ordinance, exercise the power of eminent domain for a public use, purpose or '
-  'welfare, particularly for the benefit of the poor and the landless, on '
-  'payment of just compensation, and only after a valid and definite offer has '
-  'been made to the owner and was not accepted. The unit may immediately take '
-  'possession of the property on the filing of the expropriation proceedings and '
-  'on making a deposit with the proper court of at least 15 per cent of the fair '
-  'market value of the property based on the current tax declaration.',
+A('378', 'Eminent domain by a local government unit', 'XXXVIII',
+  'An LGU may, through its chief executive and acting under an ordinance, '
+  'exercise the power of eminent domain for public use, purpose or welfare of '
+  'the poor and the landless, on payment of just compensation, but only after a '
+  'valid and definite offer has been made to the owner and not accepted. Public '
+  'uses include socialised housing, roads and bridges, public buildings, parks, '
+  'markets, water systems, cemeteries, drainage, irrigation and health centres '
+  '(art. 379). If purchase fails, the sanggunian authorises the chief executive '
+  'by resolution to start expropriation, and the LGU may take possession at once '
+  'on filing the case and depositing with the court at least 15% of the '
+  'property’s fair market value based on its current tax declaration (art. 382). '
+  'The court fixes the amount to be paid, based on the fair market value at the '
+  'time of taking (art. 383).',
   'expropriation can the government take my land eminent domain deposit 15 percent '
   'just compensation')
 
-A('384', 'Reclassification of agricultural land', 'XL',
-  'A city or municipality may, through an ordinance passed after public '
-  'hearings, reclassify agricultural land not devoted to or no longer economically '
-  'feasible for agricultural purposes, or where the land will have a greater '
-  'economic value for a residential, commercial or industrial purpose. The '
-  'reclassification may not exceed 15 per cent of the total agricultural land '
-  'area at the time of the passage of the ordinance for a highly urbanised or '
-  'independent component city, 10 per cent for a component city or a first to '
-  'third class municipality, and 5 per cent for a fourth to sixth class '
-  'municipality.',
+A('384', 'Reclassification of agricultural land', 'XXXIX',
+  'A city or municipality may reclassify agricultural land through an ordinance '
+  'enacted after public hearings, provided it has an approved zoning ordinance '
+  'implementing its comprehensive land use plan. Land may be reclassified when '
+  'it ceases to be economically feasible and sound for agriculture, as '
+  'determined by the Ministry of Agriculture, Fisheries and Agrarian Reform '
+  '(MAFAR), or when it will have substantially greater economic value for '
+  'residential, commercial or industrial use, as determined by the sanggunian. '
+  'Reclassification is limited to 15% of the total agricultural land area at '
+  'the time the ordinance is passed for a highly urbanised or independent '
+  'component city, 10% for a component city or a 1st to 3rd class '
+  'municipality, and 5% for a 4th to 6th class municipality (see also art. '
+  '385).',
   'reclassify farm land to residential commercial conversion limit percentage '
   'ordinance')
 
-A('386', 'Land reclassified from agricultural use is not exempt from CARP', 'XL',
-  'Reclassification of agricultural land does not exempt it from the coverage of '
-  'the Comprehensive Agrarian Reform Program, and land already distributed to '
-  'agrarian reform beneficiaries may not be reclassified.',
-  'carp agrarian reform can reclassified land be exempt beneficiaries')
+A('386', 'Reclassification beyond the limit, and agrarian reform land', 'XXXIX',
+  'The Chief Minister may, when public interest requires and on the '
+  'recommendation of the BEDC, authorise a city or municipality to reclassify '
+  'land beyond the percentage limits, the recommendation being based on food '
+  'production, human settlements, ecological and other factors. Agricultural '
+  'land distributed to agrarian reform beneficiaries is reclassified on '
+  'application of the beneficiary or the landowner, with due notice to the '
+  'affected parties, and on full payment of the beneficiary’s obligation (art. '
+  '385). Where a ministry, office or agency must approve a reclassification, '
+  'failure to act on a complete application within 3 months is deemed approval '
+  '(art. 388).',
+  'carp agrarian reform beneficiaries reclassified land exceed limit chief minister '
+  'bedc approval 3 months')
 
-A('389', 'Closure and opening of roads', 'XL',
-  'A local government unit may permanently or temporarily close or open any '
-  'local road, alley, park or square within its jurisdiction by an ordinance '
-  'approved by at least two thirds of all the members of the sanggunian, and '
-  'after the adequate provision of a substitute for the road being closed. A '
-  'permanent closure requires that notice be posted for at least three weeks '
-  'and, where the closure is for a purpose other than the public interest, a '
-  'public hearing.',
+A('390', 'Permanent closure of roads', 'XXXX',
+  'An LGU may, through an ordinance, permanently or temporarily close or open '
+  'any road, alley, park or square within its jurisdiction (art. 389). A '
+  'permanent closure needs a compelling reason such as a change in land use or '
+  'new infrastructure, an adequate substitute when necessary, provision for '
+  'public safety, and an ordinance approved by at least two-thirds of all the '
+  'members of the sanggunian. Public hearings must be held first, with notices '
+  'and copies of the proposed ordinance posted for at least 3 consecutive weeks '
+  'in conspicuous places and near the street or park to be closed. No freedom '
+  'park may be closed permanently without providing for its relocation.',
   'close a road street permanently two thirds vote posting three weeks')
 
-A('390', 'Temporary closure for a fiesta or an activity', 'XL',
-  'A local road may be temporarily closed for an actual emergency, a fiesta '
-  'celebration, a public rally, an agricultural or industrial fair or an '
-  'undertaking of a national or local public works project. A closure for a '
-  'fiesta celebration may not exceed nine days, and no national or local road '
-  'may be temporarily closed for an athletic, cultural or civic activity that is '
-  'not officially sponsored, recognized or approved by the local government unit.',
-  'close the street for a fiesta how many days nine basketball court activity')
+A('391', 'Temporary closure for a fiesta or an activity', 'XXXX',
+  'Any national, regional or local road, alley, park or square may be '
+  'temporarily closed during an actual emergency, fiesta celebrations, public '
+  'rallies, agricultural or industrial fairs, or public works, '
+  'telecommunications and waterworks projects, for a period the local chief '
+  'executive specifies in a written order: not more than 9 days for a fiesta, '
+  'and as necessary and reasonable for fairs and public works. An LGU may also '
+  'temporarily close and regulate a street for markets such as Sunday, flea or '
+  'night markets. No road, alley, park or square may be temporarily closed for '
+  'athletic, cultural or civic activities not officially sponsored, recognised '
+  'or approved by the LGU.',
+  'close the street for a fiesta how many days nine basketball court activity '
+  'night market')
 
-A('392', 'Settlement of boundary disputes', 'XLI',
-  'A boundary dispute between two or more barangays in the same city or '
-  'municipality is referred for settlement to the sangguniang panlungsod or '
-  'bayan concerned; between two or more municipalities in the same province, to '
-  'the sangguniang panlalawigan; between municipalities or component cities of '
-  'different provinces, jointly to the sanggunians of the provinces concerned; '
-  'and between a component city or municipality and a highly urbanised city, or '
-  'between two highly urbanised cities, jointly to the respective sanggunians.',
+A('392', 'Who settles a boundary dispute', 'XXXX',
+  'A boundary dispute between barangays in the same city or municipality goes '
+  'to the sangguniang panlungsod or bayan concerned; between barangays of '
+  'different cities or municipalities in the same province, to the sangguniang '
+  'panlalawigan; between 2 or more municipalities in the same province, to the '
+  'sangguniang panlalawigan; between municipalities or component cities of '
+  'different provinces, jointly to the sanggunians of the provinces; between a '
+  'component city or municipality and a highly urbanised city, or between '
+  'highly urbanised cities, jointly to their sanggunians; and between provinces, '
+  'or between a province and an independent component or highly urbanised city, '
+  'jointly to the sanggunians of the province and city. A dispute with an LGU '
+  'outside the region goes jointly to the higher sanggunians of the LGUs at the '
+  'same level, with recourse to the courts where amicable settlement fails.',
   'boundary dispute between barangays towns who settles it jurisdiction')
 
-A('393', 'Time to settle a boundary dispute and to appeal', 'XLI',
-  'The sanggunian concerned settles the boundary dispute amicably within 60 days '
-  'of the referral. Where it fails, the dispute is formally tried by the '
-  'sanggunian, which issues a decision within 60 days of the trial. An aggrieved '
-  'party may appeal the decision to the proper Regional Trial Court within one '
-  'year of the decision becoming final and executory.',
-  'how long to settle a boundary dispute 60 days appeal court one year')
+A('393', 'Procedure and time limits for a boundary dispute', 'XXXX',
+  'A sanggunian starts a case by filing a petition, as a resolution, with the '
+  'sanggunian having jurisdiction, attaching the law creating the LGU, a map '
+  'certified by the LMB, the technical description of the boundaries, the '
+  'assessor’s certification and residents’ sworn statements. The LGU complained '
+  'against has 15 working days to answer, and the hearing is held within 5 '
+  'working days after the answer. If the sanggunian fails to settle the dispute '
+  'amicably within 60 days of its referral, it issues a certification; the '
+  'dispute is then formally tried and decided within 60 days of that '
+  'certification, and copies of the decision go to the parties, the MILG, the '
+  'assessor, the COMELEC, the PSA and others within 15 days. Any party may '
+  'elevate the decision to the proper Regional Trial Court in the time and '
+  'manner the Rules of Court prescribe, and the court decides within 1 year of '
+  'the filing. Until the dispute is finally resolved, the status of the area '
+  'before the dispute is maintained (art. 394).',
+  'how long to settle a boundary dispute 60 days appeal court one year status quo')
 
 # ---------------------------------------------------- local taxation ----
-A('430', 'Fundamental principles of local taxation', 'XLVI',
-  'Local taxation is uniform in each local government unit; is equitable and '
-  'based as far as practicable on the taxpayer’s ability to pay; is levied and '
-  'collected only for a public purpose; is not unjust, excessive, oppressive or '
-  'confiscatory; is not contrary to law, public policy, national economic policy '
-  'or in restraint of trade; and the revenue collected accrues solely to the '
-  'local government unit levying the tax.',
-  'principles of local tax rules fair uniform ability to pay')
+A('425', 'Fundamental principles of local taxation', 'XXXXIII',
+  'The taxing and revenue-raising powers of the region’s local government units '
+  'observe the principles of uniformity and equity. Taxes, fees and charges must '
+  'be equitable and, as far as practicable, consider the taxpayer’s ability to '
+  'pay and avoid direct duplicate taxation; be levied and collected only for '
+  'public purposes; not be unjust, excessive, oppressive or confiscatory; not be '
+  'contrary to law, public policy, national economic policy or in restraint of '
+  'trade; and take into consideration the principles of Shari’ah as relevant. '
+  'The collection of local taxes may in no case be let or delegated to a private '
+  'person, and the revenue collected inures solely to the benefit of the local '
+  'government unit levying it, unless otherwise provided.',
+  'principles of local tax rules fair uniform ability to pay shariah')
 
-A('432', 'Procedure for enacting a tax ordinance', 'XLVI',
-  'No tax ordinance or revenue measure may be enacted without a prior public '
-  'hearing conducted for the purpose. Within 10 days of approval, the ordinance '
-  'is published in full for three consecutive days in a newspaper of local '
-  'circulation, or, where there is none, posted in at least two conspicuous and '
-  'publicly accessible places.',
-  'public hearing required tax ordinance publication posting 10 days three days')
+A('485', 'Public hearing and publication of a tax ordinance', 'XXXXXIII',
+  'Public hearings must be held before a tax ordinance or revenue measure is '
+  'enacted (see also art. 484). Within 10 days after approval, certified true '
+  'copies of provincial, city and municipal tax ordinances and revenue measures '
+  'are published in full for 3 consecutive days in a newspaper of local '
+  'circulation, or, where there is none, posted in at least 2 conspicuous and '
+  'publicly accessible places. They are also posted on the local government '
+  'unit’s website or an online platform the sanggunian authorizes, and through '
+  'the Bangsamoro Online Register of Ordinances. No tax ordinance takes effect '
+  'until 15 days after its publication.',
+  'public hearing required tax ordinance publication posting 10 days three days '
+  'when does a tax ordinance take effect 15 days')
 
-A('434', 'Authority to adjust tax rates', 'XLVI',
-  'A local government unit may adjust its tax rates as prescribed in these '
-  'Rules, but the adjustment may not be oftener than once every five years and '
-  'in no case may the adjustment exceed 10 per cent of the rates fixed.',
-  'can the town raise taxes how often five years 10 percent increase limit')
+A('488', 'Authority to adjust tax rates', 'XXXXXIII',
+  'A local government unit may adjust its tax rates not oftener than once every '
+  '5 years, unless the Code provides otherwise, and in no case may the '
+  'adjustment exceed 10% of the rates fixed under the Code.',
+  'can the municipality raise taxes how often five years 10 percent increase limit')
 
-A('437', 'Provincial tax on the transfer of real property', 'XLVII',
+A('430', 'Provincial tax on the transfer of real property', 'XXXXIV',
   'A province may levy a tax on the sale, donation, barter or any other mode of '
-  'transferring ownership or title to real property at not more than one half of '
-  'one per cent of the total consideration or of the fair market value, '
-  'whichever is higher. The seller or transferor pays it within 60 days of the '
-  'execution of the deed or of the death of the decedent.',
+  'transferring ownership or title to real property at not more than 50% of 1% '
+  'of the total consideration, or of the fair market value where the monetary '
+  'consideration is not substantial, whichever is higher. Transfers under the '
+  'Comprehensive Agrarian Reform Law (RA 6657) are exempt. The Register of Deeds '
+  'requires proof of payment before registering a deed, the provincial assessor '
+  'before issuing a new tax declaration, and notaries public furnish the '
+  'provincial treasurer a copy of the deed within 30 days of notarization. The '
+  'seller, donor, transferor, executor or administrator pays the tax within 60 '
+  'days of the execution of the deed or of the decedent’s death.',
   'transfer tax on selling land how much half of one percent 60 days who pays')
 
-A('439', 'Municipal tax on businesses', 'XLVIII',
-  'A municipality may impose a graduated tax on businesses. On manufacturers, '
-  'assemblers and processors the tax runs from ₱165 a year on gross sales of '
-  'less than ₱10,000 up to ₱24,375 on gross sales of ₱5,000,000 to ₱6,499,999, '
-  'and on ₱6,500,000 or more a rate of not exceeding 37½ per cent of one per '
-  'cent. On retailers the rate is two per cent on gross sales of ₱400,000 or '
-  'less and one per cent on the excess above ₱400,000; where a barangay already '
-  'levies the tax on a retailer with gross sales of ₱50,000 or less, the '
-  'municipality may not. On contractors the tax runs from ₱27.50 a year up to a '
-  'rate of not exceeding 50 per cent of one per cent on gross receipts of '
-  '₱2,000,000 or more. On banks and other financial institutions the rate is not '
-  'exceeding 50 per cent of one per cent of gross receipts.',
-  'business tax how much does a store pay permit retailer manufacturer contractor '
-  'gross sales rate')
-
-A('441', 'Situs of the tax on business', 'XLVIII',
-  'Where a business maintains a branch or sales outlet, the tax is paid to the '
-  'municipality where the branch or outlet is located. Where there is no branch '
-  'or outlet, the sale is recorded in the principal office and the tax accrues '
-  'there. Where a manufacturer has a factory, project office, plant or plantation '
-  'in another locality, 30 per cent of all sales recorded in the principal office '
-  'is taxable where the principal office is located and 70 per cent where the '
-  'factory, plant or plantation is located.',
-  'which town do i pay business tax to branch factory 30 70 split situs')
-
-A('444', 'Payment of business taxes', 'XLVIII',
-  'Business taxes are payable for every separate or distinct establishment or '
-  'place where the business is conducted, and one line of business does not '
-  'become exempt by being conducted with some other business for which the tax '
-  'has been paid. The tax is payable within the first 20 days of January or of '
-  'each subsequent quarter, and the sanggunian may grant a surcharge-free '
-  'extension of not more than six months for a justifiable reason.',
-  'when to pay business tax deadline january 20 quarterly extension')
-
-A('447', 'The professional tax', 'XLVIII',
-  'A province may levy an annual professional tax on each person engaged in the '
-  'exercise of a profession requiring government examination at a rate the '
-  'sanggunian determines, not exceeding ₱1,300. The tax is payable on or before '
-  'the 31st of January, or before beginning to practice, to the province where '
-  'the professional practices or maintains a principal office. A professional '
-  'who has paid it is entitled to practice anywhere in the country without being '
-  'subject to any other national or local tax for that practice.',
+A('435', 'The professional tax', 'XXXXIV',
+  'A province may levy an annual professional tax on each person practising a '
+  'profession requiring government examination, in an amount the sangguniang '
+  'panlalawigan sets but not exceeding ₱1,300; the sangguniang panlalawigan may '
+  'raise that ceiling once every 3 years based on the past 3-year average of the '
+  'consumer price index published by the PSA. It is paid to the province where '
+  'the professional practises or, if practising in several places, keeps a '
+  'principal office, on or before 31 January; a person who begins to practise '
+  'after January pays the full tax before starting. Having paid it, the '
+  'professional may practise anywhere in the Philippines without any other '
+  'national or local tax, licence or fee for that practice. Employers must '
+  'require payment before employment and annually after. Professionals employed '
+  'exclusively in government are exempt.',
   'professional tax ptr how much lawyer doctor engineer nurse 1300 when to pay')
 
-A('448', 'The amusement tax', 'XLVIII',
+A('436', 'The amusement tax', 'XXXXIV',
   'A province may levy an amusement tax on the proprietors, lessees or operators '
   'of theatres, cinemas, concert halls, circuses, boxing stadia and other places '
-  'of amusement at a rate of not more than 10 per cent of the gross receipts '
-  'from admission fees. The tax is shared equally by the province and the '
-  'municipality where the place of amusement is located. Holding of operas, '
+  'of amusement at not more than 10% of the gross receipts from admission fees. '
+  'For theatres and cinemas the tax is withheld and paid to the provincial '
+  'treasurer before the receipts are divided with film distributors. Operas, '
   'concerts, dramas, recitals, painting and art exhibitions, flower shows, '
-  'musical programs and literary and oratorical presentations is exempt.',
-  'amusement tax cinema movie theatre boxing how much 10 percent exempt')
+  'musical programs and literary and oratorical presentations are exempt, except '
+  'pop, rock or similar concerts. The proceeds are shared equally by the province '
+  'and the municipality where the place of amusement is located.',
+  'amusement tax cinema movie theatre boxing concert how much 10 percent exempt')
 
-A('449', 'Annual fixed tax on delivery trucks and vans', 'XLVIII',
-  'A province may levy an annual fixed tax of not more than ₱2,200 on every '
-  'truck, van or vehicle used by a manufacturer, producer, wholesaler, dealer or '
-  'retailer in the delivery or distribution of distilled spirits, fermented '
-  'liquors, soft drinks, cigars and cigarettes and other products to sales '
-  'outlets or consumers within the province. A municipality may levy the same '
-  'tax at not more than ₱6,600 where the province does not.',
-  'delivery truck van tax how much 2200 6600 distributor')
+A('437', 'Annual fixed tax on delivery trucks and vans', 'XXXXIV',
+  'A province may levy an annual fixed tax of not more than ₱2,200 on every truck, '
+  'van or vehicle used by manufacturers, producers, wholesalers, dealers or '
+  'retailers to deliver or distribute sweetened beverages, tobacco products and '
+  'other products the sangguniang panlalawigan determines to sales outlets or '
+  'consumers within the province, and a higher tax of not more than ₱6,600 on '
+  'every vehicle that carries, wholly or partly, alcohol products such as '
+  'distilled spirits, wines and fermented liquors. Those businesses are exempt '
+  'from the tax on peddlers. The sangguniang panlalawigan may raise the tax once '
+  'every 3 years under MFBM guidelines using the consumer price index.',
+  'delivery truck van tax how much 2200 6600 distributor beverages alcohol')
 
-A('452', 'The community tax', 'XLIX',
-  'A city or municipality may levy a community tax. An individual 18 years or '
-  'over who is regularly employed on a wage or salary basis for at least 30 '
-  'consecutive working days during any calendar year, or who is engaged in '
-  'business or occupation, or who owns real property with an aggregate assessed '
-  'value of ₱1,000 or more, or who is required by law to file an income tax '
-  'return, pays an annual community tax of ₱20 plus ₱1 for every ₱1,000 of '
-  'income regardless of whether from business, exercise of profession or '
-  'property, but the additional tax may not exceed ₱5,000. A corporation pays '
-  '₱1,000 plus an additional tax not exceeding ₱10,000 computed on its assessed '
-  'property and gross receipts.',
+A('439', 'Municipal tax on businesses', 'XXXXV',
+  'A municipality may impose a graduated tax on businesses. On manufacturers, '
+  'assemblers, repackers, processors, brewers, distillers and the like the tax '
+  'runs from ₱165 a year on gross sales of less than ₱10,000 up to ₱24,375 on '
+  '₱5,000,000 to less than ₱6,500,000, and not more than 37½% of 1% on ₱6,500,000 '
+  'or more. On wholesalers, distributors and dealers it runs from ₱18 up to not '
+  'more than 37½% of 1% on ₱2,000,000 or more. Exporters and dealers in essential '
+  'commodities such as rice, corn, cooking oil, medicine, farm inputs, school '
+  'supplies and cement pay not more than half of those rates. On retailers '
+  'the rate is 2% on gross sales of less than ₱400,000 and 1% on more than '
+  '₱400,000; barangays have the exclusive power to tax gross sales of ₱80,000 or '
+  'less in cities and ₱50,000 or less in municipalities. On contractors the tax '
+  'runs from ₱27.50 a year on less than ₱5,000 up to not more than 50% of 1% on '
+  '₱2,000,000 or more. Banks and other financial institutions, excluding duly '
+  'registered Islamic banks, pay not more than 50% of 1% of gross receipts; '
+  'peddlers not more than ₱50 a year; and a business subject to excise, VAT or '
+  'percentage tax not more than 2% of gross sales.',
+  'business tax how much does a store pay permit retailer manufacturer contractor '
+  'gross sales rate wholesaler peddler')
+
+A('445', 'Situs of the tax on business', 'XXXXV',
+  'A business with a branch or sales outlet records the sale there and pays the '
+  'tax to the municipality where the branch or outlet is located. Where there is '
+  'no branch or outlet where the sale is made, the sale is recorded in the '
+  'principal office and the tax is paid there. For manufacturers, assemblers, '
+  'contractors, producers and exporters with factories, project offices, plants '
+  'or plantations, 30% of all sales recorded in the principal office is taxable '
+  'where the principal office is located and 70% where the factory, project '
+  'office, plant or plantation is located. Where the plantation and the factory '
+  'are in different places, the 70% is split 60% to the factory’s locality and '
+  '40% to the plantation’s; with several factories or plantations it is '
+  'prorated by volume of production. The allocation applies whether or not sales '
+  'are made where the factory is located.',
+  'which municipality do i pay business tax to branch factory 30 70 split situs')
+
+A('441', 'Payment of business taxes', 'XXXXV',
+  'Business taxes are payable for every separate or distinct establishment or '
+  'place where the business is conducted, and one line of business does not '
+  'become exempt by being conducted with another for which the tax has been '
+  'paid. A person running 2 or more businesses at the same rate is taxed on '
+  'their combined gross sales; businesses at different rates report their gross '
+  'sales separately. Unless the Code provides otherwise, local taxes are paid '
+  'within the first 20 days of January or of each subsequent quarter, and the '
+  'sanggunian may, for a justifiable reason, extend the time of payment without '
+  'surcharge or penalty for not more than 6 months (see also art. 462).',
+  'when to pay business tax deadline january 20 quarterly extension')
+
+A('447', 'Barangay taxes and fees', 'XXXXVII',
+  'A barangay may levy, for its exclusive benefit, a tax of not more than 1% of '
+  'gross sales on stores or retailers with fixed business establishments whose '
+  'gross sales for the preceding year were ₱50,000 or less in a city or ₱30,000 '
+  'or less in a municipality; reasonable service fees for the use of '
+  'barangay-owned properties or facilities such as palay, copra or tobacco '
+  'dryers; a reasonable barangay clearance fee; and reasonable fees on commercial '
+  'breeding of fighting cocks, cockpits and cockfights, places of recreation '
+  'charging admission fees, billboards, signboards and outdoor advertisements. No '
+  'city or municipality may issue a business licence or permit without a barangay '
+  'clearance; the barangay acts on the application within 7 working days, and if '
+  'it does not, the city or municipality may issue the permit.',
+  'what taxes can a barangay collect sari sari store tax barangay clearance fee '
+  'how much 7 working days')
+
+A('452', 'The community tax', 'XXXXIX',
+  'A city or municipality may levy a community tax. Every inhabitant 18 years or '
+  'over who has been regularly employed on a wage or salary basis for at least '
+  '30 consecutive working days in a calendar year, or is engaged in business or '
+  'occupation, or owns real property with an aggregate assessed value of ₱1,000 '
+  'or more, or is required by law to file an income tax return, pays an annual '
+  'community tax of ₱20 plus ₱1 for every ₱1,000 of income from business, '
+  'profession or property, the additional tax not exceeding ₱5,000. For a '
+  'husband and wife the additional tax is based on their total property and '
+  'earnings. A corporation pays ₱1,000 plus ₱5 for every ₱5,000 of real property '
+  'and of gross receipts, the additional tax not exceeding ₱10,000 (see also '
+  'art. 453).',
   'cedula community tax certificate how much does it cost 20 pesos where to get '
   'sedula')
 
-A('454', 'When the community tax is paid', 'XLIX',
-  'The community tax accrues on the first day of January of each year and is '
-  'paid not later than the last day of February. A person who reaches 18 or '
-  'otherwise becomes liable on or before the last day of June pays it within 20 '
-  'days of that date; a person who becomes liable after the 30th of June is not '
-  'liable for that year. An unpaid community tax bears interest of 24 per cent a '
-  'year from the due date until it is paid.',
+A('456', 'When the community tax is paid', 'XXXXIX',
+  'The community tax accrues on 1 January of each year and is paid not later '
+  'than the last day of February. A person who reaches 18 or loses an exemption '
+  'on or before the last day of June is liable for that year, and one who does '
+  'so on or before the last day of March has 20 days to pay without becoming '
+  'delinquent; a person who reaches 18, comes to reside in the Philippines or '
+  'ceases to be exempt on or after 1 July is not liable for that year. The same '
+  'dates apply to newly organized corporations. An unpaid community tax bears '
+  'interest of 24% a year from the due date until paid.',
   'cedula deadline when to pay community tax february interest penalty late')
 
-A('455', 'Exemption from the community tax', 'XLIX',
+A('454', 'Exemption from the community tax', 'XXXXIX',
   'Diplomatic and consular representatives, and transient visitors whose stay in '
-  'the Philippines does not exceed three months, are exempt from the community '
-  'tax.',
+  'the Philippines does not exceed 3 months, are exempt from the community tax.',
   'who is exempt from cedula community tax diplomat tourist')
 
-A('457', 'Barangay taxes and fees', 'XLIX',
-  'A barangay may levy a tax on stores or retailers with fixed business '
-  'establishments whose gross sales for the preceding calendar year do not '
-  'exceed ₱50,000 in a city or ₱30,000 in a municipality, at a rate of not more '
-  'than one per cent of gross sales; service fees or charges for the use of '
-  'barangay-owned properties or service facilities; a barangay clearance fee; and '
-  'reasonable fees on commercial breeding of fighting cocks, cockfights and '
-  'cockpits, places of recreation charging admission fees, and billboards and '
-  'other outdoor advertisements.',
-  'what taxes can a barangay collect sari sari store tax barangay clearance fee '
-  'how much')
-
-A('459', 'Surcharge and interest on unpaid local taxes', 'XLIX',
-  'The sanggunian may impose a surcharge of not more than 25 per cent of the '
-  'amount of a tax, fee or charge not paid on time, plus interest of not more '
-  'than two per cent a month on the unpaid amount including the surcharge, until '
-  'it is fully paid — but in no case may the total interest exceed 36 months.',
+A('463', 'Surcharge and interest on unpaid local taxes', 'XXXXX',
+  'The sanggunian may impose a surcharge of not more than 25% of the amount of '
+  'taxes, fees or charges not paid on time, plus interest of not more than 2% a '
+  'month on the unpaid amount including the surcharge, until fully paid, but in '
+  'no case may the total interest exceed 36 months.',
   'penalty for late payment of local tax surcharge interest 25 percent how much '
   'maximum')
 
 # ------------------------------------------------ real property tax ----
-A('505', 'Declaration of real property by the owner', 'LIII',
-  'A person acquiring real property, or making an improvement on it, files with '
-  'the assessor a sworn statement declaring its true value within 60 days of the '
-  'acquisition or of the completion or occupancy of the improvement. Every owner '
-  'also files a sworn statement of the value of the property once every three '
-  'years, during the period from the first day of January to the 30th of June.',
+A('499', 'Declaration of real property by the owner', 'XXXXXVI',
+  'Every person owning or administering real property, including improvements, '
+  'files with the provincial or city assessor a sworn statement of its true '
+  'value, which is its current and fair market value as determined by the '
+  'declarant, once every 3 years during the period from 1 January to 30 June. A '
+  'person acquiring real property or making an improvement files a sworn '
+  'statement of its true value within 60 days after the acquisition, or upon '
+  'completion or occupancy of the improvement, whichever comes earlier (see also '
+  'art. 500).',
   'tax declaration how to declare property 60 days sworn statement every three '
   'years')
 
-A('512', 'Classes of real property for assessment', 'LIII',
-  'Real property is classified for assessment purposes as residential, '
-  'agricultural, commercial, industrial, mineral, timberland or special. Special '
-  'classes are lands, buildings and other improvements actually, directly and '
-  'exclusively used for hospitals, cultural or scientific purposes, and those '
-  'owned and used by local water districts and government-owned or controlled '
-  'corporations rendering essential public services in the supply and '
-  'distribution of water and generation and transmission of electric power.',
+A('512', 'Classes of real property for assessment', 'XXXXXVI',
+  'For assessment, real property is classified as residential, agricultural, '
+  'commercial, industrial, mineral or special. Special classes are lands, '
+  'buildings and other improvements actually, directly and exclusively used for '
+  'hospitals, cultural or scientific purposes, and those owned and used by local '
+  'water districts and GOCCs rendering essential public services in the supply '
+  'and distribution of water or the generation and transmission of electric '
+  'power (see also art. 513).',
   'classification of land residential agricultural commercial industrial special '
   'class')
 
-A('515', 'Assessment levels', 'LIII',
-  'The assessment level is fixed by ordinance and may not exceed: for land, 20 '
-  'per cent residential, 40 per cent agricultural, 50 per cent commercial, '
-  'industrial and mineral, and 20 per cent timberland. For a residential '
-  'building the level runs from nil where the fair market value does not exceed '
-  '₱175,000 up to 60 per cent where it exceeds ₱10,000,000; for an agricultural '
-  'building from 25 to 50 per cent; and for a commercial or industrial building '
-  'from 30 to 80 per cent. Machinery is assessed at 50 per cent for residential, '
-  '40 per cent for agricultural and 80 per cent for commercial and industrial '
-  'use. Special classes are assessed at 15 per cent for cultural, scientific and '
-  'hospital property and 10 per cent for local water districts and government-'
-  'owned corporations supplying water and power.',
+A('515', 'Assessment levels', 'XXXXXVI',
+  'Assessment levels are fixed by ordinance of the sangguniang panlalawigan or '
+  'sangguniang panlungsod and may not exceed: for land, 20% residential, 40% '
+  'agricultural, 50% commercial, industrial and mineral, and 20% timberland. For '
+  'a residential building the level runs from 0% where the fair market value is '
+  'less than ₱175,000 up to 60% where it is more than ₱10,000,000; agricultural '
+  'buildings 25% to 50%; commercial and industrial buildings 30% to 80%; and '
+  'timberland 45% to 70%. Machinery is assessed at 50% residential, 40% '
+  'agricultural and 80% commercial and industrial. Special classes are assessed '
+  'at 15% for cultural, scientific and hospital use and 10% for local water '
+  'districts and GOCCs supplying water or power.',
   'assessment level how is my property assessed percentage residential '
   'agricultural commercial machinery')
 
-A('517', 'General revision of assessments', 'LIII',
-  'The assessor undertakes a general revision of real property assessments and '
-  'property classification once every three years, and the schedule of fair '
-  'market values is prepared by the assessor and enacted by ordinance of the '
-  'sanggunian before the general revision takes effect.',
+A('516', 'General revision of assessments', 'XXXXXVI',
+  'The province or city undertakes a general revision of real property '
+  'assessments within 2 years after the effectivity of these Rules and every 3 '
+  'years after. Before any general revision, the provincial and city assessors '
+  'prepare a schedule of fair market values for enactment by ordinance of the '
+  'sanggunian, published in a newspaper of general circulation or, where there '
+  'is none, posted in the provincial capitol or city hall and 2 other '
+  'conspicuous public places (see also art. 509).',
   'revaluation reassessment how often three years schedule of market values')
 
-A('530', 'Rates of the basic real property tax', 'LIV',
-  'A province may levy an annual ad valorem tax on real property at a rate not '
-  'exceeding one per cent of the assessed value, and a city or a municipality '
-  'within the Metropolitan Manila Area at a rate not exceeding two per cent.',
+A('530', 'Rates of the basic real property tax', 'XXXXXVIII',
+  'A province or city fixes a uniform rate of basic real property tax for its '
+  'locality: a province at not more than 1% of the assessed value of real '
+  'property, and a city at not more than 2%.',
   'amilyar real property tax rate how much 1 percent 2 percent province city')
 
-A('531', 'The additional levy for the Special Education Fund', 'LIV',
-  'A province, city or municipality may levy an additional one per cent on the '
-  'assessed value of real property, the proceeds of which accrue exclusively to '
-  'the Special Education Fund.',
+A('531', 'Exemptions from the real property tax', 'XXXXXVIII',
+  'Exempt from the real property tax are: real property owned by the Republic or '
+  'any of its political subdivisions, including the BARMM, except where its '
+  'beneficial use has been granted to a taxable person; charitable institutions, '
+  'churches, parsonages or convents, mosques, non-profit or religious cemeteries '
+  'and all lands, buildings and improvements actually, directly and exclusively '
+  'used for religious, charitable or educational purposes, including orphanages, '
+  'madaris and Tahfidz Al-Qur’an institutions; machinery and equipment actually, '
+  'directly and exclusively used by local water districts and GOCCs supplying '
+  'water or power; real property owned by duly registered cooperatives; '
+  'machinery and equipment for pollution control and environmental protection; '
+  'lands certified as ancestral domains, except portions used for large-scale '
+  'agriculture, commercial, forest plantation or residential purposes or titled '
+  'by private persons; and lands the Chief Minister or the sanggunian declares '
+  'inaccessible to the owner by force majeure, civil disturbance, calamity or '
+  'armed conflict, for not longer than 1 year unless extended.',
+  'who does not pay amilyar exempt church mosque madrasah school cooperative '
+  'government property ancestral domain')
+
+A('533', 'The additional levy for the Special Education Fund', 'XXXXXIX',
+  'A province or city may levy an annual tax of 1% on the assessed value of real '
+  'property in addition to the basic real property tax, the proceeds of which '
+  'accrue exclusively to the Special Education Fund.',
   'sef additional 1 percent real property tax education fund amilyar')
 
-A('532', 'The additional ad valorem tax on idle lands', 'LIV',
-  'A province, city or municipality may levy an annual tax on idle lands at a '
-  'rate not exceeding five per cent of the assessed value, in addition to the '
-  'basic real property tax.',
+A('534', 'The additional ad valorem tax on idle lands', 'XXXXXIX',
+  'A province or city may levy an annual tax on idle lands at not more than 5% '
+  'of the assessed value of the property, in addition to the basic real '
+  'property tax.',
   'idle land tax vacant lot unused 5 percent')
 
-A('533', 'What counts as idle land', 'LIV',
-  'Agricultural land of more than one hectare, half of which remains uncultivated '
-  'or unimproved, is idle land; land planted to permanent or perennial crops with '
-  'at least 50 trees to a hectare, and land actually used for grazing, are not. '
-  'Land other than agricultural of more than 1,000 square meters, half of which '
-  'remains unutilized or unimproved, is idle land, as is a residential lot in a '
-  'subdivision regardless of area.',
+A('535', 'What counts as idle land', 'XXXXXIX',
+  'Idle lands include agricultural lands of more than 1 hectare suitable for '
+  'cultivation, dairying, inland fishery or other agricultural uses, half of '
+  'which remain uncultivated or unimproved; land planted to permanent or '
+  'perennial crops with at least 50 trees to a hectare, and land actually used '
+  'for grazing, are not idle. Lands other than agricultural of more than 1,000 '
+  'square meters, half of which remain unutilized or unimproved, are idle, as '
+  'are residential lots in approved subdivisions regardless of area. A province '
+  'or city may exempt idle lands where force majeure, civil disturbance, natural '
+  'calamity or a similar cause prevents the owner from using them (see also '
+  'art. 536).',
   'what is idle land definition hectare 1000 square meters subdivision lot')
 
-A('535', 'The special levy on lands benefited by a public work', 'LIV',
-  'A local government unit may impose a special levy on the lands specially '
-  'benefited by a public works project or improvement it funded, at not more '
-  'than 60 per cent of the actual cost of the project including the cost of '
-  'acquiring the land. The levy does not apply to lands exempt from the basic '
-  'real property tax or to the remainder of land portions of which were donated '
-  'to the unit for the project.',
+A('538', 'The special levy on lands benefited by a public work', 'XXXXXIX',
+  'A province, city or municipality may impose a special levy on lands within '
+  'its jurisdiction especially benefited by public works projects or '
+  'improvements it funded, at not more than 60% of the actual cost of the '
+  'projects including the cost of acquiring land. The levy does not apply to '
+  'lands exempt from the basic real property tax or to the remainder of land '
+  'portions of which were donated to the unit for the project. It is paid in '
+  'annual instalments over not less than 5 nor more than 10 years (see also '
+  'art. 541).',
   'special assessment levy road drainage project who pays 60 percent benefited')
 
-A('540', 'When the real property tax accrues and how it is paid', 'LIV',
-  'The real property tax accrues on the first day of January of each year and '
-  'from that date constitutes a lien on the property superior to any other lien '
-  'or encumbrance. It may be paid in full on or before the 31st of March, or in '
-  'four equal instalments due on or before the 31st of March, the 30th of June, '
-  'the 30th of September and the 31st of December.',
+A('548', 'When the real property tax is paid', 'XXXXXX',
+  'The real property tax accrues on 1 January and from that date is a lien on '
+  'the property superior to any other lien, mortgage or encumbrance (see also '
+  'art. 544). The basic real property tax and the Special Education Fund tax may '
+  'be paid without interest in 4 equal instalments due on or before 31 March, '
+  '30 June, 30 September and 31 December; the special levy is paid as the '
+  'sanggunian’s ordinance provides. Payments are applied first to prior years’ '
+  'delinquencies, interest and penalties before being credited to the current '
+  'period.',
   'amilyar deadline when to pay real property tax installment quarterly march 31')
 
-A('541', 'Discount for advance and prompt payment', 'LIV',
-  'The sanggunian may grant a discount of not more than 20 per cent of the '
-  'annual tax due where the basic real property tax and the additional Special '
-  'Education Fund tax are paid in advance or promptly in accordance with the '
-  'schedule it prescribes.',
+A('549', 'Discount for advance and prompt payment', 'XXXXXX',
+  'Where the basic real property tax and the Special Education Fund tax are paid '
+  'in advance in accordance with the prescribed schedule of payment, the '
+  'sanggunian may grant a discount of not more than 20% of the annual tax due.',
   'discount for early payment of amilyar how much 20 percent advance')
 
-A('543', 'Interest on unpaid real property tax', 'LIV',
-  'Failure to pay the real property tax or any other tax on real property on '
-  'time subjects the taxpayer to interest of two per cent a month on the unpaid '
-  'amount until it is paid, but the total interest may not exceed 36 months.',
+A('553', 'Interest on unpaid real property tax', 'XXXXXX',
+  'Failure to pay the basic real property tax or any other tax on real property '
+  'when due subjects the taxpayer to interest of 2% a month on the unpaid amount '
+  'until fully paid, but the total interest may not exceed 36 months. This is '
+  'without prejudice to Shari’ah-compliant alternatives for unpaid taxes and '
+  'late payments.',
   'penalty for late amilyar interest 2 percent per month maximum 36 months')
 
-A('546', 'Distribution of the proceeds of the basic real property tax', 'LIV',
+A('569', 'Distribution of the proceeds of the basic real property tax', 'XXXXXXI',
   'The proceeds of the basic real property tax collected by a province are '
-  'shared 35 per cent to the province, 40 per cent to the municipality where the '
-  'property is located and 25 per cent to the barangay where it is located. '
-  'Where a city collects, the share is 70 per cent to the city and 30 per cent '
-  'divided among the component barangays, of which the barangay where the '
-  'property is located gets one half and the rest is shared equally by all the '
-  'other barangays.',
+  'shared 35% to the province, 40% to the municipality where the property is '
+  'located and 25% to the barangay where it is located. Where a city collects, '
+  '70% goes to the city and 30% to its component barangays, of which 50% goes to '
+  'the barangay where the property is located and 50% equally to all component '
+  'barangays. Each barangay’s share is released directly to the barangay '
+  'treasurer quarterly, within 5 days after the end of each quarter, free of any '
+  'lien or holdback.',
   'where does amilyar go how is real property tax shared barangay share '
   'percentage')
 
-A('549', 'Exemptions from the real property tax', 'LIV',
-  'Real property owned by the Republic of the Philippines or any of its '
-  'political subdivisions, except where the beneficial use has been granted to a '
-  'taxable person; charitable institutions, churches, parsonages or convents, '
-  'mosques, non-profit or religious cemeteries and all lands, buildings and '
-  'improvements actually, directly and exclusively used for religious, '
-  'charitable or educational purposes; machinery and equipment actually, '
-  'directly and exclusively used by local water districts and government-owned '
-  'corporations supplying water and electric power; real property owned by a duly '
-  'registered cooperative; and machinery and equipment used for pollution '
-  'control and environmental protection, are exempt from the real property tax.',
-  'who does not pay amilyar exempt church mosque school cooperative government '
-  'property')
-
 # ------------------------------------------- the local budget process ----
-A('610', 'The local budget calendar', 'LX',
-  'On or before the 15th of July of each year, the local treasurer submits to '
-  'the local chief executive a certified statement covering the income and '
-  'expenditures of the preceding fiscal year, the actual income and expenditures '
-  'of the first two quarters of the current year, and the estimated income and '
-  'expenditures for the last two quarters. Heads of departments and offices '
-  'submit their budget proposals by the same date. The local chief executive '
-  'submits the executive budget to the sanggunian on or before the 16th of '
-  'October.',
-  'budget calendar deadlines july 15 october 16 when is the budget prepared')
+A('611', 'Treasurer’s statement and budget proposals by 15 July', 'XXXXXXX',
+  'On or before 15 July of each year, the local treasurer submits to the local '
+  'chief executive a certified statement covering the income and expenditures of '
+  'the preceding fiscal year, the actual income and expenditures of the first 2 '
+  'quarters of the current year, and the estimated income and expenditures for '
+  'the last 2 quarters. Heads of departments and offices submit their budget '
+  'proposals to the local chief executive by the same date (see also art. 613), '
+  'and the local chief executive then prepares the executive budget for the '
+  'ensuing year (art. 614).',
+  'budget calendar deadlines july 15 when is the budget prepared')
 
-A('613', 'Enactment of the annual budget', 'LX',
-  'The sanggunian enacts the annual appropriations ordinance on or before the '
-  'end of the fiscal year. Where it fails to do so, the ordinance of the '
-  'preceding year is deemed reenacted and remains in force until the new one is '
-  'passed, but only the annual appropriations for salaries and wages, statutory '
-  'and contractual obligations and essential operating expenses are deemed '
-  'reenacted; no new appropriation for capital outlay or for a new project may '
-  'be made under a reenacted budget.',
-  'reenacted budget what happens if the budget is not passed on time deadline')
+A('618', 'Failure to enact the annual budget', 'XXXXXXX',
+  'The sanggunian enacts the annual budget on or before the end of the current '
+  'fiscal year (see also art. 615). If it has not passed the appropriations '
+  'ordinance by the start of the new fiscal year, it keeps holding sessions, '
+  'without additional pay and with no other business, until it does. If it still '
+  'fails after 90 days from the start of the fiscal year, the preceding year’s '
+  'ordinance is deemed reenacted until the new one is passed, but only the '
+  'appropriations for salaries and wages of existing positions, statutory and '
+  'contractual obligations and essential operating expenses. No supplemental '
+  'appropriations ordinance may be passed in place of the annual one.',
+  'reenacted budget what happens if the budget is not passed on time deadline 90 '
+  'days')
 
-A('617', 'Review of the annual budget', 'LX',
-  'The annual and supplemental appropriation ordinances of a province, a highly '
-  'urbanised city and an independent component city are reviewed by the Ministry '
-  'of Finance, Budget and Management; those of a component city and a '
-  'municipality, by the sangguniang panlalawigan; and those of a barangay, by '
-  'the sangguniang panlungsod or bayan concerned. The reviewing body acts within '
-  '90 days of receipt, and if it fails to act within that period the ordinance '
-  'is deemed to have been reviewed in accordance with law and is therefore '
-  'valid.',
-  'who reviews the budget how long 90 days deemed approved barangay budget review')
+A('621', 'Review of the annual budget', 'XXXXXXX',
+  'The MFBM reviews the annual and supplemental appropriation ordinances of '
+  'provinces, highly urbanized cities and independent component cities, and '
+  'copies the MILG on its review. If it takes no action within 90 days of '
+  'receipt, the ordinance is deemed reviewed in accordance with law and stays in '
+  'full force; within that period it may declare the ordinance inoperative in '
+  'whole or in part. The sangguniang panlalawigan reviews those of component '
+  'cities and municipalities on the same 90-day terms (art. 622). A barangay '
+  'budget is furnished to the sangguniang panlungsod or bayan within 10 days of '
+  'approval and reviewed within 60 days (art. 628).',
+  'who reviews the budget how long 90 days deemed approved barangay budget review '
+  '60 days mfbm')
 
-A('619', 'The development fund from the National Tax Allotment', 'LX',
-  'Each local government unit appropriates in its annual budget no less than 20 '
-  'per cent of its annual share from the National Tax Allotment for development '
-  'projects, which are embodied in the local development plan and the annual '
-  'investment program.',
-  '20 percent development fund nta ira how much must be spent on projects')
+A('619', 'Budgetary requirements', 'XXXXXXX',
+  'Every local budget must meet these requirements: total appropriations may not '
+  'exceed estimated income; appropriations for debt service may not exceed 20% of '
+  'regular income; provinces, cities and municipalities give each component '
+  'barangay aid of not less than ₱1,000; 5% of estimated revenue from regular '
+  'sources is set aside as a lump sum for unforeseen expenditures from '
+  'calamities; no less than 20% of the annual National Tax Allotment is '
+  'appropriated for development projects; at least 5% of the annual budget goes '
+  'to gender and development; and at least 1% each goes to programs for senior '
+  'citizens, for persons with disabilities, for the local councils for the '
+  'protection of children, and for the maintenance of local roads.',
+  '20 percent development fund nta ira calamity fund 5 percent gad budget senior '
+  'citizen pwd children 1 percent mandatory allocations aid to barangay debt '
+  'service limit')
 
-A('620', 'The local disaster risk reduction and management fund', 'LX',
-  'Not less than five per cent of the estimated revenue from regular sources is '
-  'set aside as the local disaster risk reduction and management fund, of which '
-  '30 per cent is allocated as a quick response fund or stand-by fund for relief '
-  'and recovery. The unexpended balance accrues to a special trust fund solely '
-  'for disaster risk reduction and management activities within the next five '
-  'years, after which it reverts to the general fund.',
-  'calamity fund 5 percent quick response 30 percent disaster budget unexpended')
-
-A('621', 'Gender and development and other mandatory allocations', 'LX',
-  'Each local government unit allocates at least five per cent of its total '
-  'annual budget for gender and development programs; at least one per cent '
-  'each for programs for senior citizens and persons with disability, for the '
-  'protection of children, and for the construction and maintenance of local '
-  'roads; and financial aid of at least ₱1,000 a year to each barangay within '
-  'its jurisdiction.',
-  'gad budget 5 percent senior citizen pwd children 1 percent mandatory '
-  'allocations aid to barangay')
-
-A('622', 'Limitation on personal services', 'LX',
-  'The total appropriations for personal services of a local government unit for '
-  'one fiscal year may not exceed 45 per cent of the total annual income from '
-  'regular sources realized in the preceding fiscal year for a first to third '
-  'class province, city or municipality, and 55 per cent for a fourth class or '
-  'lower unit. The appropriation for the salary of a newly created position is '
-  'included in the computation.',
-  'personal services cap limit 45 percent 55 percent salaries budget ceiling')
-
-A('623', 'Limitation on debt service and on discretionary funds', 'LX',
-  'The appropriation for debt service may not exceed 20 per cent of the regular '
-  'income of the local government unit. A discretionary fund may be appropriated '
-  'for the local chief executive at not more than two per cent of the actual '
-  'receipts from the basic real property tax in the next preceding calendar '
-  'year, and is disbursed only for public purposes supported by appropriate '
+A('620', 'Limits on personnel services and discretionary funds', 'XXXXXXX',
+  'Total appropriations for personnel services in 1 fiscal year may not exceed '
+  '45% for first to third class provinces, cities and municipalities, and 55% for '
+  'fourth class or lower, of the total annual income from regular sources '
+  'realized in the preceding fiscal year; personnel of public utilities and '
+  'economic enterprises are charged to their own budgets and left out of the '
+  'computation. New positions and salary increases may not be made retroactive. '
+  'The local chief executive’s discretionary funds may not exceed 2% of the '
+  'actual receipts from the basic real property tax in the preceding calendar '
+  'year, and are disbursed only for public purposes supported by appropriate '
   'vouchers.',
-  'debt service limit 20 percent discretionary fund intelligence fund mayor '
-  '2 percent')
+  'personal services cap limit 45 percent 55 percent salaries budget ceiling '
+  'discretionary fund mayor 2 percent')
 
-A('624', 'The barangay budget', 'LX',
-  'The barangay treasurer submits to the punong barangay a statement of income '
-  'and expenditures on or before the 15th of September, and the punong barangay '
-  'submits the barangay budget to the sangguniang barangay on or before the 16th '
-  'of September. Not less than 10 per cent of the general fund of the barangay '
-  'is set aside for the sangguniang kabataan, and the appropriation for personal '
-  'services may not exceed 55 per cent of the total annual income actually '
-  'realized from local sources in the preceding fiscal year.',
+A('626', 'The barangay budget', 'XXXXXXXI',
+  'On or before 15 September, the barangay treasurer submits to the punong '
+  'barangay a statement of estimated income and expenditures for the ensuing '
+  'year (see also art. 625). The punong barangay then prepares the barangay '
+  'budget and submits it to the sangguniang barangay for enactment. Total '
+  'appropriations for personnel services may not exceed 55% of the total annual '
+  'income actually realized from local sources in the preceding fiscal year, and '
+  'the barangay budget is subject to the same requirements and limitations as '
+  'other local budgets. 10% of the barangay’s general fund is set aside for the '
+  'sangguniang kabataan (art. 624).',
   'barangay budget deadline september 10 percent sk personal services 55 percent')
 
-A('627', 'Barangay funds and the treasurer’s direct purchase', 'LX',
-  'The barangay treasurer may make direct purchases amounting to not more than '
-  '₱1,000 at any one time for the ordinary and essential needs of the barangay. '
-  'The petty cash fund may not exceed 20 per cent of the funds available and to '
-  'the credit of the barangay treasury.',
+A('629', 'Barangay financial procedures and the treasurer’s direct purchases', 'XXXXXXXI',
+  'The barangay treasurer issues official receipts for all collections and '
+  'deposits them with the city or municipal treasury or the barangay’s depository '
+  'account within 5 days. The sangguniang barangay may authorize the treasurer to '
+  'make direct purchases of not more than ₱1,000 at any time for the ordinary and '
+  'essential needs of the barangay, and the petty cash the treasurer holds may '
+  'not exceed 20% of the funds available to the credit of the barangay treasury.',
   'barangay treasurer purchase limit 1000 petty cash 20 percent buying supplies')
 
-A('649', 'Procurement by a local government unit', 'LXI',
-  'All procurement by a local government unit is governed by the Government '
-  'Procurement Reform Act and its implementing rules. Each unit constitutes a '
-  'Bids and Awards Committee, and no local chief executive, sanggunian member, '
-  'or official with approving authority over the procurement may sit on it.',
+A('658', 'Procurement and the Bids and Awards Committee', 'XXXXXXXIII',
+  'Local procurement of goods is through competitive public bidding, and no '
+  'local government unit may enter into an agreement contrary to the Government '
+  'Procurement Reform Act, RA 9184 (see also art. 650). Every province, city, '
+  'municipality and barangay has a Bids and Awards Committee under RA 9184 and '
+  'its rules. Its members hold plantilla positions, and none may be the local '
+  'chief executive or another elective official, the official who approves '
+  'procurement contracts, or the chief accountant or accounting staff, unless '
+  'the accounting office is the end-user.',
   'bidding procurement bac who can sit rules ra 9184 purchase')
 
-A('664', 'Disposal of unserviceable property', 'LXI',
-  'Property that has become unserviceable or is no longer needed is disposed of '
-  'by the local chief executive with the approval of the sanggunian, at a public '
-  'auction after due notice. Where the acquisition cost or book value does not '
-  'exceed ₱50,000 for a municipality or ₱100,000 for a province or a city, the '
-  'property may be disposed of by negotiated sale or by destruction where it has '
-  'no commercial value.',
+A('666', 'Disposal of unserviceable property', 'XXXXXXXIII',
+  'Property that has become unserviceable or is no longer needed is inspected '
+  'and appraised by the auditor or the COA; if valueless it is destroyed in the '
+  'inspector’s presence, and if valuable it is sold at public auction to the '
+  'highest bidder. Notice of the auction is posted in at least 3 conspicuous '
+  'places, and where the acquisition cost exceeds ₱100,000 it is also published '
+  'at least 2 times in a newspaper of general circulation. Property may also be '
+  'sold privately, with COA approval where its cost exceeds ₱50,000 and always '
+  'for real property (see also art. 667), or transferred without cost to another '
+  'government office or local government unit with the sanggunian’s approval '
+  '(art. 668).',
   'dispose sell old equipment vehicle unserviceable auction threshold 50000 '
   '100000')
 
 # ---------------------------------------------- transitory provisions ----
-A('684', 'The Devolution Committee', 'LXIII',
-  'A Devolution Committee is constituted to oversee the transfer of services, '
-  'personnel, assets and records from the Bangsamoro Government to the local '
-  'government units, chaired by the Minister of the Interior and Local '
-  'Government. An initial amount of ₱10,000,000 is appropriated for its '
-  'operation, chargeable to the annual appropriations of the Ministry.',
+A('684', 'The Devolution Committee', 'XXXXXXXVI',
+  'Within 1 month after these Rules are approved, the Chief Minister convenes a '
+  'Devolution Committee chaired by the Senior Minister, with the Minister of the '
+  'Interior and Local Government as vice-chair, the Cabinet, the chair of the '
+  'Parliament’s Committee on Local Government and 5 Members appointed by the '
+  'Speaker, and 1 representative each of provinces, municipalities and '
+  'barangays. It supervises the transfer of devolved powers, properties, assets '
+  'and liabilities to the local government units; its technical working group '
+  'submits a capacity assessment within 6 months and a devolution plan within '
+  'the next 3 months. An initial ₱10,000,000, charged against the '
+  'appropriations of the Office of the Chief Minister, is allotted to it.',
   'devolution committee who oversees transfer budget 10 million')
 
-A('690', 'Rules that start only with the May 2028 elections', 'LXIII',
-  'The prohibition on political dynasties and the requirement of mandatory '
-  'training for elective local officials take effect beginning with the local '
-  'elections of May 2028. They do not apply to officials elected before that '
-  'date, and an official in office when these Rules took effect serves out the '
-  'term for which he was elected.',
+A('690', 'Rules that start only with the May 2028 elections', 'XXXXXXXVI',
+  'The Code’s anti-dynasty and mandatory training provisions (Sections 43 and '
+  '45(g) of the Code) apply only starting from the May 2028 elections.',
   'anti dynasty when does it start is it in effect yet 2028 mandatory training '
   'political dynasty')
 
-A('691', 'The barangays of the Special Geographic Area', 'LXIII',
-  'The Special Geographic Area comprises the 63 barangays in the municipalities '
-  'of Pikit, Pigkawayan, Carmen, Kabacan, Midsayap and Aleosan in the province '
-  'of North Cotabato that voted to join the Bangsamoro Autonomous Region in the '
-  'plebiscite of 2019. They remain part of the Bangsamoro Autonomous Region and '
-  'are governed by the Code and these Rules.',
-  'sga special geographic area how many barangays 63 north cotabato which towns '
-  'pikit')
+A('691', 'The Special Geographic Area and its 8 municipalities', 'XXXXXXXVI',
+  'The Special Geographic Area is the 63 barangays in Pikit, Pigkawayan, Carmen, '
+  'Kabacan, Midsayap and Aleosan, all of the Province of Cotabato, that voted for '
+  'inclusion in the Bangsamoro Autonomous Region, now constituted into municipalities '
+  'under BAA 41 to 48. The 8 new municipalities, as a cluster, constitute the '
+  'Special Geographic Area under the general supervision of the Chief Minister. '
+  'Pending a new province, the Special Geographic Area Development Authority is '
+  'reorganized as an inter-municipal body attached to the Office of the Chief '
+  'Minister, governed by a board of all the SGA mayors and the Bangsamoro '
+  'ministers, chaired by the Senior Minister, without prejudice to the autonomy '
+  'of the municipalities and barangays.',
+  'sga special geographic area how many barangays 63 cotabato which municipalities '
+  'pikit eight new municipalities baa 41 48 sgada')
 
-A('692', 'The eight municipalities of the Special Geographic Area', 'LXIII',
-  'The 63 barangays of the Special Geographic Area have been constituted into '
-  'eight municipalities created by Bangsamoro Autonomy Acts 41 to 48. They are '
-  'administered through the Special Geographic Area Development Authority under '
-  'the Office of the Chief Minister until they are fully organized.',
-  'sga municipalities how many eight new towns baa 41 48 sgada')
-
-A('693', 'Taxation in the Special Geographic Area', 'LXIII',
-  'Until a province is created for the Special Geographic Area, the real '
-  'property tax and the professional tax within it are levied and collected by '
-  'the municipalities concerned, and the proceeds accrue to them and to the '
-  'barangays in the shares these Rules prescribe.',
+A('692', 'Taxation in the Special Geographic Area', 'XXXXXXXVI',
+  'Until a new province is constituted, the municipalities of the Special '
+  'Geographic Area may, by tax ordinance, levy and collect the real property tax '
+  'and the professional tax. Their initial rates may not be higher than those '
+  'already prevailing in these areas before their inclusion in the BARMM, and may '
+  'later be adjusted under the Code.',
   'sga taxes who collects real property professional tax no province yet')
 
-A('696', 'Effectivity of these Rules', 'LXIII',
+A('696', 'Effectivity of these Rules', 'XXXXXXXVI',
   'These Rules take effect 15 days after their publication in the Bangsamoro '
-  'Gazette or in a newspaper of general circulation in the Bangsamoro Autonomous '
-  'Region. They were promulgated on 30 September 2025.',
+  'Gazette. They were promulgated on 30 September 2025.',
   'when did the irr take effect effectivity date published gazette 15 days')
 
 out = {

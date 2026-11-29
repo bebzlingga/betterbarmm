@@ -1,4 +1,4 @@
-import { lguProvinces, personName, type Contest } from '@betterbarmm/lgu-data'
+import { currentHolder, lguProvinces, personName, type Contest, type UnitOfficials } from '@betterbarmm/lgu-data'
 import { unitRosters } from '@betterbarmm/lgu-data/barangay-officials'
 import { provinceHistory, tookOffice, unitHistory } from '@betterbarmm/lgu-data/history'
 import emergency from '../../../../datasets/directory/emergency.json'
@@ -142,6 +142,11 @@ const LGU = 'https://lgu.betterbarmm.com'
 const CURRENT = '2025-2028'
 const winner = (c?: Contest) => (c?.ranked?.[0]?.name ? personName(c.ranked[0].name) : null)
 const termLabel = (id: string) => id.replace('-', '–')
+/** Who holds a town office now: a recorded successor, else the canvass winner. */
+const holder = (record: UnitOfficials | undefined, office: 'mayor' | 'viceMayor') => {
+	const one = currentHolder(record, office)
+	return one?.name ? personName(one.name) : null
+}
 
 export type LocalHead = { name: string; slug: string; href: string; lguHref: string; head: string | null; deputy: string | null; isCity: boolean }
 export type LocalGroup = {
@@ -173,8 +178,8 @@ export const localGovernments: LocalGroup[] = lguProvinces.map((p) => {
 				slug: m.slug,
 				href: `/directory/lgu/${p.slug}/${m.slug}`,
 				lguHref: `${LGU}/${p.slug}/${m.slug}`,
-				head: winner(mo?.mayor),
-				deputy: winner(mo?.viceMayor),
+				head: holder(mo, 'mayor'),
+				deputy: holder(mo, 'viceMayor'),
 				isCity: m.isCity,
 			}
 		}),

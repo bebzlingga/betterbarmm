@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Rise } from '@betterbarmm/editorial'
-import { areaSpending, pesoCell, spentIn, thinlyTagged } from '@betterbarmm/lgu-data'
+import { areaSpending, pesoCell, spentIn } from '@betterbarmm/lgu-data'
 import { LguMasthead, SectionTitle } from '../_components/lgu-parts'
 
 export const metadata: Metadata = {
@@ -26,15 +26,17 @@ export const metadata: Metadata = {
 
 const YEARS = areaSpending.years
 
+/** The line items title-case the Acts' district numerals: "Sulu Ii" is Sulu II. */
+const printed = (spelling: string) => spelling.replace(/ Ii$/, ' II')
+
 export default function SpendingPage() {
 	const grand = areaSpending.areas.reduce((sum, area) => sum + area.total, 0)
-	const thin = YEARS.filter(thinlyTagged)
 
 	return (
 		<>
 			<LguMasthead
 				kicker={`FY ${YEARS[0]} to FY ${YEARS[YEARS.length - 1]}`}
-				name={`${pesoCell(grand)}, across eight areas`}
+				name={`${pesoCell(grand)}, across seven areas and Sulu`}
 				note='How much each year’s Bangsamoro budget set aside for construction in each area. This is the region’s money, not the area’s own budget. Some provinces were split or renamed in these years, so each row uses today’s name, with the older names listed under it.'
 			/>
 
@@ -61,15 +63,6 @@ export default function SpendingPage() {
 										scope='col'
 										className='num py-4 pl-5 text-right align-bottom font-mono text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
 									>
-										{/* The flag goes above the year, not below it. Below, it took the
-										    baseline and pushed "FY 2023" up a line on its own, so the one
-										    column that needed reading carefully was the one whose year had
-										    drifted out of the row. */}
-										{thinlyTagged(year) ? (
-											<span className='block text-[0.5625rem] font-normal leading-4 text-[var(--accent)]'>
-												barely tagged
-											</span>
-										) : null}
 										FY {year}
 									</th>
 								))}
@@ -95,7 +88,7 @@ export default function SpendingPage() {
 											</span>
 										) : area.printedAs.length > 1 ? (
 											<span className='mt-0.5 block text-[0.6875rem] leading-5 text-[var(--ink-mute)]'>
-												Printed as {area.printedAs.join(', ')}
+												Printed as {area.printedAs.map(printed).join(', ')}
 											</span>
 										) : null}
 									</th>
@@ -109,7 +102,7 @@ export default function SpendingPage() {
 												title={
 													cell && cell.projects > 0
 														? `${cell.projects} project${cell.projects === 1 ? '' : 's'}`
-														: 'Nothing tagged to this area in this Act'
+														: 'This Act lists nothing under this area'
 												}
 											>
 												{pesoCell(cell?.amount)}
@@ -146,8 +139,9 @@ export default function SpendingPage() {
 				</div>
 
 				<p className='mt-5 text-[0.75rem] leading-6 text-[var(--ink-3)]'>
-					Hover a figure for the number of projects behind it. A dash is an Act that tagged
-					nothing to that area, which is not the same as nothing being built there.
+					Hover a figure for the number of projects behind it. A dash is an Act that lists
+					nothing under that area: Cotabato City in FY 2020 and FY 2021, and Sulu in FY 2026,
+					after the Supreme Court removed it from the region.
 				</p>
 			</section>
 
@@ -160,13 +154,13 @@ export default function SpendingPage() {
 							<ul className='mt-6 grid gap-4 md:grid-cols-2'>
 								<li className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6'>
 									<p className='text-[1rem] font-bold tracking-[-0.01em] text-[var(--ink)]'>
-										FY {thin.join(' and FY ')} barely tagged anything
+										A project counts where the Act prints it
 									</p>
 									<p className='mt-2 text-[0.84375rem] leading-6 text-[var(--ink-3)]'>
-										That Act names a province on{' '}
-										{areaSpending.areasTaggedPerYear[String(thin[0] ?? '')] ?? 0} areas where the
-										others name seven or eight. The column is thin because of what was printed,
-										not because of what was built.
+										The Acts list construction under province and district headings, and each
+										project is counted under the heading it sits beneath. One FY 2025 line, ₱520M
+										of solar street lights, names no place and is counted in Cotabato City, the
+										heading it is printed under.
 									</p>
 								</li>
 								<li className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6'>
@@ -174,10 +168,10 @@ export default function SpendingPage() {
 										The region was redrawn inside the span
 									</p>
 									<p className='mt-2 text-[0.84375rem] leading-6 text-[var(--ink-3)]'>
-										Maguindanao became Del Norte and Del Sur, Lanao del Sur is printed as one
-										province and as two districts in different years, and Sulu was removed by the
-										Supreme Court. Rows are reconciled to the present names with every printed
-										spelling kept.
+										Maguindanao became Del Norte and Del Sur, Lanao del Sur is printed as two
+										districts, the Special Geographic Area is printed as its 63 barangays until
+										FY 2023, and Sulu was removed by the Supreme Court. Rows use the present
+										names, with every printed spelling kept.
 									</p>
 								</li>
 							</ul>

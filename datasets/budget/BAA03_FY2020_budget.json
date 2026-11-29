@@ -8526,8 +8526,8 @@
           },
           {
             "province": "Lanao Ii",
-            "count": 82,
-            "total": 1244000000.0,
+            "count": 19,
+            "total": 236000000.0,
             "projects": [
               {
                 "project": "Concreting of Brgy. Pindo Road, Bacolod Kalawi",
@@ -8623,9 +8623,16 @@
                 "project": "Construction of Water Supply at Brgy. Bubong Macadar, Lumbatan",
                 "amount": 4000000.0,
                 "source_page": 57
-              },
+              }
+            ]
+          },
+          {
+            "province": "Special Geographic Area (63 Barangays)",
+            "count": 63,
+            "total": 1008000000.0,
+            "projects": [
               {
-                "project": "63 BARANGAYS Concreting of Simsiman Road, Pigcawayan",
+                "project": "Concreting of Simsiman Road, Pigcawayan",
                 "amount": 16000000.0,
                 "source_page": 57
               },

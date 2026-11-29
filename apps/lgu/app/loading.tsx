@@ -7,7 +7,7 @@ import { usePathname } from 'next/navigation'
    crimson header under the clear bars, its lines in white, then the page's body. The front page and an area or a
    municipality: their figures on cards under the header, then cards. The tables (officials, the money): the filter
    pills and the rows. The guides: cards. */
-const GUIDE = /^\/(what-each-level-does|devolution|local-budgets|salaries|governance-code|ordinances)(\/|$)/
+const GUIDE = /^\/(what-each-level-does|devolution|local-budgets|salaries|governance-code|codes-compared|ordinances)(\/|$)/
 const TABLE = /^\/(officials|finances|nta|lgsf|audits|regional-budget)$/
 
 export default function Loading() {

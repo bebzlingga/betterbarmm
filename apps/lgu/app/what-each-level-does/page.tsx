@@ -206,6 +206,12 @@ export default function HowItWorksPage() {
 						</tbody>
 					</table>
 				</div>
+				<p className='mt-4 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
+					Provincial, city and municipal officials serve three years from noon on 30 June after the election, and
+					none may serve more than three terms in a row in the same post. Barangay and SK terms start and run as
+					long as they do outside the region, so national law sets them. The salary grades are minimums; a
+					council may pay more, from the next term. (Code s. 48, IRR arts. 186, 187)
+				</p>
 
 				<h3 className={H3}>Appointed offices</h3>
 				<p className='mt-3 text-[0.9375rem] leading-7 text-[var(--ink-2)]'>
@@ -225,7 +231,7 @@ export default function HowItWorksPage() {
 			    sets ceilings, not a town's bill. */}
 			<Section
 				id='charges'
-				lead='The most a city or municipality and its barangays may charge you, and when it is due. Each sets its own rates by ordinance and may charge less, so the town hall has the actual figure.'
+				lead='The most a province, city, municipality or barangay may charge you, and when it is due. Each sets its own rates by ordinance and may charge less, so the office that collects it has the actual figure.'
 			>
 				<div className='mt-8 overflow-x-auto'>
 					<table className={TABLE}>

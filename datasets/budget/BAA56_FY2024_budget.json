@@ -9102,8 +9102,8 @@
         "by_province": [
           {
             "province": "Basilan",
-            "count": 203,
-            "total": 4102100000.0,
+            "count": 68,
+            "total": 1424490000.0,
             "projects": [
               {
                 "project": "Concreting of Diversion Road at Brgy. Sengal, Lamitan City",
@@ -9444,7 +9444,14 @@
                 "project": "Installation of Solar Street Lights (Phase 2),Ungkaya Pukan",
                 "amount": 8340000.0,
                 "source_page": 116
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu I",
+            "count": 77,
+            "total": 1429750000.0,
+            "projects": [
               {
                 "project": "Construction of Road at Brgy. Panglima Misuari- Brgy. Langpas, Indanan",
                 "amount": 22050000.0,
@@ -9829,7 +9836,14 @@
                 "project": "Installation of Solar Street Lights (Phase 2), Indanan",
                 "amount": 8340000.0,
                 "source_page": 121
-              },
+              }
+            ]
+          },
+          {
+            "province": "Sulu Ii",
+            "count": 58,
+            "total": 1247860000.0,
+            "projects": [
               {
                 "project": "Construction of Road at Brgy. Gata Gata – Panglima Estino Lake (Phase 1), Panglima Estino",
                 "amount": 32000000.0,
@@ -11775,8 +11789,8 @@
           },
           {
             "province": "Lanao Del Sur I",
-            "count": 274,
-            "total": 4444700000.0,
+            "count": 148,
+            "total": 2257320000.0,
             "projects": [
               {
                 "project": "Construction of Road at Brgy. Ranao Ibaning, Amai Manabilang - Brgy. Forchaku - Bukidnon, Amai Manabilang",
@@ -12517,7 +12531,14 @@
                 "project": "Installation of Solar Street Lights (Phase 2), Wao",
                 "amount": 7890000.0,
                 "source_page": 151
-              },
+              }
+            ]
+          },
+          {
+            "province": "Lanao Del Sur Ii",
+            "count": 126,
+            "total": 2187380000.0,
+            "projects": [
               {
                 "project": "Construction of Road at Brgy. Dibarosan, Madalum - Madamba, Madalum",
                 "amount": 13500000.0,

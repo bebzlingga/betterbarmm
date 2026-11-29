@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRightIcon, BankIcon, CaretDownIcon, ChartBarIcon, HandCoinsIcon, HandHeartIcon, MapPinIcon, MapTrifoldIcon, ScalesIcon, SealCheckIcon, SquaresFourIcon, StackIcon, TreeStructureIcon, WalletIcon, CalculatorIcon, CoinsIcon, type Icon } from '@phosphor-icons/react'
+import { ArrowRightIcon, BankIcon, CaretDownIcon, ChartBarIcon, ColumnsIcon, HandCoinsIcon, HandHeartIcon, MapPinIcon, MapTrifoldIcon, ScalesIcon, SealCheckIcon, SquaresFourIcon, StackIcon, TreeStructureIcon, WalletIcon, CalculatorIcon, CoinsIcon, type Icon } from '@phosphor-icons/react'
 import { EASE, ScrollProgress, UtilityBar, BrandLogo, UtilityMenuLinks } from '@betterbarmm/editorial'
 import { AnimatePresence, motion } from 'motion/react'
 import { areaHref, lguProvinces } from '@betterbarmm/lgu-data'
@@ -18,12 +18,14 @@ const guides = [
 	{ href: '/local-budgets', label: 'Local budgets', note: 'How a town makes and spends one', icon: CalculatorIcon },
 	{ href: '/salaries', label: 'Salaries and benefits', note: 'What officials are paid', icon: WalletIcon },
 	{ href: '/governance-code', label: 'Governance Code', note: 'The law it all runs on', icon: ScalesIcon },
+	{ href: '/codes-compared', label: 'BLGC and LGC compared', note: 'The two codes side by side', icon: ColumnsIcon },
 ] as const
 
 /* The money: each unit's own books, and what the region's budget puts where. */
 const finances = [
 	{ href: '/finances', label: 'LGU finances', note: 'What each treasurer reported', icon: ChartBarIcon },
-	{ href: '/nta', label: 'National Tax Allotment', note: 'Each LGU’s share for 2027', icon: CoinsIcon },
+	// NTA_YEAR in lgu-data/nta, written out so this client bundle does not carry the NTA files.
+	{ href: '/nta', label: 'National Tax Allotment', note: 'Each LGU’s share, FY 2027', icon: CoinsIcon },
 	{ href: '/lgsf', label: 'Support fund (LGSF)', note: 'Projects paid from DBM’s fund', icon: HandCoinsIcon },
 	{ href: '/audits', label: 'COA audits', note: 'What the auditors found', icon: SealCheckIcon },
 	{ href: '/regional-budget', label: 'Regional budget', note: 'What the region spends where', icon: BankIcon },

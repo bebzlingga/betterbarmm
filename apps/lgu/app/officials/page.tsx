@@ -18,9 +18,10 @@ export const metadata: Metadata = {
    directory; earlier terms are OpenHalalan's record, a canvass with
    votes for some terms and a list of winners only for others.
 
-   A winner is the top `seats` of a contest. Where the record does
-   not fix the number of seats (the provincial boards in 2025),
-   nobody is marked elected, as on the province page.
+   A winner is the top `seats` of a contest. The 2025 provincial
+   board contests carry no seat count, so boardWinners (board-seats.ts)
+   fills it from COMELEC's seats per district; an older record that
+   does not fix the number of seats marks nobody elected.
    ============================================================ */
 
 const CURRENT = lguData.officials?.currentTermId ?? '2025-2028'
@@ -171,6 +172,12 @@ export default async function OfficialsPage({ searchParams }: { searchParams: Pr
 						</a>
 						; for some of them only the winners survive, so there are no votes. The 2025 provincial boards are filled at COMELEC&rsquo;s seats per district (Resolutions 11050 and 11085);
 						where an older record does not say how many seats a council had, its members are not listed.
+					</p>
+					<p>
+						COMELEC published no 2025 Certificate of Canvass for Balindong, Lumba-Bayabao, Madamba or Datu Salibo. Their
+						2025 results are Rappler&rsquo;s count of the transmitted election returns, which reached 100% in Balindong but
+						stopped at 89.74%, 33.33% and 73.08% in the other three, so their votes there are partial; a race that count
+						could not settle has no winner listed.
 					</p>
 					<p>
 						Barangay officials are elected separately and are not here. Office-holders change after an election;

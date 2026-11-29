@@ -154,6 +154,36 @@ UNIT_OFFICES = {'MAYOR': 'mayor', 'VICE MAYOR': 'viceMayor'}
 PROVINCE_OFFICES = {'GOVERNOR': 'governor', 'VICE GOVERNOR': 'viceGovernor'}
 
 
+# Names the source spells wrong, checked against the office-holder's own
+# record. Applied to both files, so a rebuild keeps them.
+NAME_FIXES = {
+    'MAGUNDADATU, MARIAM': 'MANGUDADATU, MARIAM',  # 2019; 2022 has it right
+    'JAINUDDIN, JUM': 'AKBAR, JUM',                # Jum Jainudin Akbar, as in 2010 and 2013
+    'SALI, MANG': 'SALI, YSHMAEL',                 # Yshmael "Mang" Sali, as in 2019
+}
+
+# A party code the source left in the name: "SURNAME, GIVEN (UNA)",
+# "SURNAME, GIVEN(PFP" where a fixed-width field cut it short, or
+# "SURNAME, GIVEN IND)" where the bracket was lost.
+STRAY_PARTY = re.compile(r'\s*(\([A-Z0-9 .-]*\)?|\b[A-Z0-9-]+\))\s*$')
+
+
+def clean_name(row: dict, field: str) -> str:
+    """The candidate's name with the source's slips taken out.
+
+    Where `candidate_name` lost the given name (Datu Hoffer Ampatuan's
+    2016 mayor and 2019 vice-mayor are "AMPATUAN" alone), the ballot name
+    in `reported_name` still has what the ballot said — "AMPATUAN, BAI".
+    """
+    name = row[field].strip()
+    if ',' not in name and ',' in row.get('reported_name', ''):
+        name = row['reported_name'].strip()
+    # "TUMBAS, MUSLIMEEN G)": an initial whose full stop came through as a bracket.
+    name = re.sub(r'(\b[A-Z])\)$', r'\1.', name)
+    name = STRAY_PARTY.sub('', name)
+    return NAME_FIXES.get(name, name)
+
+
 def normalise(name: str) -> str:
     """A name reduced to the letters and digits in it, for matching only."""
     folded = unicodedata.normalize('NFKD', name or '').encode('ascii', 'ignore').decode()
@@ -196,7 +226,7 @@ def candidate(row: dict, total: int) -> dict:
     votes = int(row['votes'])
     share = row['percentage'].strip()
     return {
-        'name': row['candidate_name'].strip(),
+        'name': clean_name(row, 'candidate_name'),
         'party': row['party'].strip() or None,
         'votes': votes,
         # A handful of 2019 rows carry no share. It is votes over the contest
@@ -238,7 +268,7 @@ def summed_contest(name: str, seats: int | None, rows: list[dict]) -> dict:
     """
     tally: dict[str, dict] = {}
     for row in rows:
-        held = tally.setdefault(row['candidate_name'].strip(),
+        held = tally.setdefault(clean_name(row, 'candidate_name'),
                                 {'party': row['party'].strip() or None, 'votes': 0})
         held['votes'] += int(row['votes'])
         held['party'] = held['party'] or (row['party'].strip() or None)
@@ -256,7 +286,7 @@ def summed_contest(name: str, seats: int | None, rows: list[dict]) -> dict:
 
 def holder(row: dict) -> dict:
     """One office-holder from the winners file — all it records of them."""
-    held = {'name': row['Full Name'].strip(), 'party': row['Party'].strip() or None}
+    held = {'name': clean_name(row, 'Full Name'), 'party': row['Party'].strip() or None}
     if row['Sex'].strip() in {'M', 'F'}:
         held['sex'] = row['Sex'].strip()
     return held
@@ -481,5 +511,18 @@ def main() -> None:
         print(f"  {term['id']}  {term['status']}")
 
 
+def check() -> None:
+    """python3 -I fetch_officials_history.py --check"""
+    n = lambda name, reported='': clean_name({'n': name, 'reported_name': reported}, 'n')
+    assert n('MIDTIMBANG, DATU GUIADZALI(PFP') == 'MIDTIMBANG, DATU GUIADZALI'
+    assert n('SAKUL, BABA IND)') == 'SAKUL, BABA'
+    assert n('ABINAL, MOHAMMADALI (PRO BM)') == 'ABINAL, MOHAMMADALI'
+    assert n('TUMBAS, MUSLIMEEN G)') == 'TUMBAS, MUSLIMEEN G.'
+    assert n('AMPATUAN', 'AMPATUAN, BAI (UNA)') == 'AMPATUAN, BAI'
+    assert n('MAGUNDADATU, MARIAM') == 'MANGUDADATU, MARIAM'
+    assert n('ADIONG, MAMINTAL JR.') == 'ADIONG, MAMINTAL JR.'
+    print('ok')
+
+
 if __name__ == '__main__':
-    main()
+    check() if sys.argv[1:] == ['--check'] else main()

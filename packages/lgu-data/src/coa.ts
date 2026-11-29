@@ -7,6 +7,8 @@
    readers, so the reports are the ones the Internet Archive kept: mostly
    FY 2020, every one linked to COA's own address and to the archived copy
    that was read. Each is matched to the directory by its town's name.
+   Sulu's are left out, as on every other money page: it was in BARMM
+   for FY 2020 but the Supreme Court has since removed it.
    ============================================================ */
 
 import file from '../../../datasets/coa/audit-reports.json'
@@ -49,7 +51,10 @@ const raw = file as unknown as { generatedAt: string; note: string; source: { la
 
 export const auditMeta = { generatedAt: raw.generatedAt, note: raw.note, source: raw.source, gaps: raw.gaps }
 
-export const auditReports: AuditReport[] = raw.reports.map((r) => {
+/** Sulu's reports, read but not shown: Sulu left BARMM in 2024. */
+export const suluAuditsExcluded = raw.reports.filter((r) => r.area === 'sulu').length
+
+export const auditReports: AuditReport[] = raw.reports.filter((r) => r.area !== 'sulu').map((r) => {
 	const name = fold(r.entity.replace(/\(.*?\)/g, ''))
 	const province = lguProvinces.find((p) => p.slug === r.area)
 	// The exact name first; else the longest name it contains ("South Upi" before "Upi").
@@ -62,4 +67,18 @@ export const auditReports: AuditReport[] = raw.reports.map((r) => {
 /** A town's reports, newest year first. */
 export function auditsFor(unitKey: string): AuditReport[] {
 	return auditReports.filter((r) => r.unitKey === unitKey).sort((a, b) => b.year - a.year)
+}
+
+/**
+ * How many of the previous year's recommendations a report says were fully
+ * implemented, out of how many. Where COA gives a total, a partial and a
+ * not-implemented count but leaves "implemented" blank, the blank is what is
+ * left of the total (in all six such reports, none). Null where it says nothing.
+ */
+export function priorActed(report: AuditReport): { implemented: number; total: number } | null {
+	const p = report.priorRecommendations
+	if (!p) return null
+	const total = p.total ?? (p.implemented ?? 0) + (p.partial ?? 0) + (p.notImplemented ?? 0)
+	const implemented = p.implemented ?? (p.total != null ? p.total - (p.partial ?? 0) - (p.notImplemented ?? 0) : null)
+	return implemented == null || !total ? null : { implemented, total }
 }

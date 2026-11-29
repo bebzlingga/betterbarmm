@@ -8,11 +8,14 @@ import { DocToc, type TocItem } from './doc-toc'
 export function DocLayout({
 	toc,
 	summary,
+	wide,
 	children,
 }: {
 	/** "On this page"; leave it off and the text takes the full width. */
 	toc?: TocItem[]
 	summary?: React.ReactNode
+	/** Lift the text width cap, for a page laid out in columns. */
+	wide?: boolean
 	children: React.ReactNode
 }) {
 	return (
@@ -39,7 +42,7 @@ export function DocLayout({
 			) : null}
 
 			{/* One text width for every Learn page: wide enough for its tables. */}
-			<article className='min-w-0 max-w-[58rem]'>{children}</article>
+			<article className={`min-w-0 ${wide ? '' : 'max-w-[58rem]'}`}>{children}</article>
 
 			{toc ? (
 			<aside className='hidden lg:block'>

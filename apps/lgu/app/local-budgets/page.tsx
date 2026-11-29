@@ -25,11 +25,11 @@ export const metadata: Metadata = {
 
 /** The budget year, as the Code dates it. */
 const CALENDAR = [
-	{ when: '15 July', what: 'Every department head files a budget proposal with the chief executive.', basis: 'Code s. 341' },
-	{ when: '16 October', what: 'The chief executive submits the executive budget to the sanggunian.', basis: 'IRR art. 610' },
-	{ when: '31 December', what: 'The sanggunian must enact it by ordinance, on the Annual Investment Plan.', basis: 'Code s. 343' },
-	{ when: '+90 days', what: 'Missed? The council sits on nothing else, unpaid, until it passes. At 90 days last year’s budget is reenacted — salaries and fixed costs only, no new project.', basis: 'Code s. 347' },
-	{ when: 'Then review', what: 'A barangay budget goes up to the town, a town’s to the province. Ninety days to act, or it stands.', basis: 'IRR art. 617' },
+	{ when: '15 July', what: 'Every department head files a budget proposal with the chief executive.', basis: 'Code s. 341 · IRR art. 613' },
+	{ when: '16 October', what: 'The chief executive submits the executive budget to the sanggunian. The Bangsamoro Code sets no date, so the national one applies.', basis: 'RA 7160 s. 318 · IRR art. 614' },
+	{ when: '31 December', what: 'The sanggunian must enact it by ordinance, on the Annual Investment Plan.', basis: 'Code s. 343 · IRR art. 615' },
+	{ when: '+90 days', what: 'Missed? The council sits on nothing else, unpaid, until it passes. At 90 days last year’s budget is reenacted — salaries and fixed costs only, no new project.', basis: 'Code s. 347 · IRR art. 618' },
+	{ when: 'Then review', what: 'A barangay budget goes up to its city or municipal council, which has 60 days to act. A component city’s or municipality’s goes to the provincial board, a province’s to the region’s finance ministry, with 90 days each. No action in time, and it stands.', basis: 'IRR arts. 621, 622, 628' },
 ] as const
 
 /* ------------------------------------------------------------
@@ -67,19 +67,19 @@ const LEVELS: Level[] = [
 		id: 'province',
 		tab: 'Province',
 		receives: [
-			{ what: '35%', detail: 'of the basic real property tax it collects. The municipality takes 40% and the barangay 25%.', basis: 'IRR art. 546' },
+			{ what: '35%', detail: 'of the basic real property tax it collects. The municipality takes 40% and the barangay 25%.', basis: 'IRR art. 569' },
 			{ what: 'NTA', detail: 'Its National Tax Allotment share, released automatically and without condition.', basis: 'Code s. 21' },
 			{ what: '40%', detail: 'of the Bangsamoro share of national taxes collected in BARMM, split with the other units.', basis: 'Code s. 313' },
 		],
 		levies: [
-			{ what: '1%', detail: 'Real property tax, on assessed value — plus 1% more for the Special Education Fund.', basis: 'IRR arts. 530, 531' },
-			{ what: '₱1,300', detail: 'Professional tax, a year, and it covers practice anywhere in the country.', basis: 'IRR art. 447' },
-			{ what: '0.5%', detail: 'Transfer tax on the sale of land, of the price or fair market value, whichever is higher.', basis: 'IRR art. 437' },
-			{ what: '10%', detail: 'Amusement tax on admission receipts, shared equally with the municipality.', basis: 'IRR art. 448' },
+			{ what: '1%', detail: 'Real property tax, on assessed value — plus 1% more for the Special Education Fund.', basis: 'IRR arts. 530, 533' },
+			{ what: '₱1,300', detail: 'Professional tax, a year, and it covers practice anywhere in the country.', basis: 'IRR art. 435' },
+			{ what: '0.5%', detail: 'Transfer tax on the sale of land, of the price or fair market value, whichever is higher.', basis: 'IRR art. 430' },
+			{ what: '10%', detail: 'Amusement tax on admission receipts, shared equally with the municipality.', basis: 'IRR art. 436' },
 		],
 		floors: [
 			{ share: 20, label: 'Development projects', of: 'of the National Tax Allotment', basis: 'Code s. 348' },
-			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income · 30% of it a quick response fund', basis: 'IRR art. 620' },
+			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income · 30% of it a quick response fund, under RA 10121 s. 21', basis: 'IRR art. 619(4)' },
 			{ share: 5, label: 'Gender and development', of: 'of the annual budget', basis: 'Code s. 348' },
 			{ share: 1, label: 'Senior citizens and PWDs', of: 'of the annual budget', basis: 'Code s. 348' },
 			{ share: 1, label: 'Protection of children', of: 'of the annual budget', basis: 'Code s. 348' },
@@ -95,19 +95,19 @@ const LEVELS: Level[] = [
 		id: 'municipality',
 		tab: 'City or municipality',
 		receives: [
-			{ what: '40%', detail: 'of the basic real property tax collected on property in it. A city keeps 70% and shares 30% with its barangays.', basis: 'IRR art. 546' },
+			{ what: '40%', detail: 'of the basic real property tax collected on property in it. A city keeps 70% and shares 30% with its barangays.', basis: 'IRR art. 569' },
 			{ what: 'NTA', detail: 'Its National Tax Allotment share, released automatically and without condition.', basis: 'Code s. 21' },
-			{ what: 'SEF', detail: 'The additional 1% on real property, which may be spent only on public schools.', basis: 'Code s. 333 · IRR art. 282' },
+			{ what: 'SEF', detail: 'The additional 1% on real property, which may be spent only on public schools.', basis: 'Code s. 333 · IRR arts. 533, 287' },
 		],
 		levies: [
 			{ what: '2%', detail: 'Business tax on a retailer’s first ₱400,000 of gross sales, 1% above it. Manufacturers and contractors on their own graduated tables.', basis: 'IRR art. 439' },
 			{ what: '₱20', detail: 'Community tax — the cedula — plus ₱1 per ₱1,000 of income, capped at ₱5,000.', basis: 'IRR art. 452' },
 			{ what: '2%', detail: 'Real property tax, if it is a city. A municipality does not levy it; its province does.', basis: 'IRR art. 530' },
-			{ what: '25%', detail: 'Surcharge on any local tax paid late, plus 2% a month, capped at 36 months.', basis: 'IRR art. 459' },
+			{ what: '25%', detail: 'Surcharge on any local tax paid late, plus 2% a month, capped at 36 months.', basis: 'IRR art. 463' },
 		],
 		floors: [
 			{ share: 20, label: 'Development projects', of: 'of the National Tax Allotment', basis: 'Code s. 348' },
-			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income · 30% of it a quick response fund', basis: 'IRR art. 620' },
+			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income · 30% of it a quick response fund, under RA 10121 s. 21', basis: 'IRR art. 619(4)' },
 			{ share: 5, label: 'Gender and development', of: 'of the annual budget', basis: 'Code s. 348' },
 			{ share: 1, label: 'Senior citizens and PWDs', of: 'of the annual budget', basis: 'Code s. 348' },
 			{ share: 1, label: 'Protection of children', of: 'of the annual budget', basis: 'Code s. 348' },
@@ -123,23 +123,23 @@ const LEVELS: Level[] = [
 		id: 'barangay',
 		tab: 'Barangay',
 		receives: [
-			{ what: '25%', detail: 'of the basic real property tax collected on property in it. In a city it shares the 30% — half to the barangay the property sits in, the rest split equally.', basis: 'IRR art. 546' },
+			{ what: '25%', detail: 'of the basic real property tax collected on property in it. In a city it shares the 30% — half to the barangay the property sits in, the rest split equally.', basis: 'IRR art. 569' },
 			{ what: 'NTA', detail: 'Its National Tax Allotment share — but only once MILG has revalidated it against the standards.', basis: 'Code ss. 21, 403' },
 			{ what: '₱1,000', detail: 'A year, at least, in aid from its city or municipality.', basis: 'Code s. 348' },
 		],
 		levies: [
-			{ what: '1%', detail: 'On stores with gross sales under ₱50,000 in a city or ₱30,000 in a municipality.', basis: 'IRR art. 457' },
-			{ what: 'Fee', detail: 'The barangay clearance, and reasonable charges on cockpits, places of recreation and billboards.', basis: 'IRR art. 457' },
-			{ what: 'Free', detail: 'Filing a dispute at the katarungang pambarangay costs nothing.', basis: 'IRR art. 78' },
+			{ what: '1%', detail: 'On stores with gross sales of ₱50,000 or less in a city or ₱30,000 or less in a municipality.', basis: 'IRR art. 447' },
+			{ what: 'Fee', detail: 'The barangay clearance, and reasonable charges on cockpits, places of recreation and billboards.', basis: 'IRR art. 447' },
+			{ what: 'Fee', detail: 'A minimal filing fee, set by barangay ordinance, to bring a dispute to the katarungang pambarangay. Nothing else may be charged.', basis: 'IRR arts. 63, 65' },
 		],
 		floors: [
 			{ share: 10, label: 'The Sangguniang Kabataan', of: 'of the barangay general fund', basis: 'Code s. 353' },
 			{ share: 20, label: 'Development projects', of: 'of the National Tax Allotment', basis: 'Code s. 348' },
-			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income', basis: 'IRR art. 620' },
+			{ share: 5, label: 'Disaster risk reduction', of: 'of estimated regular income', basis: 'IRR art. 619(4)' },
 		],
 		ceilings: [
 			{ share: 55, label: 'Salaries', of: 'of income actually realized from local sources last year', basis: 'Code s. 355' },
-			{ share: 20, label: 'Petty cash', of: 'of the funds in the barangay treasury', basis: 'IRR art. 627' },
+			{ share: 20, label: 'Petty cash', of: 'of the funds in the barangay treasury', basis: 'IRR art. 629' },
 		],
 	},
 ]
@@ -232,8 +232,8 @@ const SOURCES = [
 	{
 		name: 'Help from the Bangsamoro Government',
 		from: 'The region',
-		what: 'The region receives its own block grant of 5% of national tax collections, and passes part of its money down: 40% of the national taxes collected inside BARMM, and programs and subsidies on top.',
-		basis: 'Organic Law art. XII · Code s. 313',
+		what: 'The region receives its own block grant of 5% of national tax collections, and passes part of its money down: 40% of its own share of the national taxes collected inside BARMM, and programs and subsidies on top.',
+		basis: 'Organic Law art. XII · Code s. 313 · IRR art. 585',
 	},
 	{
 		name: 'Its own taxes, fees and charges',
@@ -349,7 +349,7 @@ function LevelPanel({ level }: { level: Level }) {
 						<p className='mt-4 text-[0.78125rem] leading-6 text-[var(--ink-3)]'>
 							The treasurer may also buy directly only up to ₱1,000 at a time.{' '}
 							<span className='font-mono text-[0.5625rem] uppercase tracking-[0.14em] text-[var(--ink-mute)]'>
-								IRR art. 627
+								IRR art. 629
 							</span>
 						</p>
 					) : (
@@ -487,7 +487,7 @@ export default function LocalBudgetsPage() {
 						Investment Plan comes off it, and the budget is enacted on that plan rather than
 						beside it. The 20% development fund above is what pays for it.{' '}
 						<span className='font-mono text-[0.5625rem] uppercase tracking-[0.14em] text-[var(--ink-mute)]'>
-							Code s. 343 · IRR arts. 268, 269, 271
+							Code s. 343 · IRR arts. 268(1), 273
 						</span>
 					</p>
 				</Rise>

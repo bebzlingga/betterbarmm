@@ -32,7 +32,7 @@ export const areaSpending = file as {
 	generatedAt: string
 	note: string
 	years: number[]
-	/** How many areas each Act tagged at all — FY 2023 tagged three. */
+	/** How many areas each Act lists projects under; a sanity check on the province headings (datasets/budget/scripts/fix_project_provinces.py). */
 	areasTaggedPerYear: Record<string, number>
 	areas: AreaSpending[]
 }
@@ -40,18 +40,6 @@ export const areaSpending = file as {
 /** Every area's total for one year, for the column foot. */
 export function spentIn(year: number): number {
 	return areaSpending.areas.reduce((sum, area) => sum + (area.years[String(year)]?.amount ?? 0), 0)
-}
-
-/**
- * A year the Acts barely tagged, which a column has to admit to.
- *
- * FY 2023 names a province on three areas where every other Act names seven or
- * eight. Drawing its column like the others would say the region built almost
- * nothing that year, when what happened is that the Act did not print where.
- */
-export function thinlyTagged(year: number): boolean {
-	const tagged = areaSpending.areasTaggedPerYear[String(year)] ?? 0
-	return tagged > 0 && tagged < areaSpending.areas.length / 2
 }
 
 /**
