@@ -91,7 +91,7 @@ export default async function LguServicesPage({ searchParams }: { searchParams: 
 
 const badge = 'inline-block rounded-full px-2.5 py-0.5 font-mono text-[0.5625rem] font-bold uppercase tracking-[0.12em]'
 const card =
-	'group relative flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+	'group relative flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 const pill = 'relative z-1 inline-flex items-center gap-1 rounded-full border border-[var(--rule)] px-2.5 py-1 text-[0.71875rem] font-semibold transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'
 
 /** The LGUs whose services are listed: cards, as the regional offices are drawn — the seal, the name, what kind of

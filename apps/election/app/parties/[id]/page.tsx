@@ -299,7 +299,7 @@ export default async function PartyDetailPage({
 								    next province's rule. */}
 								<div className='mt-6 grid gap-5 lg:grid-cols-2'>
 									{districtGroups.map((group) => (
-										<div key={group.area} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-34px_rgba(0,0,0,0.45)] sm:p-6'>
+										<div key={group.area} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6'>
 											{/* The label needs room under it, like every other small header
 											    on the estate. At `pb-2` the province sat on its own rule and
 											    the first filer sat on the other side of it, so the three read

@@ -65,7 +65,7 @@ export function InstitutionBrowser({ items }: { items: Institution[] }) {
 						)
 					})}
 				</div>
-				<label className='flex h-12 w-full items-center gap-2.5 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)] transition focus-within:border-[color-mix(in_srgb,var(--ink)_45%,var(--rule))] lg:w-80'>
+				<label className='flex h-12 w-full items-center gap-2.5 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 transition focus-within:border-[color-mix(in_srgb,var(--ink)_45%,var(--rule))] lg:w-80'>
 					<MagnifyingGlassIcon size={16} className='shrink-0 text-[var(--ink-mute)]' aria-hidden='true' />
 					<span className='sr-only'>Find an office</span>
 					<input
@@ -81,7 +81,7 @@ export function InstitutionBrowser({ items }: { items: Institution[] }) {
 			{shown.length ? (
 				<ul className='mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3'>
 					{shown.map((i) => (
-						<li key={i.title} className='flex flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-6 transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'>
+						<li key={i.title} className='flex flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-6 transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'>
 							<div className='flex items-start justify-between gap-4'>
 								<Emblem image={i.logo} name={i.title} label={i.acronym} className='size-14 text-[0.625rem]' />
 								<span className='flex flex-col items-end gap-1.5'>

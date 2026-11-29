@@ -36,7 +36,7 @@ export const revalidate = 60
 const H2 = 'dv-title'
 const NOTE = 'max-w-[38rem] text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'
 /** A rounded card, as travel's (user decision: the travel look). */
-const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-7'
+const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-7'
 const CARD_LINK = `${CARD} flex flex-col transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]`
 const ICON_TILE = 'grid size-11 shrink-0 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)]'
 const HEAD = 'flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between lg:gap-16'
@@ -124,7 +124,7 @@ export default async function EducationHome() {
 						<Link
 							key={label}
 							href={href}
-							className='group flex items-start justify-between gap-3 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
+							className='group flex items-start justify-between gap-3 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 						>
 							<span className='flex flex-col-reverse'>
 								<dt className='mt-2 text-[0.84375rem] leading-snug text-[var(--ink-3)]'>{label}</dt>
@@ -350,7 +350,7 @@ export default async function EducationHome() {
 							the SGA town their barangay is now in.
 						</p>
 					</div>
-					<div className='mt-10 overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-2 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] lg:mt-12'>
+					<div className='mt-10 overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-2 lg:mt-12'>
 						<table className='w-full min-w-[52rem] text-[0.875rem]'>
 							<thead className='border-b border-[var(--rule)]'>
 								<tr>
@@ -393,7 +393,7 @@ export default async function EducationHome() {
 			<section className='bb-container dv-section'>
 				<Link
 					href='/budget'
-					className='group grid gap-8 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] sm:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-end'
+					className='group grid gap-8 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] sm:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-end'
 				>
 					<span>
 						<span className={ICON_TILE}>
@@ -476,7 +476,7 @@ function OutcomeCard({ o }: { o: Outcome }) {
 	// Redesigned (user decision): the standing as a tinted band across the head with its icon and the year; the name, the
 	// figure, a bar on its track with the target ticked and named under it; then what it means.
 	return (
-		<article className='flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)]'>
+		<article className='flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 			<div className={`flex items-center gap-2.5 px-6 py-3.5 sm:px-7 ${s.band}`}>
 				<s.icon size={18} weight='fill' aria-hidden='true' />
 				<span className='font-[family-name:var(--font-display)] text-[0.8125rem] font-semibold'>{s.label}</span>

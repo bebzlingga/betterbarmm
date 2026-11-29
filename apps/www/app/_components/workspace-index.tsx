@@ -155,7 +155,7 @@ export function WorkspaceIndex({ workspaces }: { workspaces: Workspace[] }) {
 
 					const className = `group flex h-full flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-7 transition duration-300 lg:p-8 ${
 						workspace.href
-							? 'hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+							? 'hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 							: ''
 					}`
 

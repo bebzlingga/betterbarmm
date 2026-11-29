@@ -96,7 +96,7 @@ export function Masthead({ label, lines, muted = [], standfirst, facts, children
 						{facts.map((fact) => (
 							<StaggerItem
 								key={fact.label}
-								className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] lg:p-7'
+								className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 lg:p-7'
 							>
 								<div className='flex items-start justify-between gap-3'>
 									<p className='text-[0.65625rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>{fact.label}</p>

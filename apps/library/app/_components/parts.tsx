@@ -105,7 +105,7 @@ export function Figures({ items }: { items: { value: string; label: string; icon
 	return (
 		<dl className='grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4'>
 			{items.map(({ icon: Glyph, ...item }) => (
-				<Link key={item.label} href={item.href} className='group relative flex flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'>
+				<Link key={item.label} href={item.href} className='group relative flex flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'>
 					{/* The picture, on the warm wash, its foot cut off by the card's edge. */}
 					<div aria-hidden='true' className='tv-wash relative flex h-36 items-end justify-center overflow-hidden px-6 pt-6'>
 						{item.visual}

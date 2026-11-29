@@ -392,7 +392,7 @@ export function RecordBrowser({ dataset }: { dataset: LegislationDataset }) {
 										if (event.key === 'Escape') setQuery('')
 									}}
 									placeholder={`Search ${category.label.toLowerCase()} by number, title, sector, or author`}
-									className='field field-search !h-12 !rounded-full !bg-[var(--paper)] shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)] !pl-11'
+									className='field field-search !h-12 !rounded-full !bg-[var(--paper)] !pl-11'
 								/>
 							</label>
 
@@ -403,7 +403,7 @@ export function RecordBrowser({ dataset }: { dataset: LegislationDataset }) {
 								<select
 									value={sort}
 									onChange={(event) => setSort(event.target.value as SortKey)}
-									className='field field-select cursor-pointer appearance-none !h-12 !rounded-full !bg-[var(--paper)] shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)] !pl-5 !pr-10'
+									className='field field-select cursor-pointer appearance-none !h-12 !rounded-full !bg-[var(--paper)] !pl-5 !pr-10'
 								>
 									{SORT_OPTIONS.map((option) => (
 										<option key={option.value} value={option.value}>
@@ -576,7 +576,7 @@ export function RecordBrowser({ dataset }: { dataset: LegislationDataset }) {
 									// has to wrap, and on a phone it took a third of the row and
 									// left the measure's name in a four-word gutter. Stacked, the
 									// title gets the width and the date follows it as a caption.
-									className='row-in group flex min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] text-left transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+									className='row-in group flex min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] text-left transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 								>
 									<div className='flex min-w-0 flex-1 flex-col p-6'>
 										<div className='flex flex-wrap items-center gap-x-2 gap-y-1.5'>

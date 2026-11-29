@@ -214,7 +214,7 @@ export default function DataPage() {
 			     first. */}
 			<section className='bb-container py-[clamp(4.5rem,9vw,8rem)]'>
 				<Reveal delay={80}>
-					<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 shadow-[0_24px_50px_-40px_rgba(0,0,0,0.45)] lg:p-10'>
+					<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 lg:p-10'>
 						<div className='flex flex-wrap items-center justify-between gap-x-6 gap-y-3'>
 							<p className='flex items-center gap-3'>
 								<span className='grid size-11 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--brass)_16%,transparent)] text-[var(--brass-deep)]'>

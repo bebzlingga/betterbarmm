@@ -247,7 +247,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
 
 				{/* ---- The card that stays in view: the practical half ---- */}
 				<aside>
-					<div className='dv-panel sticky top-[calc(var(--sticky-top,0px)+1.5rem)] !p-6 shadow-[0_24px_60px_-36px_rgba(0,0,0,0.35)] transition-[top] duration-300'>
+					<div className='dv-panel sticky top-[calc(var(--sticky-top,0px)+1.5rem)] !p-6 transition-[top] duration-300'>
 						<p className='font-[family-name:var(--font-display)] text-[1.25rem] font-bold tracking-[-0.02em] text-[var(--ink)]'>Plan your visit</p>
 						<dl className='mt-4 space-y-4 text-[0.875rem]'>
 							<div>

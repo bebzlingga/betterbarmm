@@ -41,7 +41,7 @@ export function PesoTable({ rows, years }: { rows: PesoRow[]; years: number[] })
 
 			{/* A table (user decision): one row an office, the three amounts as bars across it and as figures in their own
 			    columns, on a rounded card with its head on a warm tint. */}
-			<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-34px_rgba(0,0,0,0.4)]'>
+			<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 				<table className='w-full min-w-[40rem] border-collapse text-left'>
 					<thead>
 						<tr className='border-b border-[var(--rule)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))]'>

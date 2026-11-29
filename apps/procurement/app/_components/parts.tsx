@@ -114,7 +114,7 @@ export function Figures({
 				<SectionHead title={title} note={note} />
 				<dl className='mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4'>
 					{items.map((item) => (
-						<div key={item.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-4 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-6'>
+						<div key={item.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-4 sm:p-6'>
 							{item.series && years ? <Spark series={item.series} years={years} /> : null}
 							<dd className='num font-[family-name:var(--font-display)] text-[clamp(1.375rem,3vw,2.35rem)] font-extrabold leading-none tracking-[-0.035em] text-[var(--ink)]'>
 								{item.value}
@@ -143,4 +143,4 @@ export function SectionHead({ title, note, children }: { title: string; note?: R
 
 /** The classes of a rounded card on the page's paper; `CARD_LINK` lifts on hover. */
 export const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'
-export const CARD_LINK = `${CARD} transition duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]`
+export const CARD_LINK = `${CARD} transition duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]`

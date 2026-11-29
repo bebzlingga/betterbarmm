@@ -30,7 +30,7 @@ export function groupByMeasure(changes: Change[]): MeasureSteps[] {
 const DAY = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
 const at = (iso: string) => new Date(`${iso}T00:00:00Z`)
 const CARD =
-	'group flex h-full min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+	'group flex h-full min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 
 /** The kind of measure, by its label: a resolution, a bill, or an act. */
 const kindIcon = (label: string) => (/resolution/i.test(label) ? GavelIcon : /bill/i.test(label) ? FileTextIcon : SealCheckIcon)

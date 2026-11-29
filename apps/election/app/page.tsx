@@ -361,7 +361,7 @@ export default function Page() {
 					</Rise>
 
 					<Rise delay={0.12} distance={14}>
-						<div className='rounded-[var(--dv-r)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+						<div className='rounded-[var(--dv-r)] bg-[var(--paper)] p-6 sm:p-8'>
 							<MajorityBar total={stats.totalSeats} majority={stats.majorityThreshold} />
 						</div>
 					</Rise>

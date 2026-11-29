@@ -76,7 +76,7 @@ export function StatFigures({ stats, onPaper = false }: { stats: Stat[]; /** Und
 	return (
 		<Stagger gap={0.06} className={`grid grid-cols-2 gap-3 sm:grid-cols-3 max-sm:[&>:last-child:nth-child(odd)]:col-span-2 ${LG_COLUMNS[stats.length] ?? 'lg:grid-cols-5'}`}>
 			{stats.map((stat) => (
-				<StaggerItem key={stat.label} className={`flex flex-col rounded-[var(--dv-r)] p-5 lg:p-6 ${onPaper ? 'border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)]' : 'bg-white/[0.08] ring-1 ring-inset ring-white/15'}`}>
+				<StaggerItem key={stat.label} className={`flex flex-col rounded-[var(--dv-r)] p-5 lg:p-6 ${onPaper ? 'border border-[var(--rule)] bg-[var(--paper)]' : 'bg-white/[0.08] ring-1 ring-inset ring-white/15'}`}>
 					<p className={`text-[0.65625rem] font-semibold uppercase tracking-[0.12em] ${onPaper ? 'text-[var(--accent)]' : 'text-[var(--brass)]'}`}>{stat.label}</p>
 					<div className='mt-3 flex items-end justify-between gap-3'>
 						<p className={`num font-[family-name:var(--font-display)] text-[2.125rem] font-extrabold leading-none tracking-[-0.035em] ${onPaper ? 'text-[var(--ink)]' : 'text-white'}`}>

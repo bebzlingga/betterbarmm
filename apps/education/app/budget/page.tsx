@@ -49,7 +49,7 @@ export default function BudgetPage() {
 						{peso(latest.totals.total - programs.reduce((s, p) => s + p.total, 0))}) are left out.
 					</p>
 				</div>
-				<ul className='mt-10 divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-3 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:px-5 lg:mt-12'>
+				<ul className='mt-10 divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-3 sm:px-5 lg:mt-12'>
 					{programs.map((p) => (
 						<li key={p.name}>
 							<details className='group'>

@@ -144,7 +144,7 @@ export function DataTable({
 	return (
 		<div>
 			{filterLabel && outsideQuery === undefined ? (
-				<label className='mb-5 flex max-w-md items-center gap-3 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 py-3 shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)]'>
+				<label className='mb-5 flex max-w-md items-center gap-3 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 py-3'>
 					<MagnifyingGlassIcon className='size-4 shrink-0 text-[var(--ink-3)]' aria-hidden='true' />
 					<span className='sr-only'>Filter {filterLabel}</span>
 					<input

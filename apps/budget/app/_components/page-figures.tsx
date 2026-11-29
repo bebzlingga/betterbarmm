@@ -39,7 +39,7 @@ export function WholeActBar({
 	const covered = sorted.reduce((sum, part) => sum + part.amount, 0)
 	const left = Math.max(0, total - covered)
 	return (
-		<figure className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+		<figure className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'>
 			<figcaption className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1'>
 				<span className='font-[family-name:var(--font-display)] text-[1.0625rem] font-bold text-[var(--ink)]'>{title}</span>
 				<span className='num rounded-full bg-[var(--paper-2)] px-3 py-1 text-[0.8125rem] font-semibold text-[var(--ink-2)]'>{fmt(total)}</span>
@@ -92,7 +92,7 @@ export function FigureCards({ items, band = false }: { items: Figure[]; band?: b
 	const cards = (
 		<dl className={`grid grid-cols-2 gap-3 ${cols}`}>
 			{items.map((item) => (
-				<div key={item.label} className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-6'>
+				<div key={item.label} className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6'>
 					<dd className='num order-1 truncate font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.4vw,2rem)] font-extrabold leading-none tracking-[-0.035em] text-[var(--ink)]'>{item.value}</dd>
 					<dt className='order-2 mt-3 text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>{item.label}</dt>
 					{item.share != null ? (

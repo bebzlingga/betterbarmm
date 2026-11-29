@@ -25,7 +25,7 @@ export default function DistrictsPage() {
 			<section className='bb-container dv-section'>
 				<div className='space-y-5'>
 					{divisions.map((dv) => (
-						<section key={dv.name} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+						<section key={dv.name} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'>
 							<h2 className='flex flex-wrap items-center gap-x-3 gap-y-2'>
 								<span className='grid size-11 shrink-0 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)]'>
 									<TreeStructureIcon size={20} weight='duotone' aria-hidden='true' />

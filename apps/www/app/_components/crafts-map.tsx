@@ -18,7 +18,7 @@ export function CraftsMap({ points }: { points: MapPoint[] }) {
 	// Towns first, most crafts first; the province-only dots after.
 	const list = picked ? [picked] : [...points].sort((a, b) => Number(b.town) - Number(a.town) || b.crafts.length - a.crafts.length)
 	return (
-		<div className='grid overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_24px_50px_-34px_rgba(0,0,0,0.45)] lg:grid-cols-[minmax(0,1fr)_22rem]'>
+		<div className='grid overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] lg:grid-cols-[minmax(0,1fr)_22rem]'>
 			<div className='h-[24rem] lg:h-[34rem]'>
 				<Canvas points={points} selected={selected} onSelect={setSelected} />
 			</div>

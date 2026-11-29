@@ -349,7 +349,7 @@ function Holder({ p, role }: { p: FirstParliamentPerson | { name: string; member
 		</>
 	)
 	return p.member ? (
-		<Link href={`/members/${p.member.slug}`} className='group flex items-center gap-4 rounded-2xl border border-[var(--rule)] bg-[var(--paper)] p-3 pr-5 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'>
+		<Link href={`/members/${p.member.slug}`} className='group flex items-center gap-4 rounded-2xl border border-[var(--rule)] bg-[var(--paper)] p-3 pr-5 transition duration-300 hover:-translate-y-0.5'>
 			{body}
 		</Link>
 	) : (

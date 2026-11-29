@@ -256,7 +256,7 @@ export default function DevelopmentPlanPage() {
 					const here = indicators.filter((indicator) => indicator.area === area)
 					if (!here.length) return null
 					return (
-						<div key={area} className='mb-6 rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] px-5 pt-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.35)] last:mb-0 sm:px-8 sm:pt-8'>
+						<div key={area} className='mb-6 rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] px-5 pt-6 last:mb-0 sm:px-8 sm:pt-8'>
 							<h2 className='dv-title !text-[clamp(1.5rem,2.4vw,1.875rem)]'>{area}</h2>
 							<ul className='mt-2 [&>li:last-child]:border-b-0'>
 								{here.map((indicator) => (
@@ -288,7 +288,7 @@ export default function DevelopmentPlanPage() {
 							...plan.progress_reports.map((report) => ({ kind: 'Progress report', title: report.title, url: report.url })),
 						].map((doc) => (
 							<li key={doc.url}>
-								<a href={doc.url} target='_blank' rel='noreferrer' className='group flex h-full flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-5 transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'>
+								<a href={doc.url} target='_blank' rel='noreferrer' className='group flex h-full flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-5 transition hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'>
 									<span className='font-[family-name:var(--font-display)] text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--brass)]'>{doc.kind}</span>
 									<span className='mt-2 flex-1 text-[0.875rem] font-semibold leading-snug text-[var(--ink)] group-hover:text-[var(--accent)]'>{doc.title}</span>
 									<span className='mt-3 text-[0.75rem] font-semibold text-[var(--ink-3)] group-hover:text-[var(--accent)]'>Open ↗</span>

@@ -172,7 +172,7 @@ export function DirectoryPlaces() {
 								return (
 									<li
 										key={u.slug}
-										className='group relative flex flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_20px_40px_-26px_rgba(0,0,0,0.35)]'
+										className='group relative flex flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 									>
 										{/* The town's picture: a photograph where there is one, else its seal, else where it is. */}
 										<span className='tv-wash relative block h-40 overflow-hidden'>

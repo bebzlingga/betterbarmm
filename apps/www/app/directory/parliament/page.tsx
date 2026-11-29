@@ -55,7 +55,7 @@ export default function ParliamentDirectoryPage() {
 						</h2>
 						<ul className='mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4'>
 							{g.list.map((m) => (
-								<li key={m.rosterName} id={memberId(m)} className='scroll-mt-[calc(var(--site-header-h)+1rem)] overflow-hidden rounded-2xl border border-[var(--rule)] bg-[var(--paper)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)] target:bg-[var(--paper-2)] target:outline-2 target:outline-[var(--accent)]'>
+								<li key={m.rosterName} id={memberId(m)} className='scroll-mt-[calc(var(--site-header-h)+1rem)] overflow-hidden rounded-2xl border border-[var(--rule)] bg-[var(--paper)] transition hover:-translate-y-0.5 target:bg-[var(--paper-2)] target:outline-2 target:outline-[var(--accent)]'>
 									<a href={`${LEGISLATION}/members/elected`} className='group flex h-full items-start gap-3 p-4'>
 										<Emblem image={memberPortrait(m)} name={m.fullName} portrait className='size-12 rounded-full text-[0.8125rem]' />
 										<span className='min-w-0'>

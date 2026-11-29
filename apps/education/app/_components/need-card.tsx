@@ -6,7 +6,7 @@ import { longDate } from './parts'
 /** One posted need: what, where, who said so, and whether it has been met. */
 export function NeedCard({ need, school = true }: { need: SchoolNeed; school?: boolean }) {
 	return (
-		<article className='flex h-full flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] p-6'>
+		<article className='flex h-full flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6'>
 			<div className='flex flex-wrap items-center gap-x-3 gap-y-1'>
 				<span className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--brass)]'>{needKindLabel(need.kind)}</span>
 				{need.status === 'met' ? (

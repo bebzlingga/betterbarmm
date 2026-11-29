@@ -204,7 +204,6 @@ a.dv-chip:hover { background: rgba(255, 255, 255, 0.18); }
 a.tv-card:hover,
 .tv-card:has(a.tv-card-link:hover) {
   border-color: color-mix(in srgb, var(--ink) 30%, var(--rule));
-  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.45);
   transform: translateY(-2px);
 }
 

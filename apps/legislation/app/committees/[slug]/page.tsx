@@ -54,7 +54,7 @@ function Seat({ seat }: { seat: CommitteeSeat }) {
 	)
 
 	return seat.slug ? (
-		<Link href={`/members/${seat.slug}`} className='flex items-center gap-3 rounded-2xl border border-[var(--rule)] bg-[var(--paper)] p-2.5 pr-4 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'>
+		<Link href={`/members/${seat.slug}`} className='flex items-center gap-3 rounded-2xl border border-[var(--rule)] bg-[var(--paper)] p-2.5 pr-4 transition duration-300 hover:-translate-y-0.5'>
 			{body}
 		</Link>
 	) : (

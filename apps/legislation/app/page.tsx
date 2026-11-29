@@ -224,7 +224,7 @@ export default function HomePage() {
 								</Link>
 							</div>
 						</div>
-						<div className='flex min-w-0 flex-col justify-center rounded-[var(--dv-r)] bg-[var(--paper)] p-5 shadow-[0_20px_44px_-34px_rgba(0,0,0,0.45)] lg:p-7'>
+						<div className='flex min-w-0 flex-col justify-center rounded-[var(--dv-r)] bg-[var(--paper)] p-5 lg:p-7'>
 							<BillFunnel slices={funnel} total={totalBills} />
 						</div>
 					</div>

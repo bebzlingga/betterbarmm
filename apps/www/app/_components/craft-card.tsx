@@ -13,7 +13,7 @@ export function CraftCard({ c, replace = false, plain = false }: { c: Craft; rep
 	const img = c.images[0]
 	return (
 		<div
-			className={`bb-frame group relative ${plain ? 'bg-transparent!' : 'h-full overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)]! transition duration-300 hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_24px_48px_-30px_rgba(0,0,0,0.5)]'}`}
+			className={`bb-frame group relative ${plain ? 'bg-transparent!' : 'h-full overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)]! transition duration-300 hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'}`}
 		>
 			<Link href={`/crafts/${c.slug}`} replace={replace} className='block'>
 				<span className={`relative block aspect-[4/3] overflow-hidden bg-[var(--paper-2)] ${plain ? 'rounded-2xl' : ''}`}>

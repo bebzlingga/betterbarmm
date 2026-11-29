@@ -122,7 +122,7 @@ export function Figures({
 				</div>
 				<dl className='mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4'>
 					{items.map((item) => (
-						<div key={item.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)]'>
+						<div key={item.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6'>
 							{item.series && years ? <Spark series={item.series} years={years} /> : null}
 							<dd className='num font-[family-name:var(--font-display)] text-[clamp(1.75rem,3vw,2.35rem)] font-extrabold leading-none tracking-[-0.035em] text-[var(--ink)]'>
 								{item.value}

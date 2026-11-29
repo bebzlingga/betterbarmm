@@ -77,7 +77,7 @@ function JournalCard({ journal }: { journal: Journal }) {
 		<li>
 			<Link
 				href={`/journal/${journal.key}`}
-				className='group flex h-full min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+				className='group flex h-full min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 			>
 				<div className='flex flex-1 flex-col p-6'>
 					<p className='flex flex-wrap items-center gap-x-2.5 gap-y-1.5'>

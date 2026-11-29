@@ -125,7 +125,7 @@ function CommitteeCard({ committee, index }: { committee: Committee; index: numb
 			   from the edge and the line got shorter on the screen with the least room
 			   for it. From `sm`, where two cards share a row and a card needs its own
 			   edges, the padding comes back. */
-			className='row-in group relative flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+			className='row-in group relative flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 		>
 			<div className='flex flex-1 flex-col p-6 sm:p-7'>
 			<CommitteeIcon name={committee.name} className='mb-5 size-12 transition duration-300 group-hover:bg-[var(--accent)] group-hover:text-white' />

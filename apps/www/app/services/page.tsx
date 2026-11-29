@@ -93,7 +93,7 @@ export default async function ServicesPage({ searchParams }: { searchParams: Pro
 const KIND: Record<Office['kind'], string> = { office: 'Office', ministry: 'Ministry', attached: 'Attached' }
 const badge = 'inline-block rounded-full px-2.5 py-0.5 font-mono text-[0.5625rem] font-bold uppercase tracking-[0.12em]'
 const card =
-	'group relative flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+	'group relative flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 
 /** An office's acronym, what kind of office it is, and anything else said of it, as badges, as the Directory draws them. */
 function Badges({ o, extra }: { o: Office; extra?: React.ReactNode }) {

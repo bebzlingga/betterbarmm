@@ -55,7 +55,7 @@ function OfficeCard({
 	return (
 		<li
 			id={id}
-			className='group relative flex scroll-mt-[calc(var(--site-header-h)+1rem)] flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+			className='group relative flex scroll-mt-[calc(var(--site-header-h)+1rem)] flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 		>
 			{/* The office's mark, large, on the card's own ground. */}
 			<div className='tv-wash relative grid h-32 place-items-center'>
@@ -306,7 +306,7 @@ export function DirectoryIndex() {
 													<li
 														key={m.rosterName}
 														id={memberId(m)}
-														className='group relative flex scroll-mt-[calc(var(--site-header-h)+1rem)] flex-col items-center overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] px-4 pb-5 pt-6 text-center transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+														className='group relative flex scroll-mt-[calc(var(--site-header-h)+1rem)] flex-col items-center overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] px-4 pb-5 pt-6 text-center transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 													>
 														<Emblem image={memberPortrait(m)} name={m.fullName} portrait className='size-24 rounded-full text-[1rem] ring-4 ring-[color-mix(in_srgb,var(--accent)_10%,var(--paper))]' />
 														<Link scroll={false} href={`/directory/member/${memberId(m)}`} className='mt-4 font-[family-name:var(--font-display)] text-[1.0625rem] font-bold leading-snug tracking-[-0.015em] after:absolute after:inset-0 group-hover:text-[var(--accent)]'>

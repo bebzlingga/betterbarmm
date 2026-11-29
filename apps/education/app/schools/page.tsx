@@ -11,12 +11,12 @@ export const metadata: Metadata = {
 }
 
 /** A field as a pill (user decision: the travel look). */
-const FIELD = 'h-12 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 font-[family-name:var(--font-body)] text-[0.9375rem] font-normal normal-case tracking-normal text-[var(--ink)] shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)] outline-none focus:border-[var(--ink)]'
+const FIELD = 'h-12 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-5 font-[family-name:var(--font-body)] text-[0.9375rem] font-normal normal-case tracking-normal text-[var(--ink)] outline-none focus:border-[var(--ink)]'
 /** A total of the figures there are, skipping the ones a school does not have. */
 const sum = (xs: (number | null | undefined)[]) => xs.reduce<number>((n, x) => n + (x ?? 0), 0)
 
 const LABEL = 'flex flex-col gap-1.5 pl-1 font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
-const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'
+const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'
 
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
@@ -135,7 +135,7 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
 											{a.total.toLocaleString('en-PH')} {a.total === 1 ? 'school' : 'schools'} in {a.towns.length} {a.towns.length === 1 ? 'municipality' : 'municipalities'}
 										</span>
 									</h2>
-									<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-34px_rgba(0,0,0,0.4)]'>
+									<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 										<table className='w-full min-w-[46rem] border-collapse text-left'>
 											<thead>
 												<tr className='border-b border-[var(--rule)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))]'>
@@ -187,7 +187,7 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
 								</h2>
 								{/* Each school as a row (user decision: a table): what it teaches, who runs it, its learners, and where DepEd
 								    files them, its teachers and classrooms. */}
-								<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-34px_rgba(0,0,0,0.4)]'>
+								<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 									<table className='w-full min-w-[56rem] border-collapse text-left'>
 										<thead>
 											<tr className='border-b border-[var(--rule)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))]'>

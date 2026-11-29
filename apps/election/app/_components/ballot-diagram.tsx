@@ -98,7 +98,7 @@ export function BallotDiagram({
 	const remaining = partyCount - shown.length
 
 	return (
-		<figure className='overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)]'>
+		<figure className='overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 			<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-[var(--rule)] bg-[var(--paper-2)] px-6 py-4 sm:px-8'>
 				<p className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.18em] text-[var(--ink)]'>
 					One ballot, two marks

@@ -171,7 +171,7 @@ export function FaqList() {
 		   answer opening in place under its question. */
 		<div className='mx-auto max-w-[64rem]'>
 			{groups.map((group, index) => (
-				<section key={group.title} id={`faq-${index}`} className='mt-8 scroll-mt-28 overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-34px_rgba(0,0,0,0.45)] first:mt-0'>
+				<section key={group.title} id={`faq-${index}`} className='mt-8 scroll-mt-28 overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] first:mt-0'>
 					<h2 className='flex items-center justify-between gap-4 border-b border-[var(--rule)] px-5 py-5 font-[family-name:var(--font-display)] text-[1.1875rem] font-bold tracking-[-0.015em] text-[var(--ink)] sm:px-6'>
 						{group.title}
 						<span className='num rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] px-2.5 py-0.5 text-[0.75rem] font-semibold text-[var(--accent)]'>{group.items.length}</span>

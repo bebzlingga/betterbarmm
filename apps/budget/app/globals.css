@@ -840,13 +840,11 @@ button[role='combobox'].w-full {
   padding-left: 1.25rem;
   padding-right: 2.75rem;
   font-weight: 500;
-  box-shadow: 0 10px 24px -20px rgba(0, 0, 0, 0.45);
   transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
 }
 button[role='combobox'].w-full:hover,
 button[role='combobox'].w-full[aria-expanded='true'] {
   border-color: color-mix(in srgb, var(--ink) 45%, var(--rule));
-  box-shadow: 0 14px 30px -20px rgba(0, 0, 0, 0.5);
 }
 button[role='combobox'].w-full > svg { right: 1.1rem; color: var(--accent); }
 ul[role='listbox'][popover] {
@@ -877,7 +875,6 @@ label > span.h-10.border:has(> input[type='search']) {
   border-radius: 999px;
   background: var(--paper);
   padding-inline: 1.25rem;
-  box-shadow: 0 10px 24px -20px rgba(0, 0, 0, 0.45);
 }
 
 /* ---- Rounded cards, and warm bands ---- */
@@ -893,7 +890,6 @@ label > span.h-10.border:has(> input[type='search']) {
 a.tv-card:hover,
 .tv-card:has(a.tv-card-link:hover) {
   border-color: color-mix(in srgb, var(--ink) 30%, var(--rule));
-  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.45);
   transform: translateY(-2px);
 }
 .tv-ask,
@@ -970,7 +966,6 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 .filter-trigger,
 .chip-field { border-radius: 999px; padding-inline: 1.25rem; }
 .finder-field,
-.filter-trigger { box-shadow: 0 10px 24px -20px rgba(0, 0, 0, 0.45); }
 .chip-field[aria-pressed='true'] { border-color: var(--accent); background: var(--accent); color: #fff; }
 .rank-track, .rank-bar, .split-bar { border-radius: 999px; }
 .disclose[open] { border-radius: var(--dv-r); }
@@ -984,7 +979,6 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
   border: 1px solid var(--rule);
   border-radius: var(--dv-r);
   background: var(--paper);
-  box-shadow: 0 18px 40px -34px rgba(0, 0, 0, 0.4);
 }
 .bt-table > thead > tr > th {
   border-bottom: 1px solid var(--rule);

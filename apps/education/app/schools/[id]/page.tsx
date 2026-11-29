@@ -86,7 +86,7 @@ export default async function SchoolPage({ params }: Props) {
 			<section className='bb-container dv-section'>
 				<div className='grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-12'>
 					<div>
-						<dl className='divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] px-6 py-2 sm:px-8'>
+						<dl className='divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-6 py-2 sm:px-8'>
 							{facts.map(([k, v]) => (
 								<div key={k} className='grid gap-1 py-3.5 sm:grid-cols-[8rem_1fr]'>
 									<dt className='text-[0.6875rem] font-semibold uppercase leading-6 tracking-[0.12em] text-[var(--accent)]'>{k}</dt>
@@ -146,7 +146,7 @@ export default async function SchoolPage({ params }: Props) {
 
 			{history ? (
 				<section className='bb-container pb-[clamp(4rem,8vw,7rem)]'>
-					<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] max-w-[56rem] p-7 sm:p-10'>
+					<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] max-w-[56rem] p-7 sm:p-10'>
 						<h2 className='dv-title flex items-center gap-3'>
 							<span className='grid size-11 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)]'>
 								<ScrollIcon size={20} weight='duotone' aria-hidden='true' />
@@ -216,7 +216,7 @@ export default async function SchoolPage({ params }: Props) {
 							const years = [...counts].reverse()
 							const top = Math.max(...years.map(([, n]) => n))
 							return (
-								<div className='mt-10 flex items-end gap-3 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] px-5 pb-5 pt-8 sm:gap-8 sm:px-10 sm:pb-8 lg:mt-12'>
+								<div className='mt-10 flex items-end gap-3 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-5 pb-5 pt-8 sm:gap-8 sm:px-10 sm:pb-8 lg:mt-12'>
 									{years.map(([label, n], i) => {
 										const old = label === '2012–13' || label === '2015–16'
 										const gap = old && years[i + 1] && !(years[i + 1]![0] === '2012–13' || years[i + 1]![0] === '2015–16')
@@ -250,7 +250,7 @@ export default async function SchoolPage({ params }: Props) {
 					<p className='dv-lede'>As the crow flies, among the schools pinned where they stand.</p>
 					<ul className='mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4'>
 						{nearby.map(({ school: s, km }) => (
-							<li key={s.id} className='flex items-start justify-between gap-4 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] p-5'>
+							<li key={s.id} className='flex items-start justify-between gap-4 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5'>
 								<span>
 									<Link href={`/schools/${s.id}`} className='rule-link text-[0.875rem] font-semibold'>
 										{s.name}
@@ -274,7 +274,7 @@ export default async function SchoolPage({ params }: Props) {
 					</h2>
 					<ul className='mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4'>
 						{neighbours.map((s) => (
-							<li key={s.id} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] p-5'>
+							<li key={s.id} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5'>
 								<Link href={`/schools/${s.id}`} className='rule-link text-[0.875rem] font-semibold'>
 									{s.name}
 								</Link>

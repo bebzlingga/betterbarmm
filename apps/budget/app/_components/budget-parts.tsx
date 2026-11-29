@@ -129,7 +129,7 @@ export function StatRow({
 				{stats.map((stat, i) => (
 					<div
 						key={stat.label}
-						className={`flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] lg:min-w-[12rem] lg:flex-1 lg:p-6 ${i === 0 ? 'col-span-2 lg:flex-[2]' : ''}`}
+						className={`flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 lg:min-w-[12rem] lg:flex-1 lg:p-6 ${i === 0 ? 'col-span-2 lg:flex-[2]' : ''}`}
 					>
 						<dt className='order-2 mt-2 text-[0.78125rem] leading-[1.5] text-[var(--ink-3)]'>{stat.label}</dt>
 						<dd className='money order-1 font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.4vw,2.125rem)] font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)]'>

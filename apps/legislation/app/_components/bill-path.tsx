@@ -40,7 +40,7 @@ export function BillPath({
 						id: step.label,
 						tone: step.tone,
 						content: (
-							<div className={`rounded-[var(--dv-r)] border bg-[var(--paper)] p-6 sm:p-7 ${step.publicAction ? 'border-[var(--accent)] shadow-[0_24px_50px_-34px_rgba(138,36,24,0.55)]' : 'border-[var(--rule)]'}`}>
+							<div className={`rounded-[var(--dv-r)] border bg-[var(--paper)] p-6 sm:p-7 ${step.publicAction ? 'border-[var(--accent)]' : 'border-[var(--rule)]'}`}>
 								{/* No "step N of 7" caption: the dot, the spine, and the order
 								    down the page already say where a step sits. */}
 								<h3 className='flex flex-wrap items-center gap-3 font-[family-name:var(--font-display)] text-[1.5rem] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)]'>

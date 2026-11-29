@@ -105,7 +105,7 @@ export function LguFigures({ figures, className = '' }: { figures: LguFigure[]; 
 			{figures.map((figure) => (
 				<StaggerItem
 					key={figure.label}
-					className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] lg:p-6'
+					className='flex min-w-0 flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 lg:p-6'
 				>
 					<div className='flex items-start justify-between gap-3'>
 						<p className='text-[0.65625rem] font-semibold uppercase leading-4 tracking-[0.12em] text-[var(--accent)]'>{figure.label}</p>

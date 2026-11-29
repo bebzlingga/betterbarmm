@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const H2 = 'mt-5 font-[family-name:var(--font-display)] text-[1.375rem] font-bold leading-tight tracking-[-0.025em] text-[var(--ink)]'
 /** Each source on a rounded card with its icon (user decision: the travel look). */
-const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-9'
+const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 sm:p-9'
 const ICON_TILE = 'grid size-11 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)]'
 const P = 'mt-4 text-[0.9375rem] leading-7 text-[var(--ink-2)]'
 

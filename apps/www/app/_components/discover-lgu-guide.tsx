@@ -95,7 +95,7 @@ function Directory() {
 		<Rise delay={0.1} distance={16}>
 			<a
 				href='/soon'
-				className='tv-card group relative mt-14 !flex-col gap-8 !p-9 transition lg:!flex-row lg:items-center lg:justify-between lg:!p-12 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)]'
+				className='tv-card group relative mt-14 !flex-col gap-8 !p-9 transition lg:!flex-row lg:items-center lg:justify-between lg:!p-12 hover:-translate-y-0.5'
 			>
 				<div className='max-w-xl'>
 					<p className='font-[family-name:var(--font-display)] text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent)]'>The workspace</p>

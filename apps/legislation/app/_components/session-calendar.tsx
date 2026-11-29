@@ -87,7 +87,7 @@ function NextUp({ data, today }: { data: CalendarData; today: string | null }) {
 	const longest = data.sittings.slice(1).reduce((m, s, i) => Math.max(m, between(data.sittings[i]!.end, s.start) - 1), 0)
 
 	return (
-		<div className='relative z-10 -mt-14 grid overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_30px_60px_-40px_rgba(0,0,0,0.45)] lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]'>
+		<div className='relative z-10 -mt-14 grid overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]'>
 			<div className='p-6 sm:p-8'>
 				<p className='bb-label'>{now ? 'Sitting now' : next || !today ? 'Next sitting' : 'The session has closed'}</p>
 				<p className='mt-4 min-h-[1.1em] text-[clamp(2rem,5vw,3.25rem)] font-extrabold leading-[1.05] tracking-[-0.03em]'>

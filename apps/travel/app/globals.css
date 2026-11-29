@@ -137,7 +137,6 @@
 /* In the Discover look (user decision): rounded, and a link lifts a little on its way to the reader. */
 a.tv-card:hover {
   border-color: color-mix(in srgb, var(--ink) 30%, var(--rule));
-  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.45);
   transform: translateY(-2px);
 }
 

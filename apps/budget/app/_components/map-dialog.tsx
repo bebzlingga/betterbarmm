@@ -174,7 +174,7 @@ export function MapDialog({
 
 				<div className='grid min-h-0 flex-1 lg:grid-cols-[24rem_minmax(0,1fr)]'>
 					<MapList className='order-2 bg-[#f6f1ea] lg:order-1 [:root[data-theme=dark]_&]:bg-[var(--paper-2)]' head={<MapListHead count={places.length} noun='places' />}>
-						<div className='mx-4 mb-3 mt-1 rounded-[1.1rem] bg-[var(--paper)] px-5 py-4 shadow-[0_12px_30px_-24px_rgba(0,0,0,0.4)]'>
+						<div className='mx-4 mb-3 mt-1 rounded-[1.1rem] bg-[var(--paper)] px-5 py-4'>
 							<p className='text-[0.8125rem] leading-[1.7] text-[var(--ink-2)]'>
 								<strong className='text-[var(--ink)]'>{count.placed}</strong> of the {count.all} projects are on the map: {count.atBarangay} on the
 								barangay the Act names, {count.placed - count.atBarangay} on their town’s centre, paler, where only the town is named.

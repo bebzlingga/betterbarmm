@@ -23,7 +23,7 @@ export function FlightSearch({ origins, destinations }: { origins: Option[]; des
 				event.preventDefault()
 				window.open(flightSearchUrl(from, to, date || undefined, adults), '_blank', 'noopener')
 			}}
-			className='grid gap-px overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--rule)] shadow-[0_18px_40px_-30px_rgba(0,0,0,0.4)] sm:grid-cols-2 lg:grid-cols-[1fr_auto_1fr_11rem_8rem_auto]'
+			className='grid gap-px overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--rule)] sm:grid-cols-2 lg:grid-cols-[1fr_auto_1fr_11rem_8rem_auto]'
 		>
 			<label className='bg-[var(--paper)] px-7 py-5'>
 				<span className='tv-kind block'>From</span>

@@ -340,7 +340,7 @@ function Categories({ categories, entries, onOpen }: { categories: Choice[]; ent
 							<button
 								type='button'
 								onClick={() => onOpen(c.id)}
-								className='group flex h-full w-full min-w-0 cursor-pointer flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-4 text-left transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_18px_40px_-28px_rgba(0,0,0,0.45)] sm:p-5'
+								className='group flex h-full w-full min-w-0 cursor-pointer flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-4 text-left transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] sm:p-5'
 							>
 								{/* On a phone the icon sits beside the name, so a card is a row and not a block. */}
 								<span className='flex items-center gap-3 sm:items-start sm:justify-between'>

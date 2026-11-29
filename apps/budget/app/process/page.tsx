@@ -156,7 +156,7 @@ export default function ProcessPage() {
 						<li key={phase.phase}>
 							<a
 								href={`#${slug(phase.phase)}`}
-								className='group flex h-full flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)] hover:shadow-[0_20px_40px_-26px_rgba(0,0,0,0.35)]'
+								className='group flex h-full flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)]'
 							>
 								<span className='flex flex-1 flex-col p-5 sm:p-6'>
 									<span className='num text-[2.25rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--accent)]'>{String(index + 1).padStart(2, '0')}</span>

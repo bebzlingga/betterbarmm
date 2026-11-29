@@ -156,7 +156,7 @@ export function NoticesExplorer({
 				</div>
 			)}
 			{/* A table (user decision): one row a notice, on a rounded card with its head on a warm tint. */}
-			<div className={data && !pending ? 'overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-34px_rgba(0,0,0,0.4)]' : 'hidden'}>
+			<div className={data && !pending ? 'overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]' : 'hidden'}>
 				<table className='w-full min-w-[46rem] border-collapse text-left'>
 					<thead>
 						<tr className='border-b border-[var(--rule)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))]'>

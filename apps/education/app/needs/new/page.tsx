@@ -66,7 +66,7 @@ export default async function PostNeedPage({ searchParams }: { searchParams: Pro
 						</form>
 						{words.length ? (
 							matches.length ? (
-								<ul className='mt-6 divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] px-5'>
+								<ul className='mt-6 divide-y divide-[var(--rule-soft)] rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-5'>
 									{matches.map((s) => (
 										<li key={s.id}>
 											<Link href={`/needs/new?school=${s.id}`} className='group flex items-baseline justify-between gap-4 py-3'>

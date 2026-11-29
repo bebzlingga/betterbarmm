@@ -388,7 +388,7 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 			{record.journey.length > 0 ? (
 				<div className='tv-wash'>
 					<div className='bb-container py-10 lg:py-12'>
-						<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-3 py-7 shadow-[0_18px_40px_-34px_rgba(0,0,0,0.45)] sm:px-6'>
+						<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-3 py-7 sm:px-6'>
 							<JourneyList stages={record.journey} />
 						</div>
 					</div>

@@ -259,7 +259,7 @@ export function MemberBrowser({ dataset }: { dataset: RosterDataset }) {
 									if (event.key === 'Escape') setQuery('')
 								}}
 								placeholder='Search members by name, role, or province'
-								className='field field-search !h-12 !rounded-full !pl-10 shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)]'
+								className='field field-search !h-12 !rounded-full !pl-10'
 							/>
 						</label>
 
@@ -270,7 +270,7 @@ export function MemberBrowser({ dataset }: { dataset: RosterDataset }) {
 							<select
 								value={sort}
 								onChange={(event) => setSort(event.target.value as SortKey)}
-								className='field field-select !h-12 cursor-pointer appearance-none !rounded-full !pl-5 shadow-[0_10px_24px_-20px_rgba(0,0,0,0.45)]'
+								className='field field-select !h-12 cursor-pointer appearance-none !rounded-full !pl-5'
 							>
 								{SORT_OPTIONS.map((option) => (
 									<option key={option.value} value={option.value}>

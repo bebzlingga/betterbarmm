@@ -31,7 +31,7 @@ const audiences = [...all.flatMap((x) => x.for).reduce((m, a) => m.set(a, (m.get
 	.sort((a, b) => b[1] - a[1])
 
 /** A rounded card and its icon tile (user decision: the travel look). */
-const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)]'
+const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'
 const ICON_TILE = 'grid size-11 shrink-0 place-items-center rounded-2xl bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)]'
 
 const forLine = (x: Offer) => `For ${x.for.map((a) => AUDIENCE[a] ?? a).join(', ').toLowerCase()}`

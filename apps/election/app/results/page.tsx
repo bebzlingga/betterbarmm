@@ -284,7 +284,7 @@ export default function ResultsPage() {
 				    out — which is the only place a reader can see that UBJP took
 				    every reserved seat and still finished second. */}
 				<Rise delay={0.16} distance={14}>
-					<div className='mt-16 overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8 !pb-3'>
+					<div className='mt-16 overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8 !pb-3'>
 						<table className='w-full min-w-[42rem] border-collapse text-left'>
 							<thead>
 								<tr className='border-b border-[var(--brass-line)]'>
@@ -364,7 +364,7 @@ export default function ResultsPage() {
 
 				<div className='mt-12 grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-16'>
 					<Rise distance={14}>
-						<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+						<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'>
 						<OutcomeBar
 							blocs={tracks}
 							total={totalSeats}
@@ -374,7 +374,7 @@ export default function ResultsPage() {
 					</Rise>
 
 					<Rise delay={0.12} distance={14}>
-						<dl className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8 !py-2'>
+						<dl className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8 !py-2'>
 							{[
 								{
 									term: 'Chief Minister',
@@ -426,7 +426,7 @@ export default function ResultsPage() {
 					    against the thirty-six per cent that won them. */}
 					<div className='mt-12 grid gap-x-12 gap-y-14 lg:grid-cols-[1fr_1fr]'>
 						<Rise distance={14}>
-							<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+							<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'>
 								<p className='bb-label'>How the region voted</p>
 								<div className='mt-6'>
 									{proportional.parties.map((party) => (
@@ -467,7 +467,7 @@ export default function ResultsPage() {
 						</Rise>
 
 						<Rise delay={0.12} distance={14}>
-							<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 shadow-[0_18px_40px_-32px_rgba(0,0,0,0.45)] sm:p-8'>
+							<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'>
 								<p className='bb-label'>Who takes the seats</p>
 								{/* The names the party vote actually sends. A proportional
 								    result is a share until somebody's name is on it, and this

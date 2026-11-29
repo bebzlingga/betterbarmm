@@ -303,7 +303,7 @@ export function CandidateBrowser({ rows }: { rows: CandidateRow[] }) {
           {sectoralSections.length > 0 ? (
             <div className="grid gap-5 md:grid-cols-2">
               {sectoralSections.map((section) => (
-                <div key={`sector-${section.sector}`} className="rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-34px_rgba(0,0,0,0.45)] sm:p-6">
+                <div key={`sector-${section.sector}`} className="rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6">
                   <div className="flex items-center justify-between gap-3 border-b border-[var(--rule)] pb-3">
                     <div className="flex min-w-0 items-center gap-2">
                       <h3 className="item-title item-title-strong truncate">{section.sector}</h3>
@@ -342,7 +342,7 @@ export function CandidateBrowser({ rows }: { rows: CandidateRow[] }) {
 
               <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
                 {area.districts.map((district) => (
-                  <div key={`${area.area}-${district.district}`} className="rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_18px_40px_-34px_rgba(0,0,0,0.45)] sm:p-6">
+                  <div key={`${area.area}-${district.district}`} className="rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6">
                     <div className="flex items-baseline justify-between gap-3 border-b border-[var(--rule)] pb-3">
                       <h4 className="truncate font-mono text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-[var(--brass)]">
                         {district.district}

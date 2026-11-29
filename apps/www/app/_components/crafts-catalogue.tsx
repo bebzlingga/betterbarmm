@@ -79,7 +79,7 @@ export function CraftsCatalogue() {
 			{/* The region's own catalogue of the same heritage, read before anything else here. */}
 			<section aria-labelledby='pusaka' className='tv-wash'>
 				<div className='bb-container dv-section'>
-					<div className='grid items-start gap-8 overflow-hidden rounded-[1.5rem] border border-[var(--rule)] bg-[var(--paper)] p-5 shadow-[0_24px_50px_-34px_rgba(0,0,0,0.45)] sm:p-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12 lg:p-9'>
+					<div className='grid items-start gap-8 overflow-hidden rounded-[1.5rem] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12 lg:p-9'>
 						<a href={PUSAKA.pdf} target='_blank' rel='noreferrer' className='group block overflow-hidden rounded-2xl'>
 							{/* eslint-disable-next-line @next/next/no-img-element */}
 							<img

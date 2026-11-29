@@ -81,7 +81,7 @@ export default function CataloguePage() {
 							return (
 								<li
 									key={d.slug}
-									className='group relative flex flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] hover:shadow-[0_24px_48px_-30px_rgba(0,0,0,0.5)]'
+									className='group relative flex flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 								>
 									{/* The head: the dataset's own colour washed across, its glyph, and how much is in it. */}
 									<div
