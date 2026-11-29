@@ -68,6 +68,13 @@ const ACTS = YEARS.map((fy) => {
 	}
 })
 
+/* FY 2027 has no Act yet, so the class table shows it as coming (user decision). The Proposed Bangsamoro Budget
+   has not been published, and with two session days left in December the region starts 2027 on FY 2026's Act,
+   reenacted (BAA 84, s. 33). The one figure out is what the national budget proposal (DBM's NEP) allocates the
+   region: ₱104.2B block grant, ₱5B Special Development Fund, ₱6.4B share in taxes collected in BARMM. Source:
+   MindaNews, 29 Nov 2026. Not an Act, so it stays out of every total. */
+const NEXT = { year: 2027, nep: 115_600_000_000 }
+
 const SPAN = ACTS.reduce((sum, act) => sum + act.total, 0)
 const FIRST = ACTS[0]!
 const LATEST = ACTS[ACTS.length - 1]!
@@ -353,13 +360,11 @@ export default function CompositionPage() {
 					</ol>
 				</div>
 
-				<div className='mt-4 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-5 sm:px-6'>
-
-				<p aria-hidden='true' className='mb-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)] lg:hidden'>
+				<p aria-hidden='true' className='mt-6 mb-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)] lg:hidden'>
 					Swipe for every year &rarr;
 				</p>
-				<div className='overflow-x-auto lg:-mx-8 lg:px-8'>
-					<table className='bt-table w-full min-w-[46rem] text-[0.90625rem] lg:min-w-[54rem]'>
+				<div className='mt-4 overflow-x-auto'>
+					<table className='bt-table w-full min-w-[52rem] text-[0.90625rem] lg:min-w-[60rem]'>
 						<caption className='sr-only'>
 							Each Bangsamoro Act by expense class
 						</caption>
@@ -372,11 +377,18 @@ export default function CompositionPage() {
 									<th
 										key={act.year}
 										scope='col'
-										className='num py-4 pl-5 text-right font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
+										className='num whitespace-nowrap py-4 pl-5 text-right font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
 									>
 										FY {act.year}
 									</th>
 								))}
+								<th
+									scope='col'
+									className='num whitespace-nowrap py-4 pl-5 text-right font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-mute)]'
+								>
+									FY {NEXT.year}
+									<span className='mt-1 block font-mono text-[0.5625rem] tracking-[0.14em] text-[var(--brass)]'>Proposed</span>
+								</th>
 								<th
 									scope='col'
 									className='num py-4 pl-5 text-right font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--brass)]'
@@ -412,6 +424,9 @@ export default function CompositionPage() {
 												{short(act.totals[one.key])}
 											</td>
 										))}
+										<td className='py-5 pl-5 text-right' title='Awaiting the Proposed Bangsamoro Budget'>
+											<span className='rounded-full border border-[var(--rule)] px-2 py-0.5 font-mono text-[0.5625rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-mute)]'>Soon</span>
+										</td>
 										<td className='num py-5 pl-5 text-right text-[0.8125rem] font-semibold tabular-nums text-[var(--ink)]'>
 											{short(across)}
 										</td>
@@ -433,6 +448,12 @@ export default function CompositionPage() {
 										{short(act.total)}
 									</td>
 								))}
+								<td
+									className='num py-5 pl-5 text-right text-[0.8125rem] font-semibold tabular-nums text-[var(--ink-3)]'
+									title={`${peso(NEXT.nep)} allocated to BARMM in the national budget proposal`}
+								>
+									{short(NEXT.nep)}
+								</td>
 								<td className='num py-5 pl-5 text-right text-[0.8125rem] font-semibold tabular-nums text-[var(--accent)]'>
 									{short(SPAN)}
 								</td>
@@ -440,7 +461,12 @@ export default function CompositionPage() {
 						</tfoot>
 					</table>
 				</div>
-				</div>
+				<p className='mt-5 text-[0.75rem] leading-6 text-[var(--ink-3)]'>
+					FY {NEXT.year} is coming once the Proposed Bangsamoro Budget is published. Until then its total is what the
+					national budget proposal allocates the region: a ₱104.2B block grant, the ₱5B Special Development Fund and a ₱6.4B
+					share in taxes collected in BARMM (MindaNews, 29 November 2026). It is not an Act, so it is left out of the total.
+					With 2 session days left in December, the region starts {NEXT.year} on the FY {LATEST.year} Act, reenacted.
+				</p>
 			</section>
 
 			{/* A fifth of an Act sitting outside every ministry qualifies every

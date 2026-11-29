@@ -105,7 +105,7 @@ export function brain() {
 		{ id: 'jo', label: 'Jo', kind: 'jo', note: 'The assistant on every page. She reads the records the workspaces publish, and answers from them; a figure she gives is one a record holds.', href: '/jo' },
 
 		{ id: 'w-legislation', label: 'Legislation', kind: 'workspace', note: 'Every act, bill and resolution of the Bangsamoro Parliament, read and explained, and the Local Governance Code rule by rule.', href: 'https://legislation.betterbarmm.com' },
-		{ id: 'w-budget', label: 'Budget', kind: 'workspace', note: 'The region’s appropriations year by year, office by office, with what each act puts conditions on.', href: 'https://budget.betterbarmm.com' },
+		{ id: 'w-budget', label: 'Budget', kind: 'workspace', note: 'The region’s appropriations year by year, office by office, with what each act puts conditions on; FY 2027 shown as proposed (₱115.6B in the national budget proposal) until its Act is published.', href: 'https://budget.betterbarmm.com' },
 		{ id: 'w-election', label: 'Election', kind: 'workspace', note: 'The September 2026 parliamentary election: every party, every seat, every district race.', href: 'https://election.betterbarmm.com' },
 		{ id: 'w-lgu', label: 'Local Government', kind: 'workspace', note: 'Every province, town and barangay: who governs it, what it collects and spends, and how it was audited.', href: 'https://lgu.betterbarmm.com' },
 		{ id: 'w-procurement', label: 'Procurement', kind: 'workspace', note: 'What every BARMM office set out to buy on PhilGEPS since 2019, and who won the contracts.', href: 'https://procurement.betterbarmm.com' },
