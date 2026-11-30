@@ -28,8 +28,25 @@ def load():
     data['items'].sort(key=lambda i: i.get('published_at') or '', reverse=True)
     return data
 
+def merge(items):
+    """One story per address. A Google News copy whose link resolve_links.py swapped for the outlet's can land on a
+    story the outlet's own feed already brought: the copy with the outlet's teaser stays, and keeps the other's
+    Google link as `via`, so the fetch still knows it."""
+    groups = {}
+    for item in items:
+        groups.setdefault(item['url'], []).append(item)
+    out = []
+    for group in groups.values():
+        best = max(group, key=lambda i: len(i.get('summary') or ''))
+        via = next((i['via'] for i in group if i.get('via')), None)
+        if via and not best.get('via'):
+            best['via'] = via
+        out.append(best)
+    return out
+
 def save(data):
     os.makedirs(WEEKS, exist_ok=True)
+    data['items'] = merge(data['items'])
     weeks = {}
     for item in data['items']:
         weeks.setdefault(monday(item['published_at']), []).append(item)
@@ -47,4 +64,7 @@ if __name__ == '__main__':
     assert before == {f: open(os.path.join(WEEKS, f)).read() for f in os.listdir(WEEKS)}, 'a load and save changed the files'
     for f in before:
         assert all(monday(i['published_at']) == f[:-5] for i in json.load(open(os.path.join(WEEKS, f)))['items']), f
+    assert len({i['url'] for i in data['items']}) == len(data['items']), 'two stories share an address'
+    a, b = {'url': 'u', 'summary': '', 'via': 'g'}, {'url': 'u', 'summary': 'teaser'}
+    assert merge([a, b]) == [{'url': 'u', 'summary': 'teaser', 'via': 'g'}], 'merge keeps the teaser and the Google link'
     print('ok:', len(data['items']), 'stories in', len(before), 'weeks')

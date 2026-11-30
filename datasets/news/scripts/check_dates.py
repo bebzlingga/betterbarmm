@@ -24,6 +24,9 @@ NOT_NEWS = ('volcanodiscovery.com', 'frontiersin.org')
 STAMP = re.compile(r'(?:article:published_time|datePublished|"pubdate"|name="date")[^0-9]{0,40}(20\d\d-\d\d-\d\d(?:[T ]\d\d:\d\d(?::\d\d)?(?:\.\d+)?(?:Z|[+-]\d\d:?\d\d)?)?)')
 OWN = re.compile(r'property="article:published_time"[^>]*content="(20\d\d-\d\d-\d\d[^"]*)"|content="(20\d\d-\d\d-\d\d[^"]*)"[^>]*property="article:published_time"')
 MANILA = timezone(timedelta(hours=8))
+# GMA Regional TV's JSON-LD labels Manila's clock as UTC ("18:58:29+00:00" for 6:58 pm), which put its stories 8
+# hours late; the line its page shows, "Published November 25,2026 06:58:29 PM", is Manila's and is read instead.
+SHOWN = re.compile(r'Published ([A-Z][a-z]+ \d{1,2}, ?\d{4} \d{1,2}:\d\d:\d\d [AP]M)')
 
 data = store.load()
 data.setdefault('dropped', [])
@@ -50,6 +53,9 @@ def page_stamp(url):
         req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html'})
         with urllib.request.urlopen(req, timeout=20) as r:
             page = r.read(600_000).decode('utf-8', 'replace')
+        shown = SHOWN.search(page) if 'gmanetwork.com/regionaltv/' in url else None
+        if shown:
+            return datetime.strptime(shown.group(1).replace(', ', ','), '%B %d,%Y %I:%M:%S %p').replace(tzinfo=MANILA)
         # The page's own tag first (article:published_time sits in its head); a datePublished can belong to a related story.
         own = OWN.search(page)
         if own:

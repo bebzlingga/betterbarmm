@@ -91,7 +91,7 @@ export function RegionBand({ index = '03' }: { index?: string }) {
 					<Rise delay={0.2} distance={14}>
 						<p className='max-w-md bb-body text-[var(--ink-2)] lg:text-right'>
 							BARMM is the only autonomous region in the Philippines with its own parliament. On{' '}
-							{bangsamoroParliament.electionDay} its voters elect all {bangsamoroParliament.totalSeats} members for the
+							{bangsamoroParliament.electionDay} its voters elected all {bangsamoroParliament.totalSeats} members for the
 							first time.
 						</p>
 					</Rise>

@@ -94,8 +94,9 @@ export const provinces: AreaSummary[] = Object.entries(PROVINCE_NAMES).map(([slu
 
 export const region = summarize('barmm', 'BARMM', 'barmm', barangays, null)
 
-/** The region's barangays as PSA's code lists them today (2,185). The hazard maps measure the 2,182 the
- *  boundary file draws; three Special Geographic Area barangays were made or moved after it. */
+/** The region's barangays as the Directory lists them (2,185). The hazard maps measure the 2,182 the
+ *  boundary file draws: Marawi's Angoyao, Sultan Corobong and Sultan Panoroganan have no PSA code and no
+ *  boundary in it, so they have no measure. */
 export const officialBarangays = lguFile.totals.barangays as number
 
 /** Share of an area's land in a hazard's class (0-based), or in medium and high together. */

@@ -71,7 +71,7 @@ export type BangsamoroSeatBlock = {
  *
  * Sulu is absent rather than listed at zero. The Supreme Court excluded it
  * from BARMM, so it is not a constituency with no seats — it is not a
- * constituency. Where that matters historically, the History timeline says so.
+ * constituency.
  */
 export const bangsamoroDistrictSeats: BangsamoroSeatBlock[] = [
 	{ constituency: 'Lanao del Sur', seats: 9 },
@@ -93,7 +93,7 @@ export const bangsamoroParliament = {
 	electionDay: 'September 14, 2026',
 	source: {
 		label: 'BetterBARMM election dataset',
-		href: '/soon',
+		href: 'https://election.betterbarmm.com/results',
 	},
 } as const
 
@@ -107,7 +107,7 @@ export const discoverBarmmTopics: DiscoverBarmmTopic[] = [
 		sections: [
 			'What followed was a long cycle of deals that fell short. The Tripoli Agreement in 1976 promised autonomy and did not deliver it; the first autonomous region, set up at the end of the 1980s, arrived with powers thinner than the ones being demanded; a final peace deal with the MNLF in 1996 left the underlying question open. In 2008 an agreement on ancestral domain was struck down by the Supreme Court before it could be signed — which is why the map of what it would have covered is worth looking at.',
 			'The settlement that held was built in stages: a framework agreement in 2012, a comprehensive one in 2014, and a law in 2018. That law is the Bangsamoro Organic Law. It was ratified in plebiscites in 2019, and it did three things at once — it abolished the ARMM, drew the new region by asking each area whether it wanted to be in it, and created a parliament to govern what the vote produced.',
-			'The parliament that has governed since is a transitional one, appointed rather than elected, and it has spent the years since ratification building ministries, codes and budgets from very little. The first regular election is the moment that ends: the region stops being administered by an interim body and starts being governed by one the voters chose.',
+			'The parliament that governed from 2019 was a transitional one, appointed rather than elected, and it spent the years after ratification building ministries, codes and budgets from very little. The first regular election, on 14 September 2026, ended that: the elected Parliament first sat on 30 October 2026 and chose Abdulraof Macacua as Chief Minister, 51 votes to 27, and the region is now governed by a body the voters chose.',
 		],
 		references: [
 			{
@@ -193,17 +193,17 @@ export const discoverBarmmTopics: DiscoverBarmmTopic[] = [
 			{
 				era: '2019',
 				title: 'BARMM is ratified',
-				description: 'The Organic Law went to the people in a two-part plebiscite in January and February 2019. Voters ratified it, and additional areas — including Cotabato City and dozens of towns — voted to join. The Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) formally replaced the ARMM, and the Bangsamoro Transition Authority (BTA) was inaugurated with MILF chair Ahod "Al Haj Murad" Ebrahim as interim chief minister.',
+				description: 'The Organic Law went to the people in a two-part plebiscite in January and February 2019. Voters ratified it, and additional areas — Cotabato City and 63 barangays of Cotabato province, today’s Special Geographic Area — voted to join. The Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) formally replaced the ARMM, and the Bangsamoro Transition Authority (BTA) was inaugurated with MILF chair Ahod "Al Haj Murad" Ebrahim as interim chief minister.',
 			},
 			{
-				era: '2019–2025',
+				era: '2019–2026',
 				title: 'Building the institutions',
-				description: 'The transition was about turning a peace agreement into a working government. That meant decommissioning thousands of MILF combatants and their weapons, running normalization and development programs in former conflict zones, and building the machinery of a region almost from scratch — ministries, a bureaucracy, budgets, an electoral code, and an administrative code. Because the task was so large, the transition period was extended to 2025.',
+				description: 'The transition was about turning a peace agreement into a working government. That meant decommissioning thousands of MILF combatants and their weapons, running normalization and development programs in former conflict zones, and building the machinery of a region almost from scratch — ministries, a bureaucracy, budgets, an electoral code, and an administrative code. Because the task was so large, the transition period was extended to 2025, and the first election was then reset more than once, so the appointed Transition Authority governed until October 2026.',
 			},
 			{
 				era: 'September 14, 2026',
 				title: 'The first regular election',
-				description: 'The transition culminates in the first regular parliamentary elections, set for September 14, 2026. Voters will elect the 80-member Bangsamoro Parliament — through party-representative, single-member district, and reserved-sector seats — and that Parliament will in turn choose the chief minister. It is the moment the Bangsamoro moves from an appointed transition authority to a government its own people have elected.',
+				description: 'The transition culminated in the first regular parliamentary elections, held on September 14, 2026. Voters elected the 80-member Bangsamoro Parliament — through party-representative, single-member district, and reserved-sector seats — and that Parliament, at its first sitting on October 30, 2026, chose Abdulraof Macacua as chief minister, 51 votes to 27. It was the moment the Bangsamoro moved from an appointed transition authority to a government its own people elected.',
 			},
 		],
 	},
@@ -381,8 +381,8 @@ export const discoverBarmmTopics: DiscoverBarmmTopic[] = [
 				title: 'Bangsamoro Pilgrimage Authority',
 				description:
 					'Coordinates pilgrimage-related concerns, support services, and public information for Bangsamoro constituents participating in religious travel.',
-				href: 'https://mfbm.bangsamoro.gov.ph/',
-				sourceLabel: 'Agency links',
+				href: 'https://bpa.bangsamoro.gov.ph/',
+				sourceLabel: 'BPA',
 			},
 			{
 				label: 'Public finance',
@@ -716,7 +716,7 @@ export const discoverBarmmTopics: DiscoverBarmmTopic[] = [
 				value: 'Mosques',
 				title: 'Grand Mosque and Sheik Karimul Makhdum Mosque',
 				description:
-					'Cotabato City is known for the Sultan Haji Hassanal Bolkiah Mosque, while Simunul, Tawi-Tawi is home to the historic Sheik Karimul Makhdum Mosque, built in 1380.',
+					'Cotabato City is known for the Sultan Haji Hassanal Bolkiah Mosque, while Simunul, Tawi-Tawi is home to the historic Sheik Karimul Makhdum Mosque, founded in 1380 and rebuilt over the centuries; 4 hardwood pillars inside date to the 17th century.',
 				href: 'https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/',
 				sourceLabel: 'BARMM tourism',
 			},
@@ -787,7 +787,7 @@ export const discoverBarmmTopics: DiscoverBarmmTopic[] = [
 			'BARMM is an autonomous regional government sitting over provinces, cities, municipalities, and barangays that keep their own elected officials. The Bangsamoro Parliament does not replace a governor, a mayor, or a barangay captain — it is a different office on a different ballot, and confusing the two is the single most common mistake readers arrive with.',
 			'The Bangsamoro Local Governance Code, enacted in 2023, sets out how local units inside the region are governed. The national Local Government Code of 1991 still defines the offices themselves: the governor and provincial board, the mayor and the council, the punong barangay and the sangguniang barangay.',
 			'The Ministry of the Interior and Local Government is the regional ministry that supervises these units. It is the first place to ask about any province, city, municipality, or barangay inside BARMM.',
-			'A full directory — every unit, every elected official, down to the barangay — is a workspace on our list and is not built yet. This chapter gives the structure and points at the offices that already hold the record.',
+			'The BetterBARMM Directory lists every unit and its elected officials, down to the barangay. This chapter gives the structure and points at the Directory and the offices that hold the record.',
 		],
 		references: [
 			{

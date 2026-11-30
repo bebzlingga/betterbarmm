@@ -23,10 +23,14 @@ import schoolsFile from '../../../datasets/education/schools.json'
 import historiesFile from '../../../datasets/education/school-histories.json'
 import ministryFile from '../../../datasets/education/mbhte-figures.json'
 import healthFile from '../../../datasets/health/facilities.json'
-import week1 from '../../../datasets/news/weeks/2026-10-12.json'
-import week2 from '../../../datasets/news/weeks/2026-10-19.json'
-import week3 from '../../../datasets/news/weeks/2026-10-26.json'
-import week4 from '../../../datasets/news/weeks/2026-11-02.json'
+import newsIndex from '../../../datasets/news/index.json'
+import week20261012 from '../../../datasets/news/weeks/2026-10-12.json'
+import week20261019 from '../../../datasets/news/weeks/2026-10-19.json'
+import week20261026 from '../../../datasets/news/weeks/2026-10-26.json'
+import week20261102 from '../../../datasets/news/weeks/2026-11-02.json'
+import week20261109 from '../../../datasets/news/weeks/2026-11-09.json'
+import week20261116 from '../../../datasets/news/weeks/2026-11-16.json'
+import week20261123 from '../../../datasets/news/weeks/2026-11-23.json'
 import scholarshipsFile from '../../../datasets/opportunities/scholarships.json'
 import jobsFile from '../../../datasets/opportunities/jobs.json'
 import facilitiesFile from '../../../datasets/preparedness/facilities.json'
@@ -122,7 +126,7 @@ function schools(): Entry[] {
 		kind: 'School',
 		title: `${s.name}, ${s.townName}`,
 		note: joined([
-			`${s.management} ${s.level.toLowerCase()} school in ${s.townName}, ${area(s.area)}.`,
+			`${s.management} ${/school|college|university/i.test(s.level) ? s.level.toLowerCase() : `${s.level.toLowerCase()} school`} in ${s.townName}, ${area(s.area)}.`,
 			s.district && s.division ? `In ${s.district}, ${s.division}.` : '',
 			s.founded ? `Founded ${s.founded}.` : '',
 			s.pupils ? `${s.pupils.toLocaleString('en-PH')} learners in school year ${sy(latest)}, by DepEd's count.` : '',
@@ -140,7 +144,7 @@ function schools(): Entry[] {
 			space: 'education',
 			kind: 'Schools count',
 			title: `Schools in ${town}, ${area(slug!)}`,
-			note: `${list.length} schools: ${tally(count(list, (s) => `${s.management} ${s.level}`))}; ${list.reduce((k, s) => k + (s.pupils ?? 0), 0).toLocaleString('en-PH')} learners in school year ${sy(latest)}. From DepEd's list for that year, with the madaris and colleges OpenStreetMap adds.`,
+			note: `${list.length} schools: ${tally(count(list, (s) => `${s.management} ${s.level}`))}; ${list.reduce((k, s) => k + (s.pupils ?? 0), 0).toLocaleString('en-PH')} learners in school year ${sy(latest)}. From DepEd's list for that year, with the madaris and colleges OpenStreetMap and Wikipedia add.`,
 			href: `https://education.betterbarmm.com`,
 			text: joined([town, area(slug!), 'schools']).toLowerCase(),
 
@@ -256,10 +260,38 @@ function health(): Entry[] {
 
 /* ---- The news ---- */
 type Story = { url: string; title: string; source: string; summary: string; published_at: string }
+type Week = { items: Story[] }
+
+/* The weeks bundled with the package. Imported rather than read from disk because every app's /api/ask
+   carries this corpus and not every app traces the datasets into its deployment. A new week file needs a
+   line here: `unbundledWeeks()` names any the index lists without one, and search.check.ts fails on it. */
+const BUNDLED: Record<string, Week> = {
+	'2026-10-12': week20261012,
+	'2026-10-19': week20261019,
+	'2026-10-26': week20261026,
+	'2026-11-02': week20261102,
+	'2026-11-09': week20261109,
+	'2026-11-16': week20261116,
+	'2026-11-23': week20261123,
+} as unknown as Record<string, Week>
+
+/** The weeks `datasets/news/index.json` lists that have no import above. */
+export const unbundledWeeks = () => (newsIndex.weeks as string[]).filter((w) => !BUNDLED[w])
+
+/** Every week the index lists, newest first. One without an import is read from disk where the datasets are there. */
+function newsWeeks(): Week[] {
+	const dir = [path.join(process.cwd(), '../../datasets/news/weeks'), path.join(process.cwd(), 'datasets/news/weeks')].find((d) => fs.existsSync(d))
+	return (newsIndex.weeks as string[]).flatMap((w) => {
+		if (BUNDLED[w]) return [BUNDLED[w]]
+		const file = dir && path.join(dir, `${w}.json`)
+		return file && fs.existsSync(file) ? [JSON.parse(fs.readFileSync(file, 'utf8')) as Week] : []
+	})
+}
+
 function news(): Entry[] {
 	const seen = new Set<string>()
 	const rows: Entry[] = []
-	for (const week of [week4, week3, week2, week1] as unknown as { items: Story[] }[]) {
+	for (const week of newsWeeks()) {
 		for (const s of week.items) {
 			if (seen.has(s.url)) continue
 			seen.add(s.url)
@@ -289,9 +321,16 @@ function news(): Entry[] {
 
 /* ---- Scholarships and jobs ---- */
 type Scholarship = { name: string; kind: string; office: string; summary: string; for: string[]; website?: string; source: string; status?: { open?: boolean; text?: string } }
-type Job = { title: string; office: string; assignment: string; salaryGrade: string; monthlySalary: number; term: string; eligibility: string; education: string; experience: string; posted: string }
+type Job = { title: string; office: string; assignment: string; salaryGrade: string; monthlySalary: number; term: string; eligibility: string; education: string; experience: string; posted: string; closes: string | null; open: boolean }
 function opportunities(): Entry[] {
 	const jobs = jobsFile as unknown as { generatedAt: string; offices: { name: string; open: number }[]; jobs: Job[] }
+	// The portal's `open` flag is as of the day it was read: a post past its closing day (Manila's) is shut.
+	const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Manila' })
+	const open = jobs.jobs.filter((j) => j.open && (!j.closes || j.closes >= today))
+	const hiring = jobs.offices
+		.map((o) => ({ name: o.name, open: open.filter((j) => j.office.toLowerCase() === o.name.toLowerCase()).length }))
+		.filter((o) => o.open)
+		.sort((a, b) => b.open - a.open)
 	return [
 		...(scholarshipsFile as unknown as { programs: Scholarship[] }).programs.map((p) => ({
 			space: 'opportunities' as const,
@@ -301,7 +340,7 @@ function opportunities(): Entry[] {
 			href: `${WWW}/opportunities`,
 			text: joined([p.name, p.kind, p.office, p.summary, ...p.for.map((f) => f.replace(/-/g, ' '))]).toLowerCase(),
 		})),
-		...jobs.jobs.map((j) => ({
+		...open.map((j) => ({
 			space: 'opportunities' as const,
 			kind: 'Job',
 			title: `${j.title}, ${j.office}`,
@@ -318,7 +357,9 @@ function opportunities(): Entry[] {
 			space: 'opportunities',
 			kind: 'Jobs count',
 			title: 'Government job openings in BARMM',
-			note: `${jobs.offices.reduce((n, o) => n + o.open, 0)} open posts as of ${jobs.generatedAt.slice(0, 10)}: ${jobs.offices.filter((o) => o.open).sort((a, b) => b.open - a.open).map((o) => `${o.open} at the ${o.name}`).join(', ')}.`,
+			note: open.length
+				? `${open.length} open posts on the Bangsamoro Job Portal as of ${today} (read ${jobs.generatedAt.slice(0, 10)}): ${hiring.map((o) => `${o.open} at the ${o.name}`).join(', ')}.`
+				: `No open posts on the Bangsamoro Job Portal as of ${today}: every post on it when it was last read (${jobs.generatedAt.slice(0, 10)}) has since closed. Check the portal for new ones.`,
 			href: `${WWW}/opportunities`,
 			text: 'jobs job openings vacancies hiring government work employment',
 			rollup: true,

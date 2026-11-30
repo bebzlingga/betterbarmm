@@ -297,7 +297,7 @@ export default function PreparednessPage() {
 							, under the Open Data Commons Open Database License (ODbL). The maps here are cut to the region and simplified for the screen; NOAH’s own site holds them at full detail.
 						</p>
 						<p>
-							<strong>Exposure.</strong> Each barangay’s land in each hazard class is measured against PSA’s boundaries (2023 PSGC edition, through faeldon/philippines-json-maps), the way the Directory draws them. A barangay counts as highly exposed when a tenth or more of its land is in the high class. NOAH has no flood model for Tawi-Tawi, and storm surge reaches only the coasts. PSA counts 2,185 barangays in the region; the boundary file holds 2,182, so three Special Geographic Area barangays made or moved since have no hazard measure yet.
+							<strong>Exposure.</strong> Each barangay’s land in each hazard class is measured against PSA’s boundaries (2023 PSGC edition, through faeldon/philippines-json-maps), the way the Directory draws them. A barangay counts as highly exposed when a tenth or more of its land is in the high class. NOAH has no flood model for Tawi-Tawi, and storm surge reaches only the coasts. The Directory counts 2,185 barangays in the region; the boundary file holds 2,182, so 3 Marawi barangays that have no PSA code and no drawn boundary, Angoyao, Sultan Corobong and Sultan Panoroganan, have no hazard measure yet, and Marawi and Lanao del Sur are counted here without them.
 						</p>
 						<p className='text-[0.78125rem] text-[var(--ink-3)]'>
 							{preparednessMeta.note} Data built {preparednessMeta.generatedAt}; shared, as NOAH asks, under the same {preparednessMeta.licence}.

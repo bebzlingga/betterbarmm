@@ -86,11 +86,11 @@ export default async function DiscoverTopicPage({
 					) : (
 						<ChapterTile
 							card={{
-								href: 'https://election.betterbarmm.com',
+								href: 'https://election.betterbarmm.com/results',
 								title: 'The 2026 Election workspace',
-								blurb: 'You have read every chapter. The region now votes for its parliament for the first time: the parties, candidates and districts.',
+								blurb: 'You have read every chapter. On 14 September 2026 the region voted for its parliament for the first time: the results, the parties and the districts.',
 								photo: photo('parliamentSession'),
-								contains: ['Parties', 'Candidates', 'Districts'],
+								contains: ['Results', 'Parties', 'Districts'],
 							}}
 							index={index + 1}
 							wide

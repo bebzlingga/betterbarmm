@@ -37,6 +37,7 @@ import { discoverBarmmTopics } from '@betterbarmm/primer-data'
 import { dishes, itineraries, places, travelAreas } from '@betterbarmm/travel-data'
 import actIndex from '../../../datasets/bills/bangsamoro_registry/baa/official_index.json'
 import billIndex from '../../../datasets/bills/bangsamoro_registry/bills/official_index.json'
+import billCorrections from '../../../datasets/bills/bangsamoro_registry/bills/index_corrections.json'
 import adoptedIndex from '../../../datasets/bills/bangsamoro_registry/resolutions/adopted_official_index.json'
 import proposedIndex from '../../../datasets/bills/bangsamoro_registry/resolutions/proposed_official_index.json'
 import firstBillIndex from '../../../datasets/bills/bangsamoro_registry/bills/first_parliament_index.json'
@@ -244,7 +245,10 @@ function measures(): Entry[] {
 	]
 
 	return source.flatMap(({ rows, category, kind, path, label, official }) =>
-		(rows ?? []).map((row) => {
+		(rows ?? []).map((indexRow) => {
+			// Parliament's index crossed Bill 97 with Bill 100; the legislation workspace reads the same correction.
+			const fix = (billCorrections.corrections as Record<string, { title: string; principalAuthors: string[] }>)[`${category}-${indexRow.number}`]
+			const row = fix ? { ...indexRow, title: fix.title, principal_authors: fix.principalAuthors } : indexRow
 			const reading = read.get(`${category}-${row.number}`)
 			const when = row.date_ratified ?? row.as_of ?? ''
 			return {
@@ -627,6 +631,9 @@ function election(): Entry[] {
 			largest_party_seats: number
 			first_session: string
 			summary: string
+			chief_minister?: string | null
+			chief_minister_elected?: string | null
+			chief_minister_vote?: { for: number; against: number } | null
 		}
 		party_totals: {
 			party_id: string | null
@@ -704,6 +711,13 @@ function election(): Entry[] {
 		.map((party) => `${party.label}${party.party_id && full.get(party.party_id) && full.get(party.party_id) !== party.label ? ` (${full.get(party.party_id)})` : ''} ${party.total_seats}`)
 		.join(', ')
 
+	// Who the chamber chose, said once: from the outcome's own fields where the summary does not already name them.
+	const { chief_minister: chief, chief_minister_elected: chosen, chief_minister_vote: vote } = count.outcome
+	const chose =
+		chief && !count.outcome.summary.includes(chief)
+			? ` The Parliament elected ${chief} Chief Minister${chosen ? ` on ${chosen}` : ''}${vote ? `, ${vote.for} votes to ${vote.against}` : ''}.`
+			: ''
+
 	// The whole result in one row, so "who won the election" has something to
 	// land on that is not thirty separate members.
 	rows.push({
@@ -712,9 +726,9 @@ function election(): Entry[] {
 		title: '2026 Bangsamoro parliamentary election',
 		note: `Held ${count.election_day}. ${number(count.turnout.votes_cast)} of ${number(
 			count.turnout.registered_voters,
-		)} registered voters turned out, ${count.turnout.turnout_percent}%. ${chamber} seats: ${held}. ${count.outcome.summary}`,
+		)} registered voters turned out, ${count.turnout.turnout_percent}%. ${chamber} seats: ${held}. ${count.outcome.summary}${chose}`,
 		href: `${SITE.election}/results`,
-		text: `2026 bangsamoro parliamentary election result results count turnout seats hung parliament chief minister majority proclaimed comelec ${held} first regular election`.toLowerCase(),
+		text: `2026 bangsamoro parliamentary election result results count turnout seats hung parliament chief minister majority proclaimed comelec ${held} first regular election ${chief ?? ''}`.toLowerCase(),
 	})
 
 	for (const party of ballot.regional_parties) {
@@ -841,7 +855,7 @@ function election(): Entry[] {
 			.map((one) => `${one.name} (${one.group})`)
 			.join(' and ')}. ${native.method}`,
 		href: `${SITE.election}/results`,
-		text: `non-moro indigenous peoples reserved seats teduray lambiangan inter-tribal convention ${native.elected
+		text: `non-moro indigenous peoples reserved seats teduray lambangian inter-tribal convention ${native.elected
 			.map((one) => `${one.name} ${one.group}`)
 			.join(' ')}`.toLowerCase(),
 	})
@@ -1259,7 +1273,7 @@ function sittings(): Entry[] {
 			space: 'legislation',
 			kind: 'Session calendar',
 			title: `${calendarFile.meta.parliament}: calendar of sessions`,
-			note: `The ${calendarFile.meta.session}, ${day(calendarFile.meta.period.start)} to ${day(calendarFile.meta.period.end)}, as Proposed Resolution No. 02 sets it, subject to change. Sittings: ${list}.`,
+			note: `The ${calendarFile.meta.session}, ${day(calendarFile.meta.period.start)} to ${day(calendarFile.meta.period.end)}, as Bangsamoro Parliament Resolution No. 2, adopted 24 November 2026, sets it, subject to change. Sittings: ${list}.`,
 			href: `${SITE.legislation}/schedule`,
 			text: `session calendar schedule sitting sittings plenary when does parliament sit meet resume adjourn adjournment recess ${calendarFile.meta.parliament} ${list}`.toLowerCase(),
 		},

@@ -94,7 +94,7 @@ function Directory() {
 	return (
 		<Rise delay={0.1} distance={16}>
 			<a
-				href='/soon'
+				href='/directory'
 				className='tv-card group relative mt-14 !flex-col gap-8 !p-9 transition lg:!flex-row lg:items-center lg:justify-between lg:!p-12 hover:-translate-y-0.5'
 			>
 				<div className='max-w-xl'>
@@ -104,7 +104,7 @@ function Directory() {
 					</h3>
 					<p className='bb-measure mt-4 bb-body text-[var(--ink-2)]'>
 						{lguData.totals.lgus} cities and municipalities across{' '}
-						{lguData.totals.provinces} provinces and a city, with{' '}
+						{lguData.totals.provinces} provinces, a city and the Special Geographic Area, with{' '}
 						{formatNumber(lguData.totals.barangays)} barangays, the population and land area on record
 						for each, and the officials COMELEC canvassed into office in 2025.
 					</p>
@@ -120,12 +120,10 @@ function Directory() {
 }
 
 /**
- * The directory that does not exist yet, and what to do until it does.
+ * The offices that publish the record themselves, beside the Directory.
  *
- * This is the one section of Discover that has to admit a gap. Saying "coming
- * soon" and stopping would waste the visit; every office listed here already
- * publishes part of the answer, so the page hands the reader over rather than
- * leaving them at a dead end.
+ * Every office listed here publishes part of the answer at its source, so the
+ * page hands the reader over to it as well as to the Directory.
  */
 function Lookups() {
 	return (
@@ -204,7 +202,7 @@ export function DiscoverLguGuide() {
 
 			<Directory />
 
-			{/* ---- The directory in waiting ---- */}
+			{/* ---- The offices that hold the record ---- */}
 			<Lookups />
 		</>
 	)

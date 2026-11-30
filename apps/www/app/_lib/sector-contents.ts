@@ -1,9 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import jobsFile from '../../../../datasets/opportunities/jobs.json'
 import programsFile from '../../../../datasets/opportunities/scholarships.json'
 import newsIndex from '../../../../datasets/news/index.json'
 import { indicators } from './development-plan'
+import { openJobs } from './jobs'
 import type { Sector } from './sectors'
 import { offices, type Office, type Program, type Service } from './services'
 import { procurement } from './weekly'
@@ -25,7 +25,7 @@ export function sectorContents(s: Sector) {
 		for (const item of office.services) if (take(item)) items.push({ office, kind: 'service', item })
 	}
 	const officeNames = new Set(own.map((o) => o.name.toLowerCase()))
-	const jobs = jobsFile.jobs.filter((j) => j.open && (s.allJobs || officeNames.has(j.office.toLowerCase())))
+	const jobs = openJobs().filter((j) => s.allJobs || officeNames.has(j.office.toLowerCase()))
 	const grants = programsFile.programs.filter((p) => s.offices.includes(p.officeSlug))
 	const plan = indicators.filter((i) => s.planAreas.includes(i.area))
 	const bids = procurement.open.filter((n) => s.procurement.test(n.office) && !SULU.test(n.title)).sort((a, b) => (a.closing ?? '').localeCompare(b.closing ?? ''))

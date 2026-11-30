@@ -211,7 +211,9 @@ export default function DevelopmentPlanPage() {
 							<span className='font-[family-name:var(--font-display)] text-[2.75rem] font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)]'>
 								{indicators.length}
 							</span>
-							<span className='text-right text-[0.8125rem] text-[var(--ink-3)]'>targets tracked, latest figures to {latestYear}</span>
+							<span className='text-right text-[0.8125rem] text-[var(--ink-3)]'>
+								indicators tracked, {indicators.filter((i) => i.target).length} with a published target; latest figures to {latestYear}
+							</span>
 						</p>
 						<div className='mt-5 flex h-3 gap-[2px] overflow-hidden rounded-[2px]' aria-hidden='true'>
 							{parts.map((part) => (

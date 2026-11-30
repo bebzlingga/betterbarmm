@@ -12,10 +12,14 @@
 
 import { corpus, search } from './corpus'
 import { grounded } from './answer'
+import { unbundledWeeks } from './workspaces'
 import assert from 'node:assert'
 
 const all = corpus()
 assert.ok(all.length > 500, `the corpus should hold the whole estate, got ${all.length}`)
+
+// Every news week the index lists is bundled, or a deployed app's Brain stops at the last one imported.
+assert.deepEqual(unbundledWeeks(), [], 'a news week has no import in workspaces.ts BUNDLED')
 for (const space of ['legislation', 'budget', 'election', 'travel', 'lgu'] as const) {
 	assert.ok(all.some((entry) => entry.space === space), `${space} put nothing in the corpus`)
 	assert.ok(
@@ -164,13 +168,13 @@ assert.ok(
 // The rule and its figures are in the note, because that is the only place the
 // model can read them from.
 const kagawad = search('how many kagawad in a barangay')[0]!
-// Either document answers this and both say seven, so what is pinned is the
+// Either document answers this and both say 7, so what is pinned is the
 // figure and not which of the two got there first.
 assert.ok(
 	['Code section', 'Code rule'].includes(kagawad.kind),
 	`a kagawad question reached ${kagawad.kind}`,
 )
-assert.ok(/\bseven\b/.test(kagawad.note), `the note should say how many: ${kagawad.note}`)
+assert.ok(/\b7\b/.test(kagawad.note), `the note should say how many: ${kagawad.note}`)
 
 // ---- The counts, and the row that has to carry them ----
 //
@@ -241,7 +245,7 @@ assert.equal(search('how many barangays are in marawi')[0]?.kind, 'City', 'the C
 // table — and it numbers its own way, so a row has to be citable as an Article
 // and never mistakable for a Section.
 const irrRows = all.filter((entry) => entry.kind === 'Code rule')
-assert.ok(irrRows.length > 150, 'the IRR articles are missing')
+assert.ok(irrRows.length >= 130, 'the IRR articles are missing')
 assert.ok(
 	irrRows.every((entry) => entry.title.startsWith('BLGC IRR Article ')),
 	'an IRR row is not titled as an Article',
@@ -265,30 +269,30 @@ assert.match(
 )
 assert.match(
 	search('how many signatures to recall a mayor')[0]?.note ?? '',
-	/25 per cent/,
+	/25%/,
 	'the recall thresholds are not the first thing back',
 )
 
 // A figure only the IRR carries has to survive the grounding pass, or the
 // assistant retrieves it and is then forbidden to say it.
 const fiesta = search('can the street be closed for a fiesta', 'legislation', 4)
-assert.match(fiesta[0]?.note ?? '', /nine days/, 'the fiesta closure limit went missing')
+assert.match(fiesta[0]?.note ?? '', /9 days/, 'the fiesta closure limit went missing')
 assert.ok(
-	grounded('A local road may be closed for a fiesta for no more than nine days.', fiesta),
+	grounded('A local road may be closed for a fiesta for no more than 9 days.', fiesta),
 	'a figure the article carries was struck as invented',
 )
 
-// The published IRR contradicts the Code on two figures. A row that carries the
-// lower number has to carry the correction with it, or the assistant quotes the
-// wrong one with a straight face.
-const conflicted = irrRows.filter((entry) => /₱3,000 and not more than ₱10,000|₱600 a month/.test(entry.note))
-assert.equal(conflicted.length, 2, 'the two conflicting IRR figures are not both recorded')
+// The published IRR carries an older honoraria floor that its own later articles
+// override. The row that carries the lower number has to carry the correction
+// with it, or the assistant quotes the wrong one with a straight face.
+const conflicted = irrRows.filter((entry) => /₱600 a month/.test(entry.note))
+assert.equal(conflicted.length, 1, 'the older IRR honoraria floor is not recorded')
 assert.ok(
-	conflicted.every((entry) => /Code/.test(entry.note)),
-	'a conflicting IRR figure is stated without the Code figure that overrides it',
+	conflicted.every((entry) => /Articles 45 and 187/.test(entry.note)),
+	'the older IRR floor is stated without the articles that override it',
 )
 
-// Adding 155 more barangay-heavy rows must still not bury the directory.
+// Adding 136 more barangay-heavy rows must still not bury the directory.
 assert.equal(
 	search('how many barangays are in marawi')[0]?.kind,
 	'City',

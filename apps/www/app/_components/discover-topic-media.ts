@@ -67,7 +67,7 @@ export const discoverTopicMedia: Record<string, DiscoverTopicMedia> = {
 			'2014': 'iqbalAquino',
 			'2018': 'bolPresentation',
 			'2019': 'bolRatification',
-			'2019–2025': 'btaFirstSession',
+			'2019–2026': 'btaFirstSession',
 			'September 14, 2026': 'parliamentHall',
 		},
 		gallery: ['makhdumMosque', 'tausugWarriors', 'moaAdMap', 'bolRatification', 'btaFirstSession'],

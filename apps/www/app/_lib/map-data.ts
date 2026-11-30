@@ -600,7 +600,7 @@ export function buildUnit(areaSlug: string, unitSlug: string): MapUnitDetail | n
 					province: provinceLatest
 						? { name: province.name, latest: pesoCell(provinceNta[String(provinceLatest)]), year: provinceLatest }
 						: null,
-					note: 'What the town’s treasurer reported receiving, from the Bureau of Local Government Finance. It is the town’s own share — its barangays get theirs separately — and DBM publishes no per-town figure.',
+					note: 'What the LGU’s treasurer reported receiving, from the Bureau of Local Government Finance. It is the LGU’s own share — its barangays get theirs separately. DBM’s allocation for each LGU, published on its COMPASS portal, is a separate record and is not mixed in.',
 					source: latestSource ? { label: latestSource.label, href: latestSource.href } : { label: 'BLGF', href: 'https://blgf.gov.ph' },
 				}
 			: null,

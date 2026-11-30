@@ -6,6 +6,7 @@ import { GetInvolved } from '../_components/get-involved'
 import { PhotoHero } from '../_components/photo-hero'
 import { SiteHeader } from '../_components/site-header'
 import { pageMeta } from '../_lib/seo'
+import { hiringOffices, openJobs, type Job } from '../_lib/jobs'
 import { DaysLeft } from './days-left'
 
 /* ============================================================
@@ -18,13 +19,15 @@ import { DaysLeft } from './days-left'
    an official page states it.
    ============================================================ */
 
+// Re-read hourly, so a post drops off the day after it closes without waiting for a build.
+export const revalidate = 3600
+
 export const metadata: Metadata = pageMeta({
 	title: 'Jobs and scholarships',
 	description: 'Open jobs in the Bangsamoro Government from the Bangsamoro Job Portal, and the region’s scholarships, grants and paid training, each with how to apply and where.',
 	path: '/opportunities',
 })
 
-type Job = (typeof jobsFile.jobs)[number]
 type Program = (typeof programsFile.programs)[number]
 
 const peso = (n: number) => `₱${n.toLocaleString('en-PH')}`
@@ -143,8 +146,8 @@ function ProgramCard({ p }: { p: Program }) {
 }
 
 export default function OpportunitiesPage() {
-	const jobs = [...jobsFile.jobs].sort((a, b) => (a.closes ?? '9').localeCompare(b.closes ?? '9') || a.title.localeCompare(b.title))
-	const hiring = jobsFile.offices.filter((o) => o.open > 0)
+	const jobs = openJobs().sort((a, b) => (a.closes ?? '9').localeCompare(b.closes ?? '9') || a.title.localeCompare(b.title))
+	const hiring = hiringOffices(jobs)
 	const groups = (Object.keys(KIND) as (keyof typeof KIND)[]).map((k) => ({ k, list: programsFile.programs.filter((p) => p.kind === k) })).filter((g) => g.list.length)
 
 	return (

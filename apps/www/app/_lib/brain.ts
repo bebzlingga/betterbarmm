@@ -52,9 +52,11 @@ const plural = (x: number, one: string, many = `${one}s`) => `${n(x)} ${x === 1 
 
 export function brain() {
 	const acts = read<{ acts: unknown[] }>('bills/bangsamoro_registry/baa/official_index.json').acts.length
-	const bills = read<{ bills: unknown[] }>('bills/bangsamoro_registry/bills/official_index.json').bills.length
+	// Bill 323 and Proposed Resolution 829 are each listed twice in Parliament's indexes; count numbers, not rows.
+	const numbers = (rows: { number: unknown }[]) => new Set(rows.map((row) => String(row.number))).size
+	const bills = numbers(read<{ bills: { number: unknown }[] }>('bills/bangsamoro_registry/bills/official_index.json').bills)
 	const adopted = read<{ measures: unknown[] }>('bills/bangsamoro_registry/resolutions/adopted_official_index.json').measures.length
-	const proposed = read<{ measures: unknown[] }>('bills/bangsamoro_registry/resolutions/proposed_official_index.json').measures.length
+	const proposed = numbers(read<{ measures: { number: unknown }[] }>('bills/bangsamoro_registry/resolutions/proposed_official_index.json').measures)
 	// The First Parliament's own measures (from 24 November 2026), captured apart from the Transition Authority's.
 	const first =
 		read<{ bills: unknown[] }>('bills/bangsamoro_registry/bills/first_parliament_index.json').bills.length +
@@ -85,14 +87,14 @@ export function brain() {
 	const anniversaries = read<{ generatedAt: string; areas: unknown[]; units: { date: string | null }[] }>('travel/anniversaries.json')
 	const exposure = read<{ generatedAt: string; barangays: unknown[] }>('preparedness/exposure.json')
 	const facilitiesFile = read<{ generatedAt: string; facilities: unknown[] }>('preparedness/facilities.json')
-	const accidents = read<{ generatedAt: string; incidents: { province: string; municipality: string | null; deaths: number }[] }>('accidents/accidents.json')
+	const accidents = read<{ generatedAt: string; incidents: { province: string; municipality: string | null; deaths: number | null }[] }>('accidents/accidents.json')
 	const audits = read<{ generatedAt: string; reports: unknown[] }>('coa/audit-reports.json')
 	const ordinanceFile = read<{ generatedAt: string; ordinances: { summary?: string }[] }>('ordinances/ordinances.json')
 	const finances = read<Record<string, unknown>>('lgu/finances.json')
 	const districts = read<{ towns: Record<string, { districts: string[] }> }>('election/district-towns.json').towns
 	const healthFile = read<{ counts: { source: { asOf: string }; towns: unknown[] } }>('health/facilities.json')
 	const planFile = read<{ indicators: unknown[] }>('development-plan/scorecard.json')
-	const schoolsFile = read<{ years: string[]; source: { retrieved: string }; schools: { source: string; pupils: number | null }[] }>('education/schools.json')
+	const schoolsFile = read<{ years: string[]; source: { retrieved: string }; schools: { source: string; pupils: number | null }[]; listed: { schools: number; notPlaced: unknown[] } }>('education/schools.json')
 	const ministry = read<{ retrieved: string; figures: unknown[] }>('education/mbhte-figures.json')
 	const learners = schoolsFile.schools.reduce((k, x) => k + (x.pupils ?? 0), 0)
 	const sy = (schoolsFile.years.at(-1) ?? '').replace('-', '–')
@@ -137,21 +139,21 @@ export function brain() {
 		{ id: 'd-offices', label: 'Regional offices & heads', kind: 'dataset', count: offices.offices.length, unit: 'offices', date: offices.generatedAt, note: 'Each ministry and office: its head as of the newest dated record, its numbers, emails, address, past heads and structure.' },
 		{ id: 'd-field', label: 'Provincial offices', kind: 'dataset', count: field.offices.length, unit: 'offices', date: field.generatedAt, note: 'The ministries’ offices in the provinces, with their heads and contacts where published.' },
 		{ id: 'd-lines', label: 'Emergency lines & emails', kind: 'dataset', count: emergency.towns.length, unit: 'towns', date: emails.generatedAt, note: 'Each town’s police, fire, health and town hall numbers, and its official email.' },
-		{ id: 'd-places', label: 'Places, stays & food', kind: 'dataset', count: places.items.length + stays + eats, unit: 'places', date: places.generatedAt, note: `${places.items.length} places, ${stays} places to stay and ${eats} halal places to eat, each traced to its sources.` },
+		{ id: 'd-places', label: 'Places, stays & food', kind: 'dataset', count: places.items.length + stays + eats, unit: 'places', date: places.generatedAt, note: `${places.items.length} places, ${stays} places to stay and ${eats} places to eat, each traced to its sources.` },
 		{ id: 'd-books', label: 'Books, authors & publishers', kind: 'dataset', count: shelf.books.length, unit: 'books', date: shelf.built, note: `${shelf.books.length} books, ${shelf.books.filter((b) => b.availability === 'open-access').length} of them free to read, by ${libAuthors} authors from ${libPublishers} publishers, each with an overview from its sources.` },
 		{ id: 'd-magazines', label: 'Office magazines', kind: 'dataset', count: libMagazines.reduce((n, m) => n + m.issues.length, 0), unit: 'issues', note: `${libMagazines.length} magazines, newsletters and journals of the region’s ministries and offices, each issue linked on the office’s own site.` },
 		{ id: 'd-crafts', label: 'Crafts', kind: 'dataset', count: crafts.items.length, unit: 'crafts', date: crafts.generatedAt, note: 'Textiles, mats, brass, wood and gongs, with their makers and where to see them.' },
 		{ id: 'd-anniversaries', label: 'Founding anniversaries', kind: 'dataset', count: anniversaries.areas.length + anniversaries.units.filter((u) => u.date).length, unit: 'provinces, cities and towns', date: anniversaries.generatedAt, note: 'The day each province, city and municipality legally began, from the law, charter or plebiscite that created it, on the travel calendar.' },
 		{ id: 'd-incidents', label: 'Incident reports', kind: 'dataset', count: accidents.incidents.length, unit: 'incidents', date: accidents.generatedAt, note: 'One record per incident since 2019, every report linked, placed on its barangay where named.' },
-		{ id: 'd-hazards', label: 'Hazard exposure', kind: 'dataset', count: exposure.barangays.length, unit: 'barangays', date: exposure.generatedAt, note: 'Each barangay’s land in each of NOAH’s flood, landslide and storm surge hazard classes, with its 2020 population.' },
+		{ id: 'd-hazards', label: 'Hazard exposure', kind: 'dataset', count: exposure.barangays.length, unit: 'barangays', date: exposure.generatedAt, note: 'Each barangay’s land in each of NOAH’s flood, landslide and storm surge hazard classes, with its 2024 census population.' },
 		{ id: 'd-facilities', label: 'Emergency facilities', kind: 'dataset', count: facilitiesFile.facilities.length, unit: 'facilities', date: facilitiesFile.generatedAt, note: 'Evacuation sites, schools, hospitals, health centres, police, fire and disaster risk reduction offices, each placed in its barangay.' },
-		{ id: 'd-schools', label: 'Schools & learners', kind: 'dataset', count: schoolsFile.schools.length, unit: 'schools', date: schoolsFile.source.retrieved, note: `Every school on DepEd’s list for school year ${sy}, public and private, with its learners in each year from 2023–24 (${n(learners)} in ${sy}) and, for a public school, its teachers and classrooms in 2023–24, placed in its town; the madaris and colleges OpenStreetMap and Wikipedia add.` },
+		{ id: 'd-schools', label: 'Schools & learners', kind: 'dataset', count: schoolsFile.schools.length, unit: 'schools', date: schoolsFile.source.retrieved, note: `${n(schoolsFile.listed.schools - schoolsFile.listed.notPlaced.length)} of the ${n(schoolsFile.listed.schools)} schools on DepEd’s list for school year ${sy}, public and private, with its learners in each year from 2023–24 (${n(learners)} in ${sy}) and, for a public school, its teachers and classrooms in 2023–24, placed in its municipality; the madaris and colleges OpenStreetMap and Wikipedia add.` },
 		{ id: 'd-ministry', label: 'Education ministry figures', kind: 'dataset', count: ministry.figures.length, unit: 'figures', date: ministry.retrieved, note: 'MBHTE publishes no dataset, so its figures as it and the Parliament stated them (enrolment, scholars, teachers, classrooms), each with who said it and where.' },
 		{ id: 'd-health', label: 'Health facilities', kind: 'dataset', count: healthFile.counts.towns.length, unit: 'towns', date: healthFile.counts.source.asOf, note: 'The Department of Health’s count of barangay health stations, health units, birthing homes, hospitals and infirmaries in each town, government and private.' },
 		{ id: 'd-plan', label: 'Development plan scorecard', kind: 'dataset', count: planFile.indicators.length, unit: 'indicators', note: 'The 2nd Bangsamoro Development Plan’s targets, each beside the latest published figure.' },
 		{ id: 'd-charters', label: 'Regional Citizen’s Charters', kind: 'dataset', count: offerings.length, unit: 'services & programs', note: `The services and programs of the ${new Set(offerings.map((o) => o.office.slug)).size} regional offices that publish a Citizen’s Charter, each with its requirements, fee and time.` },
 		{ id: 'd-lgu-charters', label: 'LGU Citizen’s Charters', kind: 'dataset', count: lgus.reduce((k, l) => k + (lguHasCharter(l) ? l.services.length : 0), 0), unit: 'services', note: `The services of the ${lgus.filter(lguHasCharter).length} provinces, cities and towns whose charters are online; the other ${lgus.filter((l) => !lguHasCharter(l)).length} have none.` },
-		{ id: 'd-primer', label: 'History primer', kind: 'dataset', count: discoverBarmmTopics.length, unit: 'chapters', note: 'The region’s story from the sultanates to the transition, with dated timelines.' },
+		{ id: 'd-primer', label: 'History primer', kind: 'dataset', count: discoverBarmmTopics.length, unit: 'chapters', note: 'The region’s story from the sultanates to the first elected Parliament of 2026, with dated timelines.' },
 
 		{ id: 's-parliament', label: 'Bangsamoro Parliament', kind: 'source', note: 'Bills, resolutions, enacted acts and member profiles.' },
 		{ id: 's-comelec', label: 'COMELEC', kind: 'source', note: 'Election canvasses and proclamations.' },
@@ -311,7 +313,7 @@ export function brain() {
 		g.units.map((u) => {
 			const key = `${g.slug}/${u.slug}`
 			const hits = accidents.incidents.filter((i) => i.municipality === u.name && i.province === g.name)
-			const dead = hits.reduce((k, i) => k + i.deaths, 0)
+			const dead = hits.reduce((k, i) => k + (i.deaths ?? 0), 0)
 			const lines = emergency.towns.find((t) => t.province === g.slug && t.slug === u.slug)?.lines.length ?? 0
 			const email = key in emails.towns
 			const own = entities.filter((e) => e.unit === key)

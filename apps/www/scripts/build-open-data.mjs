@@ -25,6 +25,13 @@ const isoDate = (value) => {
 }
 const list = (value) => (Array.isArray(value) ? value.filter((v) => v != null && v !== '').join('; ') : (value ?? null))
 const winner = (contest) => contest?.ranked?.[0] ?? null
+/** "November 2026" for the latest of some ISO dates, so a coverage line moves with its data. */
+const lastMonth = (dates) => {
+	const last = dates.filter(Boolean).sort().at(-1)
+	return new Date(`${last.slice(0, 7)}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+}
+/** "19 October 2026" for an ISO date. */
+const longDay = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 const CC_BY = 'CC BY 4.0'
 const ODBL = 'ODbL 1.0'
@@ -460,7 +467,7 @@ const datasets = [
 		summary: 'Every bid notice a BARMM government office has posted on PhilGEPS since 2019: what it set out to buy, its approved budget, and who won the contract.',
 		source: { label: 'PhilGEPS Open Data, Bids and Awards', href: 'https://philgeps.gov.ph/CmsHomePages/open-data' },
 		licence: CC_BY,
-		coverage: '2019 to October 2026',
+		coverage: `2019 to ${lastMonth(read('procurement/philgeps.json').notices.map((n) => n[2]))}`,
 		workspace: 'https://procurement.betterbarmm.com',
 		caveats: [
 			'An approved budget for the contract is a ceiling, not the price paid; the award amount is the contract price.',
@@ -571,7 +578,7 @@ const datasets = [
 		summary: 'The heads, addresses and phone lines of the regional offices, and the emergency lines of every province and town.',
 		source: { label: 'The offices’ own sites and BARMM releases, each line with its source', href: 'https://betterbarmm.com/directory' },
 		licence: CC_BY,
-		coverage: 'As of October 2026',
+		coverage: `As of ${lastMonth(read('directory/offices.json').offices.map((o) => o.head?.as_of))}`,
 		workspace: 'https://betterbarmm.com/directory',
 		caveats: ['A head is as of the date given; offices change hands between releases.'],
 		tables: [
@@ -636,7 +643,7 @@ const datasets = [
 		summary: 'Road, sea, fire, flood and shooting incidents in the region since 2019, compiled from news reports, one record per incident.',
 		source: { label: 'News reports: the outlets’ own sites, Google News and public Facebook posts, every report linked', href: 'https://betterbarmm.com/incidents' },
 		licence: CC_BY,
-		coverage: '2019 to October 2026',
+		coverage: `2019 to ${lastMonth(read('accidents/accidents.json').incidents.map((r) => r.date))}`,
 		workspace: 'https://betterbarmm.com/incidents',
 		caveats: [
 			'Nobody publishes a register of incidents in the region: this is what was reported and indexed, and only that.',
@@ -872,7 +879,7 @@ const datasets = [
 		source: { label: 'The outlets’ RSS feeds and Google News', href: 'https://betterbarmm.com/news' },
 		licence: 'Facts only',
 		licenceNote: 'The outlet, date, headline and link are listed as facts about where a story is; the stories themselves are the outlets’, and their teasers are left out.',
-		coverage: 'From 19 October 2026',
+		coverage: `From ${longDay(read('news/index.json').since)}`,
 		workspace: 'https://betterbarmm.com/news',
 		caveats: ['Dates are each outlet’s own, checked against its page.'],
 		tables: [

@@ -314,7 +314,7 @@ function crafts(): Entry[] {
 	}))
 }
 
-type Incident = { id: string; date: string; kind: string; title: string; summary: string; province: string; municipality: string | null; barangay: string | null; deaths: number; injured: number; missing: number }
+type Incident = { id: string; date: string; kind: string; title: string; summary: string; province: string; municipality: string | null; barangay: string | null; deaths: number | null; injured: number | null; missing: number | null }
 
 /**
  * Every incident, and a count per town, per province and for the region.
@@ -322,6 +322,9 @@ type Incident = { id: string; date: string; kind: string; title: string; summary
  * The counts are rows of their own because a model shown sixteen incidents
  * cannot count two hundred and fifty, and must never be asked to.
  */
+/** "3 dead"; "dead not reported" where the reports gave no figure, which is not a zero. */
+const told = (count: number | null | undefined, what: string) => (count == null ? `${what} not reported` : `${count} ${what}`)
+
 function incidents(): Entry[] {
 	const all = (accidentsFile as { incidents: Incident[]; since?: string }).incidents
 	const since = (accidentsFile as { since?: string }).since ?? '2019'
@@ -331,7 +334,7 @@ function incidents(): Entry[] {
 		title: i.title,
 		note: joined([
 			`${i.kind}, ${i.date.length > 7 ? i.date : month(i.date)}, ${[i.barangay, i.municipality, i.province].filter(Boolean).join(', ')}.`,
-			`${i.deaths} dead, ${i.injured} injured${i.missing ? `, ${i.missing} missing` : ''}.`,
+			`${told(i.deaths, 'dead')}, ${told(i.injured, 'injured')}${i.missing ? `, ${i.missing} missing` : ''}.`,
 			trim(i.summary, 240),
 		]),
 		href: `${WWW}/incidents`,
@@ -345,10 +348,10 @@ function incidents(): Entry[] {
 		for (const i of list) by.set(i.kind, [...(by.get(i.kind) ?? []), i])
 		const kinds = [...by]
 			.sort((a, b) => b[1].length - a[1].length)
-			.map(([k, l]) => `${l.length} ${k.toLowerCase()} (${l.reduce((n, i) => n + i.deaths, 0)} dead, ${l.reduce((n, i) => n + i.injured, 0)} injured)`)
+			.map(([k, l]) => `${l.length} ${k.toLowerCase()} (${l.reduce((n, i) => n + (i.deaths ?? 0), 0)} dead, ${l.reduce((n, i) => n + (i.injured ?? 0), 0)} injured)`)
 			.join(', ')
-		const dead = list.reduce((n, i) => n + i.deaths, 0)
-		const hurt = list.reduce((n, i) => n + i.injured, 0)
+		const dead = list.reduce((n, i) => n + (i.deaths ?? 0), 0)
+		const hurt = list.reduce((n, i) => n + (i.injured ?? 0), 0)
 		return `${list.length} incidents reported since ${since}: ${kinds}. ${dead} dead and ${hurt} injured in all. Counted from news reports, so an incident nobody reported is not here.`
 	}
 	const groups = new Map<string, Incident[]>()

@@ -517,7 +517,7 @@
     "note": "PSA 2025 annual LFS (2024: 11.7%). Appears to include Sulu (see unemployment)."
    },
    "comparable": true,
-   "note": "The Midterm Update (August 2026) loosened the 2028 target from 4–7% to 7–9%; the revised target is shown. The Midterm Update loosened the target from 4–7% to 7–9% and restated the baseline as 10.2% (2022). Moving away from both targets.",
+   "note": "The Midterm Update (August 2026) loosened the 2028 target from 4–7% to 7–9% and restated the baseline as 10.2% (2022); the revised target is shown. It restated only the 2028 target, so the yearly targets to 2027 are still the original plan's 4–7%. Moving away from both targets.",
    "explain": "People who have work but want more hours or a second job, as a share of everyone working."
   },
   {
@@ -569,7 +569,7 @@
     "note": "PSA 2024 FLEMMS final results, Ref. No. 2025-227, released 30 June 2025 (copy hosted by ABS-CBN; PSA site blocks automated fetches). Lowest of all regions. Survey ran Sept–Oct 2024, so BARMM likely still includes Sulu.",
     "elsewhere": "The plan’s Midterm Update prints 84.2% for 2024. PSA’s final release gives 81.0%, the lowest of any region, and is the figure shown."
    },
-   "comparable": true,
+   "comparable": false,
    "note": "No target published: the plan's sector targets sit in a separate Results Matrix that BPDA has not posted. The Midterm Update's Table 9.1 gives 84.2% for 2024, which differs from PSA's final 81.0%. 2024 FLEMMS uses a revised definition; not comparable with 2019.",
    "explain": "People aged 5 and over who can read and write a simple message and do basic arithmetic."
   },
@@ -2256,7 +2256,7 @@
     "note": "Bangsamoro Pilgrimage Authority (BPA), with MOTC. Text on the same page: 'supported over 2,200 pilgrims'."
    },
    "comparable": true,
-   "note": "Only a 2024 target is printed (no baseline, no 2023 or 2025 target). The Bangsamoro government takes over full Hajj administration from the 2026 season (Midterm Update, printed p.81)."
+   "note": "Only a 2024 target is printed (no baseline, no 2023 or 2025 target). The Midterm Update (printed p.81) set the Bangsamoro government to take over full Hajj administration from the 2026 season."
   },
   {
    "id": "cultural-bearers-protected",
