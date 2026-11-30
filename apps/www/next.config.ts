@@ -20,6 +20,9 @@ const nextConfig: NextConfig = {
 		return [
 			// Incident Watch moved from /accidents to /incidents (user decision); old links follow it.
 			{ source: '/accidents', destination: '/incidents', permanent: true },
+			// Pagagawan is filed as Datu Montawal, the name its governments use (MMAA 152, 2003); old links follow it.
+			{ source: '/directory/lgu/maguindanao-del-sur/pagagawan/:rest*', destination: '/directory/lgu/maguindanao-del-sur/datu-montawal/:rest*', permanent: true },
+			{ source: '/services/lgu/maguindanao-del-sur/pagagawan/:rest*', destination: '/services/lgu/maguindanao-del-sur/datu-montawal/:rest*', permanent: true },
 			{ source: '/places', destination: 'https://travel.betterbarmm.com', permanent: true },
 			// A place's slug only: the photos under /places/ ("…__1.jpg") stay here, and the travel app links to them.
 			{ source: '/places/:slug([a-z0-9-]+)', destination: 'https://travel.betterbarmm.com/places/:slug', permanent: true },

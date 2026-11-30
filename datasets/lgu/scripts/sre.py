@@ -19,7 +19,7 @@ BLGF = 'https://blgf.gov.ph/wp-content/uploads'
 # PSGC 153822000: BLGF still files it under the name it had, the directory under the one it has.
 # The rest are BLGF spellings (FY 2020 LDRRMF/SEF, the borrowing certificates).
 ALIASES = {
-    'datu montawal': 'pagagawan',
+    'pagagawan': 'datu montawal',
     'bumbaran': 'amai manabilang',
     'datu salibu': 'datu salibo',
     'shariff saydona mustahpa': 'shariff saydona mustapha',

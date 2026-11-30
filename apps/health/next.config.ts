@@ -12,7 +12,11 @@ const nextConfig: NextConfig = {
 	},
 	// The facility counts moved town by town, beside each town's people and barangays.
 	async redirects() {
-		return [{ source: '/facilities', destination: '/towns', permanent: true }]
+		return [
+			{ source: '/facilities', destination: '/towns', permanent: true },
+			// Pagagawan is filed as Datu Montawal, the name its governments use (MMAA 152, 2003); old links follow it.
+			{ source: '/towns/maguindanao-del-sur/pagagawan/:rest*', destination: '/towns/maguindanao-del-sur/datu-montawal/:rest*', permanent: true },
+		]
 	},
 }
 

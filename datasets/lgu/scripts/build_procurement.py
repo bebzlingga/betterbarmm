@@ -58,7 +58,7 @@ TEMPLATE = 'USQNaVZwBi9VFgM3BWVYNQ0xACkDGgRrAT1VPg=='
 FIRST_YEAR = 2020
 
 # Names PhilGEPS still files under, with the directory's name for the same LGU.
-RENAMED = {'bumbaran': 'amai manabilang', 'montawal': 'pagagawan', 'datu montawal': 'pagagawan'}
+RENAMED = {'bumbaran': 'amai manabilang', 'montawal': 'datu montawal', 'pagagawan': 'datu montawal'}
 # A province suffix on the entity name, and the directory provinces it may mean.
 SUFFIX = {
     'basilan': {'basilan'},

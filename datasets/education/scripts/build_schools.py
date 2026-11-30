@@ -72,7 +72,7 @@ ALIASES = {
     'Datu Blah Sinsuat': 'Datu Blah T. Sinsuat',
     'Satu Salibo': 'Datu Salibo',
     'General Salipada K. Pendatun': 'Gen. S. K. Pendatun',
-    'Datu Montawal': 'Pagagawan',
+    'Pagagawan': 'Datu Montawal',
 }
 
 

@@ -38,7 +38,7 @@ def norm(s):
     s = re.sub(r'\b(city of|municipality of|city|town|municipality)\b', ' ', s, flags=re.I)
     return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
 
-ALIASES = {'datu montawal': 'Pagagawan', 'sultan sumagka': 'Talitay', 'bumbaran': 'Amai Manabilang', 'sultan gumander': 'Picong',
+ALIASES = {'pagagawan': 'Datu Montawal', 'sultan sumagka': 'Talitay', 'bumbaran': 'Amai Manabilang', 'sultan gumander': 'Picong',
            'general salipada k pendatun': 'Gen. S. K. Pendatun', 'gen salipada k pendatun': 'Gen. S. K. Pendatun', 'gen s k pendatun': 'Gen. S. K. Pendatun',
            'general s k pendatun': 'Gen. S. K. Pendatun', 'cagayan de tawi tawi': 'Mapun', 'balimbing': 'Panglima Sugala', 'poon a bayabao': 'Poona Bayabao',
            'cotabato': 'Cotabato City', 'kabuntalan': 'Kabuntalan', 'north upi': 'Upi', 'datu blah sinsuat': 'Datu Blah T. Sinsuat', 'datu blah t sinsuat': 'Datu Blah T. Sinsuat',

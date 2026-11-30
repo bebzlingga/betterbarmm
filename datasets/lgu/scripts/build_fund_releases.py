@@ -144,7 +144,7 @@ def squash(s):
 # Matching runs on squashed text (letters and digits only), which survives the
 # FY 2023 letter-spacing. Names the purposes may use beside the directory's.
 TOWN = {squash(k): v for k, v in towns.items()}
-TOWN.update({'datumontawal': towns['pagagawan'], 'salipadakpendatun': towns['gen s k pendatun'],
+TOWN.update({'pagagawan': towns['datu montawal'], 'salipadakpendatun': towns['gen s k pendatun'],
              'generalsalipadakpendatun': towns['gen s k pendatun'], 'datublahsinsuat': towns['datu blah t sinsuat'],
              'bumbaran': towns['amai manabilang'], 'tagoloan2': towns['tagoloan ii']})
 CITY = {'marawi', 'lamitan', 'cotabato'}

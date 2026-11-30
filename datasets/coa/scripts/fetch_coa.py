@@ -145,10 +145,10 @@ def pages(pdf):
 DIRECTORY = json.load(open(ROOT / 'datasets/lgu/barmm-lgu.json'))
 SQ = lambda s: re.sub(r'[^a-z]', '', s.lower())
 # file-name spellings -> directory names
-ALIAS = {'datumontawal': 'Pagagawan', 'gskpendatun': 'Gen. S. K. Pendatun', 'datublahsinsuat': 'Datu Blah T. Sinsuat',
+ALIAS = {'gskpendatun': 'Gen. S. K. Pendatun', 'datublahsinsuat': 'Datu Blah T. Sinsuat',
          'ditsaanramain': 'Ditsaan-Ramain', 'buadipusobuntong': 'Buadiposo-Buntong', 'marawicity': 'Marawi',
          'datusaudiampatuan': 'Datu Saudi-Ampatuan'}
-FORMER = {'Pagagawan': 'Datu Montawal'}  # name COA used in the report
+FORMER = {}  # directory name -> the name COA printed, where they differ
 
 
 def lgu(name):
