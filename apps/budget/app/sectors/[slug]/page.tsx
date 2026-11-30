@@ -46,7 +46,10 @@ export default async function SectorPage({
 	const sector = findSector((await params).slug)
 	if (!sector) notFound()
 
-	const { programs, provisions } = sectorContents(sector.tag)
+	const { programs, counted, provisions } = sectorContents(sector.tag)
+	/* A sub-program under a row of this sector is already inside that row, so
+	   its money is counted once, through the parent. */
+	const once = new Set(counted.map((program) => program.id))
 	const trend = sectorTrend(sector.slug)
 
 	// Which offices spend on this, largest first. The point of the page: a
@@ -59,7 +62,7 @@ export default async function SectorPage({
 				total: 0,
 				count: 0,
 			}
-			one.total += program.total
+			if (once.has(program.id)) one.total += program.total
 			one.count += 1
 			return offices.set(program.officeSlug, one)
 		}, new Map<string, { slug: string; name: string; total: number; count: number }>()),
@@ -179,7 +182,7 @@ export default async function SectorPage({
 						titleMuted='largest first.'
 						lead={`Each is a row the Act prints against an office, tagged to this sector. Amounts are exactly as printed — ${percent(
 							(sector.total / budget.total) * 100,
-						)} of the region's total sits in these rows, though a line counted here may be counted under another sector too.`}
+						)} of the region's total sits in these rows, a sub-program counted once, inside the program it is printed under. A line counted here may be counted under another sector too.`}
 					/>
 
 					{/* A table (user decision): the program as the Act prints its path, the office, the amount. */}

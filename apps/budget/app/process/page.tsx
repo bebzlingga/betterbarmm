@@ -5,7 +5,7 @@ import { Masthead } from '../_components/budget-parts'
 export const metadata: Metadata = {
 	title: 'The budget process',
 	description:
-		'How a Bangsamoro budget is prepared, enacted, released and audited: the twenty-five steps of MFBM’s budget cycle, told as a sequence you can follow.',
+		'How a Bangsamoro budget is prepared, enacted, released and audited: the 25 steps of MFBM’s budget cycle, told as a sequence you can follow.',
 }
 
 /* ============================================================
@@ -67,7 +67,7 @@ const provisions = budgetFor(LATEST).provisions.length
 const PHASES = [
 	{
 		phase: 'Preparation',
-		who: 'The ministries, and the Ministry of Finance, Budget and Management',
+		who: 'The ministries, and the Ministry of Finance, and Budget and Management',
 		what: 'Long before anyone outside government sees a budget, it is already being fought over inside one. MFBM tells every office how much it may ask for. Every office asks for more. The difference between those two numbers is settled in a room, and what comes out of that room is the budget.',
 		steps: [
 			'It starts with a letter. MFBM sends out a budget call telling every ministry, office and agency two things: the ceiling it has to work within, and what the year is meant to be about. The ceiling comes from the block grant, which is known ahead of time because it is a formula rather than a negotiation.',
@@ -84,7 +84,7 @@ const PHASES = [
 	{
 		phase: 'Legislation',
 		who: 'The Bangsamoro Parliament',
-		what: 'Now it becomes public, and for a few months it belongs to people you elected. Parliament takes the executive’s proposal apart, puts it back together the way it prefers, and turns it into law.',
+		what: 'Now it becomes public, and for a few months it belongs to Parliament — since 2026, one you elected. Every Act from FY 2020 to FY 2026 was passed by the Bangsamoro Transition Authority, whose members were appointed. Parliament takes the executive’s proposal apart, puts it back together the way it prefers, and turns it into law.',
 		steps: [
 			'The Chief Minister submits the budget documents to Parliament.',
 			'A committee works through them, and ministers come in to defend what they asked for — the first time anyone has to explain a number out loud where the public can hear it. They have explained it once already, in MFBM’s technical hearing, behind a closed door.',
@@ -94,7 +94,7 @@ const PHASES = [
 			'Signed, it is a General Appropriations Act of the Bangsamoro. From that moment nothing can be spent unless a line in it says so, and anything left out waits for next year or a separate Act.',
 		],
 		stakes:
-			'This is the only stretch with a public record, and the only one where the people deciding answer to you at an election. Parliament can shift money between offices and attach conditions to money it cannot otherwise reach — and those conditions are the real lever: they can force a ministry to publish its guidelines, report what it spent, or spend only on the thing that was named. If you want something in the budget changed, this is the moment to ask, and after it there is not another one.',
+			'This is the only stretch with a public record, and, now that Parliament is elected, the only one where the people deciding answer to you at an election. Parliament can shift money between offices and attach conditions to money it cannot otherwise reach — and those conditions are the real lever: they can force a ministry to publish its guidelines, report what it spent, or spend only on the thing that was named. If you want something in the budget changed, this is the moment to ask, and after it there is not another one.',
 		basis: 'Steps 2.1 to 2.5 of the MFBM budget cycle.',
 	},
 	{
@@ -145,7 +145,7 @@ export default function ProcessPage() {
 			<Masthead
 				kicker='How a budget is made'
 				title='The budget process'
-				lead={`From a budget call to an audited peso: the four phases a Bangsamoro budget moves through, ${steps} steps in all, checked against MFBM’s own budget cycle.`}
+				lead={`From a budget call to an audited peso: the four phases a Bangsamoro budget moves through, told in ${steps} steps and checked against the 25 of MFBM’s own budget cycle.`}
 			/>
 
 			{/* The four phases as cards, numbered in the order a budget takes them; each opens its phase below (user

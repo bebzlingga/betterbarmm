@@ -1,4 +1,4 @@
-import { FISCAL_YEARS, budgetFor, formatNumber } from '@betterbarmm/budget-data'
+import { FISCAL_YEARS, budgetFor, formatNumber, pesoShort } from '@betterbarmm/budget-data'
 
 /**
  * The files behind the workspace, and the only ones the download route will
@@ -92,9 +92,15 @@ const extracted = FISCAL_YEARS.flatMap((fy): DownloadFile[] => {
 			/* The one line printed on the card, so it says what the year is rather
 			   than what the file is. FY 2022 is the year that does not add up, and a
 			   downloads page is exactly where that belongs. */
-			role: budget.reconciles
-				? `${budget.actLong}, as published. Read line by line for the two files beside it; its parts add to the ${budget.act} Section 1 figure.`
-				: `${budget.actLong}, as published. Read line by line for the two files beside it. Its own printed section totals do not add to its Section 1 figure — the gap is in the Act, and both numbers are served as printed.`,
+			role: !budget.statesTotal
+				? `${budget.actLong}, as published. Read line by line for the two files beside it. Its Section 1 states no total; the total shown is its own sections added up, the ${pesoShort(budget.total)} its introduction cites.`
+				: budget.reconciles
+					? `${budget.actLong}, as published. Read line by line for the two files beside it; its parts add to the ${budget.act} Section 1 figure${
+							Math.abs(budget.total - budget.totals.total) >= 0.005
+								? `, within ${formatNumber(Math.round(Math.abs(budget.total - budget.totals.total) * 100))} centavo${Math.round(Math.abs(budget.total - budget.totals.total) * 100) === 1 ? '' : 's'}`
+								: ''
+						}.`
+					: `${budget.actLong}, as published. Read line by line for the two files beside it. Its own printed section totals do not add to its Section 1 figure — the gap is in the Act, and both numbers are served as printed.`,
 			contentType: 'application/pdf',
 		},
 	]

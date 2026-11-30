@@ -92,14 +92,14 @@ const BAR_H = 160
    The trend file is every line the Acts print, which is two different kinds of
    thing in one list. Most are offices — the ministries, the Chief Minister and
    the offices under him, and the commissions, authorities and the Wali filed
-   under Other Executive Offices. Eight are special purpose funds, which are not
-   places anyone works at all: money appropriated without naming who spends it,
-   released through the ministries later. Read down one column those eight sit
-   among the ministries as though they were peers.
+   under Other Executive Offices. Twelve across the span are special purpose
+   funds, which are not places anyone works at all: money appropriated without
+   naming who spends it, released through the ministries later. Read down one
+   column those twelve sit among the ministries as though they were peers.
 
-   So the funds come out and everything else stays. They are not lost — they are
-   the strip in the header, which is the one place they can be shown as what
-   they are.
+   So the funds come out and everything else stays. They are not lost — they
+   have the strip of their own above, which is the one place they can be shown
+   as what they are.
 
    Built from the Acts across every year rather than the latest: a fund that
    stopped appearing after FY 2022 still has a line, and matching only against
@@ -112,6 +112,9 @@ const FUNDS = new Set(
 		.filter((office) => office.kind === 'special_purpose_fund')
 		.map((office) => office.slug),
 )
+/* How many funds that is across the span, a renamed fund counted once — 12,
+   where FY 2026 alone has 8. */
+const FUND_COUNT = joinRenames(officeLines.filter((line) => FUNDS.has(line.slug))).length
 
 /* `pesoTight` is the workspace's own short form — "₱ 26.5B", "₱ 958M" — with
    the precision rule that keeps a tenth of a billion visible and drops a tenth
@@ -476,7 +479,7 @@ export default function CompositionPage() {
 				<div className='bb-container section-band'>
 					<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1'>
 						<h2 className='dv-title'>Money without a ministry</h2>
-						<p className='max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'>Kept aside for what nobody can put in a calendar: a typhoon, an outbreak, a bill that lands on every ministry at once. No office is given it until the thing happens.</p>
+						<p className='max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'>Appropriated without naming the office that spends it, and released to one later: reserves for a typhoon or an outbreak, bills that land on every ministry at once, and, in the later Acts, large programs whose implementing office is not set when the Act is written.</p>
 					</div>
 					<dl className='mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7'>
 						{ACTS.map((act) => (
@@ -552,7 +555,7 @@ export default function CompositionPage() {
 											total: line.series.reduce((sum, [, amount]) => sum + amount, 0),
 										}))
 										.sort((one, other) => other.total - one.total)}
-									foot='Every place someone works: the ministries, the Chief Minister and the offices under him, and the commissions, authorities and the Wali filed under Other Executive Offices. The eight special purpose funds are left out — they are money without a ministry, and they are the strip in the header — so this column does not sum to the Act.'
+									foot={`Every place someone works: the ministries, the Chief Minister and the offices under him, and the commissions, authorities and the Wali filed under Other Executive Offices. The ${FUND_COUNT} special purpose funds the Acts have carried are left out — they are money without a ministry, and they have the strip of their own above — so this column does not sum to the Act.`}
 								/>
 							),
 						},
@@ -594,7 +597,7 @@ export default function CompositionPage() {
 											total: line.series.reduce((sum, [, amount]) => sum + amount, 0),
 										}))
 										.sort((one, other) => other.total - one.total)}
-									foot='The itemised construction projects only — the one part of a budget that carries a place at all, so this column is far smaller than the Act. The region was also redrawn inside the span: Maguindanao I and II become Del Norte and Del Sur, Sulu stops appearing after FY 2022, and a renamed area is two rows rather than one.'
+									foot='The itemised construction projects only — the one part of a budget that carries a place at all, so this column is far smaller than the Act. The region was also redrawn inside the span: Maguindanao I and II become Del Norte and Del Sur, Sulu stops appearing after FY 2025, and a renamed area is two rows rather than one.'
 								/>
 							),
 						},

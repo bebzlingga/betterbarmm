@@ -66,16 +66,44 @@ assert.ok(searchBudget('lump').some((hit) => hit.href === '/sectors/lump-sum-spe
 assert.ok(searchBudget('special purpose').some((hit) => hit.href === '/sectors/lump-sum-special-purpose-fund'))
 assert.equal(sectorContents(lump!.name).programs.length, 0, 'the display name tags nothing')
 
-/* The sector chart's note says in English that the three largest sectors come
-   to more than the whole Act, which is how it shows that these totals overlap
-   and must never be summed. If a later year's tagging stops overlapping that
-   far, the sentence is wrong and this is where it says so. */
+/* The sector chart's note says that all the funded sectors together come to
+   more than the whole Act, which is how it shows that these totals overlap and
+   must never be summed. If a later year's tagging stops overlapping that far,
+   the sentence drops its claim; this keeps the latest year honest. */
 const funded = sectors.filter((sector) => sector.total > 0)
 assert.equal(funded.length, 37, 'one of the 38 holds rules rather than money')
 assert.ok(
-	funded.slice(0, 3).reduce((sum, one) => sum + one.total, 0) > budget.total,
-	'the three largest sectors must still exceed the Act, or the chart note is wrong',
+	funded.reduce((sum, one) => sum + one.total, 0) > budget.total,
+	'the funded sectors together should still exceed the Act',
 )
+
+/* Inside one sector each peso is counted once. A sub-program's money is
+   already in the program it is printed under, and counting both put FY 2026
+   education at ₱49.1 billion, ₱48.7 billion of it credited to a ministry given
+   ₱26.5 billion. So no office can spend much more on one sector than it was
+   given. A tenth over is allowed: FY 2020 prints some sub-programs that add to
+   more than the program above them, which is the Act's own arithmetic. */
+for (const fy of FISCAL_YEARS) {
+	const year = budgetFor(fy)
+	for (const sector of year.sectors) {
+		const { counted } = year.sectorContents(sector.tag)
+		assert.ok(
+			Math.abs(counted.reduce((sum, one) => sum + one.total, 0) - sector.total) < 1,
+			`FY ${fy}: ${sector.name} total is not its counted rows`,
+		)
+		const byOffice = new Map<string, number>()
+		for (const one of counted) byOffice.set(one.officeSlug, (byOffice.get(one.officeSlug) ?? 0) + one.total)
+		for (const [slug, total] of byOffice) {
+			const office = year.findOffice(slug)!
+			assert.ok(
+				total <= office.totals.total * 1.1 + 1,
+				`FY ${fy}: ${office.name} spends ${pesoShort(total)} on ${sector.name} of ${pesoShort(office.totals.total)}`,
+			)
+		}
+	}
+}
+assert.ok(findSector('education')!.total < offices[0]!.totals.total, 'education sits inside the education ministry, not twice over it')
+
 assert.equal(projectsByProvince.length, 7, "the Act groups the projects under seven provinces")
 assert.ok(projects.every((p) => p.province))
 
@@ -208,14 +236,23 @@ for (const fy of FISCAL_YEARS) {
 	assert.equal(year.sectors.length, 38, `FY ${fy} taxonomy is not the same 38 tags`)
 }
 
-/* Each Act states its own PDF-to-printed-page offset and they are not the
-   same. Read off `structure_notes` rather than listed beside the imports, so
-   these are the Acts' own numbers and not a hand-kept table that can drift. */
+/* Each Act's PDF runs ahead of its own page numbers by a different amount,
+   measured off its page footers and carried in the extraction, so these are
+   the PDFs' own numbers and not a hand-kept table that can drift. FY 2021's
+   PDF carries unnumbered inserted pages, so its offset grows as it goes. */
 assert.equal(budgetFor(2026).budget.pdfPageOffset, 3)
 assert.equal(budgetFor(2025).budget.pdfPageOffset, 2)
-assert.equal(fy24.budget.pdfPageOffset, 2)
-assert.equal(fy23.budget.pdfPageOffset, 2)
+assert.equal(fy24.budget.pdfPageOffset, 3)
+assert.equal(fy23.budget.pdfPageOffset, 3)
 assert.equal(budgetFor(2022).budget.pdfPageOffset, 2)
+assert.equal(budgetFor(2021).budget.pdfPageOffset, 4)
+assert.equal(budgetFor(2020).budget.pdfPageOffset, 3)
+// The Bangsamoro Transition Authority opens on printed page 3 of FY 2024, PDF page 6, and runs to page 6 before the Chief Minister's on page 7.
+assert.equal(fy24.printedPages(fy24.findOffice('bangsamoro-transition-authority')!.sourcePages), '3–6')
+// FY 2023's PDF page 145 is footed "Page 142 of 290".
+assert.equal(fy23.printedPages([145]), '142')
+// FY 2021: PDF 158 is printed 154, PDF 160 is 155, PDF 215 is 207.
+assert.equal(budgetFor(2021).printedPages([158, 160, 215]), '154–155, 207')
 assert.ok(
 	FISCAL_YEARS.every((fy) => budgetFor(fy).budget.pdfPageOffset > 0),
 	'an offset of zero means the note was not found, not that the PDF matches',
@@ -266,7 +303,9 @@ assert.equal(fy20.budget.total, fy20.budget.totals.total)
 assert.ok(fy20.budget.reconciliationNote?.includes('no aggregate figure'))
 assert.equal(fy20.budget.act, 'BAA No. 3 (FY 2020 GAAB)')
 assert.equal(fy20.offices.length, 21)
-assert.equal(fy20.programs.length, 197)
+// 197 rows less the two printed subtotals the extraction read as programs.
+assert.equal(fy20.programs.length, 195)
+assert.ok(FISCAL_YEARS.every((fy) => budgetFor(fy).programs.every((one) => !/sub-?\s*total/i.test(one.name))))
 assert.equal(fy20.projects.length, 241)
 assert.equal(fy20.provisions.length, 52)
 // Shares are still numbers, which is the point of falling back rather than
@@ -309,23 +348,31 @@ for (const program of fy25.programs)
 
 /* ---- Where a project is, when the Act does not say ---------------------- */
 
-/* FY 2025's "Installation of Solar Street Lights" names no place. The
-   extraction filed it under the Cotabato City heading it fell beneath, which
-   put ₱520 million — the largest project in that Act — into a city the Act
-   never mentions for it. It is corrected to Region-wide, and asserted here
-   because a correction nothing checks is a correction that gets re-broken. */
+/* FY 2025's "Installation of Solar Street Lights" names no place. The Act
+   prints it under the Cotabato City heading and it is filed there as printed
+   (user decision), with a note saying its name places it nowhere. */
 const fy25projects = budgetFor(2025)
 const solar = fy25projects.projects.find((one) => one.id === 'INF-0645')
 assert.ok(solar, 'the solar street lights row is still in the Act')
 assert.equal(solar.amount, 520_000_000)
-assert.equal(solar.province, 'Region-wide')
-assert.ok(!/,/.test(solar.project), 'it still names no place; if it gained one, drop the override')
+assert.equal(solar.province, 'Cotabato City')
+assert.ok(solar.note?.includes('places it nowhere'), 'the note goes with it')
+assert.ok(!/,/.test(solar.project), 'it still names no place; if it gained one, drop the note')
 
-// Re-placing is not re-totalling: the year's projects come to what they did.
 assert.equal(fy25projects.projectsTotal, 10_196_700_000)
 const cotabato = fy25projects.projectsByProvince.find((one) => one.province === 'Cotabato City')
-assert.equal(cotabato?.total, 740_250_000)
-assert.equal(cotabato?.projects.length, 74)
+assert.equal(cotabato?.total, 1_260_250_000)
+assert.equal(cotabato?.projects.length, 75)
+
+/* Names the extraction cut to the last line of a wrapped name — "City",
+   "Maluso" — were restored from the Act. A whole project name is never this
+   short. */
+for (const fy of FISCAL_YEARS)
+	for (const one of budgetFor(fy).projects)
+		assert.ok(one.project.length >= 22, `FY ${fy}: ${one.id} looks cut short: "${one.project}"`)
+assert.ok(
+	fy25projects.projects.find((one) => one.id === 'INF-0011')?.project.endsWith('Brgy. Santa Clara, Lamitan City'),
+)
 
 /* No other year needs the override: every other place-less name carries its
    municipality inside it, so the list stays one row long until an Act says
@@ -351,7 +398,6 @@ const KNOWN_AREAS = new Set([
 	'Lanao del Sur',
 	'Special Geographic Area',
 	'Cotabato City',
-	'Region-wide',
 ])
 
 for (const fy of FISCAL_YEARS)
@@ -410,6 +456,35 @@ for (const line of trends.offices) {
 	const office = budgetFor(fy).findOffice(line.slug)
 	assert.ok(office, `trends names an office FY ${fy} does not have: ${line.slug}`)
 	assert.equal(Math.round(office.totals.total * 100) / 100, total, `${line.slug} FY ${fy}`)
+}
+
+/* Every point of every line, offices, sectors and areas alike, against what
+   the Acts give now — and nothing the Acts give missing from the file. The
+   file went stale once already: the areas kept the old province tagging after
+   the line items were fixed, and only the last point of each office line was
+   being checked. Rebuild with `bun packages/budget-data/src/build-trends.mts`. */
+const cents = (amount: number) => Math.round(amount * 100) / 100
+const live = {
+	offices: (fy: number) => budgetFor(fy).offices.map((one) => [one.slug, one.totals.total] as const),
+	sectors: (fy: number) =>
+		budgetFor(fy).sectors.filter((one) => one.total > 0).map((one) => [one.slug, one.total] as const),
+	areas: (fy: number) =>
+		budgetFor(fy).projectsByProvince.map((one) => [slugify(one.province), one.total] as const),
+}
+for (const group of ['offices', 'sectors', 'areas'] as const) {
+	for (const fy of FISCAL_YEARS) {
+		const want = new Map(live[group](fy).map(([slug, total]) => [slug, cents(total)]))
+		const have = new Map(
+			trends[group].flatMap((line) =>
+				line.series.filter(([year]) => year === fy).map(([, total]) => [line.slug, total] as const),
+			),
+		)
+		assert.deepEqual(
+			[...have].sort(),
+			[...want].sort(),
+			`trends.json ${group} FY ${fy} disagrees with the Act — rebuild it`,
+		)
+	}
 }
 
 /* Years run forward and are never repeated. A single point is allowed: five

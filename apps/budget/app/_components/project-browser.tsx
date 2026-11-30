@@ -197,6 +197,9 @@ export function ProjectBrowser({
 										{project.province}
 										{project.kinds.length ? ` · ${project.kinds.join(', ')}` : ''}
 									</span>
+									{project.note ? (
+										<span className={SUB}>{project.note}</span>
+									) : null}
 									{repeats[project.id]?.length ? (
 										<span className='mt-1 block text-[0.71875rem] font-semibold text-[var(--brass)]'>
 											Also funded in {repeats[project.id]!.map((y) => `FY ${y}`).join(', ')}

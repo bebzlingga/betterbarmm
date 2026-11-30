@@ -18,7 +18,6 @@ export default async function SectorsPage({ searchParams }: { searchParams: Prom
 	const fy = (await searchParams).fy
 	const { budget, sectors } = budgetFor(fy)
 	const top = [...sectors].sort((a, b) => b.total - a.total)[0]!
-	const lines = sectors.reduce((sum, sector) => sum + sector.count, 0)
 
 	return (
 		<>
@@ -38,7 +37,7 @@ export default async function SectorsPage({ searchParams }: { searchParams: Prom
 				    token, so it needs no crimson variant. */}
 				<Rise delay={0.3} distance={14}>
 					<div>
-						<SectorChart sectors={sectors} />
+						<SectorChart sectors={sectors} total={budget.total} />
 					</div>
 				</Rise>
 			</Masthead>
@@ -55,7 +54,7 @@ export default async function SectorsPage({ searchParams }: { searchParams: Prom
 				items={[
 					{ label: 'Sectors', value: String(sectors.length), note: 'The subjects every line is filed under' },
 					{ label: 'Largest', value: pesoTight(top.total), note: `${top.name}: ${percent((top.total / budget.total) * 100, 1)} of the Act` },
-					{ label: 'Lines tagged', value: lines.toLocaleString('en-PH'), note: 'A line can carry more than one sector' },
+					{ label: 'Lines tagged', value: budget.taggedLineCount.toLocaleString('en-PH'), note: `Carrying ${budget.sectorTagCount.toLocaleString('en-PH')} sector tags between them: a line can carry more than one` },
 				]}
 			/>
 

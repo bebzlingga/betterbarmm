@@ -29,14 +29,17 @@
        centavo — the check script asserts it.
      · sectors — overlapping by design. A program tagged both
        Health and Infrastructure is counted under each, so these
-       must never be summed across sectors.
+       must never be summed across sectors. Inside one sector a
+       peso is counted once: a sub-program under a row of the
+       same sector is already in that row.
      · areas — infrastructure projects only, not whole budgets.
        It is where the Act says a road is being built, which is
        the only part of the budget that carries a place at all.
        These series are the shortest and the least continuous,
        because the region itself was redrawn inside the span:
        Maguindanao I and II become Del Norte and Del Sur in FY
-       2024, Sulu I and II stop after FY 2022, and the Special
+       2024, Sulu I and II stop after FY 2025 (the Supreme Court
+       ruled Sulu out of the region in 2024), and the Special
        Geographic Area is printed under two names. They are
        keyed by the name each Act prints, so a renamed province
        is two lines and not one — joining them would be a claim
@@ -136,9 +139,9 @@ writeFileSync(
 					'A missing year is a missing point, never a zero: the office or sector did not exist in that Act.',
 					'offices[] is a partition: one year of office lines sums to that year of the Act. Attached agencies are separate lines, because a parent ministry\'s printed total excludes them.',
 					'A line may hold a single point, where the Act prints that office in one year only. It is kept so the partition holds; a chart should skip it rather than draw one column.',
-					'sectors[] overlaps by design: a row tagged two sectors is counted under both, so these must never be summed across sectors.',
+					'sectors[] overlaps by design: a row tagged two sectors is counted under both, so these must never be summed across sectors. Inside one sector each peso is counted once: a sub-program under a row of the same sector is already inside it.',
 					'areas[] covers the itemised infrastructure projects only, not whole budgets.',
-					'Area names are the ones each Act prints. The region was redrawn inside this span — Maguindanao I and II become Del Norte and Del Sur, Sulu stops appearing after FY 2022 — so a renamed area is two series rather than one continuous line.',
+					'Area names are the ones each Act prints. The region was redrawn inside this span — Maguindanao I and II become Del Norte and Del Sur, Sulu stops appearing after FY 2025 — so a renamed area is two series rather than one continuous line.',
 					'Amounts are as printed in each Act, to the centavo, with nothing reconciled between years.',
 				],
 			},

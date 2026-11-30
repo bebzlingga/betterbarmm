@@ -1,5 +1,4 @@
 import {
-  budget,
   peso,
   percent,
   pesoShort,
@@ -41,7 +40,8 @@ const SHOWN = 30;
 /** The shortest a column may be drawn, so the tail is visible at all. */
 const FLOOR = 2;
 
-export function SectorChart({ sectors }: { sectors: Sector[] }) {
+/** `total` is the year's Act, the figure every share in the note is against. */
+export function SectorChart({ sectors, total }: { sectors: Sector[]; total: number }) {
   // Sectors the Act gives money to. The one that gets none is left out: a
   // column of zero height is not a comparison, it is a gap in the axis.
   const rows = sectors.filter((sector) => sector.total > 0).slice(0, SHOWN);
@@ -53,13 +53,13 @@ export function SectorChart({ sectors }: { sectors: Sector[] }) {
      drawn: "21 of 37 are under a billion" is a claim about the tail, most of
      which is off the right-hand edge of this chart.
 
-     `topThree` is the one figure added across sectors, and it is added in
+     `together` is the one figure added across sectors, and it is added in
      order to be refuted — a row tagged both Education and Infrastructure is
-     counted under each, so three columns already come to more than the Act
-     does. Every other share here is one sector against the Act, which is a
-     real share of a real total. */
+     counted under each, so the sectors together come to more than the Act
+     does. Inside one sector each peso is counted once. Every other share here
+     is one sector against the Act, which is a real share of a real total. */
   const funded = sectors.filter((sector) => sector.total > 0);
-  const topThree = funded.slice(0, 3).reduce((sum, one) => sum + one.total, 0);
+  const together = funded.reduce((sum, one) => sum + one.total, 0);
   const lowest = rows[rows.length - 1];
   const ratio = Math.round(tallest / (lowest?.total ?? 1));
   /* The funded sectors this chart does not draw. They are smaller than its
@@ -145,7 +145,7 @@ export function SectorChart({ sectors }: { sectors: Sector[] }) {
             kept losing the space on one side or the other — JSX trims the
             whitespace that touches an expression, so the paragraph is built as
             a string rather than assembled out of a dozen fragments. */}
-        {`${rows[0]?.name} is the tallest at ${pesoShort(rows[0]?.total ?? 0)} — ${percent(((rows[0]?.total ?? 0) / budget.total) * 100)} of everything Parliament appropriated, across ${rows[0]?.count} lines. The shortest drawn here is ${lowest?.name} at ${pesoShort(lowest?.total ?? 0)}, which ${rows[0]?.name} is ${ratio.toLocaleString("en-PH")} times over; ${offEdge} smaller funded sectors fall off the right-hand edge, and the last columns on it stand at the chart's ${FLOOR}px floor rather than at their true length. These columns overlap and can never be added: a line tagged both ${rows[0]?.name} and ${rows[2]?.name} is counted under each, which is why the top three alone come to ${pesoShort(topThree)} — more than the whole Act.`}
+        {`${rows[0]?.name} is the tallest at ${pesoShort(rows[0]?.total ?? 0)} — ${percent(((rows[0]?.total ?? 0) / total) * 100)} of everything Parliament appropriated, across ${rows[0]?.count} lines. The shortest drawn here is ${lowest?.name} at ${pesoShort(lowest?.total ?? 0)}, which ${rows[0]?.name} is ${ratio.toLocaleString("en-PH")} times over; ${offEdge} smaller funded sectors fall off the right-hand edge, and the last columns on it stand at the chart's ${FLOOR}px floor rather than at their true length. These columns overlap and can never be added: a line tagged both ${rows[0]?.name} and ${rows[2]?.name} is counted under each, which is why all ${funded.length} together come to ${pesoShort(together)}${together > total ? ' — more than the whole Act' : ''}.`}
       </p>
     </figure>
   );

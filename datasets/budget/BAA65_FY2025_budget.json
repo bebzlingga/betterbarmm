@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_document": "Bangsamoro Autonomy Act No. 65 — General Appropriations Act of the Bangsamoro, FY 2025",
-    "short_title": "BAA No. 85 (FY 2025 GAAB)",
+    "short_title": "BAA No. 65 (FY 2025 GAAB)",
     "enacting_body": "Bangsamoro Transition Authority Parliament, Third Regular Session",
     "fiscal_year": 2025,
     "period": "2025-01-01 to 2025-12-31",
@@ -10,6 +10,12 @@
     "total_appropriation_computed": 94411666856.24,
     "reconciles_with_section_1": true,
     "extracted_on": "2026-09-24",
+    "printed_page_offsets": [
+      [
+        1,
+        2
+      ]
+    ],
     "structure_notes": [
       "agencies[] = Parts I–XXVIII (ministries and other executive offices); special_purpose_funds[] = Parts XXIX–XXXVI.",
       "Each entity has appropriations_by_program (PS / MOOE / CO / Total per cost structure, program and sub-program, as printed in the Act) and appropriations_by_object (object-of-expenditure tree).",
@@ -10205,7 +10211,7 @@
                 "source_page": 125
               },
               {
-                "project": "City",
+                "project": "Concreting of Road with Reinforced Concrete Box Culvert and Lined Canal at Sitio Kapengkongan (Gap Section), Brgy. Santa Clara, Lamitan City",
                 "amount": 15690000.0,
                 "source_page": 125
               },
@@ -10395,7 +10401,7 @@
                 "source_page": 127
               },
               {
-                "project": "Maluso",
+                "project": "Construction of Concrete Footbridge with Solar Lights, Sitio Euro Village, Brgy. Townsite - Sitio Lubaton, Brgy. Port Holland Zone IV (Lower), Maluso",
                 "amount": 27000000.0,
                 "source_page": 127
               },
@@ -10971,7 +10977,7 @@
                 "source_page": 133
               },
               {
-                "project": "Alari, Sitangkai",
+                "project": "Construction of Concrete Footbridge with Solar Lights from Panglima Alari Barangay Hall to Datu Alamia Elementary School, Brgy. Panglima Alari, Sitangkai",
                 "amount": 22000000.0,
                 "source_page": 133
               },
@@ -11333,7 +11339,7 @@
                 "source_page": 137
               },
               {
-                "project": "Sinsuat",
+                "project": "Concreting of Access Road with Covered Walkways at MPW - Maguindanao del Norte District Engineering Office, Brgy. Tamontaka, Datu Odin Sinsuat",
                 "amount": 3500000.0,
                 "source_page": 137
               },
@@ -11438,7 +11444,7 @@
                 "source_page": 138
               },
               {
-                "project": "Sinsuat",
+                "project": "Construction of Multi-Purpose Building at MPW - Maguindanao del Norte District Engineering Office (Phase 1), Brgy. Tamontaka , Datu Odin Sinsuat",
                 "amount": 10000000.0,
                 "source_page": 138
               },
@@ -12419,7 +12425,7 @@
                 "source_page": 148
               },
               {
-                "project": "Tubaran",
+                "project": "Construction of Road with Reinforced Concrete Box Culvert at Brgy. Tubaran Proper, Tubaran - Brgy. Marogong Proper, Marogong (Phase 2), Tubaran",
                 "amount": 37500000.0,
                 "source_page": 148
               },
@@ -12479,7 +12485,7 @@
                 "source_page": 149
               },
               {
-                "project": "Sultan Dumalondong",
+                "project": "Concreting of Road with Reinforced Concrete Box Culvert at Sitio Sumalindao, Brgy. Dolangan, Butig - Brgy. Malalis, Sultan Dumalondong, Sultan Dumalondong",
                 "amount": 20160000.0,
                 "source_page": 149
               },
@@ -13383,7 +13389,7 @@
                 "source_page": 158
               },
               {
-                "project": "City",
+                "project": "Construction of Concrete Footbridge with Solar Lights, Brgy. Poblacion 9 - Sitio Lubagan, Brgy. Rosary Heights 3, Brgy. Poblacion 9, Cotabato City",
                 "amount": 1200000.0,
                 "source_page": 158
               },

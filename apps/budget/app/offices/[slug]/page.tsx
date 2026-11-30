@@ -53,7 +53,8 @@ function whatItIs(office: Office): string {
 	if (office.budgetGroup === 'Other Executive Offices') {
 		return 'An executive office outside the ministries — budgeted in its own right rather than under one of them.'
 	}
-	return `A ${office.officeType.toLowerCase()} of the Bangsamoro Government, budgeted as Part ${office.code} of the Act.`
+	const type = office.officeType.toLowerCase()
+	return `${/^[aeiou]/.test(type) ? 'An' : 'A'} ${type} of the Bangsamoro Government, budgeted as Part ${office.code} of the Act.`
 }
 
 export default async function OfficePage({
@@ -318,10 +319,10 @@ export default async function OfficePage({
 						eyebrow='What it is building'
 						size='sm'
 						title={`${office.projects.length} named projects,`}
-						titleMuted='with the barangay on each.'
+						titleMuted='each with its place.'
 						lead={`This office is the only one in the Act whose construction is listed project by project — ${pesoShort(
 							office.projects.reduce((sum, project) => sum + project.amount, 0),
-						)} across ${projectsHere.length} provinces and areas, each with the road, bridge or building it pays for named.`}
+						)} across ${projectsHere.length} provinces and areas, each with the road, bridge or building it pays for named, and most with the barangay or municipality.`}
 						aside={
 							<YearLink href='/projects' className='rule-link text-[0.75rem]'>
 								Search every project

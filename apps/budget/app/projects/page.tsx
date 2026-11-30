@@ -38,7 +38,7 @@ export default async function ProjectsPage({ searchParams }: { searchParams: Pro
 			<Masthead
 				kicker={`Fiscal year ${budget.fiscalYear} · Ministry of Public Works`}
 				title='Projects'
-				lead={`All ${projects.length} construction projects the Act itemises, each with a place on it: roads, bridges, flood control and buildings, by area and by kind.`}
+				lead={`All ${projects.length} construction projects the Act itemises, each under the province or area it is listed in: roads, bridges, flood control and buildings, by area and by kind.`}
 			>
 				<Rise delay={0.3} distance={14}>
 					<div>

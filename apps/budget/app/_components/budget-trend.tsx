@@ -57,8 +57,22 @@ export const areaLines: Line[] = TRENDS.areas
 /** The years the series run across, oldest first. */
 export const trendYears: number[] = TRENDS.meta.years
 
-/** One office's line, where the Acts carry more than a single year of it. */
-export const officeTrend = (slug: string): Series | undefined => OFFICES.get(slug)
+/* Every office's line under every name the Acts print it by. The trend file
+   keys a line by the name's slug, so a renamed office — the interior ministry
+   is printed three ways — is several lines there; `joinRenames` makes them one,
+   and each of the old slugs is pointed at the joined line too, so an older
+   year's page draws the same span as this year's. */
+const JOINED = new Map<string, Series>()
+for (const line of joinRenames(TRENDS.offices)) {
+	const names = new Set([line.name, ...(line.was ?? [])])
+	for (const one of TRENDS.offices)
+		if (names.has(one.name) && one.series.every(([year]) => line.series.some(([at]) => at === year)))
+			JOINED.set(one.slug, line.series)
+}
+
+/** One office's line, under all its names, where the Acts carry more than a
+    single year of it. */
+export const officeTrend = (slug: string): Series | undefined => JOINED.get(slug) ?? OFFICES.get(slug)
 
 /** One sector's line. These overlap between sectors and are never summed. */
 export const sectorTrend = (slug: string): Series | undefined => SECTORS.get(slug)

@@ -9484,11 +9484,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > City",
-      "name": "City",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Concreting of Road with Reinforced Concrete Box Culvert and Lined Canal at Sitio Kapengkongan (Gap Section), Brgy. Santa Clara, Lamitan City",
+      "name": "Concreting of Road with Reinforced Concrete Box Culvert and Lined Canal at Sitio Kapengkongan (Gap Section), Brgy. Santa Clara, Lamitan City",
       "province": "Basilan",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Road",
+        "Flood Control / Drainage"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -9497,7 +9498,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "City | Basilan",
+      "search_text": "Concreting of Road with Reinforced Concrete Box Culvert and Lined Canal at Sitio Kapengkongan (Gap Section), Brgy. Santa Clara, Lamitan City | Basilan",
       "source_page": 125
     },
     {
@@ -10531,11 +10532,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Maluso",
-      "name": "Maluso",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Construction of Concrete Footbridge with Solar Lights, Sitio Euro Village, Brgy. Townsite - Sitio Lubaton, Brgy. Port Holland Zone IV (Lower), Maluso",
+      "name": "Construction of Concrete Footbridge with Solar Lights, Sitio Euro Village, Brgy. Townsite - Sitio Lubaton, Brgy. Port Holland Zone IV (Lower), Maluso",
       "province": "Basilan",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Bridge",
+        "Electrification / Lighting"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -10544,7 +10546,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Maluso | Basilan",
+      "search_text": "Construction of Concrete Footbridge with Solar Lights, Sitio Euro Village, Brgy. Townsite - Sitio Lubaton, Brgy. Port Holland Zone IV (Lower), Maluso | Basilan",
       "source_page": 127
     },
     {
@@ -13597,11 +13599,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Alari, Sitangkai",
-      "name": "Alari, Sitangkai",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Construction of Concrete Footbridge with Solar Lights from Panglima Alari Barangay Hall to Datu Alamia Elementary School, Brgy. Panglima Alari, Sitangkai",
+      "name": "Construction of Concrete Footbridge with Solar Lights from Panglima Alari Barangay Hall to Datu Alamia Elementary School, Brgy. Panglima Alari, Sitangkai",
       "province": "Tawi-tawi",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Bridge",
+        "Electrification / Lighting"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -13610,7 +13613,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Alari, Sitangkai | Tawi-tawi",
+      "search_text": "Construction of Concrete Footbridge with Solar Lights from Panglima Alari Barangay Hall to Datu Alamia Elementary School, Brgy. Panglima Alari, Sitangkai | Tawi-tawi",
       "source_page": 133
     },
     {
@@ -15555,11 +15558,11 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Sinsuat",
-      "name": "Sinsuat",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Concreting of Access Road with Covered Walkways at MPW - Maguindanao del Norte District Engineering Office, Brgy. Tamontaka, Datu Odin Sinsuat",
+      "name": "Concreting of Access Road with Covered Walkways at MPW - Maguindanao del Norte District Engineering Office, Brgy. Tamontaka, Datu Odin Sinsuat",
       "province": "Maguindanao Del Norte",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Road"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -15568,7 +15571,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Sinsuat | Maguindanao Del Norte",
+      "search_text": "Concreting of Access Road with Covered Walkways at MPW - Maguindanao del Norte District Engineering Office, Brgy. Tamontaka, Datu Odin Sinsuat | Maguindanao Del Norte",
       "source_page": 137
     },
     {
@@ -16128,11 +16131,11 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Sinsuat",
-      "name": "Sinsuat",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Construction of Multi-Purpose Building at MPW - Maguindanao del Norte District Engineering Office (Phase 1), Brgy. Tamontaka , Datu Odin Sinsuat",
+      "name": "Construction of Multi-Purpose Building at MPW - Maguindanao del Norte District Engineering Office (Phase 1), Brgy. Tamontaka , Datu Odin Sinsuat",
       "province": "Maguindanao Del Norte",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Building / Facility"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -16141,7 +16144,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Sinsuat | Maguindanao Del Norte",
+      "search_text": "Construction of Multi-Purpose Building at MPW - Maguindanao del Norte District Engineering Office (Phase 1), Brgy. Tamontaka , Datu Odin Sinsuat | Maguindanao Del Norte",
       "source_page": 138
     },
     {
@@ -21395,11 +21398,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Tubaran",
-      "name": "Tubaran",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Construction of Road with Reinforced Concrete Box Culvert at Brgy. Tubaran Proper, Tubaran - Brgy. Marogong Proper, Marogong (Phase 2), Tubaran",
+      "name": "Construction of Road with Reinforced Concrete Box Culvert at Brgy. Tubaran Proper, Tubaran - Brgy. Marogong Proper, Marogong (Phase 2), Tubaran",
       "province": "Lanao Del Sur Ii",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Road",
+        "Flood Control / Drainage"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -21408,7 +21412,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Tubaran | Lanao Del Sur Ii",
+      "search_text": "Construction of Road with Reinforced Concrete Box Culvert at Brgy. Tubaran Proper, Tubaran - Brgy. Marogong Proper, Marogong (Phase 2), Tubaran | Lanao Del Sur Ii",
       "source_page": 148
     },
     {
@@ -21723,11 +21727,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Sultan Dumalondong",
-      "name": "Sultan Dumalondong",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Concreting of Road with Reinforced Concrete Box Culvert at Sitio Sumalindao, Brgy. Dolangan, Butig - Brgy. Malalis, Sultan Dumalondong, Sultan Dumalondong",
+      "name": "Concreting of Road with Reinforced Concrete Box Culvert at Sitio Sumalindao, Brgy. Dolangan, Butig - Brgy. Malalis, Sultan Dumalondong, Sultan Dumalondong",
       "province": "Lanao Del Sur Ii",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Road",
+        "Flood Control / Drainage"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -21736,7 +21741,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "Sultan Dumalondong | Lanao Del Sur Ii",
+      "search_text": "Concreting of Road with Reinforced Concrete Box Culvert at Sitio Sumalindao, Brgy. Dolangan, Butig - Brgy. Malalis, Sultan Dumalondong, Sultan Dumalondong | Lanao Del Sur Ii",
       "source_page": 149
     },
     {
@@ -26583,11 +26588,12 @@
       "office": null,
       "cost_structure": "Operations",
       "parent_program": "Road Network and Other Public Infrastructure Facilities Program",
-      "program_path": "Road Network and Other Public Infrastructure Facilities Program > City",
-      "name": "City",
+      "program_path": "Road Network and Other Public Infrastructure Facilities Program > Construction of Concrete Footbridge with Solar Lights, Brgy. Poblacion 9 - Sitio Lubagan, Brgy. Rosary Heights 3, Brgy. Poblacion 9, Cotabato City",
+      "name": "Construction of Concrete Footbridge with Solar Lights, Brgy. Poblacion 9 - Sitio Lubagan, Brgy. Rosary Heights 3, Brgy. Poblacion 9, Cotabato City",
       "province": "Cotabato City",
       "infrastructure_type": [
-        "Other Infrastructure"
+        "Bridge",
+        "Electrification / Lighting"
       ],
       "personnel_services": 0.0,
       "mooe": 0.0,
@@ -26596,7 +26602,7 @@
       "tags": [
         "Infrastructure"
       ],
-      "search_text": "City | Cotabato City",
+      "search_text": "Construction of Concrete Footbridge with Solar Lights, Brgy. Poblacion 9 - Sitio Lubagan, Brgy. Rosary Heights 3, Brgy. Poblacion 9, Cotabato City | Cotabato City",
       "source_page": 158
     },
     {

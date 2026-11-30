@@ -9,7 +9,7 @@
    extraction, which carries every row the Act names with a sector
    tag on it and the special provisions in full.
 
-   This file does four small things to them and nothing else:
+   This file does five small things to them and nothing else:
 
      · gives every office a slug, so it can have a page
      · flattens the sub-offices up beside their parents, because a
@@ -18,8 +18,11 @@
      · flattens the projects out from under their provinces
      · builds one haystack per record, for the finder and the
        assistant
+     · adds each sector's program rows once, not counting a
+       sub-program again under a parent of the same sector — the
+       one total here that is not printed in the Act
 
-   It does NOT re-derive, re-total or reconcile anything. The Act's
+   It does NOT re-total or reconcile the Act's own figures. The Act's
    own figures are reproduced as printed, including the places where
    they do not sum — several ministries print Personnel Services at
    the Operations level only, so the program rows under it add up
@@ -93,6 +96,8 @@ export type Project = {
 	province: string
 	/** What is being built — "Road", "Bridge". A project can be two things. */
 	kinds: string[]
+	/** Said beside the project where its name alone would mislead. */
+	note?: string
 }
 
 type RawEntity = {
@@ -133,6 +138,10 @@ type RawAct = {
 		/** Only where the Act does not add up: what is missing, and whose fault. */
 		reconciliation_note?: string
 		extracted_on: string
+		/** PDF page = printed page + offset, from the PDF page named on: [[from, offset], …].
+		    Measured off each PDF's own page footers. One run in six of the Acts; FY 2021's
+		    PDF carries unnumbered inserted pages, so its offset grows from 4 to 8. */
+		printed_page_offsets?: [from: number, offset: number][]
 		structure_notes: string[]
 	}
 	summary: {
@@ -224,6 +233,10 @@ export type ProgramRow = Totals & {
 	name: string
 	path: string
 	level: 'program' | 'sub_program'
+	/** The row this one is printed under, where it is a sub-program — its money
+	    is already inside that row's. Null for a program, or where the heading
+	    above it carries no figure. */
+	parentId: string | null
 	costStructure: string | null
 	office: string
 	officeSlug: string
@@ -297,7 +310,8 @@ export type Sector = {
 	slug: string
 	description: string
 	count: number
-	/** Program rows only. Provisions and projects are slices of these. */
+	/** Program rows only, each peso once: a sub-program under a row of the same
+	    sector is already inside it. Provisions and projects are slices of these. */
 	total: number
 	provisionTotal: number
 	projectTotal: number
@@ -357,18 +371,32 @@ function programWords(lines: ProgramLine[]): string {
  *
  * The page offset is not passed in. Each Act's PDF runs some number of pages
  * ahead of its own printed numbering, because of cover matter, and it is not
- * the same every year — three for FY 2026, two for FY 2025 and FY 2024. Every
- * extraction states its own in `structure_notes`, so it is read from there
- * rather than kept as a list beside the imports, where a year added to the map
- * could quietly cite the wrong pages of the right Act.
+ * the same every year — 2 for FY 2022 and FY 2025, 3 for FY 2020, 2023, 2024
+ * and 2026, and in FY 2021 it grows from 4 to 8 across unnumbered inserted
+ * pages. Each extraction carries its own, measured off the PDF's page footers,
+ * so it is read from there rather than kept as a list beside the imports, where
+ * a year added to the map could quietly cite the wrong pages of the right Act.
  */
 function buildYear(act: RawAct, lines: RawLineItems) {
-	/* "source_pages refer to PDF page indices (PDF page = printed page + 3)." */
-	const budgetPageOffset = Number(
+	/* The offset runs, oldest page first. Read from `printed_page_offsets`, which
+	   was measured off each PDF's footers; the structure note says the same in
+	   words and stands in where the field is missing. */
+	const noteOffset = Number(
 		act.metadata.structure_notes
 			.find((one) => /printed page \+ \d/.test(one))
 			?.match(/printed page \+ (\d+)/)?.[1] ?? 0,
 	)
+	const offsetRuns: [number, number][] = act.metadata.printed_page_offsets?.length
+		? [...act.metadata.printed_page_offsets].sort((a, b) => a[0] - b[0])
+		: [[1, noteOffset]]
+	/** The offset the Act's body opens on — the one a reader needs most. */
+	const budgetPageOffset = offsetRuns[0]![1]
+	/** The Act's own number for one PDF page. */
+	const printedPage = (pdfPage: number): number => {
+		let offset = budgetPageOffset
+		for (const [from, at] of offsetRuns) if (pdfPage >= from) offset = at
+		return pdfPage - offset
+	}
 
 	/* The figure every share on the site is taken against. Section 1 states it
 	   in five of the seven Acts; BAA No. 3 (FY 2020) states no aggregate at all,
@@ -432,29 +460,39 @@ const PROVINCES: Record<string, string> = {
 
 const provinceOf = (raw: string): string => PROVINCES[raw.toLowerCase()] ?? raw
 
-/** Where a project sits when the Act names no place for it. */
-const REGION_WIDE = 'Region-wide'
-
 /**
- * Projects the extraction filed under the province heading above them, where
- * the Act itself names no place at all.
+ * A line said beside a project where its name alone would mislead.
  *
  * FY 2025's "Installation of Solar Street Lights" is ₱520 million — the largest
- * single project in that Act and a fifth of everything its Cotabato City column
- * held. The Act does not put it in Cotabato City; the heading it happened to
- * fall under did, and a reader asking what is being built in their city was
- * being shown half a billion pesos of somebody else's.
+ * single project in that Act — and its name places it nowhere. The Act prints
+ * it under the Cotabato City heading, so it is filed there as printed (user
+ * decision), the same as every other project. It is the only row in seven Acts
+ * whose name carries no place at all; every other one names its municipality —
+ * "Maluso", "Bongao", "Expansion of Bongao Port Phase V".
  *
- * Corrected by id rather than by a rule. It is the only row in seven Acts that
- * names nowhere: every other name without a place clause carries its
- * municipality inside it — "Maluso", "Bongao", "Expansion of Bongao Port Phase
- * V" — and a heuristic sharp enough to tell those apart would be wrong more
- * often than this list is long.
+ * Kept by id rather than by a rule, for the same reason: a heuristic sharp
+ * enough to tell those apart would be wrong more often than this list is long.
  */
-const UNPLACED = new Set(['2025:INF-0645'])
+const NOTES: Record<string, string> = {
+	'2025:INF-0645':
+		'The Act prints this under Cotabato City, but its name places it nowhere; the lights may serve the whole region.',
+}
 
 /** The office a row belongs to: the attached agency where there is one. */
 	const ownerOf = (row: RawLineItem) => row.office ?? row.agency
+
+	/* Where each program row sits: a sub-program's path is its parent's path and
+	   one more segment, within the same office. */
+	const rowKey = (row: RawLineItem, path: string) => `${row.agency}|${row.office ?? ''}|${path}`
+	const rowAt = new Map(
+		lines.line_items
+			.filter((row) => row.item_type === 'program' || row.item_type === 'sub_program')
+			.map((row) => [rowKey(row, row.program_path), row]),
+	)
+	const parentOf = (row: RawLineItem): RawLineItem | undefined => {
+		const cut = row.program_path.lastIndexOf(' > ')
+		return cut > 0 ? rowAt.get(rowKey(row, row.program_path.slice(0, cut))) : undefined
+	}
 
 	const programs: ProgramRow[] = lines.line_items
 		.filter((row) => row.item_type === 'program' || row.item_type === 'sub_program')
@@ -462,6 +500,10 @@ const UNPLACED = new Set(['2025:INF-0645'])
 		// them; their children carry the amounts. A heading with a blank where the
 		// money should be is not a row a reader can do anything with.
 		.filter((row) => !row.group_header_only && row.amount != null)
+		// FY 2020 prints two "Sub-total, Operations" lines that the extraction read
+		// as programs. They are the sum of the rows above them, not a program, and
+		// counting them put those pesos in twice.
+		.filter((row) => !/^sub-?\s*total\b/i.test(row.name))
 		.map((row) => {
 			const owner = ownerOf(row)
 			const total = row.amount ?? 0
@@ -470,6 +512,10 @@ const UNPLACED = new Set(['2025:INF-0645'])
 				name: row.name,
 				path: row.program_path,
 				level: row.item_type as 'program' | 'sub_program',
+				parentId: (() => {
+					const parent = parentOf(row)
+					return parent && !parent.group_header_only && parent.amount != null ? parent.id : null
+				})(),
 				costStructure: row.cost_structure,
 				office: owner,
 				officeSlug: slugify(owner),
@@ -503,9 +549,10 @@ const UNPLACED = new Set(['2025:INF-0645'])
 			id: row.id,
 			project: row.name,
 			amount: row.amount ?? 0,
-			province: UNPLACED.has(`${act.metadata.fiscal_year}:${row.id}`)
-				? REGION_WIDE
-				: provinceOf(row.province ?? 'Unstated'),
+			province: provinceOf(row.province ?? 'Unstated'),
+			...(NOTES[`${act.metadata.fiscal_year}:${row.id}`]
+				? { note: NOTES[`${act.metadata.fiscal_year}:${row.id}`] }
+				: {}),
 			kinds: row.infrastructure_type ?? [],
 			source_page: row.source_page,
 		}))
@@ -596,6 +643,22 @@ const UNPLACED = new Set(['2025:INF-0645'])
 	const provisionsFor = (officeSlug: string): Provision[] =>
 		provisionsBySlug.get(officeSlug) ?? []
 
+	/* A sub-program's money is already inside the program it is printed under,
+	   so a sector counts a row only when no row above it carries the same tag.
+	   The extraction's own `total_amount_program_rows` adds both, which put
+	   FY 2026 education at ₱49.1 billion against an education ministry given
+	   ₱26.5 billion in all. Overlap between sectors stays, by design; overlap
+	   inside one sector was double counting. */
+	const programById = new Map(programs.map((row) => [row.id, row]))
+	const countsToward = (row: ProgramRow, tag: string): boolean => {
+		if (!row.tags.includes(tag)) return false
+		for (let up = row.parentId; up; up = programById.get(up)?.parentId ?? null)
+			if (programById.get(up)?.tags.includes(tag)) return false
+		return true
+	}
+	const sectorTotal = (tag: string) =>
+		programs.reduce((sum, row) => (countsToward(row, tag) ? sum + row.total : sum), 0)
+
 	const sectors: Sector[] = lines.taxonomy
 		.map((entry) => {
 			const index = lines.tag_index[entry.tag]
@@ -607,7 +670,7 @@ const UNPLACED = new Set(['2025:INF-0645'])
 				slug: slugify(entry.tag),
 				description: entry.description,
 				count: index?.count ?? 0,
-				total: index?.total_amount_program_rows ?? 0,
+				total: sectorTotal(entry.tag),
 				provisionTotal: index?.total_amount_special_provisions ?? 0,
 				projectTotal: index?.total_amount_infrastructure_projects ?? 0,
 			}
@@ -624,6 +687,9 @@ const UNPLACED = new Set(['2025:INF-0645'])
 		const tagged = <T extends { tags: string[] }>(rows: T[]) => rows.filter((row) => row.tags.includes(tag))
 		return {
 			programs: tagged(programs),
+			/** The rows the sector's total is made of: a sub-program under a row of
+			    the same sector is left out, because its parent already holds it. */
+			counted: programs.filter((row) => countsToward(row, tag)),
 			provisions: tagged(provisions),
 			projects: projects.filter(() => tag === 'Infrastructure'),
 		}
@@ -744,22 +810,29 @@ const UNPLACED = new Set(['2025:INF-0645'])
 		/** Including the lettered sub-items printed under them. */
 		provisionItemCount: provisions.reduce((sum, one) => sum + one.items.length, 0),
 		sectorCount: sectors.length,
+		/** Lines carrying at least one sector tag, each counted once. */
+		taggedLineCount: new Set(Object.values(lines.tag_index).flatMap((one) => one.item_ids)).size,
+		/** Sector tags across those lines: more than the lines, since a line can carry several. */
+		sectorTagCount: sectors.reduce((sum, one) => sum + one.count, 0),
 		sourcePdf: 'FY-2026-GAAB.pdf',
-		/** PDF page = printed page + 3, per the extraction notes. */
+		/** PDF page = printed page + this, where the Act's body opens. FY 2021's grows
+		    later in its PDF; `pdfPageOffsets` has every run. */
 		pdfPageOffset: budgetPageOffset,
+		/** Every run of the offset: [from PDF page, offset]. One run in six of the Acts. */
+		pdfPageOffsets: offsetRuns,
 	}
 
 	/**
 	 * The Act's own page numbers for a record, collapsed into spans: "136–150, 158".
 	 *
 	 * Two things at once, and both belong here rather than in a component. The
-	 * extraction indexes PDF pages and the Act numbers itself three pages behind
-	 * that, so the number a reader holding the document is looking at has to be
-	 * converted; and a record can carry two hundred page numbers, which is a
+	 * extraction indexes PDF pages and the Act numbers itself two to eight pages
+	 * behind that, depending on the Act and the page, so the number a reader
+	 * holding the document is looking at has to be converted; and a record can carry two hundred page numbers, which is a
 	 * paragraph of digits where the span is the fact.
 	 */
 	function printedPages(pdfPages: number[] | undefined): string | null {
-		const printed = [...new Set((pdfPages ?? []).map((page) => page - budgetPageOffset))]
+		const printed = [...new Set((pdfPages ?? []).map(printedPage))]
 			.filter((page) => page > 0)
 			.sort((a, b) => a - b)
 		if (printed.length === 0) return null

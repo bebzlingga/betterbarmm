@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "source_document": "Bangsamoro Autonomy Act No. 3 — General Appropriations Act of the Bangsamoro, FY 2020",
-    "short_title": "BAA No. 85 (FY 2020 GAAB)",
+    "source_document": "Bangsamoro Autonomy Act No. 3 — Bangsamoro Appropriation Act, FY 2020",
+    "short_title": "BAA No. 3 (FY 2020 GAAB)",
     "enacting_body": "Bangsamoro Transition Authority Parliament, First Regular Session Session",
     "fiscal_year": 2020,
     "period": "2020-01-01 to 2020-12-31",
@@ -11,6 +11,12 @@
     "reconciles_with_section_1": null,
     "reconciliation_note": "Section 1 of BAA No. 3 lists no aggregate figure; the Act's introduction cites a PhP65.91 billion budget, which the computed total of the 21 sections matches (PhP 65,916,467,688.46). Several printed rows in this first Bangsamoro budget do not foot (flagged printed_total_mismatch / components_sum), and a few agency program tables do not sum to the agency total as printed; all figures are reproduced as printed.",
     "extracted_on": "2026-09-25",
+    "printed_page_offsets": [
+      [
+        1,
+        3
+      ]
+    ],
     "structure_notes": [
       "agencies[] = Parts I–XXVIII (ministries and other executive offices); special_purpose_funds[] = Parts XXIX–XXXVI.",
       "FY2020 layout: each agency prints a summary table (appropriations_by_program) and a detailed Programs/Activities/Projects table (appropriations_by_program_detail); line items are taken from the detailed table. Object-of-expenditure rows are grouped flat under the three expense classes because indentation is inconsistent across page breaks in this Act.",
@@ -23,7 +29,7 @@
       "Each program/sub-program node carries tags[] (thematic categories, see BAA03_FY2020_line_items.json taxonomy) and a line_item_id cross-reference.",
       "Each entity carries special_provisions[]: the numbered Special Provisions of the Act with title, full text, stated amount (if any) and sub-items.",
       "flat_programs[] is a denormalised list of every program/sub-program row for spreadsheet or query use.",
-      "source_pages refer to PDF page indices (PDF page = printed page + 2)."
+      "source_pages refer to PDF page indices (PDF page = printed page + 3)."
     ]
   },
   "summary": {

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_document": "Bangsamoro Autonomy Act No. 15 — General Appropriations Act of the Bangsamoro, FY 2021",
-    "short_title": "BAA No. 85 (FY 2021 GAAB)",
+    "short_title": "BAA No. 15 (FY 2021 GAAB)",
     "enacting_body": "Bangsamoro Transition Authority Parliament, Second Regular Session (first Parliament) Session",
     "fiscal_year": 2021,
     "period": "2021-01-01 to 2021-12-31",
@@ -10,6 +10,28 @@
     "total_appropriation_computed": 75628681748.25,
     "reconciles_with_section_1": true,
     "extracted_on": "2026-09-25",
+    "printed_page_offsets": [
+      [
+        1,
+        4
+      ],
+      [
+        160,
+        5
+      ],
+      [
+        188,
+        6
+      ],
+      [
+        192,
+        7
+      ],
+      [
+        215,
+        8
+      ]
+    ],
     "structure_notes": [
       "agencies[] = Parts I–XXVIII (ministries and other executive offices); special_purpose_funds[] = Parts XXIX–XXXVI.",
       "Each entity has appropriations_by_program (PS / MOOE / CO / Total per cost structure, program and sub-program, as printed in the Act) and appropriations_by_object (object-of-expenditure tree).",
@@ -21,7 +43,7 @@
       "Each program/sub-program node carries tags[] (thematic categories, see BAA15_FY2021_line_items.json taxonomy) and a line_item_id cross-reference.",
       "Each entity carries special_provisions[]: the numbered Special Provisions of the Act with title, full text, stated amount (if any) and sub-items.",
       "flat_programs[] is a denormalised list of every program/sub-program row for spreadsheet or query use.",
-      "source_pages refer to PDF page indices (PDF page = printed page + 2)."
+      "source_pages refer to PDF page indices (PDF page = printed page + 4, then + 5 from PDF page 160, + 6 from PDF page 188, + 7 from PDF page 192, + 8 from PDF page 215: the PDF carries unnumbered inserted pages). metadata.printed_page_offsets holds the same as data."
     ]
   },
   "summary": {

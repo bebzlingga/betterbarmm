@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_document": "Bangsamoro Autonomy Act No. 23 — General Appropriations Act of the Bangsamoro, FY 2022",
-    "short_title": "BAA No. 85 (FY 2022 GAAB)",
+    "short_title": "BAA No. 23 (FY 2022 GAAB)",
     "enacting_body": "Bangsamoro Transition Authority Parliament, Third Regular Session (first Parliament) Session",
     "fiscal_year": 2022,
     "period": "2022-01-01 to 2022-12-31",
@@ -11,6 +11,12 @@
     "reconciles_with_section_1": false,
     "reconciliation_note": "The 33 printed section totals (TOTAL 2022 APPROPRIATIONS rows) sum to PHP 79,861,967,129.28, i.e. PHP 47,870.72 less than the Section 1 figure of PHP 79,862,015,000.00. The gap is in the Act as printed, not in the extraction.",
     "extracted_on": "2026-09-25",
+    "printed_page_offsets": [
+      [
+        1,
+        2
+      ]
+    ],
     "structure_notes": [
       "agencies[] = Parts I–XXVIII (ministries and other executive offices); special_purpose_funds[] = Parts XXIX–XXXVI.",
       "Each entity has appropriations_by_program (PS / MOOE / CO / Total per cost structure, program and sub-program, as printed in the Act) and appropriations_by_object (object-of-expenditure tree).",

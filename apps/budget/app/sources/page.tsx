@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { budget, programs, projects, provisions } from "@betterbarmm/budget-data";
+import { FISCAL_YEARS, budget, budgetFor, programs, projects, provisions } from "@betterbarmm/budget-data";
 import { Masthead } from "../_components/budget-parts";
 import { SourceFiles } from "../_components/source-files";
 import { DOWNLOADS } from "./downloads";
@@ -19,6 +19,16 @@ export const metadata: Metadata = {
  */
 export default function SourcesPage() {
   const lines = (programs.length + provisions.length + projects.length).toLocaleString("en-PH");
+  /* Measured off each PDF's page footers. FY 2021's PDF carries unnumbered inserted pages, so its offset grows. */
+  const offsets = [...FISCAL_YEARS]
+    .reverse()
+    .map((fy) => {
+      const runs = budgetFor(fy).budget.pdfPageOffsets;
+      return runs.length === 1
+        ? `FY ${fy} ${runs[0]![1]} later`
+        : `FY ${fy} ${runs[0]![1]} later, rising to ${runs[runs.length - 1]![1]} past the pages it inserts unnumbered`;
+    })
+    .join(", ");
   // How the figures were got, a card each: where the document comes from, how it was read, and what was kept as printed.
   const method = [
     {
@@ -71,8 +81,9 @@ export default function SourcesPage() {
         <div className="mt-6 flex flex-col gap-2 rounded-2xl bg-[var(--paper-2)] p-5 text-[0.84375rem] leading-[1.65] text-[var(--ink-2)] sm:flex-row sm:gap-6">
           <p className="shrink-0 font-mono text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[var(--brass)] sm:pt-1">Page numbers</p>
           <p>
-            The page numbers on this workspace are the Act&rsquo;s own, as it numbers itself. In the PDF they sit {budget.pdfPageOffset} pages
-            later, because of the cover matter, so printed page 136 is PDF page {136 + budget.pdfPageOffset}.
+            The page numbers on this workspace are the Act&rsquo;s own, as it numbers itself. In the PDF they sit a few pages later,
+            because of the cover matter, and how many differs by Act: {offsets}. In FY {budget.fiscalYear}, printed page 136 is PDF
+            page {136 + budget.pdfPageOffset}.
           </p>
         </div>
       </section>

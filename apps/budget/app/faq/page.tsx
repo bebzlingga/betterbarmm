@@ -200,8 +200,8 @@ const ENTRIES: FaqEntry[] = [
 			fil: 'Bakit palaging umaabot sa buong badyet ang tatlo?',
 		},
 		a: {
-			en: 'Because every peso has to be one of them. There is no fourth box. The Act splits the money this way itself, in its Section 1 — it is not our reading of it. That is why you can add these three together, and why you cannot add the sectors on other pages.',
-			fil: 'Dahil bawat piso ay kailangang mapabilang sa isa sa tatlo. Walang pang-apat. Ang Batas mismo ang naghahati nang ganito, sa Section 1 nito — hindi ito pagbasa namin. Kaya puwedeng pagsamahin ang tatlong ito, at kaya hindi puwedeng pagsamahin ang mga sektor sa ibang pahina.',
+			en: 'Because every peso has to be one of them. There is no fourth box. The Act splits the money this way itself, in the table it prints for every office — it is not our reading of it. That is why you can add these three together, and why you cannot add the sectors on other pages.',
+			fil: 'Dahil bawat piso ay kailangang mapabilang sa isa sa tatlo. Walang pang-apat. Ang Batas mismo ang naghahati nang ganito, sa talahanayang inilalathala nito para sa bawat opisina — hindi ito pagbasa namin. Kaya puwedeng pagsamahin ang tatlong ito, at kaya hindi puwedeng pagsamahin ang mga sektor sa ibang pahina.',
 		},
 		keywords: 'expense class section 1 total sum add kabuuan',
 	},
@@ -211,8 +211,8 @@ const ENTRIES: FaqEntry[] = [
 		group: ACT,
 		q: { en: 'What is a GAAB?', fil: 'Ano ang GAAB?' },
 		a: {
-			en: `The law that says what the region may spend, and on what, for one year. Without it no public money can legally move. A ministry cannot pay a salary or sign a contract unless a line in the GAAB covers it. A new one is passed every year and it ends when the year does. The one in force now is ${budget.actLong}.`,
-			fil: `Ang batas na nagsasabi kung ano ang puwedeng gastusin ng rehiyon, at saan, sa loob ng isang taon. Kung wala ito, walang perang pampubliko ang legal na makikilos. Hindi makakapagsuweldo o makakapirma ng kontrata ang isang ministri kung walang linya sa GAAB para rito. Bago ang ipinapasa taon-taon at nagtatapos ito kasabay ng taon. Ang ipinatutupad ngayon ay ${budget.actLong}.`,
+			en: `The law that says what the region may spend, and on what, for one year. Without it no public money can legally move. A ministry cannot pay a salary or sign a contract unless a line in the GAAB covers it. A new one is passed every year, though its money does not all lapse with the year: the FY ${LATEST} Act keeps salaries open to 31 December ${LATEST} and everything else open for release and obligation to 31 December ${LATEST + 1}. The one in force now is ${budget.actLong}.`,
+			fil: `Ang batas na nagsasabi kung ano ang puwedeng gastusin ng rehiyon, at saan, sa loob ng isang taon. Kung wala ito, walang perang pampubliko ang legal na makikilos. Hindi makakapagsuweldo o makakapirma ng kontrata ang isang ministri kung walang linya sa GAAB para rito. Bago ang ipinapasa taon-taon, pero hindi lahat ng pera nito nawawala pagtapos ng taon: sa Batas ng FY ${LATEST}, bukas ang suweldo hanggang 31 Disyembre ${LATEST} at ang iba pa hanggang 31 Disyembre ${LATEST + 1} para mailabas at mai-obliga. Ang ipinatutupad ngayon ay ${budget.actLong}.`,
 		},
 		example: {
 			en: 'A ministry wants to build a health station that is not in the Act. It cannot — not because the money is short, but because no line authorises it. It waits for next year’s GAAB, or for a supplemental Act.',
@@ -224,12 +224,12 @@ const ENTRIES: FaqEntry[] = [
 		group: ACT,
 		q: { en: 'What is a BAA?', fil: 'Ano ang BAA?' },
 		a: {
-			en: `Any law the Bangsamoro Parliament passes. They are numbered one after another, starting from the region’s first. The budget is not a special kind of law — it is just the BAA that happens to be the budget, in the same numbering as everything else. This year’s is BAA ${budget.act}.`,
-			fil: `Alinmang batas na ipinasa ng Parlamento ng Bangsamoro. Sunod-sunod ang numero, simula sa kauna-unahan ng rehiyon. Hindi espesyal na uri ng batas ang badyet — BAA rin ito, kasama sa parehong numerasyon ng lahat. Ang sa taong ito ay BAA ${budget.act}.`,
+			en: `Any law the Bangsamoro Parliament passes. They are numbered one after another, starting from the region’s first. The budget is not a special kind of law — it is just the BAA that happens to be the budget, in the same numbering as everything else. This year’s is ${budget.act}.`,
+			fil: `Alinmang batas na ipinasa ng Parlamento ng Bangsamoro. Sunod-sunod ang numero, simula sa kauna-unahan ng rehiyon. Hindi espesyal na uri ng batas ang badyet — BAA rin ito, kasama sa parehong numerasyon ng lahat. Ang sa taong ito ay ${budget.act}.`,
 		},
 		example: {
-			en: 'BAA 49 is the Bangsamoro Local Governance Code. BAA 85 is this year’s budget. Same sequence, same Parliament — one is a permanent code, the other expires in December.',
-			fil: 'Ang BAA 49 ay ang Bangsamoro Local Governance Code. Ang BAA 85 ay ang badyet ngayong taon. Parehong pagkakasunod-sunod, parehong Parlamento — permanenteng kodigo ang isa, nagtatapos sa Disyembre ang isa.',
+			en: 'BAA 49 is the Bangsamoro Local Governance Code. BAA 85 is this year’s budget. Same sequence, same Parliament — one is a permanent code, the other is for one year’s spending.',
+			fil: 'Ang BAA 49 ay ang Bangsamoro Local Governance Code. Ang BAA 85 ay ang badyet ngayong taon. Parehong pagkakasunod-sunod, parehong Parlamento — permanenteng kodigo ang isa, para sa gastos ng isang taon ang isa.',
 		},
 		keywords: 'baa bangsamoro autonomy act parliament law numbering parlamento batas',
 	},
@@ -241,8 +241,8 @@ const ENTRIES: FaqEntry[] = [
 			fil: `Ang taon ng kalendaryo — 1 Enero hanggang 31 Disyembre — kaya ang FY ${LATEST} ay ${LATEST} lang. Mahalaga ito dahil hindi nakatengga ang pera. Ang natitira sa account ng opisina sa 11.59 ng gabi tuwing 30 Hunyo, at muli sa 31 Disyembre, ay awtomatikong bumabalik sa Bangsamoro Treasury — kaya dalawang beses sa isang taon nagmamadali ang mga opisina, hindi minsan. ${FISCAL_YEARS.length} taon ang nasa site na ito, FY ${FIRST} hanggang FY ${LATEST}: lahat ng badyet na naipasa ng rehiyon.`,
 		},
 		example: {
-			en: `FY ${FIRST} is the region’s first budget. Before that there was no Bangsamoro Government to hold one — which is why this workspace starts where it does rather than going back further.`,
-			fil: `Ang FY ${FIRST} ang unang badyet ng rehiyon. Wala pang Pamahalaang Bangsamoro bago niyan para magkaroon nito — kaya rito nagsisimula ang workspace na ito at hindi mas maaga.`,
+			en: `FY ${FIRST} is the region’s first budget. The Bangsamoro Government took office in early 2019, and the FY ${FIRST} Act was the first budget it wrote, which is why this workspace starts where it does.`,
+			fil: `Ang FY ${FIRST} ang unang badyet ng rehiyon. Nanungkulan ang Pamahalaang Bangsamoro noong unang bahagi ng 2019, at ang Batas ng FY ${FIRST} ang unang badyet na isinulat nito, kaya rito nagsisimula ang workspace na ito.`,
 		},
 		keywords: 'fiscal year fy calendar taon january december enero disyembre kalendaryo',
 	},
@@ -294,12 +294,12 @@ const ENTRIES: FaqEntry[] = [
 		group: MAKING,
 		q: { en: 'Where does the money come from?', fil: 'Saan nanggagaling ang pera?' },
 		a: {
-			en: 'Mostly a yearly block grant from the national government. It is a formula, not a negotiation: the Organic Law sets it at 5% of national tax collections and it arrives automatically. That is the point of it — the region can plan ahead, and a change of politics in Manila does not change what comes in. The rest is the region’s cut of taxes collected here, its share of natural resources, and what it raises itself.',
-			fil: 'Karamihan ay taunang block grant mula sa pambansang gobyerno. Pormula ito, hindi tawaran: itinakda ng Organic Law sa 5% ng koleksiyon ng buwis pambansa at awtomatiko itong dumarating. Iyan ang punto nito — makakapagplano ang rehiyon nang maaga, at hindi nagbabago ang pumapasok kahit magbago ang pulitika sa Maynila. Ang natitira ay bahagi ng rehiyon sa buwis na nakokolekta rito, sa yamang likas, at sa sarili nitong kinikita.',
+			en: 'Mostly a yearly block grant from the national government. It is a formula, not a negotiation: the Organic Law sets it at 5% of the national government’s net internal revenue and customs collections from 3 years before, and it is appropriated automatically. That is the point of it — the region can plan ahead, and a change of politics in Manila does not change what comes in. The rest is the region’s cut of taxes collected here, its share of natural resources, and what it raises itself.',
+			fil: 'Karamihan ay taunang block grant mula sa pambansang gobyerno. Pormula ito, hindi tawaran: itinakda ng Organic Law sa 5% ng netong koleksiyon ng BIR at BOC mula 3 taon bago nito, at awtomatiko itong inilalaan. Iyan ang punto nito — makakapagplano ang rehiyon nang maaga, at hindi nagbabago ang pumapasok kahit magbago ang pulitika sa Maynila. Ang natitira ay bahagi ng rehiyon sa buwis na nakokolekta rito, sa yamang likas, at sa sarili nitong kinikita.',
 		},
 		example: {
-			en: 'The block grant is why the region’s budget has grown steadily rather than in jumps: it tracks national tax collection, not a yearly bargain.',
-			fil: 'Ang block grant ang dahilan kung bakit tuloy-tuloy ang paglaki ng badyet ng rehiyon at hindi pabigla-bigla: sumusunod ito sa koleksiyon ng buwis pambansa, hindi sa taunang tawaran.',
+			en: 'The grant follows national collections 3 years back, not a yearly bargain — so it moves when they do. It fell in FY 2022 and FY 2023, then rose 18% in FY 2025. The Revenue page has every year.',
+			fil: 'Sumusunod ang grant sa koleksiyong pambansa 3 taon bago nito, hindi sa taunang tawaran — kaya gumagalaw ito kasabay niyon. Bumaba ito noong FY 2022 at FY 2023, saka tumaas nang 18% noong FY 2025. Nasa pahinang Revenue ang bawat taon.',
 		},
 		keywords: 'block grant funding source money comes from national government pera saan galing kita buwis',
 	},
@@ -381,7 +381,7 @@ const ENTRIES: FaqEntry[] = [
 		},
 		example: {
 			en: 'A typhoon hits Basilan in March. Nobody could have written a line for it in October, so the Quick Response Fund is drawn on and released to the ministry that has to move — the money was appropriated without a name in advance precisely so that it did not need one on the day.',
-			fil: 'Tumama ang bagyo sa Basilan tuwing Marso. Walang makakasulat ng linya para rito noong Oktubre, kaya kinukuha ito sa Quick Response Fund at inilalabas sa ministring kailangang kumilos — inilaan ang pera nang walang pangalan nang maaga para hindi na ito kailanganin sa mismong araw.',
+			fil: 'Tumama ang bagyo sa Basilan noong Marso. Walang makakasulat ng linya para rito noong Oktubre, kaya kinukuha ito sa Quick Response Fund at inilalabas sa ministring kailangang kumilos — inilaan ang pera nang walang pangalan nang maaga para hindi na ito kailanganin sa mismong araw.',
 		},
 		figure: `FY ${LATEST} · ${pesoTight(fundTotal)} · ${pct(fundTotal)}`,
 		keywords: 'spf special purpose fund lump sum unprogrammed reserve pondo release allotment',
@@ -397,8 +397,8 @@ const ENTRIES: FaqEntry[] = [
 			fil: 'Hindi sa sarili nito. May perang talagang hindi maitatakda nang maaga, at ang badyet na walang reserba ay mangangailangan ng bagong batas tuwing may masamang mangyayari. Ang kapalit: hindi mo ito masusundan. Habang nasa pondo ang pera, nakikita mo ang halaga pero hindi ang plano, kaya walang paraan para malaman kung ano ang itatayo o saan. Ang dapat bantayan ay hindi kung may ganitong pondo kundi kung gaano kalaki ang bahagi nito sa badyet.',
 		},
 		example: {
-			en: `In FY 2021 the funds were 10% of the Act. In FY ${LATEST} they are ${pct(fundTotal)}. The same mechanism, four times the share of the budget — which is the sort of change the Composition page exists to show.`,
-			fil: `Noong FY 2021, 10% ng Batas ang mga pondo. Sa FY ${LATEST}, ${pct(fundTotal)} na. Parehong mekanismo, apat na beses ang bahagi sa badyet — ganitong pagbabago ang dahilan kung bakit may pahinang Composition.`,
+			en: `In FY 2021 the funds were 10% of the Act. In FY ${LATEST} they are ${pct(fundTotal)}. The same mechanism, four times the share of the budget — which is the sort of change the home page exists to show.`,
+			fil: `Noong FY 2021, 10% ng Batas ang mga pondo. Sa FY ${LATEST}, ${pct(fundTotal)} na. Parehong mekanismo, apat na beses ang bahagi sa badyet — ganitong pagbabago ang dahilan kung bakit may unang pahina ang workspace na ito.`,
 		},
 		keywords: 'lump sum criticism transparency traceability pork discretion accountability bantay',
 	},
@@ -451,8 +451,8 @@ const ENTRIES: FaqEntry[] = [
 			fil: 'Bakit hiwalay ang mga pondo sa mga ministri?',
 		},
 		a: {
-			en: 'Because they are not places anyone works. Listed down one column beside the ministries they read as peers, which misleads — a ministry is an office with staff and a mandate, a fund is a sum waiting to be assigned. On the Composition page they have a strip of their own and are left out of the office table.',
-			fil: 'Dahil hindi ito mga lugar na may nagtatrabaho. Kapag magkatabi sila sa iisang hanay, parang magkapantay sila — nakalilito iyon: ang ministri ay opisinang may tauhan at mandato, ang pondo ay halagang naghihintay pa kung kanino mapupunta. Sa pahinang Composition may sariling bahagi sila at wala sila sa talahanayan ng mga opisina.',
+			en: 'Because they are not places anyone works. Listed down one column beside the ministries they read as peers, which misleads — a ministry is an office with staff and a mandate, a fund is a sum waiting to be assigned. On the home page they have a strip of their own and are left out of the office table.',
+			fil: 'Dahil hindi ito mga lugar na may nagtatrabaho. Kapag magkatabi sila sa iisang hanay, parang magkapantay sila — nakalilito iyon: ang ministri ay opisinang may tauhan at mandato, ang pondo ay halagang naghihintay pa kung kanino mapupunta. Sa unang pahina may sariling bahagi sila at wala sila sa talahanayan ng mga opisina.',
 		},
 		keywords: 'why separate funds ministries composition column partition bakit hiwalay',
 	},
@@ -475,7 +475,7 @@ const ENTRIES: FaqEntry[] = [
 		q: { en: 'Are these your figures or the Act’s?', fil: 'Kanino ang mga numerong ito — sa inyo o sa Batas?' },
 		a: {
 			en: 'The Act’s, down to the centavo, copied as printed. Every page number shown is the Act’s own. The files are on the Sources page, so you can check any figure against the page it came from.',
-			fil: 'Sa Batas, hanggang sentimo, kinopya gaya ng pagkalimbag at pinagtugma sa pagitan ng mga taon. Bawat numero ng pahinang nakikita mo ay sa Batas mismo. Nasa pahinang Sources ang mga file, kaya masusuri ang alinmang numero laban sa pahinang pinagmulan nito.',
+			fil: 'Sa Batas, hanggang sentimo, kinopya gaya ng pagkalimbag. Bawat numero ng pahinang nakikita mo ay sa Batas mismo. Nasa pahinang Sources ang mga file, kaya masusuri ang alinmang numero laban sa pahinang pinagmulan nito.',
 		},
 		keywords: 'sources accuracy verify check trust extraction pdf pinagmulan suriin',
 	},
