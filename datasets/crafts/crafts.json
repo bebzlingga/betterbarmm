@@ -1,7 +1,7 @@
 {
  "name": "Crafts of the Bangsamoro",
- "generatedAt": "2026-10-23",
- "note": "Textiles, mats, brass, instruments, carving and blades of BARMM, each traced to the pages it came from. Photos are Wikimedia Commons files under free licences. model is drawn by the site from a few numbers; null where only photos are shown. Items marked with a Pusaka source come from the BCPCH’s Pusaka (2025), cited by page.",
+ "generatedAt": "2026-12-01",
+ "note": "Textiles, mats, brass, instruments, carving and blades of BARMM, each traced to the pages it came from. Photos are Wikimedia Commons files under free licences, government photos (BCPCH, the Bangsamoro Information Office) and, where nothing free exists, museum, auction and press photos used with credit. model is drawn by the site from a few numbers; null where only photos are shown. Items marked with a Pusaka source come from the BCPCH’s Pusaka (2025), cited by page.",
  "items": [
   {
    "slug": "inaul",
@@ -200,6 +200,27 @@
       0.077,
       0
      ]
+    },
+    {
+     "url": "/crafts/inaul-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=20",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 17",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1407,
+     "height": 1600,
+     "caption": "A magenta and violet plaid malong inaul, 139 x 95 cm, from the Bangsamoro Museum’s Woven Heritage exhibition."
+    },
+    {
+     "file": "File:Iranun cotton weaving 2026-10-04 Inaul 03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Iranun_cotton_weaving_2026-10-04_Inaul_03.jpg/1920px-Iranun_cotton_weaving_2026-10-04_Inaul_03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iranun_cotton_weaving_2026-10-04_Inaul_03.jpg",
+     "author": "P1898",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "width": 1920,
+     "height": 1496,
+     "caption": "Handwoven scarves and cloths from the Iranun Weaving Center of Sultan Kudarat, Maguindanao del Norte, at a crafts fair in October 2026."
     }
    ],
    "model": {
@@ -325,6 +346,16 @@
       37,
       0.85
      ]
+    },
+    {
+     "url": "/crafts/malong-a-landap-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=24",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 21",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1022,
+     "height": 1600,
+     "caption": "A Maranao malong landap, 145 x 84 cm, its turquoise and red panels crossed by woven langkit bands, from the Bangsamoro Museum’s Woven Heritage exhibition."
     }
    ],
    "model": {
@@ -1427,6 +1458,17 @@
       22,
       0.57
      ]
+    },
+    {
+     "file": "File:Gandingan 02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gandingan_02.jpg/1920px-Gandingan_02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gandingan_02.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1920,
+     "height": 2560,
+     "caption": "One of the four gandingan gongs up close, its low boss and thin rim in front of a painted frame."
     }
    ],
    "model": null
@@ -1577,6 +1619,17 @@
       227,
       0.6
      ]
+    },
+    {
+     "file": "File:Traditional Dabakan Drum Exhibit.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Traditional_Dabakan_Drum_Exhibit.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Traditional_Dabakan_Drum_Exhibit.jpg",
+     "author": "PAULIX04",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1184,
+     "height": 2104,
+     "caption": "A carved dabakan with a furred hide head in a museum exhibit; its label gives Maguindanao and Cotabato."
     }
    ],
    "model": null
@@ -2062,6 +2115,16 @@
       354,
       0.61
      ]
+    },
+    {
+     "url": "/crafts/kalis-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=34",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 31",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1018,
+     "height": 1600,
+     "caption": "A kris of wood, steel, brass and silver with a wavy 60.5 cm blade, beside its scabbard, from the Bangsamoro Museum’s Tempered Identity exhibition."
     }
    ],
    "model": {
@@ -2567,6 +2630,17 @@
       25,
       0.51
      ]
+    },
+    {
+     "file": "File:Babendil 02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Babendil_02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Babendil_02.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1536,
+     "height": 2048,
+     "caption": "A player holds a babendil by its rim and strikes it with a thin stick, at San Francisco State University."
     }
    ],
    "model": null
@@ -3202,6 +3276,16 @@
       22,
       0.34
      ]
+    },
+    {
+     "url": "/crafts/yakan-attire-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=60",
+     "author": "BCPCH, Pusaka p. 60",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 791,
+     "height": 1058,
+     "caption": "A Yakan man and woman in traditional dress, from Pusaka, p. 60."
     }
    ],
    "model": null
@@ -3358,6 +3442,26 @@
       40,
       0.38
      ]
+    },
+    {
+     "url": "/crafts/gabbang-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=97",
+     "author": "BCPCH, Pusaka p. 97",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 978,
+     "height": 553,
+     "caption": "A Tawi-Tawi gabbang on a carved, boat-shaped stand, from Pusaka, p. 97."
+    },
+    {
+     "url": "/crafts/gabbang-4.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=66",
+     "author": "BCPCH, Pusaka p. 66",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 850,
+     "height": 538,
+     "caption": "A Yakan gabbang of bamboo bars on a wooden box, with its beater, from Pusaka, p. 66."
     }
    ],
    "model": null
@@ -3868,6 +3972,26 @@
       353,
       0.48
      ]
+    },
+    {
+     "url": "/crafts/tutup-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=101",
+     "author": "BCPCH, Pusaka p. 101",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1378,
+     "height": 636,
+     "caption": "Three tutup food covers of dyed pandan in 3 sizes, on Pusaka’s Tawi-Tawi page for the tutup (p. 101)."
+    },
+    {
+     "url": "/crafts/tutup-4.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/bwg_gallery/tutup/",
+     "author": "BCPCH",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1200,
+     "height": 800,
+     "caption": "A weaver holds up a finished tutup in purple, yellow and green, in BCPCH’s tutup photo gallery."
     }
    ],
    "model": null
@@ -4399,6 +4523,16 @@
      "width": 783,
      "height": 736,
      "caption": "A Yakan pira, probably from the 1960s, with a horn hilt and brass ferrule."
+    },
+    {
+     "url": "/crafts/pira-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=30",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 27",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 674,
+     "height": 1600,
+     "caption": "A Yakan pira with a 38 cm blade beside its rattan-bound wooden scabbard, from the Bangsamoro Museum’s Tempered Identity exhibition."
     }
    ],
    "model": null
@@ -4515,6 +4649,26 @@
       26,
       0.37
      ]
+    },
+    {
+     "url": "/crafts/water-hyacinth-craft-2.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/bwg_gallery/water-hyacinth/",
+     "author": "BCPCH",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1200,
+     "height": 900,
+     "caption": "An elder weaves a bag from braided water hyacinth, in BCPCH’s water hyacinth photo gallery."
+    },
+    {
+     "url": "/crafts/water-hyacinth-craft-3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/bwg_gallery/water-hyacinth/",
+     "author": "BCPCH",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1200,
+     "height": 900,
+     "caption": "Two women with bundles of dried water hyacinth stalks, in BCPCH’s water hyacinth photo gallery."
     }
    ],
    "model": null,
@@ -4575,6 +4729,17 @@
      "width": 1280,
      "height": 758,
      "caption": "Lakub in many sizes, dyed in yellow, red, green and violet patterns."
+    },
+    {
+     "file": "File:Lakub bamboo handicraft October 3 2026 Maranao Marantao 03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lakub_bamboo_handicraft_October_3_2026_Maranao_Marantao_03.jpg/1920px-Lakub_bamboo_handicraft_October_3_2026_Maranao_Marantao_03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lakub_bamboo_handicraft_October_3_2026_Maranao_Marantao_03.jpg",
+     "author": "P1898",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "width": 1920,
+     "height": 1293,
+     "caption": "Rows of dyed lakub from Barangay Maranao, Marantao, stacked at a crafts fair stall."
     }
    ],
    "model": null
@@ -4680,6 +4845,703 @@
       334,
       0.76
      ]
+    },
+    {
+     "url": "/crafts/malong-a-andon-2.jpg",
+     "page": "https://www.theodorebruceauctions.com.au/auction-lot/a-handwoven-maranao-malong-andon-tubular-garment_97e3c3aa64",
+     "author": "Theodore Bruce Auctions",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 728,
+     "height": 1600,
+     "caption": "A handwoven Maranao malong andon offered at Theodore Bruce Auctions, its tie-dyed blue bands patterned with birds, butterflies and diamonds."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "lepa",
+   "name": "Lepa",
+   "local_name": "lepa or lipa (Sama Dilaut)",
+   "group": "boat",
+   "people": "Sama Dilaut (Sama-Badjao)",
+   "province": "tawi-tawi",
+   "towns": [],
+   "summary": "The lepa is the houseboat of the Sama Dilaut, popularly called Sama-Badjao: the boat their families once lived on before they settled into stilt houses along the coast. Tawi-Tawi has celebrated it with a Lepa Festival since 2019.",
+   "materials": "Wood; the house on deck is roofed with plaited nipa.",
+   "how_made": "The NCCA describes a lepa as usually 11 metres long and 1 metre wide. Its keel, the tadas, is a long log curving up at both ends; the hull is built of 5 joined planks spread by rib-like frames called sunkol, and on this frame rest the floor and the house-like walls and roof, the kubu. Traditionally the hull is fitted together with dowels and fibre lashings instead of nails. The prow carries a wing-like carving called buwaya, and the carvings and the designs painted on the hull and the kubu are mostly geometric, shaped like leaves and spider webs.",
+   "uses": "Transport and home for a Sama Dilaut family. Space is tight, so there is a set corner for the stove, and the sleeping mats double as a sail or a mat for drying fish; nets and spears hang from the sides. Today lepa are decorated and lit for the Lepa Festival during the Kamahardikaan sin Tawi-Tawi, the provincial day, in September.",
+   "motifs": [
+    {
+     "name": "buwaya",
+     "meaning": "the wing-like carving at the tip of the prow, part of Sama Dilaut myth"
+    }
+   ],
+   "colors": [
+    "#b5703a",
+    "#3fb5b0",
+    "#7cc242",
+    "#d8342c"
+   ],
+   "makers": [],
+   "where_to_see": [
+    {
+     "name": "Lepa Festival",
+     "place": "Tawi-Tawi",
+     "note": "September, during the Kamahardikaan sin Tawi-Tawi; Chief Minister Ahod Ebrahim attended the festival on 24 September 2023, the 50th provincial day.",
+     "source": "https://bangsamoro.gov.ph/news/latest-news/tawi-tawis-50th-kamahardikaan-signifies-wealth-colorful-history/"
+    }
+   ],
+   "sources": [
+    "https://www.flickr.com/photos/nccaofficial/18259381850/",
+    "https://bangsamoro.gov.ph/news/latest-news/tawi-tawis-50th-kamahardikaan-signifies-wealth-colorful-history/",
+    "https://en.wikipedia.org/wiki/Lepa_(boat)",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v42.pdf"
+   ],
+   "images": [
+    {
+     "file": "File:Sama Lepa houseboats in the modern era (2026). Tawi-Tawi.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sama_Lepa_houseboats_in_the_modern_era_%282026%29._Tawi-Tawi.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sama_Lepa_houseboats_in_the_modern_era_(2026)._Tawi-Tawi.jpg",
+     "author": "MimiAhid",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 807,
+     "height": 609,
+     "caption": "Lepa houseboats moored by a pier in Tawi-Tawi, decorated for the Lepa Festival."
+    },
+    {
+     "file": "File:Lepa Festival @ 62nd Kamahardikaan sin Tawi-Tawi.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lepa_Festival_%40_62nd_Kamahardikaan_sin_Tawi-Tawi.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lepa_Festival_@_62nd_Kamahardikaan_sin_Tawi-Tawi.jpg",
+     "author": "Solisween10",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1365,
+     "caption": "A lepa dressed in coloured flags and banners at the Lepa Festival of the Kamahardikaan sin Tawi-Tawi, the province’s founding anniversary."
+    },
+    {
+     "url": "/crafts/lepa-3.jpg",
+     "page": "https://bangsamoro.gov.ph/news/latest-news/tawi-tawis-50th-kamahardikaan-signifies-wealth-colorful-history/",
+     "author": "Bangsamoro Information Office",
+     "license": "Public domain",
+     "license_url": "https://bangsamoro.gov.ph/",
+     "width": 1600,
+     "height": 1060,
+     "caption": "A lepa with painted, carved panels and a crowd on deck at the Lepa Festival of Tawi-Tawi’s 50th Kamahardikaan, 2023."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "sunduk",
+   "name": "Sunduk",
+   "local_name": "sunduk or sundok (Sama)",
+   "group": "carving",
+   "people": "Sama",
+   "province": "tawi-tawi",
+   "towns": [
+    "Sibutu",
+    "Simunul",
+    "South Ubian"
+   ],
+   "summary": "Sunduk are the carved grave markers of the Sama, set on graves in coral stone or wood. A man’s is upright and pointed or round on top; a woman’s is a flat slab with a comb-like top. Old ones in Sibutu and Simunul are covered in ukkil carving.",
+   "materials": "Wood or coral stone; newer ones also in concrete.",
+   "how_made": "The CCP Encyclopedia gives them as 60 to 90 cm high, in the form of a box, boat, bird, horse or crocodile. The ukkil incisions are painted in red, white, green and blue enamel, and a grave may be fenced by a rectangular or boat-shaped frame, the kubul, often with a bird motif. Markers of the Sama Dilaut can take human forms, and some are boat-shaped for the dead’s journey into the afterlife.",
+   "uses": "They mark the grave and honour the dead. On Tabawan Island in South Ubian, residents visit the graveyard on Bumbun every year during the Pagkamboan, a pre-Islamic Sama celebration held a few days before Ramadan, to tend the graves and perform rituals.",
+   "motifs": [
+    {
+     "name": "manuk-manuk",
+     "meaning": "chicken"
+    },
+    {
+     "name": "kura-kura",
+     "meaning": "horse-like"
+    },
+    {
+     "name": "unduk-unduk",
+     "meaning": "seahorse-like"
+    },
+    {
+     "name": "duyung-duyung",
+     "meaning": "sea cow-like"
+    }
+   ],
+   "colors": [
+    "#9a958c",
+    "#e3dccb",
+    "#c0392b",
+    "#2e8b3e"
+   ],
+   "makers": [],
+   "where_to_see": [
+    {
+     "name": "Bumbun graveyard",
+     "place": "Tabawan Island, South Ubian, Tawi-Tawi",
+     "note": "At the northwest tip of the island; visited each year at the Pagkamboan.",
+     "source": "https://tribune.net.ph/2024/09/08/honoring-the-dead-and-spiritsof-ancestors-in-tabawan"
+    },
+    {
+     "name": "Old graves near the Sheikh Karimul Makhdum Mosque",
+     "place": "Tubig Indangan, Simunul, Tawi-Tawi",
+     "note": "A damaged stone grave with sunduk and kubul stands across from the mosque; others are in Nunukan and Ambutong Sapal, Sibutu.",
+     "source": "https://tribune.net.ph/2019/02/18/till-death"
+    }
+   ],
+   "sources": [
+    "https://tribune.net.ph/2019/02/18/till-death",
+    "https://tribune.net.ph/2024/09/08/honoring-the-dead-and-spiritsof-ancestors-in-tabawan",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v42.pdf"
+   ],
+   "images": [
+    {
+     "url": "/crafts/sunduk-1.jpg",
+     "page": "https://tribune.net.ph/2024/09/08/honoring-the-dead-and-spiritsof-ancestors-in-tabawan",
+     "author": "Daily Tribune (Roel Hoang Manipon)",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1600,
+     "height": 900,
+     "caption": "Carved and painted sunduk in the graveyard on Bumbun, Tabawan Island, South Ubian."
+    },
+    {
+     "url": "/crafts/sunduk-2.jpg",
+     "page": "https://www.facebook.com/sementeryo.ph/photos/endangered-heritage-old-wooden-grave-markers-called-sunduk-at-a-cemetery-in-taba/588253800004286/",
+     "author": "Sementeryo (Alan Frylim)",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 480,
+     "height": 640,
+     "caption": "Weathered wooden sunduk, one carved with scrolls and one round-topped, in a cemetery on Tabawan Island."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "kubing",
+   "name": "Kubing",
+   "local_name": "kubing (Maranao, Maguindanaon, Teduray)",
+   "group": "instrument",
+   "people": "Maranao, Maguindanaon, Teduray",
+   "province": "lanao-del-sur",
+   "towns": [
+    "Tugaya"
+   ],
+   "summary": "The kubing is a jaw harp carved from bamboo, played for courtship and for quiet talk between people close by. The CCP Encyclopedia gives it as an example of Maranao bamboo carving.",
+   "materials": "A special variety of bamboo.",
+   "how_made": "Carved from a thin strip of bamboo with a tongue cut free inside it; the player holds it to the mouth and makes the tongue vibrate, shaping the sound with the mouth. The Yakan kulaing is the same kind of instrument.",
+   "uses": "The Maranao use it for courtship and ordinary communication, the Teduray for courting and entertainment. Both men and women play it, men more often, for courting at short range.",
+   "colors": [
+    "#d9b77e",
+    "#8a5a2b",
+    "#3b2a1a"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v36.pdf",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v31.pdf",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v49.pdf",
+    "https://en.wikipedia.org/wiki/Kubing",
+    "https://uw.pressbooks.pub/criticalfilipinxamericanhistories/chapter/an-exploration-of-the-mouth-harp-kubing/"
+   ],
+   "images": [
+    {
+     "file": "File:Tugaya Lanao del Sur Kubing instrument10.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tugaya_Lanao_del_Sur_Kubing_instrument10.jpg/1920px-Tugaya_Lanao_del_Sur_Kubing_instrument10.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tugaya_Lanao_del_Sur_Kubing_instrument10.jpg",
+     "author": "Valenzuela400",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1275,
+     "caption": "A hand holds several bamboo kubing from Tugaya, Lanao del Sur, incised along their frames."
+    },
+    {
+     "file": "File:Tugaya Lanao del Sur Kubing9.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tugaya_Lanao_del_Sur_Kubing9.jpg/1920px-Tugaya_Lanao_del_Sur_Kubing9.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tugaya_Lanao_del_Sur_Kubing9.jpg",
+     "author": "Valenzuela400",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1075,
+     "caption": "Bamboo kubing from Tugaya, Lanao del Sur, fanned out in a hand."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "palendag",
+   "name": "Palendag",
+   "local_name": "palendag (Maguindanaon); falendag (Teduray)",
+   "group": "instrument",
+   "people": "Maguindanaon, Teduray",
+   "province": "maguindanao",
+   "towns": [],
+   "summary": "The palendag is the largest of the Maguindanaon bamboo flutes, a lip-valley flute held to be the hardest of the three to play. In Maguindanaon its name means lamentation and grief.",
+   "materials": "Bamboo",
+   "how_made": "The lower end of the mouthpiece is cut on a slant to take the lower lip, and a second slanted cut makes the blowing edge. The Teduray falendag has 3 finger holes and a thumb hole; shaping the lips against the notch gives the player a control of tone that flutes with other blowing holes do not allow.",
+   "uses": "Among the Maguindanaon it was played at intimate family gatherings in the evening. A museum label likens its sound to the cry of bamboo cut from its stalk, the wail of someone separated from a loved one who longs to come home.",
+   "colors": [
+    "#cdb07a",
+    "#a27b4c",
+    "#5a4030"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palendag",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v49.pdf",
+    "https://commons.wikimedia.org/wiki/File:Palendag_Lip-Valley_Flute.jpg"
+   ],
+   "images": [
+    {
+     "file": "File:Palendag Lip-Valley Flute.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Palendag_Lip-Valley_Flute.jpg/1920px-Palendag_Lip-Valley_Flute.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Palendag_Lip-Valley_Flute.jpg",
+     "author": "PAULIX04",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1081,
+     "caption": "A palendag in a museum case; its label says the flute is shared by the Matigsalug, Manobo, Bagobo and Maguindanaon."
+    },
+    {
+     "file": "File:Palendag.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Palendag.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Palendag.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1536,
+     "height": 2048,
+     "caption": "Master Danongan Kalanduyan plays a palendag at San Francisco State University."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "kelo-agung",
+   "name": "Teduray gong ensemble",
+   "local_name": "kelo-agung or kalatong (Teduray)",
+   "group": "instrument",
+   "people": "Teduray",
+   "province": "maguindanao",
+   "towns": [],
+   "summary": "The Teduray gong ensemble is 5 shallow-bossed gongs in graduated sizes, each struck by one player. The CCP Encyclopedia counts it, with the Bagobo’s, as the most developed agung ensemble of the Mindanao Lumad.",
+   "materials": "Brass gongs",
+   "how_made": "The 5 gongs have very delicate sounds and are played by 5 men or women. The smallest, the segarun, leads with a steady beat and the other 4 join with rhythms of their own. The togo, a 5-stringed bamboo zither, can take the ensemble’s place and plays the same pieces.",
+   "uses": "Played at agricultural rituals, weddings, community gatherings, victory celebrations, curing rites, rituals for the dead and to entertain visitors. Its pieces include antibay, fot moto, liwan or kanrewan, turambes and tunggol bandera.",
+   "colors": [
+    "#6b4a2e",
+    "#3a2a1c",
+    "#b08a4a"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v49.pdf",
+    "https://commons.wikimedia.org/wiki/File:Karatung_01.jpg"
+   ],
+   "images": [
+    {
+     "file": "File:Karatung 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Karatung_01.jpg/1920px-Karatung_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Karatung_01.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1920,
+     "height": 1440,
+     "caption": "The 5 gongs called karatung, used in the Teduray agung ensemble, laid out on a table."
+    },
+    {
+     "file": "File:Karatung 02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Karatung_02.jpg/1920px-Karatung_02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Karatung_02.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1920,
+     "height": 1440,
+     "caption": "Master Danongan Kalanduyan and his students demonstrate the karatung, each holding one gong, at San Francisco State University."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "sama-kulintangan",
+   "name": "Sama kulintangan",
+   "local_name": "kulintangan (Sama)",
+   "group": "instrument",
+   "people": "Sama",
+   "province": "tawi-tawi",
+   "towns": [
+    "Sitangkai"
+   ],
+   "summary": "The Sama kulintangan is a row of 8 to 11 knobbed brass gongs that carries the melody of the gong ensemble of the same name, played at religious ceremonies and for dancing.",
+   "materials": "Brass gongs on a wooden frame; the gandang drum is a hollowed block of wood covered in goat skin.",
+   "how_made": "The gongs are graduated in size, the biggest giving the lowest note and the smallest the highest. The ensemble adds the agung or tunggalan, a large brass gong hung from a tripod, bamboo pole or wooden frame; the tungtung or duwaha, the smallest gong; and the gandang, a cylindrical drum with a slightly bulging middle, held on the lap, between the thighs or from an abaca cord round the neck. The gongs are played with a padded wooden stick, the lilisag-agung, and the hands.",
+   "uses": "Not of Islamic origin, the CCP Encyclopedia notes, but used for religious ceremonies and dancing. The gabbang, a bamboo xylophone, is laid out in size and tone like the kulintangan.",
+   "colors": [
+    "#b8954a",
+    "#8a3b22",
+    "#2f9e4f",
+    "#f2c230"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v42.pdf",
+    "https://commons.wikimedia.org/wiki/File:Kulintang_sitangkai.jpg"
+   ],
+   "images": [
+    {
+     "file": "File:Kulintang sitangkai.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kulintang_sitangkai.jpg/1920px-Kulintang_sitangkai.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kulintang_sitangkai.jpg",
+     "author": "Municipal Tourism Office of Sitangkai, Tawi-Tawi",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1271,
+     "caption": "Sama women in Sitangkai play the kulintangan, its gongs set in a carved wooden frame, with a drummer behind."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "kagul",
+   "name": "Kagul",
+   "local_name": "kagul (Maguindanaon); tagotok (Maranao)",
+   "group": "instrument",
+   "people": "Maguindanaon, Maranao",
+   "province": "maguindanao",
+   "towns": [],
+   "summary": "The kagul is a bamboo scraper with a jagged edge on one side, scraped with one beater while the other strikes the beat. It was once played in the rice fields to scare off birds.",
+   "materials": "Bamboo",
+   "how_made": "A length of bamboo is slit and its edge cut into teeth. The Maranao call it tagotok when it is scraped and struck, and sirong a ganding when it is plucked and beaten.",
+   "uses": "The Maguindanaon used its sound to drive birds from the rice paddies, a use no longer practised, and played simple dance rhythms on it at social occasions.",
+   "colors": [
+    "#c9a46a",
+    "#7a5a32",
+    "#e8d6a8"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kagul",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v36.pdf",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v31.pdf"
+   ],
+   "images": [
+    {
+     "file": "File:Kagul.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagul.jpg/1920px-Kagul.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kagul.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "width": 1920,
+     "height": 1440,
+     "caption": "A kagul with its jagged edge, used by Master Danongan Kalanduyan to teach his kulintang class at San Francisco State University."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "kulintang-a-kayo",
+   "name": "Kulintang a kayo",
+   "local_name": "kulintang a kayo (Maguindanaon)",
+   "group": "instrument",
+   "people": "Maguindanaon",
+   "province": "maguindanao",
+   "towns": [],
+   "summary": "The kulintang a kayo, the “wooden kulintang”, is a xylophone of 8 tuned wooden slabs on a padded rack, made at home so that beginners could practise kulintang pieces before playing the metal gongs.",
+   "materials": "Soft wood such as bayug or tamnag, on a wooden antangan (rack).",
+   "how_made": "The 8 slabs are hand-carved and tuned, then strung horizontally on top of a padded wooden rack.",
+   "uses": "Rarely found outside Maguindanaon households with a strong kulintang tradition, where it was played for self-entertainment and practice; only recently has it been played in wooden kulintang ensembles. It is thought to be older than the metal gongs brought from China.",
+   "colors": [
+    "#e8c9a0",
+    "#2e7d32",
+    "#c62828",
+    "#1b1b1b"
+   ],
+   "makers": [],
+   "where_to_see": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kulintang_a_kayo",
+    "https://commons.wikimedia.org/wiki/File:Kulintang_a_Kayo_01.jpg"
+   ],
+   "images": [
+    {
+     "file": "File:Kulintang a Kayo 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kulintang_a_Kayo_01.jpg/1920px-Kulintang_a_Kayo_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kulintang_a_Kayo_01.jpg",
+     "author": "Philip Dominguez Mercurio (PhilipDM)",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "width": 1920,
+     "height": 1440,
+     "caption": "A kulintang a kayo with 8 wooden slabs on a rack painted with scrolls, used by Master Danongan Kalanduyan to teach at San Francisco State University."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "kwintangan-kayu",
+   "name": "Kwintangan kayu",
+   "local_name": "kwintangan kayu (Yakan)",
+   "group": "instrument",
+   "people": "Yakan",
+   "province": "basilan",
+   "towns": [
+    "Lamitan"
+   ],
+   "summary": "The kwintangan kayu is 5 wooden logs hung horizontally from shortest to longest, the shortest nearest the ground. After the rice is planted, Yakan players climb to a platform in a tree and play it to serenade the palay so it grows and yields more grain.",
+   "materials": "Wooden logs or beams; a National Museum example is described as bamboo with synthetic paint.",
+   "how_made": "The logs are hung one above the other on cords, from the shortest to the longest, and struck with beaters.",
+   "uses": "Played after the planting season to help the rice grow, from an unroofed platform built high in the branches of a tree. In Yakan tradition the kwintangan is a woman’s instrument and the agung a man’s.",
+   "colors": [
+    "#a57a4a",
+    "#d9c29a",
+    "#c0392b",
+    "#6b3f7a"
+   ],
+   "makers": [
+    {
+     "name": "Uwang Ahadas (1945–2022)",
+     "note": "Yakan musician of Lamitan who mastered the kwintangan by the age of 20 though it is held to be a women’s instrument, and taught across Basilan; National Living Treasure 2000.",
+     "source": "https://bcpch.bangsamoro.gov.ph/uwang-ahadas/",
+     "honour": "GAMABA 2000",
+     "town": "Lamitan"
+    }
+   ],
+   "where_to_see": [],
+   "heritage": [
+    {
+     "status": "In the national heritage inventory",
+     "body": "NCCA",
+     "note": "Listed under traditional craftsmanship as Yakan Musical Instruments of Basilan (via Wikipedia’s transcription of the inventory).",
+     "source": "https://en.wikipedia.org/wiki/Intangible_Cultural_Heritage_of_the_Philippines"
+    }
+   ],
+   "sources": [
+    "https://bcpch.bangsamoro.gov.ph/uwang-ahadas/",
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v51.pdf",
+    "https://en.wikipedia.org/wiki/Uwang_Ahadas",
+    "https://phcyclingadventures.blogspot.com/2017/05/national-museum-part-2.html"
+   ],
+   "images": [
+    {
+     "url": "/crafts/kwintangan-kayu-1.jpg",
+     "page": "https://phcyclingadventures.blogspot.com/2017/05/national-museum-part-2.html",
+     "author": "Philippine Cycling Adventures",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1600,
+     "height": 1200,
+     "caption": "A kwintangan kayu of long logs hung on cords in a National Museum gallery in Manila."
+    },
+    {
+     "url": "/crafts/kwintangan-kayu-2.jpg",
+     "page": "https://litandliterary.blogspot.com/2013/10/blog-tour-book-spotlight-giveaway.html",
+     "author": "R. Rastrollo / NCCA-GAMABA",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 746,
+     "height": 503,
+     "caption": "Uwang Ahadas plays a kwintangan kayu hung outdoors."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "yakan-saruk",
+   "name": "Saruk",
+   "local_name": "saruk (Yakan)",
+   "group": "basketry",
+   "people": "Yakan",
+   "province": "basilan",
+   "towns": [
+    "Lamitan"
+   ],
+   "summary": "The saruk is the Yakan hat, a domed basketry hat woven in dark and light patterns and worn by men and women to look attractive and elegant.",
+   "materials": "Woven plant fibres in dark and natural colours, with a wooden finial.",
+   "how_made": "A circular, domed hat in a complex weave of dark and light-coloured materials, ending in a wooden finial at the centre of the crown. The Horniman Museum’s example from Lamitan measures 160 by 295 by 290 mm.",
+   "uses": "Some wear it over the turban and use it as a purse for betel nut, tobacco and money.",
+   "colors": [
+    "#3b2a1e",
+    "#b88a4e",
+    "#d9b77a"
+   ],
+   "makers": [],
+   "where_to_see": [
+    {
+     "name": "Horniman Museum and Gardens",
+     "place": "London",
+     "note": "Holds a Yakan saruk from Lamitan, object 2016.62.",
+     "source": "https://www.horniman.ac.uk/object/2016.62"
+    }
+   ],
+   "sources": [
+    "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v1/v51.pdf",
+    "https://www.horniman.ac.uk/object/2016.62",
+    "https://philippinestudies.uk/mapping/items/show/2784"
+   ],
+   "images": [
+    {
+     "url": "/crafts/saruk-1.jpg",
+     "page": "https://philippinestudies.uk/mapping/items/show/2784",
+     "author": "Horniman Museum and Gardens, via Mapping Philippine Material Culture",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 750,
+     "height": 589,
+     "caption": "A Yakan saruk from Lamitan, a domed hat woven in dark and light geometric patterns with a wooden finial, in the Horniman Museum."
+    },
+    {
+     "url": "/crafts/saruk-2.jpg",
+     "page": "https://www.horniman.ac.uk/object/2016.62",
+     "author": "Horniman Museum and Gardens",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 750,
+     "height": 754,
+     "caption": "The same saruk seen from below, showing the open weave of the crown and the brim, in the Horniman Museum."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "seputangan",
+   "name": "Seputangan",
+   "local_name": "seputangan or saputangan (Yakan)",
+   "group": "attire",
+   "people": "Yakan",
+   "province": "basilan",
+   "towns": [
+    "Lamitan"
+   ],
+   "summary": "The seputangan is a square handwoven cloth of the Yakan women of Basilan, worn as a headcloth, tied as a belt over the olos skirt, or laid over the shoulders of a bride and groom.",
+   "materials": "Traditionally a silk base cloth with cotton supplementary weft; contemporary pieces are all cotton blends, which give a flatter texture.",
+   "how_made": "Woven on a backstrap loom without pattern sticks or heddles, so weavers probably work the design by eye or from memory. The coloured supplementary threads are inserted one by one after each base thread and held in place by the next, in a discontinuous supplementary weft. The piece in the Bangsamoro Museum measures 75 by 73 cm.",
+   "uses": "Folded into a triangle and draped over the head with the widest corner at the back, or folded again into a belt knotted in front. Worn three ways: elen-elen for every day, ginuna sipagkawin as a veil at a wedding, and hap tabuan for going to market.",
+   "motifs": [
+    {
+     "name": "diamond",
+     "meaning": "a tribute to the palay, the rice plant"
+    }
+   ],
+   "colors": [
+    "#d0362a",
+    "#e8742c",
+    "#c2387a",
+    "#f0dcc0"
+   ],
+   "makers": [
+    {
+     "name": "Ambalang Ausalin (1943–2022)",
+     "note": "Made the seputangan in the Bangsamoro Museum’s Woven Heritage exhibition.",
+     "source": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=22",
+     "honour": "GAMABA 2016",
+     "town": "Lamitan"
+    }
+   ],
+   "where_to_see": [
+    {
+     "name": "Bangsamoro Museum",
+     "place": "Cotabato City",
+     "note": "Shown in the Woven Heritage | Tempered Identity exhibition, opened March 2024.",
+     "source": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf"
+    }
+   ],
+   "sources": [
+    "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=22",
+    "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=23",
+    "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=61"
+   ],
+   "images": [
+    {
+     "url": "/crafts/seputangan-1.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=23",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 20",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1405,
+     "height": 938,
+     "caption": "A red seputangan, 75 x 73 cm, woven in diamonds and smaller geometric shapes by Ambalang Ausalin, from the Bangsamoro Museum’s Woven Heritage exhibition."
+    },
+    {
+     "url": "/crafts/seputangan-2.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=23",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 20",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1600,
+     "height": 865,
+     "caption": "Three ways of wearing the seputangan, from left: elen-elen for every day, ginuna sipagkawin as a wedding veil, and hap tabuan for market."
+    }
+   ],
+   "model": null
+  },
+  {
+   "slug": "pinalantupan",
+   "name": "Pinalantupan",
+   "local_name": "olos pinalantupan (Yakan)",
+   "group": "attire",
+   "people": "Yakan",
+   "province": "basilan",
+   "towns": [],
+   "summary": "The pinalantupan is one of the four kinds of olos, the tubular skirt of Yakan women, alongside kuta batu, binuldahan and inalaman. It is an embossed weave wrapped over tight sawal trousers, known for its dense, intricate designs.",
+   "materials": "Handwoven cloth with supplementary weft.",
+   "how_made": "In the Bangsamoro Museum’s piece, 125 by 60 cm, supplementary-weft x’s and diamonds are separated by narrow stripes of rainbow-like colours along the weft, and the parallelograms formed where the shapes meet are the dawin-dawin, or leaves, motif.",
+   "uses": "Worn over sawal trousers with a seputangan tied over it as a belt. Today Yakan women wear it at weddings and the Lami-lamihan Festival.",
+   "motifs": [
+    {
+     "name": "mata-mata",
+     "meaning": "diamonds standing for rice grains, a bountiful harvest and wealth"
+    },
+    {
+     "name": "dawin-dawin",
+     "meaning": "leaves"
+    },
+    {
+     "name": "x",
+     "meaning": "the tools used to pound rice"
+    }
+   ],
+   "colors": [
+    "#4b3a8c",
+    "#c8323a",
+    "#e05a9a",
+    "#3aa35a"
+   ],
+   "makers": [],
+   "where_to_see": [
+    {
+     "name": "Bangsamoro Museum",
+     "place": "Cotabato City",
+     "note": "Shown in the Woven Heritage | Tempered Identity exhibition, opened March 2024.",
+     "source": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf"
+    }
+   ],
+   "sources": [
+    "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=18",
+    "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=19"
+   ],
+   "images": [
+    {
+     "url": "/crafts/pinalantupan-1.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/01/Woven-Heritage-Tempered-Indentity-Catalogue.pdf#page=18",
+     "author": "BCPCH, Woven Heritage | Tempered Identity, p. 15",
+     "license": "Public domain",
+     "license_url": "https://bcpch.bangsamoro.gov.ph/",
+     "width": 1351,
+     "height": 1600,
+     "caption": "A Yakan pinalantupan skirt, 125 x 60 cm, in bands of violet, red and pink diamonds, from the Bangsamoro Museum’s Woven Heritage exhibition."
     }
    ],
    "model": null
@@ -4767,5 +5629,5 @@
    "as_of": "2024-12"
   }
  ],
- "notes": "Dropped: ornament/jewellery group (no source on Maranao or Maguindanaon gold, beadwork or headdresses could be read; only an LLM-generated page and slide decks turned up). Iranun weaving is under inaul: the BARMM describes inawl as the handwoven malong of both the Iranun and the Maguindanaon; a Commons caption naming an Iranun Weaving Center was not used, as its photo shows a beaded blouse. Yakan music (Uwang Ahadas, GAMABA 2000, Lamitan: gabbang, kwintangan) left out because no free image of Yakan instruments was found. Kubing jaw harp left out as too thinly sourced. Barong sword and Tausug pis syabit excluded as Sulu crafts; Darhata Sawabi (Parang, Sulu) excluded. Kalilang festival dropped (no source found). Rasid Laidon is listed as a Tugaya brass caster from the National Library's metalcraft monograph, which calls him a 1990 Manlilikha ng Bayan; he is not in the GAMABA list, so no honour is shown for him. Blocked or not read: NCCA (403), PNA article URLs (404), PCIJ needed an expired-certificate bypass; Inquirer, MindaNews and PIA skipped per instructions, so the Inquirer price for Yakan cloth (P400 a metre) was not used. Prices are dated and mostly 2018–2022; Inaul Festival coverage stops at 2019, so its current schedule after the 2022 split of Maguindanao is unconfirmed. Province is a single slug: inaul is woven in both Maguindanao provinces (Buluan and Datu Piang in del Sur; Sultan Kudarat and Sultan Mastura in del Norte). Towns are left empty where no source says where an item is made. Colours are judgement from photos. Image urls: Commons no longer serves 1600px thumbnails (a 1600px request returns HTTP 400); the API returns its 1920px bucket on thumb.wikimedia.org, or the original file when it is narrower than that, and width/height match the url given. Added 23 October 2026: makers and honours (GAMABA proclamations on lawphil.net, the BCPCH pages on its GAMABA awardees and its 2024 Cultural Masters), heritage status (GAMABA, BCPCH's School of Living Traditions, at-risk statements, and the NCCA intangible heritage inventory, which could be read only through Wikipedia's transcription and is cited so), places to buy and dated prices, public money from PhilGEPS, and 8 crafts: monom (Teduray basketry), tubao, pira, Cotabato brassware, water hyacinth craft, lakub, the Maranao sedge mat and malong a andon, from BCPCH, the CCP Encyclopedia of Philippine Art (1994), Philstar, SunStar and museum records. Proposed UNESCO nominations are not shown: only Wikipedia records them. Still without a readable source: Maranao and Maguindanaon jewellery, Iranun bukabok baskets (the QAGOMA pages blocked fetches), and any craft of the Special Geographic Area beyond an inaul training course in Old Kaabakan."
+ "notes": "Dropped: ornament/jewellery group (no source on Maranao or Maguindanaon gold, beadwork or headdresses could be read; only an LLM-generated page and slide decks turned up). Iranun weaving is under inaul: the BARMM describes inawl as the handwoven malong of both the Iranun and the Maguindanaon; a Commons caption naming an Iranun Weaving Center was not used, as its photo shows a beaded blouse. Yakan music (Uwang Ahadas, GAMABA 2000, Lamitan: gabbang, kwintangan) left out because no free image of Yakan instruments was found. Kubing jaw harp left out as too thinly sourced. Barong sword and Tausug pis syabit excluded as Sulu crafts; Darhata Sawabi (Parang, Sulu) excluded. Kalilang festival dropped (no source found). Rasid Laidon is listed as a Tugaya brass caster from the National Library's metalcraft monograph, which calls him a 1990 Manlilikha ng Bayan; he is not in the GAMABA list, so no honour is shown for him. Blocked or not read: NCCA (403), PNA article URLs (404), PCIJ needed an expired-certificate bypass; Inquirer, MindaNews and PIA skipped per instructions, so the Inquirer price for Yakan cloth (P400 a metre) was not used. Prices are dated and mostly 2018–2022; Inaul Festival coverage stops at 2019, so its current schedule after the 2022 split of Maguindanao is unconfirmed. Province is a single slug: inaul is woven in both Maguindanao provinces (Buluan and Datu Piang in del Sur; Sultan Kudarat and Sultan Mastura in del Norte). Towns are left empty where no source says where an item is made. Colours are judgement from photos. Image urls: Commons no longer serves 1600px thumbnails (a 1600px request returns HTTP 400); the API returns its 1920px bucket on thumb.wikimedia.org, or the original file when it is narrower than that, and width/height match the url given. Added 23 October 2026: makers and honours (GAMABA proclamations on lawphil.net, the BCPCH pages on its GAMABA awardees and its 2024 Cultural Masters), heritage status (GAMABA, BCPCH's School of Living Traditions, at-risk statements, and the NCCA intangible heritage inventory, which could be read only through Wikipedia's transcription and is cited so), places to buy and dated prices, public money from PhilGEPS, and 8 crafts: monom (Teduray basketry), tubao, pira, Cotabato brassware, water hyacinth craft, lakub, the Maranao sedge mat and malong a andon, from BCPCH, the CCP Encyclopedia of Philippine Art (1994), Philstar, SunStar and museum records. Proposed UNESCO nominations are not shown: only Wikipedia records them. Still without a readable source: Maranao and Maguindanaon jewellery, Iranun bukabok baskets (the QAGOMA pages blocked fetches), and any craft of the Special Geographic Area beyond an inaul training course in Old Kaabakan. Added 1 December 2026: 12 crafts (lepa, sunduk, kubing, palendag, the Teduray gong ensemble, the Sama kulintangan, kagul, kulintang a kayo, kwintangan kayu, the Yakan saruk, seputangan and pinalantupan), from the CCP Encyclopedia’s volume on peoples, BCPCH’s Woven Heritage | Tempered Identity catalogue and its page on Uwang Ahadas, the NCCA, the Bangsamoro Information Office and the Daily Tribune; and more photos for 13 crafts, from BCPCH’s photo galleries, Pusaka and the Woven Heritage catalogue, Commons, and an auction record. Still with a single photo, none found that clearly shows the item: sipil, patakiya, langgaman, sayap and buyang, tudong, obul-obul, igaan, glat, suling, dulang and latal, sablay and sawwal, sambra, badju’ Sama and the Maranao mat. The Commons “Sunduk” and “The Carved Stories of Sunduk Grave Markers” photos were not used: one is a Russian chest, the other Tausug graves. The Teduray ensemble is named after the CCP Encyclopedia (kelo-agung or kalatong); its Commons photos call the gongs karatung. Kulintang a kayo and kagul rest mainly on Wikipedia."
 }
