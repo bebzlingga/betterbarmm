@@ -1,6 +1,6 @@
 {
 	"name": "Books about the Bangsamoro",
-	"note": "Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, links as checked on the build date. Edit shelf.json, not this file.",
+	"note": "Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, Amazon and the publishers (each cover says where), links as checked on the build date. Edit shelf.json, not this file.",
 	"built": "2026-11-07",
 	"books": [
 		{
@@ -770,7 +770,7 @@
 			"year": 1995,
 			"edition": "Revised edition 2001",
 			"pages": 439,
-			"isbn": "9711111371",
+			"isbn": null,
 			"language": "English",
 			"kind": "book",
 			"subjects": [
@@ -789,10 +789,6 @@
 			"note": null,
 			"cover": null,
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9711111371"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL6242680W"
@@ -1324,7 +1320,7 @@
 			"year": 2020,
 			"edition": null,
 			"pages": 312,
-			"isbn": "9781501751899",
+			"isbn": "9781501750724",
 			"language": "English",
 			"kind": "book",
 			"subjects": [
@@ -1344,16 +1340,16 @@
 			"cover": {
 				"file": "civilizational-imperatives.jpg",
 				"source": "Amazon",
-				"url": "https://images-na.ssl-images-amazon.com/images/P/1501751891.01.LZZZZZZZ.jpg"
+				"url": "https://images-na.ssl-images-amazon.com/images/P/1501750720.01.LZZZZZZZ.jpg"
 			},
 			"links": [
 				{
 					"label": "Buy from cornellpress.cornell.edu",
-					"url": "https://www.cornellpress.cornell.edu/book/9781501751899/civilizational-imperatives/"
+					"url": "https://www.cornellpress.cornell.edu/book/9781501750724/civilizational-imperatives/"
 				},
 				{
 					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/1501751891"
+					"url": "https://www.amazon.com/dp/1501750720"
 				}
 			],
 			"blurb": null
@@ -1441,10 +1437,6 @@
 				"url": "https://unipress.ateneo.edu/node/4220"
 			},
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/1956450092"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL32490112W"
@@ -1715,10 +1707,6 @@
 			"cover": null,
 			"links": [
 				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9715480047"
-				},
-				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL16450042W"
 				}
@@ -1754,10 +1742,6 @@
 			"note": null,
 			"cover": null,
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9719255137"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL5867302W"
@@ -2203,10 +2187,6 @@
 				{
 					"label": "Buy from lazada.com.ph",
 					"url": "https://www.lazada.com.ph/ateneo-university-press/?q=Rulers+of+Magindanao"
-				},
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/6214482443"
 				}
 			],
 			"blurb": null
@@ -2503,7 +2483,7 @@
 			"year": 2020,
 			"edition": null,
 			"pages": 355,
-			"isbn": "9789814843010",
+			"isbn": "9789814843713",
 			"language": "English",
 			"kind": "book",
 			"subjects": [
@@ -2519,12 +2499,12 @@
 			"cover": {
 				"file": "region-nation-and-homeland.jpg",
 				"source": "Amazon",
-				"url": "https://images-na.ssl-images-amazon.com/images/P/9814843016.01.LZZZZZZZ.jpg"
+				"url": "https://images-na.ssl-images-amazon.com/images/P/9814843717.01.LZZZZZZZ.jpg"
 			},
 			"links": [
 				{
 					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9814843016"
+					"url": "https://www.amazon.com/dp/9814843717"
 				}
 			],
 			"blurb": null
@@ -3070,10 +3050,6 @@
 			"cover": null,
 			"links": [
 				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/981431112X"
-				},
-				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL15937302W"
 				}
@@ -3162,10 +3138,6 @@
 				{
 					"label": "Buy from anvilpublishing.com",
 					"url": "https://www.anvilpublishing.com/?s=Nur+Misuari"
-				},
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/971272624X"
 				},
 				{
 					"label": "Open Library",
@@ -3415,10 +3387,6 @@
 			},
 			"links": [
 				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9719568917"
-				},
-				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL31802829W"
 				}
@@ -3458,10 +3426,6 @@
 				"url": "https://www.google.com/search?tbm=isch&q=The+Battle+of+Marawi+Criselda+Yabes+2020"
 			},
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/6219630106"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL32076919W"
@@ -3504,10 +3468,6 @@
 				{
 					"label": "Buy from cambridgescholars.com",
 					"url": "https://www.cambridgescholars.com/product/978-1-5275-3893-1"
-				},
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/1527538931"
 				},
 				{
 					"label": "Open Library",
@@ -3640,10 +3600,6 @@
 				"url": "https://www.google.com/search?tbm=isch&q=How+the+Spaniards+Won+in+Marawi+but+Lost+in+Cavite+Montesclaros"
 			},
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9711013622"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL32360476W"
@@ -4310,10 +4266,6 @@
 			"cover": null,
 			"links": [
 				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9710723987"
-				},
-				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL105850W"
 				}
@@ -4431,10 +4383,6 @@
 				{
 					"label": "Buy from blurb.com",
 					"url": "https://www.blurb.com/search/site_search?search=Tausug+Cookbook"
-				},
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/1714430650"
 				},
 				{
 					"label": "Open Library",
@@ -5635,10 +5583,6 @@
 			"cover": null,
 			"links": [
 				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/1931546614"
-				},
-				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL18735738W"
 				}
@@ -6344,10 +6288,6 @@
 				"url": "https://covers.openlibrary.org/b/id/3725031-L.jpg"
 			},
 			"links": [
-				{
-					"label": "Amazon",
-					"url": "https://www.amazon.com/dp/9719183314"
-				},
 				{
 					"label": "Open Library",
 					"url": "https://openlibrary.org/works/OL1783845W"

@@ -87,7 +87,8 @@ def links_for(b):
     if b.get('shop'):
         out.append({'label': f"Buy from {host(b['shop'])}", 'url': b['shop']})
     ten = isbn10(b.get('isbn'))
-    if ten and b['availability'] in ('for-sale', 'private'):
+    # `noAmazon` says Amazon has no page for the ISBN, so the button would open a 404.
+    if ten and b['availability'] in ('for-sale', 'private') and not b.get('noAmazon'):
         out.append({'label': 'Amazon', 'url': f'https://www.amazon.com/dp/{ten}'})
     if b.get('ol'):
         out.append({'label': 'Open Library', 'url': f"https://openlibrary.org{b['ol']}"})
@@ -165,7 +166,7 @@ publishers = [{**{k: p.get(k) for k in ('slug', 'name', 'kind', 'based', 'founde
 today = date.today().isoformat()
 (LIB / 'books.json').write_text(json.dumps({
     'name': 'Books about the Bangsamoro',
-    'note': 'Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, links as checked on the build date. Edit shelf.json, not this file.',
+    'note': 'Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, Amazon and the publishers (each cover says where), links as checked on the build date. Edit shelf.json, not this file.',
     'built': today,
     'books': books,
 }, ensure_ascii=False, indent='\t') + '\n')

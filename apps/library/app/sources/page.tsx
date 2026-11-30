@@ -13,7 +13,13 @@ const P = 'mt-4 text-[0.9375rem] leading-7 text-[var(--ink-2)]'
 
 export default function SourcesPage() {
 	const covers = books.filter((b) => b.cover).length
+	const coversFrom = (source: string) => books.filter((b) => b.cover?.source === source).length
+	const olCovers = coversFrom('Open Library')
+	const amazonCovers = coversFrom('Amazon')
 	const free = books.filter((b) => b.availability === 'open-access').length
+	const outOfPrint = books.filter((b) => b.availability === 'library')
+	const outOfPrintOnOL = outOfPrint.filter((b) => b.links[0]?.label === 'Open Library').length
+	const unlinked = books.filter((b) => !b.links.length).length
 	return (
 		<>
 			<Masthead kicker='Library · Bangsamoro' name='Sources' note='A catalogue compiled by hand from library records, publishers’ pages and the offices’ own websites, and what it cannot tell you.' />
@@ -28,7 +34,9 @@ export default function SourcesPage() {
 							Open Library
 						</a>
 						, the Internet Archive’s catalogue, for every title it holds under the Bangsamoro’s peoples, places and movements, which gave the
-						publishers, years, page counts and ISBNs, and {covers} of the covers. Titles it lacks were added from the publishers’ own lists and
+						publishers, years, page counts and ISBNs, and {olCovers} of the {covers} covers. Another {amazonCovers} are Amazon&rsquo;s image for
+						the book&rsquo;s ISBN, and the other {covers - olCovers - amazonCovers} come from the publishers&rsquo; own PDFs and pages and from
+						booksellers&rsquo; listings; each book&rsquo;s page says where its cover came from. Titles it lacks were added from the publishers’ own lists and
 						from the citations the books make of one another. Each summary is ours, written from the book, its publisher’s description, or
 						the reviews.
 					</p>
@@ -45,8 +53,9 @@ export default function SourcesPage() {
 						Each book is marked in print, free to read, out of print, or self-published, from its publisher’s page and the booksellers’
 						listings as of the date the shelf was last checked. {free} are free to read in full, from publishers who put the text online or
 						from the Internet Archive’s scans of books out of copyright. A book marked in print links first to a shop that sells it, usually its
-						publisher’s; an out-of-print book links to its record on Open Library, which shows
-						the libraries holding it and, often, where used copies turn up. Prices change and shops sell out, so the links are a start, not a promise.
+						publisher’s. Of the {outOfPrint.length} out-of-print books, {outOfPrintOnOL} link to their record on Open Library, which shows
+						the libraries holding them and, often, where used copies turn up; {unlinked} books on the shelf have no link yet, because no shop,
+						catalogue or free copy of them could be found online. Prices change and shops sell out, so the links are a start, not a promise.
 					</p>
 				</section>
 				<section>

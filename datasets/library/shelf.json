@@ -585,7 +585,7 @@
 			"publisher": "the-author",
 			"year": 1995,
 			"pages": 439,
-			"isbn": "9711111371",
+			"isbn": null,
 			"ol": "/works/OL6242680W",
 			"cover": null,
 			"ia": null,
@@ -1024,7 +1024,7 @@
 			"publisher": "cornell-press",
 			"year": 2020,
 			"pages": 312,
-			"isbn": "9781501751899",
+			"isbn": "9781501750724",
 			"ol": null,
 			"cover": null,
 			"ia": null,
@@ -1036,7 +1036,7 @@
 			],
 			"summary": "The American project in the Moro South set against the other colonial empires of its day, and the Moros’ own uses of it, from the archives of three continents.",
 			"availability": "for-sale",
-			"shop": "https://www.cornellpress.cornell.edu/book/9781501751899/civilizational-imperatives/",
+			"shop": "https://www.cornellpress.cornell.edu/book/9781501750724/civilizational-imperatives/",
 			"pdf": null,
 			"edition": null,
 			"note": null,
@@ -1114,7 +1114,8 @@
 				"https://asianreviewofbooks.com/content/moro-warrior-a-philippine-chieftain-an-american-schoolmaster-and-the-untold-story-of-the-most-remarkable-resistance-fighters-of-world-war-ii-in-the-pacific-by-thomas-mckenna/",
 				"https://positivelyfilipino.squarespace.com/magazine/the-moro-south-on-fire",
 				"https://www.kalw.org/newarrivals/2023-02-21/thomas-mckenna-book-chronicles-a-little-known-resistance-movement-of-wwii"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "the-filipino-muslim-armed-struggle-1900-1972",
@@ -1352,7 +1353,8 @@
 				"https://openlibrary.org/works/OL16450042W",
 				"https://pdfcoffee.com/module-2-his003-pdf-free.html",
 				"https://edwinmellen.com/author/ben-j-kadil/8302/"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "sultanate-of-sulu",
@@ -1385,7 +1387,8 @@
 				"https://esolutionformindanaoresources.librarika.com/search/detail/4977293",
 				"https://tuklas.up.edu.ph/Record/UP-8027390931316108002",
 				"https://www.scarletleafreview.com/non-fiction20/category/clemencio-montecillo-bascar"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "tausug-and-the-sulu-sultanate",
@@ -1785,7 +1788,8 @@
 				"https://www.ateneo.edu/news/2023/04/03/new-press-rulers-magindanao-modern-history-1515-1903-continuity-change-traditional",
 				"https://web.archive.org/web/20251125083545/https://unipress.ateneo.edu/node/4417",
 				"https://www.lazada.com.ph/products/pdp-i3699216546.html"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "the-moro-armed-struggle-in-the-philippines",
@@ -2033,7 +2037,7 @@
 			"publisher": "iseas",
 			"year": 2020,
 			"pages": 355,
-			"isbn": "9789814843010",
+			"isbn": "9789814843713",
 			"ol": null,
 			"cover": null,
 			"ia": null,
@@ -2491,7 +2495,8 @@
 			"overviewSources": [
 				"https://bookshop.iseas.edu.sg/publication/432",
 				"https://www.degruyterbrill.com/document/doi/10.1355/9789814311120/html?lang=en"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "between-integration-and-secession",
@@ -2559,7 +2564,8 @@
 				"https://www.xu.edu.ph/images/Kinaadman_Research_Center/doc/kj36_Nur_Misuari_An_Authorized_Biography_Tom_Stern.pdf",
 				"https://muse.jhu.edu/article/580858",
 				"https://openlibrary.org/works/OL16475072W"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "beyond-the-cult-of-dissidence",
@@ -2761,7 +2767,8 @@
 				"https://gmanetwork.com/news/lifestyle/content/810310/book-on-marawi-siege-receives-nomination-for-prestigious-international-award/story",
 				"https://pcij.org/2022/05/21/marawi-siege-book-chapter-one-the-raid/",
 				"https://www.fcchk.org/event/club-online-zoom-event-book-talk-marawi-siege-stories-from-the-front-lines/"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "the-battle-of-marawi",
@@ -2794,7 +2801,8 @@
 				"https://opinion.inquirer.net/133259/book-review-the-battle-of-marawi",
 				"https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/21-1-book-review-battle-of-marawi.html",
 				"https://ac.upd.edu.ph/index.php/news-announcements/2789-the-battle-of-marawi-special-edition-a-virtual-book-launch-art-exhibit"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "the-marawi-siege-and-its-aftermath",
@@ -2826,7 +2834,8 @@
 			"overviewSources": [
 				"https://kyotoreview.org/?p=24171",
 				"https://www.cambridgescholars.com/the-marawi-siege-and-its-aftermath"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "marawi-the-east-asia-wilayah-and-indonesia",
@@ -2924,7 +2933,8 @@
 			"overview": "Rey Luis Adeva Montesclaros gives an account of 2 major Spanish military campaigns in Lanao: the Weyler campaign of 1891 and the Blanco campaign of 1895. He says the recent destruction of Marawi moved him to write it, as proof that history keeps repeating itself in Lanao.\n\nHis main argument links Lanao to Luzon. Spain sent 5 of its 7 army regiments in Mindanao against the Maranao, and this left its forces near Manila weak when the 1896 Revolution broke out. Cavite fell as a result. In his view, Spain might have beaten the Katipunan had its troops not been tied down in the south.\n\nThe 222-page book also fills a gap in the history of northern Mindanao. It covers the work of the Spanish religious orders there and the hardships of migrant settlers, who faced Maranao resistance because they were seen as tools of Spanish rule. The author offers these lessons to policymakers and others dealing with Mindanao today.",
 			"overviewSources": [
 				"https://yuchengcomuseum.org/product/how-the-spaniards-won-in-marawi-but-lost-in-cavite-northern-mindanao-years-of-the-spanish-empire/"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "in-the-presence-of-my-enemies",
@@ -3467,7 +3477,8 @@
 				"https://philippinestoday.net/archives/180",
 				"https://www.philippinebooks.com/products/in-the-life-of-tausug",
 				"https://openlibrary.org/works/OL105850W"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "mindanao-statecraft-and-ecology",
@@ -3565,7 +3576,8 @@
 			"overviewSources": [
 				"https://www.blurb.com/b/9956479-the-tausug-cookbook-international-edition",
 				"https://openlibrary.org/works/OL38303704W"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "experiences-and-views-of-divorced-muslim-women-in-jolo-sulu",
@@ -4560,7 +4572,8 @@
 			"overviewSources": [
 				"https://web.archive.org/web/2015/http://www.dunwoodypress.com/148/PDF/Maguindanao_Grammar_sample.pdf",
 				"https://openlibrary.org/works/OL18735738W"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "diccionario-moro-maguindanao-espanol",
@@ -5131,7 +5144,8 @@
 				"https://guamlegislature.com/Leg_Res_28th/Res.No.%20176(EC)%20final.pdf",
 				"https://tuklas.up.edu.ph/Record/UP-99796217604633880",
 				"https://www.filipinaslibrary.org.ph/biblio/59399"
-			]
+			],
+			"noAmazon": "Amazon had no page for this ISBN (checked 2026-11-30)."
 		},
 		{
 			"slug": "the-songs-of-salanda",
@@ -9940,7 +9954,7 @@
 			"based": "Makati",
 			"about": "The human rights institute of the Ateneo Law School.",
 			"founded": 1986,
-			"url": "https://ahrc.ateneo.edu",
+			"url": null,
 			"wikipedia": null
 		},
 		{
@@ -10440,7 +10454,7 @@
 			"based": "Manila",
 			"about": "The national cultural agency.",
 			"founded": 1992,
-			"url": "https://ncca.gov.ph",
+			"url": "https://www.ncca.gov.ph",
 			"wikipedia": "National Commission for Culture and the Arts"
 		},
 		{
@@ -10720,7 +10734,7 @@
 			"based": "Hyattsville, Maryland",
 			"about": "An American publisher of courses and readers in less-taught languages.",
 			"founded": null,
-			"url": "https://www.dunwoodypress.com",
+			"url": "https://dunwoodypress.com",
 			"wikipedia": null
 		},
 		{
