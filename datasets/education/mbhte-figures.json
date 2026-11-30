@@ -1,29 +1,28 @@
 {
 	"name": "What the education ministry says: MBHTE's published figures",
-	"note": "MBHTE publishes no dataset, and its website turns away automated visits, so these are the figures the ministry and the Bangsamoro Parliament have given in official releases (its own Facebook page, facebook.com/mbhtebarmm, among them) and in statements reported by the press, each as stated and with where it was said. They count more than DepEd's school files do (government madaris, community learning centres, alternative learning, higher education) and do not always agree with one another; they are kept as said, not reconciled.",
+	"note": "MBHTE publishes no dataset, and its website turns away automated visits, so these are the figures the ministry and the Bangsamoro Parliament have given in official releases (its own Facebook page, facebook.com/mbhtebarmm, among them) and in statements reported by the press, each as stated and with where it was said. They count more than DepEd's school files do (government madaris, community learning centres, alternative learning, higher education) and do not always agree with one another; they are kept as said, not reconciled. The figures for 2023–24 and earlier include Sulu, which left the region in 2024; DepEd’s files here do not.",
 	"retrieved": "2026-11-13",
 	"figures": [
 		{
 			"topic": "enrolment",
 			"label": "Learners enrolled, SY 2023–24",
 			"value": 1258253,
-			"scope": "Public schools, government madaris, community learning centres and higher education",
+			"scope": "Public schools, government madaris, community learning centres and higher education, in 4,635 schools and learning centres",
 			"breakdown": {
 				"primary": 1119391,
 				"secondary": 63565,
 				"madaris": 55172,
-				"higher education": 20195,
-				"schools and learning centres": 4635
+				"higher education": 20195
 			},
 			"previous": {
 				"label": "SY 2022–23",
 				"value": 1038662
 			},
-			"saidBy": "Minister Mohagher Iqbal",
+			"saidBy": "then-Minister Mohagher Iqbal",
 			"source": {
 				"outlet": "SunStar Zamboanga",
 				"title": "BARMM marks 17% hike in enrollment for SY 2023-2024",
-				"date": "2023-09-15",
+				"date": "2023-09-16",
 				"url": "https://www.sunstar.com.ph/zamboanga/local-news/barmm-marks-17-hike-in-enrollment-for-sy-2023-2024"
 			}
 		},
@@ -49,7 +48,7 @@
 			"label": "K-12 and alternative learning students, SY 2023–24",
 			"value": 1102914,
 			"scope": "K-12 and the Alternative Learning System; 83% in public schools, 11.5% in private",
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -62,7 +61,7 @@
 			"label": "Students in private higher education institutions",
 			"value": 82822,
 			"scope": "126 higher education institutions in the region",
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -78,7 +77,7 @@
 				"teachers": 4228,
 				"non-teaching staff": 734
 			},
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -90,7 +89,7 @@
 			"topic": "madaris",
 			"label": "Islamic studies and Arabic (ISAL) teachers hired in public schools",
 			"value": 5959,
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -103,7 +102,7 @@
 			"label": "Learners in AKAP learning centres, 2024",
 			"value": 7676,
 			"scope": "131 barangays with no school",
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -115,24 +114,13 @@
 			"topic": "scholarships",
 			"label": "AHME scholars, 7th cohort, AY 2026–27",
 			"value": 1670,
-			"scope": "Access to Higher and Modern Education Scholarship Program: financial support for qualified Bangsamoro students in higher education",
-			"breakdown": {
-				"Maguindanao del Norte": 224,
-				"Maguindanao del Sur": 224,
-				"Lanao del Sur": 224,
-				"Basilan": 224,
-				"Tawi-Tawi": 224,
-				"Cotabato City": 125,
-				"Marawi City": 125,
-				"Lamitan City": 125,
-				"Special Geographic Area": 125,
-				"Ministry-supervised HEIs": 50
-			},
-			"saidBy": "MBHTE, “Hatid ng MBHTE: Usapang Higher Education”",
+			"scope": "Access to Higher and Modern Education Scholarship Program: PHP 80,000 a year each; 698 took their oath in Cotabato City on 10 September 2026 (224 from Maguindanao del Sur, 224 from Maguindanao del Norte, 125 from the SGA, 125 from Cotabato City)",
+			"saidBy": "MBHTE",
 			"source": {
-				"outlet": "MBHTE on Facebook",
-				"title": "Hatid ng MBHTE: Usapang Higher Education — AHME-SP, AY 2026–2027",
-				"url": "https://www.facebook.com/mbhtebarmm"
+				"outlet": "Bangsamoro Information Office",
+				"title": "Over 1,600 scholars to receive P80k cash stipend from BARMM Gov’t",
+				"date": "2026-09-22",
+				"url": "https://bangsamoro.gov.ph/news/latest-news/over-1600-scholars-to-receive-p80k-cash-stipend-from-barmm-govt/"
 			}
 		},
 		{
@@ -140,7 +128,7 @@
 			"label": "AHME scholars, FY 2023",
 			"value": 4200,
 			"scope": "PHP 60,000 a year each",
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -152,7 +140,7 @@
 			"topic": "scholarships",
 			"label": "Tech-voc scholarship (BSP-TVET) enrollees, 2023",
 			"value": 13955,
-			"saidBy": "Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
+			"saidBy": "then-Minister Mohagher Iqbal, 2nd Bangsamoro Education Summit",
 			"source": {
 				"outlet": "Luwaran",
 				"title": "Education Minister Iqbal Highlights MBHTE Achievements at the 2nd Bangsamoro Education Summit",
@@ -201,10 +189,10 @@
 		},
 		{
 			"topic": "budget",
-			"label": "Share of the 2026 budget disbursed by 31 August 2025",
+			"label": "Disbursement rate as of 31 August 2025",
 			"value": 44.04,
 			"unit": "%",
-			"scope": "Of PHP 26.49 billion; 75.21% allotted, 47.81% obligated",
+			"scope": "75.21% allotted, 47.81% obligated, as the Parliament found when it took up the proposed 2026 budget, which gives the ministry PHP 26.49 billion",
 			"saidBy": "Bangsamoro Parliament, Committee on Finance, Budget and Management, review of the 2026 budget",
 			"source": {
 				"outlet": "Daily Tribune",

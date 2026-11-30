@@ -7,7 +7,7 @@ import { Shell } from './_components/shell'
 import { themeInitScript } from './_components/theme-toggle'
 import { NEEDS_LIVE } from './_lib/needs'
 
-const DESCRIPTION = `Every public school in the region on a map and in a list, ${NEEDS_LIVE ? 'what schools say they need, ' : ''}and what the budget gives education, with the record behind each figure.`
+const DESCRIPTION = `The region’s schools, public and private, on a map and in a list, ${NEEDS_LIVE ? 'what schools say they need, ' : ''}and what the budget gives education, with the record behind each figure.`
 import './globals.css'
 
 // DM Sans reads the body copy, Outfit sets headings, buttons and labels.

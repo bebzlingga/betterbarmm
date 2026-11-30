@@ -11,6 +11,7 @@ import {
 	TYPES,
 	areaNameOf,
 	countBy,
+	depedCoverage,
 	educationNews,
 	largestSchools,
 	latest,
@@ -178,7 +179,8 @@ export default async function EducationHome() {
 							<h2 className={H2}>What the ministry says</h2>
 							<p className={NOTE}>
 								MBHTE publishes no data of its own, so these are its figures as it and the Parliament stated them, each with where. They
-								count more than DepEd does, madaris and learning centres among them, and do not always agree with each other.
+								count more than DepEd does, madaris and learning centres among them, and do not always agree with each other. The 2023–24
+								figures include Sulu, which left the region in 2024; DepEd&rsquo;s here do not.
 							</p>
 						</div>
 						<ul className='mt-10 grid gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-3'>
@@ -221,8 +223,8 @@ export default async function EducationHome() {
 				<div className={HEAD}>
 					<h2 className={H2}>Where the schools are</h2>
 					<p className={NOTE}>
-						Each dot a school, coloured by its kind: every school on DepEd&rsquo;s list for school year {latestSY}, public and private,
-						and the madaris and colleges OpenStreetMap and Wikipedia add. Open the map to filter it and choose a school.
+						Each dot a school, coloured by its kind: {depedCoverage} for school year {latestSY}, public and private, and the madaris
+						and colleges OpenStreetMap and Wikipedia add. Open the map to filter it and choose a school.
 					</p>
 				</div>
 				<div className='mt-10 lg:mt-12'>

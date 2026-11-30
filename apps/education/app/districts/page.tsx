@@ -6,7 +6,7 @@ import { areaNameOf, divisions, latestSY } from '../_lib/education'
 
 export const metadata: Metadata = {
 	title: 'Divisions and districts',
-	description: 'The schools divisions and districts the public schools of the Bangsamoro are run under, each with its schools and pupils.',
+	description: 'The schools divisions and districts the Department of Education files the Bangsamoro’s schools under, each with its schools and pupils.',
 }
 
 const TH = 'px-3 py-2.5 text-left font-mono text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
@@ -19,7 +19,7 @@ export default function DistrictsPage() {
 			<Masthead
 				kicker='Education · Bangsamoro'
 				name='Divisions and districts'
-				note={`A public school answers to a district, and the district to a schools division: ${districts} districts in ${divisions.length} divisions, as the Department of Education files them for school year ${latestSY}. Each district with its schools, its learners and the towns it covers.`}
+				note={`DepEd files each school on its list, public or private, under a district, and the district under a schools division: ${districts} districts in ${divisions.length} divisions, as the Department of Education files them for school year ${latestSY}. Each district with its schools, its learners and the municipalities it covers.`}
 			/>
 
 			<section className='bb-container dv-section'>
@@ -41,7 +41,7 @@ export default function DistrictsPage() {
 									<thead>
 										<tr>
 											<th className={TH}>District</th>
-											<th className={TH}>Towns</th>
+											<th className={TH}>Municipalities</th>
 											<th className={`${TH} !text-right`}>Schools</th>
 											<th className={`${TH} !text-right`}>Learners {latestSY}</th>
 										</tr>
@@ -67,8 +67,9 @@ export default function DistrictsPage() {
 				</div>
 				<p className='mt-12 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
 					Divisions and districts are as DepEd names them for school year {latestSY}; Maguindanao’s two divisions keep their old names,
-					though the province has since split into del Norte and del Sur. Private schools, madaris and colleges answer to no district, so they
-					are not counted here.
+					though the province has since split into del Norte and del Sur. The counts take in every school DepEd files under a district,
+					the private schools and the state colleges&rsquo; high schools among them; the madaris and colleges OpenStreetMap and Wikipedia
+					add have no district, so they are not counted here.
 				</p>
 			</section>
 		</>

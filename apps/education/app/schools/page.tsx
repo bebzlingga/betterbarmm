@@ -3,11 +3,12 @@ import { MapPinAreaIcon } from '@phosphor-icons/react/ssr'
 import Link from 'next/link'
 import { Masthead } from '../_components/parts'
 import { MANAGEMENT } from '../_lib/school-types'
-import { SOURCE_LABEL, TYPES, districtLabel, latestSY, schoolAreas, schools, townIndex, type School } from '../_lib/education'
+import { lguProvinces } from '@betterbarmm/lgu-data'
+import { SOURCE_LABEL, TYPES, depedCoverage, districtLabel, latestSY, schoolAreas, schools, townIndex, type School } from '../_lib/education'
 
 export const metadata: Metadata = {
 	title: 'Schools',
-	description: 'Every school in the region, public and private, in every town: every school on the Department of Education’s list, with its learners, and the madaris and colleges OpenStreetMap and Wikipedia add.',
+	description: `The region’s schools, public and private, in every municipality: ${depedCoverage.replace('DepEd’s', 'the Department of Education’s')}, with their learners, and the madaris and colleges OpenStreetMap and Wikipedia add.`,
 }
 
 /** A field as a pill (user decision: the travel look). */
@@ -17,6 +18,14 @@ const sum = (xs: (number | null | undefined)[]) => xs.reduce<number>((n, x) => n
 
 const LABEL = 'flex flex-col gap-1.5 pl-1 font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'
 const CARD = 'rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'
+
+/** "40 municipalities and cities", "11 municipalities", "1 city": an area's places, counted. */
+const placesLabel = (area: string, towns: string[]) => {
+	const units = lguProvinces.find((p) => p.slug === area)?.municipalities ?? []
+	const cities = towns.filter((t) => units.find((u) => u.slug === t)?.isCity).length
+	const n = towns.length
+	return cities === n ? `${n} ${n === 1 ? 'city' : 'cities'}` : `${n} ${cities ? 'municipalities and cities' : n === 1 ? 'municipality' : 'municipalities'}`
+}
 
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
@@ -36,7 +45,7 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
 	for (const s of shown) towns.set(`${s.area}/${s.town}`, [...(towns.get(`${s.area}/${s.town}`) ?? []), s])
 	const areaName = (slug: string) => schoolAreas.find((a) => a.slug === slug)?.name ?? slug
 	/* Until a reader names a school, a town or a district, the page is the region's towns, each with its count:
-	   2,294 schools in one column is a list nobody reads. The kind and area filters narrow the counts. */
+	   2,500-odd schools in one column is a list nobody reads. The kind and area filters narrow the counts. */
 	const browsing = !words.length && !town && !district
 	const keep = (next: Record<string, string | undefined>) => {
 		const params = new URLSearchParams(Object.entries({ type, run, ...next }).filter((e): e is [string, string] => Boolean(e[1])))
@@ -48,7 +57,7 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
 			<Masthead
 				kicker='Education · Bangsamoro'
 				name='Schools'
-				note={`${schools.length.toLocaleString('en-PH')} schools: every school on the Department of Education’s list for school year ${latestSY}, public and private, and the madaris and colleges OpenStreetMap and Wikipedia add. Choose a town to see its schools, or search by name or school ID.`}
+				note={`${schools.length.toLocaleString('en-PH')} schools: ${depedCoverage.replace('DepEd’s', 'the Department of Education’s')} for school year ${latestSY}, public and private, and the madaris and colleges OpenStreetMap and Wikipedia add. Choose a town to see its schools, or search by name or school ID.`}
 			/>
 
 			<section className='bb-container dv-section'>
@@ -132,7 +141,7 @@ export default async function SchoolsPage({ searchParams }: { searchParams: Prom
 										</span>
 										<span className='font-[family-name:var(--font-display)] text-[1.375rem] font-extrabold tracking-[-0.02em] text-[var(--ink)]'>{a.name}</span>
 										<span className='rounded-full bg-[var(--paper-2)] px-3 py-1 text-[0.75rem] text-[var(--ink-3)]'>
-											{a.total.toLocaleString('en-PH')} {a.total === 1 ? 'school' : 'schools'} in {a.towns.length} {a.towns.length === 1 ? 'municipality' : 'municipalities'}
+											{a.total.toLocaleString('en-PH')} {a.total === 1 ? 'school' : 'schools'} in {placesLabel(a.slug, a.towns.map((t) => t.town))}
 										</span>
 									</h2>
 									<div className='overflow-x-auto rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>

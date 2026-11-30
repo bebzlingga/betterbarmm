@@ -93,7 +93,10 @@ def named_after(s: str) -> str:
 
 
 def name_key(s: str) -> str:
-    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    s = unicodedata.normalize('NFKD', re.sub('[–—]', ' ', s or '')).encode('ascii', 'ignore').decode().lower()
+    # "Mindanao State University" and "MSU" are one name; "Inc." and "Incorporated" are not part of it.
+    s = re.sub(r'\bmindanao state university\b', 'msu', s)
+    s = re.sub(r'[,.\s]*\b(inc|incorporated)\b\.?\s*$', '', s)
     return re.sub(r'[^a-z0-9]', '', re.sub(GENERIC, ' ', s))
 
 
@@ -138,10 +141,28 @@ def type_of(level: str) -> str:
     return 'High school' if 'high' in level.lower() else level
 
 
-def osm_extra(geo: dict, schools: list[dict], by_name: dict, centres: dict) -> list[dict]:
+def sga_in(text: str, sga: dict):
+    """The SGA barangay a name or an address names, as one word or two ("Lower Baguer"), if it names one."""
+    words = [w for w in re.split(r'[\s,;()\-–—]+', text or '') if w]
+    for i in range(len(words)):
+        for n in (2, 1):
+            hit = sga.get(fold(' '.join(words[i:i + n])))
+            if hit and len(words[i:i + n]) == n:
+                return hit
+    return None
+
+
+def as_college(school: dict, kind: str) -> None:
+    """A college or university DepEd lists for its basic-education classes is a college: its kind says so, its level
+    stays DepEd's. Not where the name is the high school's or the laboratory school's own."""
+    if kind == 'College or university' and not re.search(r'(?i)high school|elementary|primary|laborator|training cent|integrated school|learning cent', school['name']):
+        school['type'] = 'College or university'
+
+
+def osm_extra(geo: dict, schools: list[dict], by_name: dict, sga: dict) -> list[dict]:
     """Private schools, madaris, colleges and universities OpenStreetMap names that the masterlist does not have."""
     used = {s.get('osm') for s in schools}
-    listed = {(s['town'], name_key(s['name'])) for s in schools}
+    listed = {(s['town'], name_key(s['name'])): s for s in schools}
     out, seen = [], set()
     for f in geo['features']:
         p = f['properties']
@@ -161,16 +182,16 @@ def osm_extra(geo: dict, schools: list[dict], by_name: dict, centres: dict) -> l
         if hits:
             area, town, town_name = hits[0]
         elif town_raw.lower().startswith('special geographic area'):
-            area, town, town_name = 'special-geographic-area', 'special-geographic-area', 'Special Geographic Area'
+            # OpenStreetMap files these under the SGA as a whole: placed only where the name gives the barangay.
+            hit = sga_in(name, sga)
+            if not hit:
+                continue
+            area, town, town_name = hit[0]
         else:
             continue
         if name in DUPLICATES:
             continue
         name = RENAMED.get(name, name)
-        key = (town, re.sub(r'inc$', '', name_key(name)))
-        if key in seen or (town, name_key(name)) in listed:
-            continue
-        seen.add(key)
         # A university's elementary department or community high school is that level, not the university.
         if re.search(r'(?i)elementary|primary', name):
             kind = 'Elementary'
@@ -184,6 +205,14 @@ def osm_extra(geo: dict, schools: list[dict], by_name: dict, centres: dict) -> l
             kind = 'Madrasah or Islamic school'
         else:
             kind = 'Other school'
+        key = (town, name_key(name))
+        if key in listed:
+            # Already on DepEd's list, under its basic-education name: the one entry, known as the college it is.
+            as_college(listed[key], kind)
+            continue
+        if key in seen:
+            continue
+        seen.add(key)
         # A state college named a foundation is still a state college: the public names are read first.
         if operator in ('government', 'autonomous_regional_government', 'public') or PUBLIC_NAME.search(name):
             management = 'Public'
@@ -285,14 +314,17 @@ def division_of(r: dict) -> str:
 
 
 STAFF: dict[str, dict] = {}
+# DepEd's latest list as published: its schools and learners, and the ones no municipality of the directory could take.
+LISTED: dict = {}
 
 
 def deped_current(old: list[dict], osm: dict, by_name: dict, sga: dict, centres: dict) -> tuple[list[dict], list[dict], Counter]:
     """DepEd's latest school year, every sector, each school with its learners in each year the files cover.
 
     A school on the 2019 list keeps what that list knew of it (its pin, the year it was founded, its pupils in
-    2012 and 2015), matched by its ID or, where DepEd has renumbered it, by its name in the same town. A school
-    new since 2019 is placed in its town from DepEd's own address, and pinned as the 2019 schools were."""
+    2012 and 2015), matched by its ID or, where DepEd has renumbered it, by its name in the same municipality. Every
+    school is placed in the municipality DepEd's latest file gives (the 2019 list's has gone stale where towns were
+    carved out since), and one new since 2019 is pinned as the 2019 schools were."""
     by_year = {}
     for y in YEARS:
         with open(DEPED / f'enrollment_{y}.csv', newline='', encoding='utf-8') as f:
@@ -305,7 +337,8 @@ def deped_current(old: list[dict], osm: dict, by_name: dict, sga: dict, centres:
 
     def town_of(r: dict):
         if 'special geographic' in r['division'].lower():
-            hit = sga.get(fold(r['barangay'])) or sga.get(fold(named_after(spell_out(r['school_name']))))
+            # By the barangay DepEd gives, the one the school is named after, or one its street address names.
+            hit = sga.get(fold(r['barangay'])) or sga.get(fold(named_after(spell_out(r['school_name'])))) or sga_in(r['street_address'], sga)
             return hit[0] if hit else None
         town = aliases.get(fold(r['municipality']), r['municipality'])
         hits = by_name.get(fold(town), [])
@@ -317,18 +350,24 @@ def deped_current(old: list[dict], osm: dict, by_name: dict, sga: dict, centres:
         return hits[0] if len(hits) == 1 else None
 
     out, used, unplaced = [], set(), Counter()
+    LISTED.update(schools=len(latest), learners=sum(learners(r) for r in latest.values()), notPlaced=[])
     for sid, r in latest.items():
         name = spell_out(r['school_name'])
         was = old_by_id.get(sid)
-        place = (was['area'], was['town'], was['townName']) if was else town_of(r)
+        # The municipality DepEd files it under now; the 2019 list's only where DepEd's cannot be read.
+        place = town_of(r) or ((was['area'], was['town'], was['townName']) if was else None)
         if not place:
             unplaced[f"{r['division']} / {r['municipality']}"] += 1
+            LISTED['notPlaced'].append({'id': sid, 'name': name, 'division': division_of(r), 'municipality': r['municipality'].strip().title(), 'barangay': r['barangay'].strip().title(), 'learners': learners(r)})
             continue
         area, town, town_name = place
         was = was or old_by_name.get((town, name_key(name)))
         if was:
             used.add(was['id'])
         level, kind = OFFERING.get(r['Modified Curricular Offering Classification'].strip(), ('Other', 'Other school'))
+        # A madrasah DepEd lists keeps its level, but its kind is a madrasah, as OpenStreetMap's are.
+        if MADRASAH.search(name) and not re.search(r'(?i)elementary|primary|PS$|college', name):
+            kind = 'Madrasah or Islamic school'
         enrolment = {y: learners(by_year[y][sid]) for y in YEARS if sid in by_year[y]}
         sc = {
             'id': sid,
@@ -386,7 +425,10 @@ def main() -> None:
     for m in next(p for p in lgu['provinces'] if p['slug'] == 'special-geographic-area')['municipalities']:
         for b in m['barangays']:
             sga[fold(b['name'])] = (('special-geographic-area', m['slug'], m['name']), m['formedFrom'].lower())
-    sga['rajahmuda'] = sga['rajamuda']  # the list's spelling
+    # Rajah Muda is written both ways.
+    for a, b in (('rajahmuda', 'rajamuda'), ('rajamuda', 'rajahmuda')):
+        if b in sga:
+            sga.setdefault(a, sga[b])
 
     req = urllib.request.Request(SRC, headers={'User-Agent': 'Mozilla/5.0'})
     text = urllib.request.urlopen(req, timeout=120).read().decode('utf-8')
@@ -468,12 +510,12 @@ def main() -> None:
     schools, gone, dep_unplaced = deped_current(schools, osm, by_name, sga, centres)
     placed = Counter(s['placed'] for s in schools)
 
-    extra = osm_extra(geo, schools, by_name, centres)
+    extra = osm_extra(geo, schools, by_name, sga)
     schools += extra
 
     # ---- The schools added by hand ----
     added = json.loads((ROOT / 'datasets/education/school-additions.json').read_text())
-    listed = {(s['town'], name_key(s['name'])) for s in schools}
+    listed = {(s['town'], name_key(s['name'])): s for s in schools}
     for a in added['schools']:
         hits = by_name.get(fold(ALIASES.get(a['town'], a['town'])), [])
         if len(hits) != 1:
@@ -482,8 +524,9 @@ def main() -> None:
         area, slug, town_name = hits[0]
         if (slug, name_key(a['name'])) in listed:
             print('addition already listed:', a['name'])
+            as_college(listed[(slug, name_key(a['name']))], a['type'])
             continue
-        listed.add((slug, name_key(a['name'])))
+        listed[(slug, name_key(a['name']))] = a
         c = centres.get(slug)
         schools.append({
             'id': 'wp-' + re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', a['name']).encode('ascii', 'ignore').decode().lower()).strip('-'),
@@ -516,7 +559,7 @@ def main() -> None:
     schools.sort(key=lambda s: (s['area'], s['townName'], s['name']))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
-        'name': 'Schools in the region’s towns: every school on DepEd’s list for school year 2025–26, public and private, with the madaris, colleges and universities OpenStreetMap and Wikipedia add',
+        'name': 'Schools in the region’s municipalities: the schools on DepEd’s list for school year 2025–26, public and private, with the madaris, colleges and universities OpenStreetMap and Wikipedia add',
         'additions': added['source'],
         'source': {
             'title': 'Department of Education, Project Bukas: school-level enrolment, SY 2023–24 to 2025–26',
@@ -534,7 +577,8 @@ def main() -> None:
         },
         'years': YEARS,
         'placed': {'masterlist': 'the 2019 masterlist’s own coordinates', 'openstreetmap': 'the school of the same name in the same town on OpenStreetMap (ODbL)', 'wikidata': 'the coordinates Wikidata records for it', 'town': 'its town’s centre, not the school'},
-        'note': 'The schools, their names, districts and learners are DepEd’s for school year 2025–26; learners count formal schooling, not the Alternative Learning System or community learning centres. Sulu, which has left the region, is not on it. Where a school stands comes from DepEd’s 2019 masterlist, so a school new since then is shown at its town’s centre until someone maps it.',
+        'note': 'The schools, their names, municipalities, districts and learners are DepEd’s for school year 2025–26; learners count formal schooling, not the Alternative Learning System or community learning centres. Sulu, which has left the region, is not on it. A school DepEd’s SGA division files under a barangay that is not one of the SGA’s is left out (`listed.notPlaced`). Where a school stands comes from the 2019 masterlist’s coordinates, or from the one school of its name in its municipality on OpenStreetMap; a school with neither, on the 2019 list or new since, is shown at its municipality’s centre until someone maps it.',
+        'listed': LISTED,
         'notOnTheLatestList': [{'id': g['id'], 'name': g['name'], 'town': g['townName']} for g in gone],
         'unplaced': dict((unplaced + dep_unplaced).most_common()),
         'schools': schools,

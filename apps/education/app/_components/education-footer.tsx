@@ -170,7 +170,7 @@ export function EducationFooter() {
 							Public records get better when people check them.
 						</h2>
 						<p className='mt-6 max-w-xl text-[1rem] leading-relaxed text-[var(--ink-2)]'>
-							Every school here comes from DepEd&rsquo;s own list and the ministry&rsquo;s records, and the official source is always right where we are wrong. Every
+							Every school here comes from DepEd&rsquo;s own list, OpenStreetMap or Wikipedia, and the official source is always right where we are wrong. Every
 							correction you send makes the record better for the next family looking for a school.
 						</p>
 						<a href='https://betterbarmm.com/about' className='mt-8 inline-flex items-center gap-1.5 text-[0.875rem] font-semibold text-[var(--ink-2)] transition hover:text-[var(--accent)]'>

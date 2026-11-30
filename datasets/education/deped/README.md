@@ -36,4 +36,4 @@ Rebuild with `scripts/deped_subset.py` from the unpacked zips.
 | 2024–25 | 2,473 | 922,116 | 775,513 | 125,093 | 21,510 |
 | 2025–26 | 2,483 | 934,373 | 771,375 | 141,450 | 21,548 |
 
-These count formal schooling only. Alternative Learning System learners, government madaris taught outside the public schools, and community learning centres are not in these files, which is why MBHTE's own totals run higher (see `../mbhte-figures.json`).
+These count formal schooling only. Alternative Learning System learners, government madaris taught outside the public schools, and community learning centres are not in these files, which is why MBHTE's own totals run higher (see `../mbhte-figures.json`); its figures for 2023–24 and earlier also include Sulu.

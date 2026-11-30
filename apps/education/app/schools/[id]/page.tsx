@@ -17,7 +17,11 @@ type Props = { params: Promise<{ id: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
 	const school = schoolById.get((await params).id)
 	if (!school) return { title: 'School not found', robots: { index: false, follow: true } }
-	return { title: school.name, description: `${school.name}, a ${school.management === 'Private' ? 'private' : school.management === 'Public' ? 'public' : ''} ${school.level.toLowerCase()} school in ${school.townName}, ${areaNameOf(school.area)}: its school ID, district, size${NEEDS_LIVE ? ' and what it needs' : ''}.`.replace(/\s+/g, ' ') }
+	// "a public junior high school", "a private college or university", "a madrasah or Islamic school".
+	const kind = /school|college|university/i.test(school.level) ? school.level.replace(/^\w/, (c) => c.toLowerCase()) : `${school.level.toLowerCase()} school`
+	const run = school.management === 'Private' ? 'private ' : school.management === 'Public' ? 'public ' : ''
+	const what = `${/^[aeiou]/i.test(run || kind) ? 'an' : 'a'} ${run}${kind}`
+	return { title: school.name, description: `${school.name}, ${what} in ${school.townName}, ${areaNameOf(school.area)}: its school ID, district, size${NEEDS_LIVE ? ' and what it needs' : ''}.` }
 }
 
 export default async function SchoolPage({ params }: Props) {
@@ -97,7 +101,7 @@ export default async function SchoolPage({ params }: Props) {
 						<p className='mt-5 px-2 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
 							{school.note ? <span className='block pb-2 text-[var(--ink-2)]'>{school.note}</span> : null}
 							{deped
-								? `On the Department of Education’s list for school year ${latestSY}, with its learners for each year DepEd publishes; the 2012–13 and 2015–16 counts and where it stands are from DepEd’s 2019 masterlist.`
+								? `On the Department of Education’s list for school year ${latestSY}, in the municipality DepEd files it under, with its learners for each year DepEd publishes; the 2012–13 and 2015–16 counts are from DepEd’s 2019 masterlist.`
 								: school.source === 'wikipedia'
 									? 'Not on the Department of Education’s list nor on OpenStreetMap: it is here as Wikipedia lists it, and placed where Wikidata puts it or at its town.'
 									: 'Not on the Department of Education’s list: it is here as OpenStreetMap names and maps it. Whether it is public or private is taken from OpenStreetMap or from its name.'}{' '}

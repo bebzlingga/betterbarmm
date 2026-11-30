@@ -94,6 +94,8 @@ type SchoolsFile = {
 	pins: { title: string; url: string; via: string; publisher: string; gives: string }
 	years: string[]
 	note: string
+	/** DepEd's latest list as published, and the schools on it no municipality of the region could take. */
+	listed: { schools: number; learners: number; notPlaced: { id: string; name: string; division: string; municipality: string; barangay: string; learners: number }[] }
 	notOnTheLatestList: { id: string; name: string; town: string }[]
 	schools: School[]
 }
@@ -119,6 +121,15 @@ export const schoolsSource = schoolsFile.source
 export const pinsSource = schoolsFile.pins
 /** On DepEd's 2019 list but not its latest: closed, merged, or renumbered past matching. */
 export const goneSince2019 = schoolsFile.notOnTheLatestList
+
+/** DepEd's latest list as published, and the schools on it left out: its SGA division files them under barangays
+    that are not the SGA's, so no municipality of the region can take them. */
+export const depedListed = schoolsFile.listed
+export const notPlaced = schoolsFile.listed.notPlaced
+/** How much of DepEd's list is here, for a sentence: "every school on DepEd’s list" or "2,479 of the 2,483 schools on DepEd’s list". */
+export const depedCoverage = notPlaced.length
+	? `${(depedListed.schools - notPlaced.length).toLocaleString('en-PH')} of the ${depedListed.schools.toLocaleString('en-PH')} schools on DepEd’s list`
+	: 'every school on DepEd’s list'
 
 export const TYPES = SCHOOL_TYPES.map((t) => t.label).filter((t) => schools.some((s) => s.type === t))
 
@@ -312,9 +323,11 @@ export const outcomes: Outcome[] = (readJson<{ indicators: Indicator[] }>('datas
 			? reached
 				? `Past the plan’s ${target.year} target of ${outcomeValue(i, target.low)}`
 				: `${pts(target.low, latest.value)} short of the plan’s ${target.year} target of ${outcomeValue(i, target.low)}`
-			: baseline
+			: baseline && i.comparable
 				? `${latest.value >= baseline.value ? 'Up' : 'Down'} from ${outcomeValue(i, baseline.value)} in ${baseline.year}; the plan published no target`
-				: 'The plan published no target'
+				: baseline
+					? `The plan published no target; the ${baseline.year} figure was measured another way, so the two do not compare`
+					: 'The plan published no target'
 		return { ...i, status: target ? (reached ? 'met' : 'short') : 'none', verdict } as Outcome
 	})
 

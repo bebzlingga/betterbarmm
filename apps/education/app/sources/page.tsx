@@ -3,7 +3,7 @@ import { CameraIcon, ChalkboardTeacherIcon, CoinsIcon, GraduationCapIcon, HandHe
 import Link from 'next/link'
 import { Masthead } from '../_components/parts'
 import { NEEDS_LIVE } from '../_lib/needs'
-import { BUDGET_URL, countBy, enrolmentYears, goneSince2019, historyById, pinsSource, placedCounts, schoolsSource, syLabel, years } from '../_lib/education'
+import { BUDGET_URL, countBy, depedListed, enrolmentYears, goneSince2019, historyById, notPlaced, pinsSource, placedCounts, schoolsSource, syLabel, years } from '../_lib/education'
 
 export const metadata: Metadata = {
 	title: 'Sources',
@@ -47,10 +47,18 @@ export default function SourcesPage() {
 							Project Bukas
 						</a>{' '}
 						files: its school-level enrolment for school years {enrolmentYears.map(syLabel).join(', ')}, downloaded on 13 November 2026.
-						The list is the latest year&rsquo;s; each school carries its learners for every year. Credit for the data is DepEd&rsquo;s,
-						under its terms of use; DepEd has no part in this site. Sulu&rsquo;s schools are left out, as the directory follows the region
-						since 2024. The Special Geographic Area&rsquo;s schools, which DepEd still files under their old North Cotabato towns, are
-						placed in the SGA town their barangay is now in.
+						The list is the latest year&rsquo;s; each school carries its learners for every year, and sits in the municipality DepEd files
+						it under. Credit for the data is DepEd&rsquo;s, under its terms of use; DepEd has no part in this site. Sulu&rsquo;s schools are
+						left out, as the directory follows the region since 2024. The Special Geographic Area&rsquo;s schools, which DepEd still files
+						under their old North Cotabato municipalities, are placed in the SGA municipality their barangay, or the barangay their address
+						names, is now in.
+						{notPlaced.length
+							? ` DepEd’s list has ${depedListed.schools.toLocaleString('en-PH')} schools and ${depedListed.learners.toLocaleString('en-PH')} learners; ${notPlaced.length} of them, with ${notPlaced
+									.reduce((n, s) => n + s.learners, 0)
+									.toLocaleString('en-PH')} learners, are not here, because its SGA division files them under barangays that are not the SGA’s (${notPlaced
+									.map((s) => `${s.name}, ${s.barangay}, ${s.municipality}`)
+									.join('; ')}), so no municipality of the region can take them.`
+							: ''}
 					</p>
 					<p className={P}>
 						Where each school stands, the year it was founded and its pupils in 2012–13 and 2015–16 come from DepEd&rsquo;s 2019 masterlist, as
@@ -62,9 +70,11 @@ export default function SourcesPage() {
 						<a href={pinsSource.via} className='rule-link'>
 							Humanitarian Data Exchange
 						</a>
-						), matched by school ID, or by name in the same town for a school DepEd has since renumbered. A school new since 2019 is shown
-						at its town&rsquo;s centre until someone maps it. {goneSince2019.length.toLocaleString('en-PH')} schools on the 2019 list are
-						not on the latest one: closed, merged, or renumbered past matching.
+						), matched by school ID, or by name in the same municipality for a school DepEd has since renumbered. A school that list gives no
+						coordinates for, and one new since 2019, is pinned where OpenStreetMap has the one school of its name in its municipality, and
+						otherwise shown at the municipality&rsquo;s centre until someone maps it.{' '}
+						{goneSince2019.length.toLocaleString('en-PH')} schools on the 2019 list are not on the latest one: closed, merged, or renumbered
+						past matching.
 					</p>
 					<p className={P}>
 						Each public school&rsquo;s teachers and classrooms are DepEd&rsquo;s for school year 2023–24, from the same Project Bukas
@@ -75,7 +85,7 @@ export default function SourcesPage() {
 					</p>
 					<p className={P}>
 						What it cannot tell you: learners are formal schooling only, not the Alternative Learning System or community learning
-						centres, and madaris outside the public schools are only those OpenStreetMap names. The Ministry of Basic, Higher and
+						centres, and the madaris are those DepEd lists and those OpenStreetMap names, not every madrasah the ministry supervises. The Ministry of Basic, Higher and
 						Technical Education publishes no list of its own; its figures, as it and the Parliament have stated them, are on the
 						overview.
 					</p>
@@ -84,8 +94,8 @@ export default function SourcesPage() {
 						<a href='/schools.csv' className='rule-link'>
 							download it as a spreadsheet (CSV)
 						</a>
-						, one row a school with its ID, kind, town, district, pupils and coordinates. The districts and divisions the public schools
-						answer to are set out on{' '}
+						, one row a school with its ID, kind, municipality, district, pupils and coordinates. The districts and divisions DepEd files
+						its schools under are set out on{' '}
 						<Link href='/districts' className='rule-link'>
 							their own page
 						</Link>
@@ -98,21 +108,23 @@ export default function SourcesPage() {
 					</span>
 					<h2 className={H2}>Private schools, madaris, colleges and universities</h2>
 					<p className={P}>
-						DepEd&rsquo;s list holds public schools only, and no list of the region&rsquo;s private schools is published that we have
-						found. So {countBy('source', 'openstreetmap')} more come from{' '}
+						DepEd&rsquo;s list holds the private schools it supervises, but not every private school, madrasah or college in the region,
+						and no fuller list is published that we have found. So {countBy('source', 'openstreetmap')} more come from{' '}
 						<a href='https://data.humdata.org/dataset/hotosm_phl_education_facilities' className='rule-link'>
 							OpenStreetMap
 						</a>
 						: the schools it names as private or religious, madaris and Islamic schools, and colleges and universities, that are not
-						already on DepEd&rsquo;s list. Its government schools are not added, so a public school written two ways is not counted
-						twice. Campus buildings and offices it names are left out.
+						already on DepEd&rsquo;s list. Its government schools are not added, and nor is a school DepEd already lists under the same
+						name in the same municipality (&ldquo;Inc.&rdquo; and &ldquo;MSU&rdquo; for Mindanao State University aside), so no school is
+						counted twice; a college DepEd lists for its high school classes is shown as the college it is. Campus buildings and offices
+						it names are left out.
 					</p>
 					<p className={P}>
 						Whether a school is public or private is OpenStreetMap&rsquo;s own tag where it has one. Otherwise a name decides it only
 						where it leaves no doubt: a foundation or an incorporated school, or a Notre Dame or other church school, is private; a state
 						university or college, or a school the education ministry funds by name, is public. The rest are marked &ldquo;not
 						stated&rdquo;. Its kind (elementary, high school, college or university, madrasah) is read from OpenStreetMap and from the
-						name. This is far from every private school, madrasah or college in the region: only those volunteers have mapped.
+						name. For a school on DepEd&rsquo;s list the kind is DepEd&rsquo;s classes, except a madrasah, which its name shows. This is far from every private school, madrasah or college in the region: only those volunteers have mapped.
 					</p>
 				</section>
 				<section className={CARD}>
@@ -126,7 +138,7 @@ export default function SourcesPage() {
 							Wikipedia&rsquo;s list of the country&rsquo;s colleges and universities
 						</a>
 						, its Bangsamoro section: the state college campuses and private colleges neither DepEd&rsquo;s list nor OpenStreetMap has, each
-						placed at its town, or where Wikidata records its coordinates. Whether one is public or private is the list&rsquo;s own section.
+						placed at its municipality, or where Wikidata records its coordinates. Whether one is public or private is the list&rsquo;s own section.
 						A few schools with a Wikipedia article of their own are added the same way (datasets/education/school-additions.json).
 					</p>
 				</section>
@@ -148,13 +160,13 @@ export default function SourcesPage() {
 					</span>
 					<h2 className={H2}>Where each school is</h2>
 					<p className={P}>
-						{placedCounts.exact.toLocaleString('en-PH')} schools are pinned where they stand: by the coordinates on DepEd&rsquo;s list
-						where it has them, and otherwise by the one school of the same name in the same town on{' '}
+						{placedCounts.exact.toLocaleString('en-PH')} schools are pinned where they stand: by the coordinates on DepEd&rsquo;s 2019 masterlist
+						where it has them, and otherwise by the one school of the same name in the same municipality on{' '}
 						<a href='https://data.humdata.org/dataset/hotosm_phl_education_facilities' className='rule-link'>
 							OpenStreetMap
 						</a>{' '}
 						(map data © OpenStreetMap contributors, Open Database License). The other {placedCounts.town.toLocaleString('en-PH')} are
-						shown at their town&rsquo;s centre, drawn as a ring rather than a dot, and their pages say so. The base map is CARTO&rsquo;s.
+						shown at their municipality&rsquo;s centre, drawn as a ring rather than a dot, and their pages say so. The base map is CARTO&rsquo;s.
 					</p>
 				</section>
 				{NEEDS_LIVE ? (
