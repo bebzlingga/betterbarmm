@@ -25,6 +25,18 @@
     "outlet": "PhilNews",
     "title": "5 Killed, 2 Hurt After SUV Crashes Into Guardrail in Maguindanao del Norte",
     "url": "https://philnews.ph/2026/11/30/5-killed-2-hurt-after-suv-crashes-into-guardrail-in-maguindanao-del-norte/"
+   },
+   {
+    "date": "2026-11-30",
+    "outlet": "Philstar",
+    "title": "5 killed in Maguindanao del Norte highway crash",
+    "url": "https://www.philstar.com/nation/2026/11/30/2573696/5-killed-maguindanao-del-norte-highway-crash"
+   },
+   {
+    "date": "2026-11-30",
+    "outlet": "The Manila Times",
+    "title": "5 dead, 2 injured in Maguindanao car crash",
+    "url": "https://www.manilatimes.net/2026/11/30/news/5-dead-2-injured-in-maguindanao-car-crash/2479778/amp"
    }
   ]
  },
@@ -52,6 +64,87 @@
     "outlet": "DXMS Radyo Bida (Facebook)",
     "title": "Tatlong matataas na kalibre ng armas, narekober ng militar matapos ang bakbakan sa Talitay, Maguindanao del Norte",
     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02k73SWs3eWQV3MzRF18UcfBXrdMVNTYJARtmTNAxBv3sAmB5LFtcR7K2tUA46kye9l&id=100068735708353"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "shooting",
+  "province": "Maguindanao del Norte",
+  "municipality": "Sultan Kudarat",
+  "barangay": "Sambolawan",
+  "title": "3 gunmen killed as troops clearing Sambolawan, Sultan Kudarat run into armed men amid a renewed rido",
+  "summary": "Three members of an armed group were killed in an encounter with government troops conducting clearing operations in Barangay Sambolawan, Sultan Kudarat, Maguindanao del Norte, on Monday, 30 November 2026, the Army's 6th Infantry Division said; an M16 rifle, an M14 rifle, a bandolier and ammunition were recovered. The feud between the groups of Commander Gringo and Commander Jun Barang, which first erupted on 26 November, flared again with fresh gunfire on Sunday the 29th, and a further exchange at about 8:30 a.m. on the 30th sent more families from Barangays Tariken and Solon in Sultan Mastura to evacuation sites. Evacuees told reporters 2 people had died on each side in the gunfights; that count has not been confirmed by the police or the military.",
+  "deaths": 3,
+  "injured": 0,
+  "missing": 0,
+  "vehicles": [],
+  "sources": [
+   {
+    "date": "2026-11-30",
+    "outlet": "Inquirer",
+    "title": "3 gunmen killed in fresh clash in Maguindanao del Norte",
+    "url": "https://newsinfo.inquirer.net/2349562/3-gunmen-killed-in-fresh-clash-in-maguindanao-del-norte"
+   },
+   {
+    "date": "2026-11-30",
+    "outlet": "Philstar",
+    "title": "More villagers flee as rival Moro factions clash in gunfights",
+    "url": "https://www.philstar.com/nation/2026/11/30/2573702/more-villagers-flee-rival-moro-factions-clash-gunfights"
+   },
+   {
+    "date": "2026-11-30",
+    "outlet": "DXMS Radyo Bida (Facebook)",
+    "title": "UPDATE: Tatlo patay sa engkwentro sa Sultan Mastura at Sultan Kudarat, Maguindanao del Norte",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0iSW5avm3GB5oG7daEVD5Zwx8PaKx592M4e3N1VFLSp9bftovVHFAzRXnzou48GmEl&id=100068735708353"
+   },
+   {
+    "date": "2026-11-30",
+    "outlet": "DXMS Radyo Bida (Facebook)",
+    "title": "LOOK: Clearing operation, ikinasa matapos ang panibagong engkwentro sa Sultan Kudarat, Maguindanao del Norte",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02icsmUxZU2JZurQL2wTcDCHQFpHQphFpzw18svUcHVmrv52XRuQpnMkxnix2A288Yl&id=100068735708353"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "shooting",
+  "province": "Cotabato City",
+  "municipality": "Cotabato City",
+  "barangay": "Rosary Heights 7",
+  "title": "Ustadz wounded by 2 gunmen on Gonzalo Javier Street, Rosary Heights 7, Cotabato City",
+  "summary": "A 41-year-old ustadz, identified only as alias Abdul, a resident of Datu Saudi Ampatuan, Maguindanao del Sur, was wounded when 2 still unidentified men shot him on Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City, at about 1:30 p.m. on Monday, 30 November 2026, 2 days after a nurse was shot along Oblate Drive in the same barangay.",
+  "deaths": 0,
+  "injured": 1,
+  "missing": 0,
+  "vehicles": [],
+  "sources": [
+   {
+    "date": "2026-11-30",
+    "outlet": "DXMS Radyo Bida (Facebook)",
+    "title": "Ustadz, sugatan sa pamamaril sa Rosary Heights 7, Cotabato City",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02LPYN6GADh7ktzh5cS1qesfo1fn9hyYLpzk7CrtvZjxTjURCUFMsneioE1MSjDG9Sl&id=100068735708353"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "type": "shooting",
+  "province": "Maguindanao del Sur",
+  "municipality": "Rajah Buayan",
+  "barangay": "Sapakan",
+  "title": "Farmer wounded in a motorcycle ambush in Sapakan, Rajah Buayan",
+  "summary": "Norodin Masukat Dading, a farmer from Barangay Malibpolok, Rajah Buayan, was riding his motorcycle in Barangay Sapakan, Rajah Buayan, Maguindanao del Sur, at past 6 p.m. on Monday, 30 November 2026, when 2 men on another motorcycle ambushed him. Hit in several parts of his body, he was carried to hospital by residents and is recovering; police are still identifying the suspects and the motive.",
+  "deaths": 0,
+  "injured": 1,
+  "missing": 0,
+  "vehicles": [],
+  "sources": [
+   {
+    "date": "2026-11-30",
+    "outlet": "DXMS Radyo Bida (Facebook)",
+    "title": "LOOK: Pinagtulungan ng mga residenteng dalhin sa ospital ang isang lalaking biktima ng pamamaril sa Barangay Sapakan, Rajah Buayan, Maguindanao del Sur, pasado alas 6:00 ng gabi kanina.",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0y2mdpNXoFbydmkNw9VsejEEXxrGckDoSjjWWjHzf36azzbA9riLn1VEWUUbDFtdl&id=100068735708353"
    }
   ]
  }
