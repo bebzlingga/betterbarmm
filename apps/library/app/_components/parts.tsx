@@ -86,12 +86,20 @@ export const CHIP_DARK = 'dv-chip !px-3 !py-1.5'
 
 /** A heading with its line under it, and anything for its right (a link to the rest), as travel's sections open. */
 export function SectionHead({ title, note, children }: { title: string; note?: string; children?: React.ReactNode }) {
-	return (
-		<div className='flex flex-wrap items-end justify-between gap-x-6 gap-y-3'>
+	// Under a note, what sits on the right lines up with the note's first line (user decision).
+	if (note)
+		return (
 			<div>
 				<h2 className='dv-title'>{title}</h2>
-				{note ? <p className='dv-lede'>{note}</p> : null}
+				<div className='mt-2 flex flex-wrap items-start justify-between gap-x-6 gap-y-3'>
+					<p className='dv-lede mt-0!'>{note}</p>
+					{children}
+				</div>
 			</div>
+		)
+	return (
+		<div className='flex flex-wrap items-end justify-between gap-x-6 gap-y-3'>
+			<h2 className='dv-title'>{title}</h2>
 			{children}
 		</div>
 	)

@@ -53,7 +53,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
 					) : null}
 				</div>
 			</Masthead>
-			<section className='bb-container dv-section'>
+			<section className='bb-container dv-rail-section'>
 				<h2 className={H2}>
 					{list.length} {list.length === 1 ? 'book' : 'books'} on the shelf
 				</h2>

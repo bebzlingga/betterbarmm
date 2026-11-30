@@ -31,14 +31,22 @@ export function RailArrows({ show = true }: { show?: boolean }) {
 export function Rail({ title, lede, more, className = '', children }: { title: string; lede?: string; more?: React.ReactNode; className?: string; children: React.ReactNode }) {
 	return (
 		<section className={`dv-rail-section ${className}`}>
-			<div className='bb-container flex items-end justify-between gap-6'>
-				<div>
+			{/* Arrows only where the row is likely to run past the page; five covers fit a desktop. Under a lede they
+			    line up with its first line (user decision); without one, with the heading. */}
+			{lede ? (
+				<div className='bb-container'>
 					<h2 className='dv-title'>{title}</h2>
-					{lede ? <p className='dv-lede'>{lede}</p> : null}
+					<div className='mt-2 flex items-start justify-between gap-6'>
+						<p className='dv-lede mt-0!'>{lede}</p>
+						<RailArrows show={Children.count(children) > 5} />
+					</div>
 				</div>
-				{/* Arrows only where the row is likely to run past the page; five covers fit a desktop. */}
-				<RailArrows show={Children.count(children) > 5} />
-			</div>
+			) : (
+				<div className='bb-container flex items-end justify-between gap-6'>
+					<h2 className='dv-title'>{title}</h2>
+					<RailArrows show={Children.count(children) > 5} />
+				</div>
+			)}
 			<ul className='dv-rail'>{children}</ul>
 			{/* The way to the rest, on the right under the row. */}
 			{more ? <div className='bb-container mt-6 flex justify-end text-[0.875rem]'>{more}</div> : null}

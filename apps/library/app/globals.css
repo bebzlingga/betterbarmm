@@ -173,7 +173,7 @@ a.dv-chip:hover { background: rgba(255, 255, 255, 0.18); }
 
 .dv-rail {
   display: flex;
-  gap: 1.5rem;
+  gap: 2rem;
   margin-top: 2rem;
   overflow-x: auto;
   padding-inline: var(--dv-gutter);

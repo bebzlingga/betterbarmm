@@ -41,19 +41,21 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
 			<header className='dv-hero dv-hero-short'>
 				<CoverWall first={[...byAuthors, ...sameShelf]} />
 				<span aria-hidden='true' className='dv-hero-shade !bg-[rgba(8,12,16,0.72)]' />
-				<div className='bb-container relative grid min-h-[inherit] content-end gap-10 pb-16 pt-[calc(var(--tv-nav-h)+4rem)] md:grid-cols-[minmax(0,14rem)_1fr] md:items-start md:gap-14 md:pb-20 lg:grid-cols-[minmax(0,16rem)_1fr]'>
+				<div className='bb-container relative grid min-h-[inherit] content-end gap-10 pb-20 pt-[calc(var(--tv-nav-h)+6rem)] md:grid-cols-[minmax(0,14rem)_1fr] md:items-stretch md:gap-14 md:pb-28 lg:grid-cols-[minmax(0,16rem)_1fr]'>
 					<div className='w-[11rem] md:w-auto'>
 						<Cover book={book} sizes='(min-width: 1024px) 256px, (min-width: 768px) 224px, 176px' priority className='shadow-[0_30px_60px_-24px_rgba(0,0,0,0.8)] ring-1 ring-white/10' />
 					</div>
-					<div>
+					{/* As tall as the cover, so the details row at its foot ends where the cover does (user decision). */}
+					<div className='flex flex-col'>
 						<p className='flex flex-wrap items-center gap-2'>
 							<Link href={`/books?subject=${book.subjects[0]}`} className={CHIP_DARK}>
 								{subjectName(book.subjects[0] ?? '')}
 							</Link>
 							<span className='dv-chip !px-3 !py-1.5'>{book.kind}</span>
 							<span className='dv-chip !px-3 !py-1.5'>{a.label}</span>
+							<span className='ml-1 text-[0.8125rem] text-white/60'>{a.note}</span>
 						</p>
-						<h1 className={`pg-hero-title pg-hero-title-sm mt-5 ${book.title.length > 60 ? '!text-[clamp(1.875rem,3.4vw,3rem)] !leading-[1.06]' : ''}`}>{book.title}</h1>
+						<h1 className={`pg-hero-title pg-hero-title-sm mt-5 max-w-none! lg:max-w-[80%]! ${book.title.length > 60 ? '!text-[clamp(1.875rem,3.4vw,3rem)] !leading-[1.06]' : ''}`}>{book.title}</h1>
 						{book.subtitle ? <p className='mt-3 max-w-3xl text-[1.0625rem] leading-snug text-white/80'>{book.subtitle}</p> : null}
 						{people.length ? (
 						<p className='mt-5 text-[1rem] text-white/90'>
@@ -68,9 +70,9 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
 							))}
 						</p>
 						) : null}
-						{/* The details on the left and where to get it at the row's right end (user decision), wrapping under on a narrow screen. */}
-						<div className='mt-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-8'>
-						<dl className='flex flex-wrap gap-x-10 gap-y-4 text-[0.9375rem]'>
+						{/* The details on the left and where to get it at the row's right end, centred on each other, always one row from a tablet up (user decision): the details wrap among themselves, the links never drop under. */}
+						<div className='mt-6 flex flex-wrap items-center justify-between gap-x-10 gap-y-8 md:mt-auto md:flex-nowrap md:pt-8'>
+						<dl className='flex min-w-0 flex-wrap gap-x-10 gap-y-4 text-[0.9375rem]'>
 							<div>
 								<dt className='text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-white/50'>Publisher</dt>
 								<dd className='mt-1 text-white'>
@@ -109,9 +111,9 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
 						</dl>
 
 						{/* ---- Where to get it ---- */}
-						<div className='flex flex-col items-start gap-3 lg:items-end lg:text-right'>
+						<div className='flex shrink-0 flex-col items-start gap-3 md:items-end md:text-right'>
 							{first ? (
-								<div className='flex flex-wrap items-center gap-2.5 lg:justify-end'>
+								<div className='flex flex-wrap items-center gap-2.5 md:justify-end'>
 									<a href={first.url} target='_blank' rel='noreferrer' className='dv-btn dv-btn-light'>
 										{first.label}
 										<ArrowSquareOutIcon size={15} weight='bold' aria-hidden='true' />
@@ -124,14 +126,13 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
 									))}
 								</div>
 							) : null}
-							<p className='max-w-[22rem] text-[0.8125rem] leading-snug text-white/60'>{a.note}</p>
 						</div>
 						</div>
 					</div>
 				</div>
 			</header>
 
-			<div className='bb-container dv-section grid gap-12 lg:grid-cols-[1fr_minmax(0,22rem)] lg:gap-20'>
+			<div className='bb-container dv-rail-section grid gap-12 lg:grid-cols-[1fr_minmax(0,22rem)] lg:gap-20'>
 				<div>
 					<h2 className={H2}>About the book</h2>
 					<p className='mt-4 max-w-[60rem] text-[1rem] leading-7 text-[var(--ink-2)]'>{book.summary}</p>

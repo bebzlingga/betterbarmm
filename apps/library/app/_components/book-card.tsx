@@ -53,7 +53,7 @@ export function BookCard({ book, showPublisher = false, className = '' }: { book
 /** A shelf: a grid of cards, six across on a wide screen. */
 export function Shelf({ books, showPublisher = false }: { books: Book[]; showPublisher?: boolean }) {
 	return (
-		<ul className='lb-grid grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-8 xl:grid-cols-6 xl:gap-x-10 xl:gap-y-14'>
+		<ul className='lb-grid grid grid-cols-2 gap-x-7 gap-y-12 sm:grid-cols-3 lg:grid-cols-4 lg:gap-x-10 xl:grid-cols-6 xl:gap-x-12 xl:gap-y-16'>
 			{books.map((b) => (
 				<BookCard key={b.slug} book={b} showPublisher={showPublisher} />
 			))}

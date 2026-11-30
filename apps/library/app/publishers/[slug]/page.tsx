@@ -40,7 +40,7 @@ export default async function PublisherPage({ params }: { params: Promise<{ slug
 					</p>
 				) : null}
 			</Masthead>
-			<section className='bb-container dv-section'>
+			<section className='bb-container dv-rail-section'>
 				<h2 className={H2}>
 					{list.length} {list.length === 1 ? 'book' : 'books'} on the shelf
 				</h2>
