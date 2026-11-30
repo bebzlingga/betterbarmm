@@ -28,6 +28,9 @@ const cell = (value: unknown) => {
 	return s.length > 60 ? `${s.slice(0, 58)}…` : s
 }
 
+/** A column of amounts or counts, set right-aligned. */
+const figure = (c: { type: string }) => c.type === 'number' || c.type === 'peso'
+
 function Download({ table }: { table: Table }) {
 	const file = 'inline-flex items-center gap-2 rounded-full border border-[var(--rule)] px-5 py-2.5 text-[0.84375rem] font-semibold text-[var(--ink)] transition hover:bg-[var(--ink)] hover:text-[var(--paper)]'
 	return (
@@ -75,27 +78,26 @@ export default async function DatasetPage({ params }: { params: Promise<{ datase
 				/ {d.title}
 			</nav>
 
-			<section className='bb-container dv-section'>
-				<div className='grid gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16'>
-					<dl className='grid gap-5'>
-						{facts.map((f) => (
-							<div key={f.label} className='border-t border-[var(--rule-soft)] pt-4'>
-								<dt className='label'>{f.label}</dt>
-								<dd className='mt-1.5 bb-body text-[var(--ink-2)]'>{f.value}</dd>
-							</div>
-						))}
-					</dl>
-					{d.caveats.length ? (
-						<div className='self-start rounded-[1.25rem] border-l-4 border-[var(--accent)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))] px-6 py-5 sm:px-8 sm:py-6'>
-							<p className='eyebrow'>Before you use it</p>
-							<ul className='mt-3 space-y-3'>
-								{d.caveats.map((c) => (
-									<li key={c} className='bb-body text-[var(--ink-2)]'>{c}</li>
-								))}
-							</ul>
+			{/* The dataset at a glance: its four facts side by side across the page, what to know before using it under them. */}
+			<section className='bb-container pb-[clamp(3rem,6vw,5rem)] pt-8'>
+				<dl className='grid gap-px overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--rule-soft)] sm:grid-cols-2 lg:grid-cols-4'>
+					{facts.map((f) => (
+						<div key={f.label} className='bg-[var(--paper)] px-5 py-5 sm:px-6'>
+							<dt className='label'>{f.label}</dt>
+							<dd className='mt-2 text-[0.9375rem] leading-6 text-[var(--ink-2)]'>{f.value}</dd>
 						</div>
-					) : null}
-				</div>
+					))}
+				</dl>
+				{d.caveats.length ? (
+					<div className='mt-4 grid gap-3 rounded-[1.25rem] border-l-4 border-[var(--accent)] bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))] px-6 py-5 sm:px-8 md:grid-cols-[12rem_1fr] md:gap-8'>
+						<p className='eyebrow pt-1'>Before you use it</p>
+						<ul className='space-y-2'>
+							{d.caveats.map((c) => (
+								<li key={c} className='bb-body text-[var(--ink-2)]'>{c}</li>
+							))}
+						</ul>
+					</div>
+				) : null}
 			</section>
 
 			{d.tables.map((t) => (
@@ -133,12 +135,16 @@ export default async function DatasetPage({ params }: { params: Promise<{ datase
 					</div>
 
 					<p className='label mt-10'>The first {Math.min(5, t.rowCount)} rows</p>
-					<div className='mt-3 overflow-x-auto rounded-[1.25rem] border border-[var(--rule)]'>
-						<table className='border-collapse text-left'>
+					{/* Across the whole frame; figures right-aligned in even digits so a column of them reads down; a missing value faint. */}
+					<div className='mt-3 overflow-x-auto rounded-[1.25rem] border border-[var(--rule)] [scrollbar-width:thin]'>
+						<table className='w-full border-collapse text-left [&_td:first-child]:pl-5 [&_td:last-child]:pr-5 [&_th:first-child]:pl-5 [&_th:last-child]:pr-5'>
 							<thead className='tv-wash'>
 								<tr>
 									{t.columns.map((c) => (
-										<th key={c.name} className='whitespace-nowrap border-b border-[var(--rule)] px-3 py-2 font-mono text-[0.75rem] font-semibold text-[var(--ink)]'>
+										<th
+											key={c.name}
+											className={`whitespace-nowrap border-b border-[var(--rule)] px-4 py-3 font-mono text-[0.75rem] font-semibold text-[var(--ink)] ${figure(c) ? 'text-right' : ''}`}
+										>
 											{c.name}
 										</th>
 									))}
@@ -146,12 +152,18 @@ export default async function DatasetPage({ params }: { params: Promise<{ datase
 							</thead>
 							<tbody>
 								{t.sample.map((row, i) => (
-									<tr key={i} className='border-b border-[var(--rule-soft)] last:border-0'>
-										{t.columns.map((c) => (
-											<td key={c.name} className='whitespace-nowrap px-3 py-2 text-[0.8125rem] text-[var(--ink-2)]'>
-												{cell(row[c.name])}
-											</td>
-										))}
+									<tr key={i} className='border-b border-[var(--rule-soft)] transition-colors last:border-0 hover:bg-[color-mix(in_srgb,var(--ink)_3%,transparent)]'>
+										{t.columns.map((c) => {
+											const v = row[c.name]
+											return (
+												<td
+													key={c.name}
+													className={`whitespace-nowrap px-4 py-3 text-[0.8125rem] ${v == null || v === '' ? 'text-[var(--ink-mute)]' : 'text-[var(--ink-2)]'} ${figure(c) ? 'text-right tabular-nums' : ''}`}
+												>
+													{cell(v)}
+												</td>
+											)
+										})}
 									</tr>
 								))}
 							</tbody>

@@ -156,13 +156,15 @@ export default function CataloguePage() {
 							</div>
 						))}
 					</div>
-					<p className='mt-8 max-w-3xl bb-body text-[var(--ink-2)]'>
-						Credit it as <strong className='text-[var(--ink)]'>“BetterBARMM, betterbarmm.com/data”</strong> and name the dataset.
-						Most tables are under CC BY 4.0; two follow their sources’ terms instead.{' '}
-						<Link href='/data/licence' className='inline-flex items-center gap-1 font-semibold text-[var(--ink)] underline decoration-[var(--rule)] underline-offset-4 hover:decoration-[var(--accent)]'>
+					<div className='mt-8 flex flex-col gap-3 border-t border-[var(--rule-soft)] pt-6 md:flex-row md:items-baseline md:justify-between md:gap-10'>
+						<p className='bb-body text-[var(--ink-2)]'>
+							Credit it as <strong className='text-[var(--ink)]'>“BetterBARMM, betterbarmm.com/data”</strong> and name the dataset.
+							Most tables are under CC BY 4.0; two follow their sources’ terms instead.
+						</p>
+						<Link href='/data/licence' className='inline-flex shrink-0 items-center gap-1 self-end font-semibold text-[var(--ink)] underline decoration-[var(--rule)] underline-offset-4 hover:decoration-[var(--accent)] md:self-auto'>
 							The licence in full <ArrowRightIcon size={14} weight='bold' aria-hidden='true' />
 						</Link>
-					</p>
+					</div>
 				</div>
 			</section>
 
