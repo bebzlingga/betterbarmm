@@ -110,12 +110,31 @@ def day(ms):
     return datetime.fromtimestamp(ms / 1000, timezone.utc).date().isoformat() if isinstance(ms, (int, float)) else None
 
 
-# PhilGEPS files these regional bodies as local governments; they are not.
+# PhilGEPS files these regional bodies as local governments, and these two
+# municipalities as cities. Keyed by the name with its spacing squashed.
 TYPE_FIXES = {
-    'OFFICE OF THE CHIEF MINISTER  - BARMM': 'Department',
+    'OFFICE OF THE CHIEF MINISTER - BARMM': 'Department',
     'BANGSMORO TRANSITION AUTHORITY - BARMM': 'Department',
     'MINISTRY OF PUBLIC WORKS - BARMM MAGUINDANAO DEL NORTE DEO': 'Department',
+    'MUNICIPALITY OF HADJI MOHAMMAD AJUL - BASILAN': 'Municipal Government',
+    'MUNICIPALITY OF DATU ANGGAL MIDTIMBANG - MAGUINDANAO': 'Municipal Government',
 }
+
+# Names PhilGEPS cut short. "DISTRICT " is a hospital (it bought drugs and
+# medical supplies, 2019–2020) whose name the record lost after one word.
+NAME_FIXES = {'DISTRICT': 'DISTRICT HOSPITAL (NAME CUT OFF ON PHILGEPS)'}
+
+
+def squash(s):
+    return re.sub(r'\s+', ' ', s or '').strip().upper()
+
+
+def office_key(name, kind):
+    """One office however PhilGEPS punctuated it ("WAO, LANAO DEL SUR" and
+    "WAO LANAO DEL SUR"); a local government by its directory key, so
+    "PANDAG, MAGUINDANAO" and "PANDAG BULUAN MAGUINDANAO" are one."""
+    unit = lgu_key(name, kind) if kind in LGU_TYPES else None
+    return f'unit:{unit}' if unit else re.sub(r'[^A-Z0-9]', '', squash(name))
 
 
 def supplier_key(name):
@@ -161,10 +180,17 @@ def left_out(name, kind):
     # under BARMM by address; they serve SOCCSKSARGEN, not the region.
     if re.search(r'\bREGION\s*XII\b', name, re.I):
         return True
+    # An office that names Metro Manila as its seat, whatever it is filed under.
+    if re.search(r'\b(QUEZON CITY|METRO MANILA)\b', name, re.I):
+        return True
     s = name.lower()
     if kind in LGU_TYPES and ('sulu' in s or any(re.search(rf'\b{t}\b', s) for t in SULU_TOWNS)):
         return True
-    return kind == 'City Government' and 'isabela' in s and 'tabuan' not in s
+    if kind == 'City Government' and 'isabela' in s and 'tabuan' not in s:
+        return True
+    # A local government the directory does not know is not one of the region's
+    # (the new system files a "CITY OF PASIG" notice under BARMM).
+    return kind in LGU_TYPES and not lgu_key(name, kind)
 
 
 def main():
@@ -177,12 +203,16 @@ def main():
                   ['RefID', 'TenderTitle', 'ProcurementMode', 'Classification', 'TenderStatus', 'Awardee', 'ContractAmt', 'AwardDate', 'ContractNo'],
                   {'RegionID': '1L'})
 
-    entities, index = [], {}
+    entities, index, spelled = [], {}, []
     def entity(name, kind):
-        if name not in index:
-            index[name] = len(entities)
+        name = NAME_FIXES.get(squash(name), name)
+        k = office_key(name, kind)
+        if k not in index:
+            index[k] = len(entities)
             entities.append({'name': name, 'type': kind, 'unit': lgu_key(name, kind) if kind in LGU_TYPES else None})
-        return index[name]
+            spelled.append(Counter())
+        spelled[index[k]][(name, kind)] += 1
+        return index[k]
 
     # Each supplier under the spelling it is awarded under most often.
     spellings = {}
@@ -207,7 +237,7 @@ def main():
     for n, system in [(r, 'legacy') for r in legacy] + [(r, 'modern') for r in modern]:
         ref = n.get('RefID') or n.get('Bid Reference No.')
         name, kind = n['ProcuringEntity'], n['AgencyType']
-        kind = TYPE_FIXES.get(name, kind)
+        kind = TYPE_FIXES.get(squash(name), kind)
         if not name or (system, ref) in seen:
             continue
         seen.add((system, ref))
@@ -236,19 +266,24 @@ def main():
         'MINISTRY OF THE INTERIOR AND LOCAL GOVERNMENT - BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO': 'MINISTRY OF THE INTERIOR AND LOCAL GOVERNMENT - BARMM',
         'PUBLIC ATTORNEYS OFFICE - MARAWI CITY': "PUBLIC ATTORNEY'S OFFICE - BARMM REGIONAL OFFICE, MARAWI CITY",
     }
-    squash = lambda s: re.sub(r'\s+', ' ', s).strip().upper()
     names = {squash(e['name']): e['name'] for e in entities}
     for n in notices:
         m = mp.pop(n['ref'], None) if n['system'] == 'modern' else None
         if m:
             n.update({k: m[k] or n[k] for k in ('title', 'mode', 'class', 'status', 'category')})
+            # The notice page's budget over the dashboard's, and neither when both are blank.
+            n['abc'] = m.get('abc') or n['abc'] or None
             n.update({'fund': m['fund'], 'closing': m['closing'], 'open': m['open']})
     for m in mp.values():
         if not m['agency'] or not m['published'] or m['published'] < SINCE:
             continue
+        # Training notices posted to the live system ("For Practice Purposes Only").
+        if re.search(r'practice purposes', m['title'] or '', re.I):
+            continue
         key = squash(MP_ALIASES.get(squash(m['agency']), m['agency']))
         name = names.get(key, m['agency'])
-        kind = entities[index[name]]['type'] if name in index else (
+        known = index.get(office_key(name, 'Department'))
+        kind = entities[known]['type'] if known is not None else (
             'Municipal Government' if key.startswith('MUNICIPALITY OF') else
             'City Government' if key.startswith('CITY OF') else
             'Provincial Government' if key.startswith('PROVINCE OF') else
@@ -256,9 +291,13 @@ def main():
         if left_out(name, kind):
             continue
         notices.append({'ref': m['ref'], 'system': 'modern', 'date': m['published'], 'entity': entity(name, kind),
-                        'category': m['category'], 'abc': m['abc'], 'title': m['title'], 'mode': m['mode'], 'class': m['class'],
+                        'category': m['category'], 'abc': m['abc'] or None, 'title': m['title'], 'mode': m['mode'], 'class': m['class'],
                         'status': m['status'], 'awards': [], 'fund': m['fund'], 'closing': m['closing'], 'open': m['open']})
     notices.sort(key=lambda n: (n['date'] or '', n['ref']), reverse=True)
+    # A merged office under the spelling it posted under most, spacing squashed.
+    for e, c in zip(entities, spelled):
+        (name, kind), _ = c.most_common(1)[0]
+        e['name'], e['type'] = re.sub(r'\s+', ' ', name).strip(), kind
 
     lookups = {k: [] for k in ('category', 'mode', 'class', 'status', 'awardee', 'fund')}
     positions = {k: {} for k in lookups}

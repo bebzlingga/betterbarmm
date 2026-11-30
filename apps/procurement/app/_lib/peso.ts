@@ -27,6 +27,7 @@ function norm(name: string) {
 	return name
 		.toUpperCase()
 		.replace(/BANGSMORO/g, 'BANGSAMORO') // PhilGEPS's spelling of the Transition Authority
+		.replace(/\bMINSTRY\b/g, 'MINISTRY') // and of the environment ministry's main office
 		.replace(/['’]/g, '')
 		.replace(/[^A-Z0-9 ]/g, ' ')
 		.split(/\s+/)
@@ -35,10 +36,23 @@ function norm(name: string) {
 		.join(' ')
 }
 
-/** Offices the budget lists under two names over the years, as one. */
+/** Offices listed under two names, as one: the budget's names over the years,
+    and PhilGEPS's shorter names for a ministry's offices, matched at the start
+    of the office's name. */
 const SAME_OFFICE: Record<string, string> = {
 	[norm('Ministry of Social Services')]: norm('Ministry of Social Services and Development'),
 	[norm('Office of the Wali')]: norm('Office of the Wali of Bangsamoro'),
+	[norm('MSSD')]: norm('Ministry of Social Services and Development'),
+	[norm('Ministry of Social Development')]: norm('Ministry of Social Services and Development'),
+}
+
+/** An office's name with a ministry's other name at its start put right. */
+const office = (name: string) => {
+	const n = norm(name)
+	const from = Object.keys(SAME_OFFICE)
+		.filter((k) => (n === k || n.startsWith(`${k} `)) && !n.startsWith(SAME_OFFICE[k]!))
+		.sort((a, b) => b.length - a.length)[0]
+	return from ? SAME_OFFICE[from]! + n.slice(from.length) : n
 }
 
 function budgetFiles() {
@@ -82,8 +96,8 @@ export const pesoRows: PesoRow[] = (() => {
 	// Each PhilGEPS office to the longest budget name its own name starts with.
 	const keys = [...rows.keys()]
 	for (const e of entities) {
-		const n = norm(e.name)
-		const key = keys.filter((k) => n === k || n.startsWith(`${k} `)).sort((a, b) => b.length - a.length)[0]
+		const n = office(e.name)
+		const key = keys.filter((k) => (n === k || n.startsWith(`${k} `)) && !n.startsWith(SAME_OFFICE[k]!)).sort((a, b) => b.length - a.length)[0]
 		if (!key) continue
 		const row = rows.get(key)!
 		row.offices.push({ slug: e.slug, name: e.name })

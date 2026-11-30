@@ -8,8 +8,8 @@ import path from 'node:path'
    posted since 2019, and the contracts awarded on them. Written by
    datasets/procurement/scripts/fetch_philgeps.py.
 
-   Read from disk once per server, not bundled: 127,000 notices are
-   too many to ship in a page, so pages get totals and the notices
+   Read from disk once per server, not bundled: some 100,000 notices
+   are too many to ship in a page, so pages get totals and the notices
    reach the browser a page at a time through /api/notices.
    ============================================================ */
 
@@ -173,7 +173,8 @@ export const notices: Notice[] = raw.notices.map(([ref, , date, entity, category
 	entity,
 	category: category == null ? null : raw.categorys[category],
 	group: groupOf(category == null ? null : raw.categorys[category]),
-	abc,
+	// No approved budget is ₱0: a zero is a budget PhilGEPS left blank.
+	abc: abc || null,
 	title,
 	mode: mode == null ? null : raw.modes[mode],
 	classification: cls == null ? null : raw.classes[cls],
@@ -395,6 +396,12 @@ export const dominantSuppliers = (() => {
 		.filter((p) => p.of >= 10 && p.awards / p.of >= 0.5)
 		.sort((a, b) => b.awards / b.of - a.awards / a.of)
 })()
+
+/** How many business categories PhilGEPS files these notices under. */
+export const categoryCount = raw.categorys.length
+
+/** Awards dated before their notice: the older system dates a notice by its last update. */
+export const earlyAwards = notices.reduce((s, n) => s + n.awards.filter((a) => a.date && n.date && a.date < n.date).length, 0)
 
 /** Notices whose awards add up to more than the approved budget, which the law does not allow. */
 export const overBudget = notices

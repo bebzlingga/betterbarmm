@@ -1,6 +1,12 @@
 import type { Metadata } from 'next'
 import { Masthead } from '../_components/parts'
-import { entities, meta, notices } from '../_lib/philgeps'
+import { categoryCount, earlyAwards, entities, groups, meta, notices, overBudget } from '../_lib/philgeps'
+
+/** The award furthest above its notice's approved budget, by how many times over. */
+const outlier = [...overBudget].sort((a, b) => b.awarded / b.notice.abc! - a.awarded / a.notice.abc!)[0]
+const whole = (n: number) => `₱${Math.round(n).toLocaleString('en-PH')}`
+/** "about 690": a count rounded to the nearest 10. */
+const about = (n: number) => (Math.round(n / 10) * 10).toLocaleString('en-PH')
 
 export const metadata: Metadata = {
 	title: 'Sources',
@@ -40,9 +46,9 @@ export default function SourcesPage() {
 				<section className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 sm:p-9 [&>p:first-of-type]:mt-3'>
 					<h2 className={H2}>How notices are grouped</h2>
 					<p className={P}>
-						PhilGEPS files each notice under one of about 200 business categories. To make them searchable we gather
-						those into ten broad groups, such as construction and infrastructure, health and medicine, and food and
-						catering. The grouping is ours, not PhilGEPS&rsquo;s; each notice still shows its own category.
+						PhilGEPS files these notices under {categoryCount} business categories. To make them searchable we gather
+						those into {groups.length - 1} broad groups, such as construction and infrastructure, health and medicine, and food
+						and catering, and a last one for general merchandise and the rest. The grouping is ours, not PhilGEPS&rsquo;s; each notice still shows its own category.
 					</p>
 				</section>
 				<section className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 sm:p-9 [&>p:first-of-type]:mt-3'>
@@ -56,10 +62,16 @@ export default function SourcesPage() {
 						Cotabato City, and so are filed under BARMM by address, are left out: they serve SOCCSKSARGEN, not the region.
 					</p>
 					<p className={P}>
-						Two things are left as PhilGEPS published them. One award is far larger than its notice&rsquo;s approved
-						budget (₱10,132,897 against ₱420,038, Ministry of Public Works, Lanao del Sur, reference 8602960), which looks
-						like an entry error at the source. And about 730 awards carry a date earlier than their notice&rsquo;s, because
-						the older system records when a notice was last updated rather than first posted.
+						Two things are left as PhilGEPS published them.{' '}
+						{outlier ? (
+							<>
+								One award is far larger than its notice&rsquo;s approved budget ({whole(outlier.awarded)} against{' '}
+								{whole(outlier.notice.abc!)}, {outlier.entity.name}, reference {outlier.notice.ref}), which looks like an entry
+								error at the source.{' '}
+							</>
+						) : null}
+						And about {about(earlyAwards)} awards carry a date earlier than their notice&rsquo;s, because the older system
+						records when a notice was last updated rather than first posted.
 					</p>
 				</section>
 				<section className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-7 sm:p-9 [&>p:first-of-type]:mt-3'>

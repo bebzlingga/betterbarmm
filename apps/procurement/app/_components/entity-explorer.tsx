@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import { DataTable, type DataColumn, type DataRow } from './data-table'
 import { SearchField, Select } from '@betterbarmm/editorial'
 
-/* Every procuring entity, ranked; the filters run here, since 274 rows of
+/* Every procuring entity, ranked; the filters run here, since some 240 rows of
    yearly totals are small enough to ship whole. */
 
 /** notices, approved budget, awards, contract amount */
