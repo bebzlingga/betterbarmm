@@ -1,6 +1,6 @@
 {
 	"note": "Edit shelf.json, not this file.",
-	"built": "2026-11-07",
+	"built": "2026-12-01",
 	"publishers": [
 		{
 			"slug": "up-press",
@@ -1130,6 +1130,186 @@
 			"founded": 1944,
 			"about": "The international development bank, which has written a long run of studies on Mindanao and the Bangsamoro and administered the Mindanao Trust Fund.",
 			"url": "https://www.worldbank.org/en/country/philippines",
+			"logo": null
+		},
+		{
+			"slug": "u-georgia-press",
+			"name": "University of Georgia Press",
+			"kind": "university press",
+			"based": "Athens, Georgia",
+			"founded": 1938,
+			"about": "The press of the University of Georgia.",
+			"url": "https://ugapress.org",
+			"logo": null
+		},
+		{
+			"slug": "kabayan",
+			"name": "Kabayan Publishing",
+			"kind": "trade",
+			"based": null,
+			"founded": null,
+			"about": "The Philippine publisher of Amir Mawallil’s essays on the Bangsamoro.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "manisan",
+			"name": "Manisan Research and Publishing",
+			"kind": "trade",
+			"based": null,
+			"founded": null,
+			"about": "The Philippine publisher of Kris of Valor.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "gregorian-press",
+			"name": "Gregorian University Press",
+			"kind": "university press",
+			"based": "Rome",
+			"founded": null,
+			"about": "The press of the Pontifical Gregorian University.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "ssi",
+			"name": "Strategic Studies Institute, US Army War College",
+			"kind": "institute",
+			"based": "Carlisle, Pennsylvania",
+			"founded": null,
+			"about": "The US Army War College’s research institute, whose monographs are free to read.",
+			"url": "https://press.armywarcollege.edu",
+			"logo": null
+		},
+		{
+			"slug": "lsp",
+			"name": "Linguistic Society of the Philippines",
+			"kind": "institute",
+			"based": "Manila",
+			"founded": null,
+			"about": "The learned society of Philippine linguistics, which publishes grammars and dictionaries of the country’s languages.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "flc-press",
+			"name": "FLC Press",
+			"kind": "trade",
+			"based": null,
+			"founded": null,
+			"about": "The publisher of Moro Archives.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "adnu-press",
+			"name": "Ateneo de Naga University Press",
+			"kind": "university press",
+			"based": "Naga City",
+			"founded": null,
+			"about": "The press of the Jesuit university in Naga City.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "friends-of-steady-eddie",
+			"name": "Friends of Steady Eddie",
+			"kind": "self",
+			"based": "Philippines",
+			"founded": null,
+			"about": "The group that published President Fidel Ramos’s own account of the 1992–1996 peace talks.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "jain",
+			"name": "Jain Publishing Company",
+			"kind": "trade",
+			"based": "Fremont, California",
+			"founded": null,
+			"about": "An American publisher of books on Asia and on religion.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "sophia-iaames",
+			"name": "Institute of Asian, African, and Middle Eastern Studies, Sophia University",
+			"kind": "institute",
+			"based": "Tokyo",
+			"founded": null,
+			"about": "Sophia University’s institute for Asian, African and Middle Eastern studies, which publishes its work on Islamic manuscripts in Mindanao.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "pilipina",
+			"name": "Pilipina Legal Resources Center",
+			"kind": "institute",
+			"based": null,
+			"founded": null,
+			"about": "A legal resources centre that published work on Muslim women and the Shari’a courts.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "harmattan",
+			"name": "L’Harmattan",
+			"kind": "trade",
+			"based": "Paris",
+			"founded": 1975,
+			"about": "A French publisher of books on Africa, Asia and the wider world.",
+			"url": "https://www.editions-harmattan.fr",
+			"logo": null
+		},
+		{
+			"slug": "wmsu-press",
+			"name": "Western Mindanao State University Press",
+			"kind": "university press",
+			"based": "Zamboanga City",
+			"founded": null,
+			"about": "The press of Western Mindanao State University.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "hrw",
+			"name": "Human Rights Watch",
+			"kind": "institute",
+			"based": "New York",
+			"founded": 1978,
+			"about": "The international human rights organisation, whose reports are free online.",
+			"url": "https://www.hrw.org",
+			"logo": null
+		},
+		{
+			"slug": "addu",
+			"name": "Ateneo de Davao University",
+			"kind": "university",
+			"based": "Davao City",
+			"founded": null,
+			"about": "The Jesuit university in Davao City, whose publication office issued the Bangsamoro documents.",
+			"url": "https://www.addu.edu.ph",
+			"logo": null
+		},
+		{
+			"slug": "omar-publications",
+			"name": "Omar Publications",
+			"kind": "trade",
+			"based": null,
+			"founded": null,
+			"about": "The publisher of Abdullah Madale’s The Remarkable Maranaws.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "r-h-russell",
+			"name": "R. H. Russell",
+			"kind": "trade",
+			"based": "New York",
+			"founded": null,
+			"about": "A New York publisher of the turn of the 20th century.",
+			"url": null,
 			"logo": null
 		}
 	]

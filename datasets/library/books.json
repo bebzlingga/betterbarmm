@@ -1,7 +1,7 @@
 {
 	"name": "Books about the Bangsamoro",
 	"note": "Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, Amazon and the publishers (each cover says where), links as checked on the build date. Edit shelf.json, not this file.",
-	"built": "2026-11-07",
+	"built": "2026-12-01",
 	"books": [
 		{
 			"slug": "muslims-in-the-philippines",
@@ -939,7 +939,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "the-lumad-and-moro-of-mindanao.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9781897693056&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -1935,14 +1939,22 @@
 			],
 			"availability": "open-access",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "forging-sustainable-peace-in-mindanao.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/2126943-L.jpg"
+			},
 			"links": [
 				{
 					"label": "Read it free",
 					"url": "https://www.eastwestcenter.org/publications/forging-sustainable-peace-in-mindanao-the-role-of-civil-society"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL2611587W"
 				}
 			],
-			"blurb": null
+			"blurb": "This study investigates the role of civil society in forging sustainable peace in Mindanao. Civil society’s involvement in peace efforts can improve the chances of a lasting settlement—both in terms of addressing underlying causes and in terms of building a constituency for the concessions needed for a peace agreement. There are limitations to the effectiveness of civil society, however, due both to certain characteristics of these organizations (such as their ideological divisions or their lack of representativeness of the whole Filipino community) and to the inherent nature of civil society (its inability to aggregate interests in order to achieve a wider settlement)."
 		},
 		{
 			"slug": "the-moro-reader",
@@ -2007,7 +2019,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "bangsamoro-sa-malapitan.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789719365181&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -2108,7 +2124,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "bangsamoro-quest.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789673940622&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -2303,7 +2323,11 @@
 			],
 			"availability": "for-sale",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "the-moro-islamic-challenge.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789715423021&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Buy from press.up.edu.ph",
@@ -4044,7 +4068,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "the-maranaws.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789712321740&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -4081,7 +4109,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "the-maranaw-torogan.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789712320170&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -5067,8 +5099,21 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
-			"links": [],
+			"cover": {
+				"file": "children-of-the-ever-changing-moon.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/10739085-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19518111W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/childrenofeverch0000unse"
+				}
+			],
 			"blurb": null
 		},
 		{
@@ -6872,7 +6917,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "transition-to-the-bangsamoro.jpg",
+				"source": "Internet Archive",
+				"url": "https://archive.org/download/IAGQuarterly2013S.ed/page/n0_w800.jpg"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -8274,7 +8323,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "troubled-odyssey.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789719515630&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -8351,7 +8404,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "their-war-our-struggle.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789719295921&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [],
 			"blurb": null
 		},
@@ -8588,7 +8645,11 @@
 			],
 			"availability": "library",
 			"note": null,
-			"cover": null,
+			"cover": {
+				"file": "living-peace.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789719327844&printsec=frontcover&img=1&zoom=1"
+			},
 			"links": [
 				{
 					"label": "Open Library",
@@ -8796,6 +8857,1510 @@
 			"note": null,
 			"cover": null,
 			"links": [],
+			"blurb": null
+		},
+		{
+			"slug": "islamic-far-east",
+			"title": "Islamic Far East",
+			"subtitle": "Ethnogenesis of Philippine Islam",
+			"authors": [
+				"isaac-donoso"
+			],
+			"role": "author",
+			"publisher": "up-press",
+			"year": 2014,
+			"edition": null,
+			"pages": 292,
+			"isbn": "9789715426671",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history"
+			],
+			"summary": "A history of how Islam came to the Philippines and shaped the identity of the Muslim peoples of the south, from the first conversions onward.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "islamic-far-east.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/13850887-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL21265032W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "tiruray-justice",
+			"title": "Tiruray Justice",
+			"subtitle": "Traditional Tiruray Law and Morality",
+			"authors": [
+				"stuart-schlegel"
+			],
+			"role": "author",
+			"publisher": "uc-press",
+			"year": 1970,
+			"edition": null,
+			"pages": 183,
+			"isbn": "9780520016866",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"culture"
+			],
+			"summary": "The customary law of the Teduray (Tiruray) of Mindanao: how their elders settled disputes, and the moral ideas behind the settlements.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1827546W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/tirurayjusticetr0000schl"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "wisdom-from-a-rainforest",
+			"title": "Wisdom from a Rainforest",
+			"subtitle": "The Spiritual Journey of an Anthropologist",
+			"authors": [
+				"stuart-schlegel"
+			],
+			"role": "author",
+			"publisher": "u-georgia-press",
+			"year": 1998,
+			"edition": "Published in the Philippines by the Ateneo de Manila University Press, 1999",
+			"pages": 269,
+			"isbn": "9780820320571",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"memoir"
+			],
+			"summary": "Schlegel’s account of the Teduray of Figel, in the Mindanao rainforest, among whom he lived in the early 1960s, and of how their tolerant, gentle way of life changed his own beliefs.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "wisdom-from-a-rainforest.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/618725-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1827548W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/wisdomfromrainfo00schl_0"
+				}
+			],
+			"blurb": "In the early sixties, Stuart Schlegel went into a remote rainforest on the Philippine island of Mindanao as an anthropologist in search of material. What he found was a group of people whose tolerant, gentle way of life would transform his own values and beliefs profoundly. Wisdom from a Rainforest is Schlegel's testament to his experience and to the Teduray people of Figel, from whom he learned such vital, lasting lessons. Schlegel's lively account of Teduray society depicts a peaceful, noncompetitive society whose ideals contrast strikingly with Western values. In their gathering and their hunting, as well as in their subsistence cultivation, the Teduray were careful and mindful inhabitants of the forest."
+		},
+		{
+			"slug": "children-of-tulus",
+			"title": "Children of Tulus",
+			"subtitle": "Essays on the Tiruray People",
+			"authors": [
+				"stuart-schlegel"
+			],
+			"role": "author",
+			"publisher": "giraffe",
+			"year": 1994,
+			"edition": null,
+			"pages": 241,
+			"isbn": "9789718967027",
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"anthropology",
+				"culture"
+			],
+			"summary": "Essays on the Teduray (Tiruray) people, their identity and way of life, from the anthropologist who lived among them.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1827543W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "tiruray-subsistence",
+			"title": "Tiruray Subsistence",
+			"subtitle": "From Shifting Cultivation to Plow Agriculture",
+			"authors": [
+				"stuart-schlegel"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 1979,
+			"edition": null,
+			"pages": 219,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"economy"
+			],
+			"summary": "How the Teduray (Tiruray) moved from shifting cultivation in the forest to farming with the plow, and what the change did to their economy.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1827547W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "celebrations-with-the-sun",
+			"title": "Celebrations with the Sun",
+			"subtitle": "An Overview of Religious Phenomena among the Badjaos",
+			"authors": [
+				"bruno-bottignolo"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 1995,
+			"edition": null,
+			"pages": 279,
+			"isbn": "9789715501491",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"religion"
+			],
+			"summary": "A study of the religious life of the Badjao (Sama Dilaut): their rites, celebrations and beliefs.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "celebrations-with-the-sun.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/4927247-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3226231W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "qudarat-lord-of-the-pulangi",
+			"title": "Qudarat, Lord of the Pulangi",
+			"subtitle": "A Historical Novel",
+			"authors": [
+				"jorge-cui-perales"
+			],
+			"role": "author",
+			"publisher": "ust-press",
+			"year": 2001,
+			"edition": null,
+			"pages": 214,
+			"isbn": "9789715061568",
+			"language": "English",
+			"kind": "novel",
+			"subjects": [
+				"literature",
+				"history"
+			],
+			"summary": "A historical novel on Sultan Kudarat, the 17th-century ruler of Maguindanao on the Pulangi River.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published with the UST Center for Creative Writing and Studies.",
+			"cover": {
+				"file": "qudarat-lord-of-the-pulangi.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/6275529-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5940593W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "constant-retelling",
+			"title": "Constant Retelling",
+			"subtitle": "Exploring the Bangsamoro Narratives",
+			"authors": [
+				"amir-mawallil"
+			],
+			"role": "author",
+			"publisher": "kabayan",
+			"year": 2018,
+			"edition": null,
+			"pages": 139,
+			"isbn": "9786219562157",
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"literature",
+				"history",
+				"politics"
+			],
+			"summary": "Essays that gather the Bangsamoro’s own narratives, which the author calls the language of the Bangsamoro’s resistance against the hegemony of the Filipino nationalist telling of history.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32360489W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-many-ways-of-being-muslim",
+			"title": "The Many Ways of Being Muslim",
+			"subtitle": "Fiction by Muslim Filipinos",
+			"authors": [
+				"coeli-barry"
+			],
+			"role": "editor",
+			"publisher": "cornell-seap",
+			"year": 2008,
+			"edition": "Published in the Philippines by Anvil",
+			"pages": 198,
+			"isbn": "9780877276050",
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"literature"
+			],
+			"summary": "22 short stories by 9 Muslim Filipino writers, written over nearly 7 decades from the 1940s and brought together for the first time.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "the-many-ways-of-being-muslim.jpg",
+				"source": "Amazon",
+				"url": "https://images-na.ssl-images-amazon.com/images/P/0877276056.01.LZZZZZZZ.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19930762W"
+				}
+			],
+			"blurb": "\"This collection brings together for the first time 22 short stories by nine Muslim Filipinos written over nearly seven decades, beginning in the 1940s. Muslims are a minority in the predominantly Catholic Philippines and the integration of Muslims into this nation has been uneven. As the stories in this anthology reflect, there is no simple or single way to capture the complex ways Muslims from different backgrounds - but especially those from the college-educated middle classes - interact with and help define contemporary Filipino identity and intellectual life. Few Muslims have seen their work anthologized in major short story collections in the Philippines: this anthology, possibly the biggest assemblage of Muslim Filipino fictionists, is intended to give readers in the Philippines and elsewhere a chance to read and enjoy their writings.\"--Jacket."
+		},
+		{
+			"slug": "semi-civilized",
+			"title": "Semi-Civilized",
+			"subtitle": "The Moro Village at the Louisiana Purchase Exposition",
+			"authors": [
+				"michael-hawkins"
+			],
+			"role": "author",
+			"publisher": "cornell-press",
+			"year": 2020,
+			"edition": null,
+			"pages": 156,
+			"isbn": "9781501748219",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "The Moro village at the 1904 St. Louis World’s Fair, where Moros were put on show to Americans, and what it reveals of a critical period in the colonial Philippines.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "semi-civilized.jpg",
+				"source": "Amazon",
+				"url": "https://images-na.ssl-images-amazon.com/images/P/1501748211.01.LZZZZZZZ.jpg"
+			},
+			"links": [
+				{
+					"label": "Buy from cornellpress.cornell.edu",
+					"url": "https://www.cornellpress.cornell.edu/book/9781501748219/semi-civilized/"
+				},
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/1501748211"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL20744955W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "kris-of-valor",
+			"title": "Kris of Valor",
+			"subtitle": "The Samal Balangingi’s Defiance and Diaspora",
+			"authors": [
+				"margarita-cojuangco"
+			],
+			"role": "author",
+			"publisher": "manisan",
+			"year": 1993,
+			"edition": null,
+			"pages": 200,
+			"isbn": "9789718886007",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"anthropology"
+			],
+			"summary": "An illustrated history of the Balangingi Samal: their defiance of Spain and their scattering after the Spanish took their island strongholds.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "kris-of-valor.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789718886007&printsec=frontcover&img=1&zoom=1"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL2330573W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "mindanao-harvest",
+			"title": "Mindanao Harvest",
+			"subtitle": "An Anthology of Contemporary Writing",
+			"authors": [
+				"jaime-an-lim",
+				"christine-godinez-ortega"
+			],
+			"role": "editor",
+			"publisher": "new-day",
+			"year": 1995,
+			"edition": null,
+			"pages": null,
+			"isbn": "9789711006488",
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"literature"
+			],
+			"summary": "The first Mindanao Harvest: poetry and fiction from contemporary Mindanao writers, in 2 volumes, the series that Mindanao Harvest 4 later continued.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19696082W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "a-local-church-living-for-dialogue",
+			"title": "A Local Church Living for Dialogue",
+			"subtitle": "Muslim-Christian Relations in Mindanao-Sulu, Philippines, 1965–2000",
+			"authors": [
+				"william-larousse"
+			],
+			"role": "author",
+			"publisher": "gregorian-press",
+			"year": 2001,
+			"edition": null,
+			"pages": 645,
+			"isbn": "9788876528798",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history"
+			],
+			"summary": "A study of Muslim-Christian relations and dialogue in Mindanao and Sulu from 1965 to 2000, centred on the local Catholic church.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "a-local-church-living-for-dialogue.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5284536-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL10303890W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "muslim-resistance-in-southern-thailand-and-southern-philippines",
+			"title": "Muslim Resistance in Southern Thailand and Southern Philippines",
+			"subtitle": "Religion, Ideology, and Politics",
+			"authors": [
+				"joseph-liow"
+			],
+			"role": "author",
+			"publisher": "east-west-center",
+			"year": 2006,
+			"edition": null,
+			"pages": 74,
+			"isbn": "9781932728460",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict",
+				"religion",
+				"politics"
+			],
+			"summary": "A Policy Studies paper comparing the Muslim insurgencies of southern Thailand and the southern Philippines, and the part religion and ideology play in each.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": {
+				"file": "muslim-resistance-in-southern-thailand-and-southern-philippines.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/2126950-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://scholarspace.manoa.hawaii.edu/handle/10125/3524"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL9267014W"
+				},
+				{
+					"label": "Internet Archive",
+					"url": "https://archive.org/details/muslimresistance0000liow"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "balik-terrorism",
+			"title": "Balik-Terrorism",
+			"subtitle": "The Return of the Abu Sayyaf",
+			"authors": [
+				"zachary-abuza"
+			],
+			"role": "author",
+			"publisher": "ssi",
+			"year": 2005,
+			"edition": null,
+			"pages": 58,
+			"isbn": "9781584872085",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict"
+			],
+			"summary": "A US Army War College monograph on the Abu Sayyaf Group’s return to strength in the southern Philippines.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/DTIC_ADA439062"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL8948410W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "yakan-english-dictionary",
+			"title": "Yakan–English Dictionary",
+			"subtitle": null,
+			"authors": [
+				"dietlinde-behrens"
+			],
+			"role": "author",
+			"publisher": "lsp",
+			"year": 2002,
+			"edition": null,
+			"pages": 610,
+			"isbn": "9789717800103",
+			"language": "Yakan and English",
+			"kind": "dictionary",
+			"subjects": [
+				"language",
+				"reference"
+			],
+			"summary": "A dictionary of Yakan, the language of the Yakan people of Basilan, with English definitions.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "yakan-english-dictionary.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/13265572-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5987717W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "a-grammar-of-yakan",
+			"title": "A Grammar of Yakan",
+			"subtitle": null,
+			"authors": [
+				"sherri-brainard",
+				"dietlinde-behrens"
+			],
+			"role": "author",
+			"publisher": "lsp",
+			"year": 2002,
+			"edition": null,
+			"pages": 221,
+			"isbn": "9789717800127",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"language"
+			],
+			"summary": "A description of the grammar of Yakan, the language of the Yakan people of Basilan.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "a-grammar-of-yakan.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5405558-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL2162971W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-jama-mapun",
+			"title": "The Jama Mapun",
+			"subtitle": "A Changing Samal Society in the Southern Philippines",
+			"authors": [
+				"eric-casino"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 1976,
+			"edition": null,
+			"pages": 159,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology"
+			],
+			"summary": "An ethnography of the Jama Mapun, the Sama people of the island of Mapun in Tawi-Tawi, and of the changes in their society.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL31749016W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "moro-archives",
+			"title": "Moro Archives",
+			"subtitle": "A History of Armed Conflicts in Mindanao and East Asia",
+			"authors": [
+				"norodin-alonto-lucman"
+			],
+			"role": "author",
+			"publisher": "flc-press",
+			"year": 2000,
+			"edition": null,
+			"pages": 412,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"conflict"
+			],
+			"summary": "A history of armed conflict in Mindanao and East Asia, the Moro National Liberation Front’s war among it.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6242653W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "homages-and-histories",
+			"title": "Homages & Histories",
+			"subtitle": "Family & Friends, Nagueños & Moros, Rebels & Soldiers, Warriors & Peacemakers",
+			"authors": [
+				"soliman-santos"
+			],
+			"role": "author",
+			"publisher": "adnu-press",
+			"year": 2015,
+			"edition": null,
+			"pages": 179,
+			"isbn": "9789719913383",
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"peace-process",
+				"memoir"
+			],
+			"summary": "Tributes and histories from the Naga lawyer and peace advocate: family and friends, Moros, rebels and soldiers, and those who worked for peace.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32630788W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "break-not-the-peace",
+			"title": "Break Not the Peace",
+			"subtitle": "The Story of the GRP-MNLF Peace Negotiations, 1992–1996",
+			"authors": [
+				"fidel-ramos"
+			],
+			"role": "author",
+			"publisher": "friends-of-steady-eddie",
+			"year": 1996,
+			"edition": null,
+			"pages": 252,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process",
+				"history"
+			],
+			"summary": "President Ramos’s account of his government’s talks with the Moro National Liberation Front, from 1992 to the 1996 peace agreement.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Distributed by Capitol Book Store.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1026355W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-day-we-nearly-lost-mindanao",
+			"title": "The Day We Nearly Lost Mindanao",
+			"subtitle": "The CEMCOM Story",
+			"authors": [
+				"fortunato-abat"
+			],
+			"role": "author",
+			"publisher": "the-author",
+			"year": 1993,
+			"edition": "Reissued 1999",
+			"pages": 289,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"conflict",
+				"history",
+				"memoir"
+			],
+			"summary": "A general’s account of how the army’s Central Mindanao Command checked the attempt to set up a de facto Bangsa Moro Republic in Cotabato.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "private",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3730353W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "crusaders-in-the-far-east",
+			"title": "Crusaders in the Far East",
+			"subtitle": "The Moro Wars in the Philippines in the Context of the Ibero-Islamic World War",
+			"authors": [
+				"charles-truxillo"
+			],
+			"role": "author",
+			"publisher": "jain",
+			"year": 2011,
+			"edition": null,
+			"pages": 178,
+			"isbn": "9780895818645",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"religion"
+			],
+			"summary": "Places Spain’s centuries of war with the Moro sultanates within a wider, world-wide struggle between Iberia and Islam.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "crusaders-in-the-far-east.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/13268033-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/0895818647"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL16168140W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "maranao-folk-art",
+			"title": "Maranao Folk Art",
+			"subtitle": "Survey of Forms, Designs and Meanings",
+			"authors": [
+				"mamitua-saber",
+				"dionisio-orellana"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1981,
+			"edition": null,
+			"pages": 104,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A survey of Maranao folk art: its forms, its designs and what its ornament means.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published by the University Research Center, Mindanao State University.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5048377W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "context-and-style-in-the-vocal-music-of-the-muranao",
+			"title": "Context and Style in the Vocal Music of the Muranao in Mindanao, Philippines",
+			"subtitle": null,
+			"authors": [
+				"usopay-cadar"
+			],
+			"role": "author",
+			"publisher": "msu-iit",
+			"year": 1985,
+			"edition": null,
+			"pages": 179,
+			"isbn": "9789711110222",
+			"language": "English and Maranao",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A study of Maranao song, its kinds and styles and the settings it is sung in.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published with the University Research Center, Mindanao State University; first written as a 1980 thesis.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5012557W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-muranao-kakolintang",
+			"title": "The Muranao Kakolintang",
+			"subtitle": "An Approach to the Repertoire",
+			"authors": [
+				"steven-otto"
+			],
+			"role": "author",
+			"publisher": "msu-iit",
+			"year": 1985,
+			"edition": null,
+			"pages": 95,
+			"isbn": "9789711110314",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A study of the Maranao kulintang, the gong ensemble, and the pieces in its repertoire.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published with the University Research Center, Mindanao State University.",
+			"cover": {
+				"file": "the-muranao-kakolintang.jpg",
+				"source": "Google Books",
+				"url": "https://books.google.com/books/content?vid=ISBN9789711110314&printsec=frontcover&img=1&zoom=1"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL4871005W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-madrasah-institution-in-the-philippines",
+			"title": "The Madrasah Institution in the Philippines",
+			"subtitle": "Historical and Cultural Perspectives, with a Directory",
+			"authors": [
+				"manaros-boransing",
+				"federico-magdalena",
+				"luis-lacar"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1987,
+			"edition": null,
+			"pages": 205,
+			"isbn": "9789711110567",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"education",
+				"religion"
+			],
+			"summary": "The history and place of the madrasah, the Islamic school, in the Philippines, with a directory of madaris.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Catalogued without a publisher’s name; its ISBN is in the range Mindanao State University’s University Research Center used.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL2376785W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-library-of-an-islamic-scholar-of-mindanao",
+			"title": "The Library of an Islamic Scholar of Mindanao",
+			"subtitle": "The Collection of Sheik Muhammad Said bin Imam sa Bayang at the Al-Imam As-Sadiq (A.S.) Library, Marawi City, Philippines: An Annotated Catalogue with Essays",
+			"authors": [
+				"oman-fathurahman",
+				"midori-kawashima",
+				"labi-sarip-riwarung"
+			],
+			"role": "editor",
+			"publisher": "sophia-iaames",
+			"year": 2019,
+			"edition": null,
+			"pages": 460,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history",
+				"reference"
+			],
+			"summary": "An annotated catalogue, with essays, of the books and manuscripts of Sheik Muhammad Said bin Imam sa Bayang, kept in a library in Marawi City.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32111008W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-sharia-courts-in-the-philippines",
+			"title": "The Shari’a Courts in the Philippines",
+			"subtitle": "Women, Men & Muslim Personal Laws",
+			"authors": [
+				"isabelita-solamo-antonio"
+			],
+			"role": "author",
+			"publisher": "pilipina",
+			"year": 2003,
+			"edition": null,
+			"pages": 164,
+			"isbn": "9789719248033",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"women",
+				"religion"
+			],
+			"summary": "How the Shari’a courts apply the Code of Muslim Personal Laws, and what their rulings mean for Muslim women and men.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL42215772W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "a-la-recherche-de-l-islam-philippin",
+			"title": "À la recherche de l’islam philippin",
+			"subtitle": "La communauté maranao",
+			"authors": [
+				"ghislaine-loyre"
+			],
+			"role": "author",
+			"publisher": "harmattan",
+			"year": 1989,
+			"edition": null,
+			"pages": 250,
+			"isbn": "9782738404848",
+			"language": "French",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"anthropology"
+			],
+			"summary": "A French ethnologist’s study of Islam as the Maranao community lives it.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "a-la-recherche-de-l-islam-philippin.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/2164839-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL4517593W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "saliksik-ng-mga-akdang-maguindanaon-teduray-bagobo-at-manobo",
+			"title": "Saliksik ng mga Akdang Maguindanaon, Teduray, Bagobo, at Manobo",
+			"subtitle": null,
+			"authors": [],
+			"role": "author",
+			"publisher": "kwf",
+			"year": 2001,
+			"edition": null,
+			"pages": 620,
+			"isbn": "9789718705728",
+			"language": "Filipino",
+			"kind": "collection",
+			"subjects": [
+				"literature",
+				"language"
+			],
+			"summary": "Research on the literature of the Maguindanaon, Teduray, Bagobo and Manobo, gathered for the Commission on the Filipino Language.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Compiled by the Panrehiyong Sentro ng Wikang Filipino at the Cotabato City State Polytechnic College.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19172711W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "maguindanao-the-crescent-that-spain-failed-to-plunder",
+			"title": "Maguindanao",
+			"subtitle": "The Crescent That Spain Failed to Plunder",
+			"authors": [
+				"clemencio-bascar"
+			],
+			"role": "author",
+			"publisher": "wmsu-press",
+			"year": 2004,
+			"edition": null,
+			"pages": 128,
+			"isbn": "9789719255147",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "A short history of Maguindanao and its resistance to Spanish conquest.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5867300W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-southern-philippines-council-for-peace-and-development",
+			"title": "The Southern Philippines Council for Peace and Development",
+			"subtitle": "A Response to the Controversy",
+			"authors": [
+				"miriam-coronel-ferrer"
+			],
+			"role": "editor",
+			"publisher": "up-cids",
+			"year": 1997,
+			"edition": null,
+			"pages": 122,
+			"isbn": "9789717420127",
+			"language": "English and Filipino",
+			"kind": "report",
+			"subjects": [
+				"peace-process",
+				"politics"
+			],
+			"summary": "Papers on the Southern Philippines Council for Peace and Development, set up under the 1996 peace agreement with the MNLF, and the controversy over it.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "From the Program on Peace, Conflict Resolution and Human Rights and the Mindanao Studies Program.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL23642192W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "they-own-the-people",
+			"title": "“They Own the People”",
+			"subtitle": "The Ampatuans, State-Backed Militias, and Killings in the Southern Philippines",
+			"authors": [
+				"human-rights-watch"
+			],
+			"role": "author",
+			"publisher": "hrw",
+			"year": 2010,
+			"edition": null,
+			"pages": 104,
+			"isbn": "9781564327109",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict",
+				"politics"
+			],
+			"summary": "Human Rights Watch’s report on the Ampatuan family of Maguindanao and its private army, charged with the November 2009 massacre of 58 people, and on the state backing that let them rule the province for more than 20 years.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://www.hrw.org/report/2010/11/16/they-own-people/ampatuans-state-backed-militias-and-killings-southern-philippines"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL15949387W"
+				}
+			],
+			"blurb": "\"The November 2009 massacre of 58 people in Maguindanao on the southern Philippines island of Mindanao was an atrocity waiting to happen. For more than 20 years, the ruling family charged with the massacre, the Ampatuans, and its 'private army' were responsible for a string of killings and other abuses in the province. The Ampatuans rose to power and enforced their rule with the help--both tacit and overt--of local officials, police, military, and eventually, the administration of then-President Gloria Macapagal Arroyo. Even after a flurry of activity and arrests following the Maguindanao massacre, over half of the suspects are still at large and the family remains powerful. They Own the People focuses on the Ampatuans and their militia."
+		},
+		{
+			"slug": "bangsamoro-documents-and-materials",
+			"title": "Bangsamoro",
+			"subtitle": "Documents and Materials",
+			"authors": [
+				"carolyn-arguillas",
+				"romulo-vinci-bueza",
+				"jamil-matalam"
+			],
+			"role": "editor",
+			"publisher": "addu",
+			"year": 2014,
+			"edition": null,
+			"pages": null,
+			"isbn": "9789710392254",
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"peace-process",
+				"reference"
+			],
+			"summary": "A 2-volume collection of documents and materials on the Bangsamoro and its right to self-determination, edited at the Ateneo de Davao University.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32733554W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "malaysias-role-in-the-peace-negotiations",
+			"title": "Malaysia’s Role in the Peace Negotiations between the Philippine Government and the Moro Islamic Liberation Front",
+			"subtitle": null,
+			"authors": [
+				"soliman-santos"
+			],
+			"role": "author",
+			"publisher": "seacsn",
+			"year": 2003,
+			"edition": null,
+			"pages": 56,
+			"isbn": "9789832514381",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "A short study of Malaysia’s part in the government’s peace talks with the MILF.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3225989W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-social-world-of-the-tausug",
+			"title": "The Social World of the Tausug",
+			"subtitle": "A Study in Philippine Culture and Education",
+			"authors": [
+				"juanito-bruno"
+			],
+			"role": "author",
+			"publisher": "ceu",
+			"year": 1973,
+			"edition": null,
+			"pages": 189,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"education"
+			],
+			"summary": "A study of Tausug society and what it means for schooling, from Centro Escolar University’s research centre.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6419923W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-remarkable-maranaws",
+			"title": "The Remarkable Maranaws",
+			"subtitle": null,
+			"authors": [
+				"abdullah-madale"
+			],
+			"role": "author",
+			"publisher": "omar-publications",
+			"year": 1976,
+			"edition": null,
+			"pages": 110,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture",
+				"anthropology"
+			],
+			"summary": "An introduction to the Maranao people by a Maranao scholar.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6425022W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-aceh-peace-process-and-lessons-for-mindanao",
+			"title": "The Aceh Peace Process and Lessons for Mindanao",
+			"subtitle": null,
+			"authors": [
+				"abhoud-syed-lingga"
+			],
+			"role": "author",
+			"publisher": "iag",
+			"year": 2007,
+			"edition": null,
+			"pages": 36,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "What the 2005 peace settlement in Aceh could teach the talks between the government and the MILF.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published with the Konrad-Adenauer-Stiftung.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL23357843W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-sultan-of-sulu",
+			"title": "The Sultan of Sulu",
+			"subtitle": "An Original Satire in Two Acts",
+			"authors": [
+				"george-ade"
+			],
+			"role": "author",
+			"publisher": "r-h-russell",
+			"year": 1903,
+			"edition": null,
+			"pages": 127,
+			"isbn": null,
+			"language": "English",
+			"kind": "plays",
+			"subjects": [
+				"literature",
+				"colonial-period"
+			],
+			"summary": "A Broadway musical comedy that mocked the American takeover of Sulu, written as the United States was imposing its rule on the Moros.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": {
+				"file": "the-sultan-of-sulu.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5586867-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/sultanofsuluanor00adegrich"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL2231711W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "we-chose-peace",
+			"title": "We Chose Peace",
+			"subtitle": "An Insider’s Story of the Bangsamoro Peace Talks",
+			"authors": [
+				"miriam-coronel-ferrer"
+			],
+			"role": "author",
+			"publisher": "up-press",
+			"year": 2024,
+			"edition": null,
+			"pages": 330,
+			"isbn": "9786210900330",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process",
+				"memoir"
+			],
+			"summary": "The account of the government’s chief negotiator, who signed the 2014 Comprehensive Agreement on the Bangsamoro with the MILF: how the talks were designed, and how the hard issues were settled amid bursts of violence and shifting public opinion.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "we-chose-peace.jpg",
+				"source": "University of the Philippines Press",
+				"url": "https://press.up.edu.ph/wp-content/uploads/2024/04/We-Chose-Peace.jpg"
+			},
+			"links": [
+				{
+					"label": "Buy from press.up.edu.ph",
+					"url": "https://press.up.edu.ph/product/we-chose-peace-an-insiders-story-of-the-bangsamoro-peace-talks/"
+				},
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/621090033X"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "pagtuhan",
+			"title": "PagTuhan",
+			"subtitle": "The Tausug Spiritual Tradition",
+			"authors": [
+				"darwin-absari"
+			],
+			"role": "author",
+			"publisher": "up-press",
+			"year": 2021,
+			"edition": null,
+			"pages": 316,
+			"isbn": "9789715429276",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"culture"
+			],
+			"summary": "A study of PagTuhan, the Tausug spiritual tradition of the Sulu Archipelago: its tenets, its roots in Hindu, Buddhist, Taoist and Islamic traditions, and accounts of its practitioners. It began as a master’s thesis at the UP Institute of Islamic Studies.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "pagtuhan.jpg",
+				"source": "University of the Philippines Press",
+				"url": "https://press.up.edu.ph/wp-content/uploads/2024/05/PagTuhan.jpg"
+			},
+			"links": [
+				{
+					"label": "Buy from press.up.edu.ph",
+					"url": "https://press.up.edu.ph/product/pagtuhan-the-tausug-spiritual-tradition/"
+				},
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/9715429270"
+				}
+			],
 			"blurb": null
 		}
 	]

@@ -1,6 +1,6 @@
 {
 	"note": "Lives in brief: from Wikipedia’s opening (CC BY-SA) where an article exists, else the shelf’s own line. Edit shelf.json, not this file.",
-	"built": "2026-11-07",
+	"built": "2026-12-01",
 	"authors": [
 		{
 			"slug": "cesar-adib-majul",
@@ -2706,6 +2706,499 @@
 			"from": null,
 			"roles": [
 				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "isaac-donoso",
+			"name": "Isaac Donoso",
+			"sort": "Donoso, Isaac",
+			"bio": "Spanish scholar of Arabic and of Islam in the Philippines, at the University of Alicante.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "stuart-schlegel",
+			"name": "Stuart A. Schlegel",
+			"sort": "Schlegel, Stuart A.",
+			"bio": "American anthropologist who lived among the Teduray of Mindanao in the early 1960s and wrote on their law, farming and way of life.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "bruno-bottignolo",
+			"name": "Bruno Bottignolo",
+			"sort": "Bottignolo, Bruno",
+			"bio": "Author of a study of the religious life of the Badjao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jorge-cui-perales",
+			"name": "Jorge Ma. Cui-Perales",
+			"sort": "Cui-Perales, Jorge Ma.",
+			"bio": "Filipino writer, author of a historical novel on Sultan Kudarat.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"novelist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "amir-mawallil",
+			"name": "Amir Mawallil",
+			"sort": "Mawallil, Amir",
+			"bio": "Bangsamoro writer, son of a Tausug, whose essays collect the Bangsamoro’s own narratives.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "coeli-barry",
+			"name": "Coeli Barry",
+			"sort": "Barry, Coeli",
+			"bio": "Scholar of Southeast Asian studies who gathered the first collection of fiction by Muslim Filipinos.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "margarita-cojuangco",
+			"name": "Margarita R. Cojuangco",
+			"sort": "Cojuangco, Margarita R.",
+			"bio": "Filipino writer on the peoples of Mindanao and Sulu, author of a history of the Balangingi Samal.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "william-larousse",
+			"name": "William Larousse",
+			"sort": "Larousse, William",
+			"bio": "Author of a study of Muslim-Christian relations in Mindanao and Sulu from 1965 to 2000.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "joseph-liow",
+			"name": "Joseph Chinyong Liow",
+			"sort": "Liow, Joseph Chinyong",
+			"bio": "Singaporean political scientist at Nanyang Technological University who writes on Islam and politics in Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "zachary-abuza",
+			"name": "Zachary Abuza",
+			"sort": "Abuza, Zachary",
+			"bio": "American scholar of Southeast Asian politics and security, at the National War College in Washington.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "dietlinde-behrens",
+			"name": "Dietlinde Behrens",
+			"sort": "Behrens, Dietlinde",
+			"bio": "Linguist with the Summer Institute of Linguistics who compiled the Yakan dictionary and Yakan texts.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"linguist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "sherri-brainard",
+			"name": "Sherri Brainard",
+			"sort": "Brainard, Sherri",
+			"bio": "Linguist who wrote a grammar of the Yakan language.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"linguist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "norodin-alonto-lucman",
+			"name": "Norodin Alonto Lucman",
+			"sort": "Lucman, Norodin Alonto",
+			"bio": "Author of Moro Archives, a history of armed conflict in Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "fidel-ramos",
+			"name": "Fidel V. Ramos",
+			"sort": "Ramos, Fidel V.",
+			"bio": "Fidel Valdez Ramos, popularly known as FVR and Eddie Ramos, was a Filipino general and politician who served as the 12th president of the Philippines from 1992 to 1998. He was the only career military officer to reach the rank of five-star general. Rising from second lieutenant to commander-in-chief of the armed forces, Ramos is credited for revitalizing and renewing international confidence in the Philippine economy during his six years in office.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"president"
+			],
+			"local": null,
+			"photo": null,
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Fidel_V._Ramos"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "fortunato-abat",
+			"name": "Fortunato U. Abat",
+			"sort": "Abat, Fortunato U.",
+			"bio": "Fortunato Ubongen Abat was a Filipino major general who served as the 20th Secretary of the Department of National Defense (DND), Ambassador to the People's Republic of China, and Commanding General of the Philippine Army.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"soldier"
+			],
+			"local": null,
+			"photo": null,
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Fortunato_Abat"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "charles-truxillo",
+			"name": "Charles A. Truxillo",
+			"sort": "Truxillo, Charles A.",
+			"bio": "Historian, author of a study of the Moro Wars as part of Spain’s long conflict with Islam.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "dionisio-orellana",
+			"name": "Dionisio G. Orellana",
+			"sort": "Orellana, Dionisio G.",
+			"bio": "Co-author with Mamitua Saber of a survey of Maranao folk art.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "usopay-cadar",
+			"name": "Usopay Hamdag Cadar",
+			"sort": "Cadar, Usopay Hamdag",
+			"bio": "Maranao scholar of his people’s music, who wrote on Maranao song and the kulintang.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "steven-otto",
+			"name": "Steven Walter Otto",
+			"sort": "Otto, Steven Walter",
+			"bio": "Scholar of music who studied the Maranao kulintang and its repertoire.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "manaros-boransing",
+			"name": "Manaros Boransing",
+			"sort": "Boransing, Manaros",
+			"bio": "Scholar of Islamic education in the Philippines and lead author of a history and directory of the madrasah.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"educator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "luis-lacar",
+			"name": "Luis Q. Lacar",
+			"sort": "Lacar, Luis Q.",
+			"bio": "Scholar at Mindanao State University who wrote on madrasah education and on marriages between Muslims and Christians.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"sociologist"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "oman-fathurahman",
+			"name": "Oman Fathurahman",
+			"sort": "Fathurahman, Oman",
+			"bio": "Indonesian philologist of the Islamic manuscripts of Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "labi-sarip-riwarung",
+			"name": "Labi Sarip Riwarung",
+			"sort": "Riwarung, Labi Sarip",
+			"bio": "Co-editor of the catalogue of an Islamic scholar’s library in Marawi City.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "isabelita-solamo-antonio",
+			"name": "Isabelita Solamo-Antonio",
+			"sort": "Solamo-Antonio, Isabelita",
+			"bio": "Lawyer who wrote on the Shari’a courts and on Muslim women under the Code of Muslim Personal Laws.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "human-rights-watch",
+			"name": "Human Rights Watch",
+			"sort": "Human Rights Watch",
+			"bio": "Human Rights Watch (HRW) is an international non-governmental watchdog organization, headquartered in New York City. HRW investigates and reports on human rights abuses, pressuring governments to respect human rights, and is active in nearly 100 countries.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"organisation"
+			],
+			"local": null,
+			"photo": null,
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Human_Rights_Watch"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "carolyn-arguillas",
+			"name": "Carolyn O. Arguillas",
+			"sort": "Arguillas, Carolyn O.",
+			"bio": "Davao journalist, editor of MindaNews, long a reporter on the Mindanao peace process.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"journalist",
+				"editor"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "romulo-vinci-bueza",
+			"name": "Romulo Vinci R. Bueza",
+			"sort": "Bueza, Romulo Vinci R.",
+			"bio": "Co-editor of Bangsamoro: Documents and Materials.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jamil-matalam",
+			"name": "Jamil Adrian Khalil S. Matalam",
+			"sort": "Matalam, Jamil Adrian Khalil S.",
+			"bio": "Lawyer and co-editor of Bangsamoro: Documents and Materials.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "juanito-bruno",
+			"name": "Juanito A. Bruno",
+			"sort": "Bruno, Juanito A.",
+			"bio": "Author of a study of Tausug society and schooling.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "george-ade",
+			"name": "George Ade",
+			"sort": "Ade, George",
+			"bio": "George Ade was an American writer, syndicated newspaper columnist, librettist, and playwright who gained national notoriety at the turn of the 20th century with his \"Stories of the Streets and of the Town\", a column that used street language and slang to describe daily life in Chicago, and a column of his fables in slang, which were humorous stories that featured vernacular speech and the liberal use of capitalization in his characters' dialog.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"playwright"
+			],
+			"local": null,
+			"photo": null,
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/George_Ade"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "darwin-absari",
+			"name": "Darwin J. Absari",
+			"sort": "Absari, Darwin J.",
+			"bio": "Historian and writer who began his study of PagTuhan, the Tausug spiritual tradition, as a master’s thesis at the UP Institute of Islamic Studies.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian",
+				"writer"
 			],
 			"local": null,
 			"photo": null,
