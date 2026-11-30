@@ -237,8 +237,10 @@ export default function TravelHome() {
 				<p className='mt-16 border-t border-[var(--rule)] pt-6 text-[0.8125rem] leading-[1.7] text-[var(--ink-3)]'>
 					This guide is written, not an official record: places, food and practicalities described from general knowledge
 					of the region and checked against its sources, with no invented prices, ratings or hours. Several foreign
-					governments advise against travel to parts or all of the Bangsamoro; each place says what applies to it. Check
-					locally before you go. Photographs are free-licence files from Wikimedia Commons, credited on each picture.
+					governments advise against travel to parts or all of the Bangsamoro; read your own government’s current advice
+					and check locally before you go. Photographs are free-licence files from Wikimedia Commons, Philippine
+					government works, and, where neither exists, a photographer’s or publisher’s own picture used with credit and a
+					link to its source; each is credited on the picture.
 				</p>
 			</section>
 		</>

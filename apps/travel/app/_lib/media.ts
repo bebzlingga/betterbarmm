@@ -94,7 +94,7 @@ export const travelPhotos = {
 		src: makhdumMosque,
 		alt: 'The green and gold façade of the Sheik Karimul Makhdum Mosque, its domes topped with crescents.',
 		caption:
-			'Sheik Karim al-Makhdum Mosque at Simunul. The building is modern; four pillars of the 1380 original stand inside it.',
+			'Sheik Karim al-Makhdum Mosque at Simunul, founded in 1380. The building is modern; four old pillars, dated by the National Museum to the 17th century, stand inside it.',
 		place: 'Simunul, Tawi-Tawi',
 		credit: 'Laila Aripin / Bangsamoro Information Office',
 		license: 'Public domain',
@@ -204,10 +204,9 @@ export const travelPhotos = {
 	},
 	torogan: {
 		src: torogan,
-		alt: 'A torogan — a steep-roofed Maranao royal house raised on heavy posts above water.',
+		alt: 'A scale model of a torogan — a steep-roofed Maranao royal house raised on heavy posts above water.',
 		caption:
-			'A torogan, the Maranao royal house, raised on carved posts with flaring panolong beams. Very few survive; the Kawayan Torogan at Marantao is the intact one.',
-		place: 'Lanao del Sur',
+			'A scale model of a torogan, the Maranao royal house, at Cockington Green Gardens in Canberra: raised on heavy posts, with flaring panolong beams. Very few full-size ones survive; the Kawayan Torogan is the intact one.',
 		credit: 'Maksym Kozlenko',
 		license: 'CC BY-SA 4.0',
 		source: 'https://commons.wikimedia.org/wiki/File:Model_of_Torogan_Marano.jpg',
@@ -226,8 +225,7 @@ export const travelPhotos = {
 		src: agung,
 		alt: 'Two hands striking a pair of large bossed bronze gongs with padded beaters.',
 		caption:
-			'The agung, the deep bossed gong that anchors a kulintang set. Cast and finished at Tugaya, on Lake Lanao’s western shore.',
-		place: 'Lanao del Sur',
+			'A pair of Maguindanaon agung, the deep bossed gongs that anchor a kulintang set, at a kulintang class at San Francisco State University.',
 		credit: 'Philip Dominguez Mercurio',
 		license: 'CC BY-SA 2.5',
 		source: 'https://commons.wikimedia.org/wiki/File:Agung_(Philippine_hanging_gong).jpg',
@@ -315,7 +313,8 @@ export const photo = (key: TravelPhotoKey): TravelPhoto => travelPhotos[key]
 const AREA_PHOTOS: Record<string, TravelPhotoKey[]> = {
 	'cotabato-city': ['governmentCenter', 'cotabatoPlaza', 'parliamentBuilding', 'armmRegionalCenter'],
 	'tawi-tawi': ['budBongao', 'panampangan', 'makhdumMosque', 'kulintang', 'tepoMat'],
-	'lanao-del-sur': ['lakeLanao', 'marawiGrandMosque', 'marawiStreet', 'torogan', 'panolong', 'agung'],
+	// The torogan (a model in Canberra) and the agung (a class in San Francisco) are not photographs of the area.
+	'lanao-del-sur': ['lakeLanao', 'marawiGrandMosque', 'marawiStreet', 'panolong'],
 	'maguindanao-del-norte': ['pastil'],
 	basilan: ['yakanWeaving'],
 }
@@ -329,8 +328,6 @@ const PLACE_PHOTOS: Record<string, TravelPhotoKey> = {
 	'panampangan-island': 'panampangan',
 	'sheik-makhdum-mosque': 'makhdumMosque',
 	'lake-lanao': 'lakeLanao',
-	'kawayan-torogan': 'torogan',
-	tugaya: 'agung',
 	lamitan: 'yakanWeaving',
 	sitangkai: 'kulintang',
 }

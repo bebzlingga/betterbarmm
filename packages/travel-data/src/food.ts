@@ -39,7 +39,7 @@ export type Dish = {
 	/** One line for a card. */
 	summary: string
 	detail: string
-	/** Where a visitor realiztically encounters it. */
+	/** Where a visitor realistically encounters it. */
 	whereToFind: string
 	/** True for the handful nobody should leave without eating. */
 	essential?: boolean

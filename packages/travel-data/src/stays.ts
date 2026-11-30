@@ -35,7 +35,7 @@ export type LodgingKind = 'hotel' | 'inn' | 'pension' | 'homestay' | 'guesthouse
 export type AreaLodging = {
 	/** Matches the travel area and the LGU directory slug. */
 	area: string
-	/** The town you would realiztically sleep in. */
+	/** The town you would realistically sleep in. */
 	base: string
 	/** What kinds of place exist, in rough order of how many there are. */
 	kinds: LodgingKind[]

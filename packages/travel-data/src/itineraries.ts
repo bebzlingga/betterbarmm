@@ -67,12 +67,12 @@ export const itineraries: Itinerary[] = [
 			{
 				label: 'Day 4',
 				where: 'Simunul',
-				what: 'By boat to Tubig Indangan and the Sheik Karim al-Makhdum Mosque, where four pillars of the 1380 original still stand. The Sheik’s tomb is nearby. Half a day if the sea behaves.',
+				what: 'By boat to Tubig Indangan and the Sheik Karim al-Makhdum Mosque, where four old hardwood pillars, dated by the National Museum to the 17th century, stand inside the mosque founded in 1380. The Sheik’s tomb is nearby. Half a day if the sea behaves.',
 			},
 			{
 				label: 'Days 5–6',
 				where: 'Sibutu and Sitangkai',
-				what: 'The long haul south to the stilt town, staying over rather than turning round. Boardwalks for streets, boats for tricycles, and the seaweed economy running through all of it. Coordinate with the municipality first.',
+				what: 'South to the stilt town via Sibutu, about 1 hour 45 minutes on the fast craft, staying over rather than turning round. Boardwalks for streets, boats for tricycles, and the seaweed economy running through all of it. Coordinate with the municipality first.',
 			},
 		],
 		watchFor:
@@ -95,7 +95,7 @@ export const itineraries: Itinerary[] = [
 			{
 				label: 'Day 2',
 				where: 'Cotabato City',
-				what: 'The Bangsamoro Government Center and the old ARMM Regional Center, which read as two chapters of the same story. Tamontaka Church in the afternoon. Ask about the Kutawato caves — access varies.',
+				what: 'The Bangsamoro Government Center and the old ARMM Regional Center, which read as two chapters of the same story. Tamontaka Church in the afternoon. The Kutawato caves, reopened in June 2026 after repairs; ask locally about access on the day.',
 			},
 			{
 				label: 'Day 3',
@@ -156,7 +156,7 @@ export const itineraries: Itinerary[] = [
 			{
 				label: 'Day 1',
 				where: 'Zamboanga to Lamitan',
-				what: 'Fast craft across in the morning. The Lamitan market for Yakan weaving — the seputangan cloth is the thing to look for — and the Datu Kalun shrine. Coordinate with the city tourism office before you go, which is normal practice here.',
+				what: 'Across in the morning, by RORO direct to Lamitan or by fast craft to Isabela and the road on. The Lamitan market for Yakan weaving — the seputangan cloth is the thing to look for — and the Datu Kalun shrine. Coordinate with the city tourism office before you go, which is normal practice here.',
 			},
 			{
 				label: 'Day 2',

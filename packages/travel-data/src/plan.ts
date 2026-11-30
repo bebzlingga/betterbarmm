@@ -37,9 +37,9 @@ export const planSections: PlanSection[] = [
 		body: [
 			'BARMM has no single gateway, and choosing the wrong one costs a day. The region is in three pieces geographically — the Maguindanao mainland, the Lanao highlands, and the Sulu archipelago — and each is reached differently.',
 			'For the mainland and the seat of government, fly into Awang Airport, ticketed as Cotabato (CBO), which takes daily jets from Manila. It stands in Datu Odin Sinsuat, about 30 minutes from Cotabato City.',
-			'For Tawi-Tawi and Basilan, everything goes through Zamboanga City. Bongao is a short hop from Zamboanga by air; Basilan is 1 to 2 hours by fast craft. Zamboanga itself connects to Manila, Cebu and Davao.',
+			'For Tawi-Tawi and Basilan, everything goes through Zamboanga City. Bongao is a short hop from Zamboanga by air; Basilan is 1 to 2 hours by fast craft or RORO. Zamboanga itself connects to Manila, Cebu and Davao.',
 			'For Lanao del Sur, fly to Laguindingan near Cagayan de Oro and travel overland through Iligan. Iligan to Marawi is about an hour and a half by van.',
-			'Davao and General Santos are also practical starting points for the Maguindanao mainland by road, 3 to 5 hours on the highway.',
+			'Davao and General Santos are also practical starting points for the Maguindanao mainland by road, 3 to 6 hours on the highway.',
 		],
 		points: [
 			'Awang (CBO) — Cotabato City and both Maguindanao provinces',
@@ -96,7 +96,7 @@ export const planSections: PlanSection[] = [
 			'Mindanao sits mostly below the typhoon track, which makes BARMM one of the more weather-reliable parts of the Philippines. That does not mean dry — the southwest monsoon brings sustained rain from roughly June to October, and it affects road conditions more than it affects whether you can travel.',
 			'For the Sulu archipelago — Tawi-Tawi and Basilan — the calmest seas are roughly March to early June. The northeast monsoon from November to February makes small-boat crossings rough and can cancel island trips outright, which matters because the islands are the reason to go.',
 			'For the mainland and the Lanao highlands, December to April is drier and clearer, and in Lanao it is also cold at night in a way visitors do not expect.',
-			'Two calendar items override the weather. Ramadan shifts about 11 days earlier each year against the Gregorian calendar, and it changes the rhythm of everything — daytime eating, opening hours, the mood of a town. It is a fascinating time to visit and a difficult one to travel efficiently in. Eid al-Fitr and Eid al-Adha are regional holidays; transport fills and rooms disappear.',
+			'Two calendar items override the weather. Ramadan shifts about 11 days earlier each year against the Gregorian calendar, and it changes the rhythm of everything — daytime eating, opening hours, the mood of a town. It is a fascinating time to visit and a difficult one to travel efficiently in. Eid al-Fitr and Eid al-Adha are national holidays; transport fills and rooms disappear.',
 		],
 		points: [
 			'March–early June: best for Tawi-Tawi and the islands',
@@ -243,7 +243,7 @@ export const festivals: Festival[] = [
 		name: 'Eid al-Adha',
 		area: 'region',
 		when: 'Moves each year — the month of pilgrimage',
-		what: 'The feast of sacrifice, marked across the region. A regional holiday.',
+		what: 'The feast of sacrifice, marked across the region. A national holiday.',
 		kind: 'observance',
 	},
 	{

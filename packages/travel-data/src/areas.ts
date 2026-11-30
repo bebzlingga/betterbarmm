@@ -66,13 +66,13 @@ export const travelAreas: TravelArea[] = [
 		footing: 'established',
 		intro: [
 			'Cotabato City sits on the Rio Grande de Mindanao a few kilometers upriver from the sea, and it is the one place in BARMM where a visitor arriving with no local contacts can simply check in, eat well and walk around. It voted to join the region in the 2019 plebiscite and now hosts the Bangsamoro Government Center, which means it also has the hotel rooms, ATMs, hospitals and daily Manila flights that a seat of government accumulates.',
-			'It is an old city rather than a new capital. The Rio Grande made it the natural center of the Maguindanao Sultanate, and the layers are still legible: Pedro Colina Hill, fortified by the Spanish and still the place you climb for the view over the delta; the Kutawato caves running underneath it; the Tamontaka church built for a mission settlement in the 1870s; and above all the Sultan Haji Hassanal Bolkiah Masjid on the edge of town, the largest mosque in the country, paid for by the Sultan of Brunei.',
+			'It is an old city rather than a new capital. The Rio Grande made it the natural center of the Maguindanao Sultanate, and the layers are still legible: Pedro Colina Hill, fortified by the Spanish and still the place you climb for the view over the delta; the Kutawato caves running underneath it; the Tamontaka church built for a mission settlement in the 1870s; and above all the Sultan Haji Hassanal Bolkiah Masjid on the edge of town, the second-largest mosque in the country after Marawi’s, paid for by the Sultan of Brunei.',
 			'One thing confuses almost every visitor and is worth settling early: the city is geographically surrounded by Maguindanao del Norte but is not part of it. It is an area of its own in BARMM, and it is not the provincial capital of anything. Maguindanao del Norte governs from Datu Odin Sinsuat, next door.',
 		],
 		gettingThere: [
 			'Awang Airport, in Datu Odin Sinsuat about 30 minutes from the city, is the region’s main airport and takes daily jets from Manila. It is signed and ticketed as Cotabato (CBO) although it stands outside the city.',
-			'By road from Davao takes roughly 4 to 5 hours on the highway through Sultan Kudarat province, and buses and vans run it all day.',
-			'By road from General Santos and Koronadal, 3 to 4 hours, on the same corridor.',
+			'By road from Davao takes roughly 5 to 6 hours on the Davao–Cotabato Road through Digos, Kidapawan and Midsayap, and buses and vans run it all day.',
+			'By road from General Santos and Koronadal, 3 to 4 hours, on the highway through Isulan.',
 		],
 		gettingAround: [
 			'Tricycles and multicabs cover the city and are the normal way to move within it.',
@@ -81,7 +81,7 @@ export const travelAreas: TravelArea[] = [
 		],
 		languages: ['Maguindanaon', 'Iranun', 'Cebuano', 'Hiligaynon'],
 		knownFor: [
-			'The Grand Mosque, the largest in the Philippines',
+			'The Grand Mosque, the second-largest in the Philippines',
 			'Pedro Colina Hill and the Kutawato caves',
 			'Pastil, and the region’s densest concentration of it',
 			'Shariff Kabunsuan Festival in December',
@@ -99,13 +99,13 @@ export const travelAreas: TravelArea[] = [
 		base: 'Bongao',
 		footing: 'emerging',
 		intro: [
-			'Tawi-Tawi is an archipelago of some 300 islands strung between Mindanao and Borneo, and it is the part of BARMM most worth crossing the country for. Bongao, the capital, sits under a 314-meter limestone peak that is both the island’s landmark and a place of pilgrimage. The water around the outer islands is the clearest in the region, and Panampangan off Sapa-Sapa carries a sandbar that at low tide runs for something over 3 kilometers.',
-			'It is also the seat of the oldest continuous Islamic presence in the country. Sheik Karim al-Makhdum arrived at Simunul in 1380 and built a mosque there; four of its original hardwood pillars still stand inside the structure that replaced it, and the site is a National Historical Landmark. Islam reached the Philippines here, roughly a century before Magellan reached Cebu, and the province is quietly conscious of it.',
+			'Tawi-Tawi is an archipelago of some 300 islands strung between Mindanao and Borneo, and it is the part of BARMM most worth crossing the country for. Bongao, the capital, sits under Bud Bongao, a limestone mountain whose view deck stands at 317 meters and which is both the island’s landmark and a place of pilgrimage. The water around the outer islands is the clearest in the region, and Panampangan off Sapa-Sapa carries a sandbar that at low tide runs for something over 3 kilometers.',
+			'It is also the seat of the oldest continuous Islamic presence in the country. Sheik Karim al-Makhdum arrived at Simunul in 1380 and built a mosque there; four old hardwood pillars, which the National Museum dates to the 17th century, stand inside the structure that replaced it, and the site is a National Historical Landmark. Islam reached the Philippines here, roughly 140 years before Magellan reached Cebu, and the province is quietly conscious of it.',
 			'The people of the outer islands are largely Sama, including the Sama Dilaut whose stilt villages at Sitangkai are built over open water with boardwalks for streets. Seaweed farming, not fishing, is the economy that holds the province up: the racks and drying lines are everywhere, and the agar trade reaches Zamboanga and beyond.',
 		],
 		gettingThere: [
 			'Sanga-Sanga Airport at Bongao takes daily flights from Zamboanga City, the standard route in. Zamboanga itself connects to Manila and Cebu, so most travelers fly two legs.',
-			'Ferries run Zamboanga to Bongao and take well over 24 hours. It is cheap, it is how most residents travel, and it is a genuine experience — but budget a full day and a night each way.',
+			'Ferries run Zamboanga to Bongao overnight in about 17 hours. It is cheap, it is how most residents travel, and it is a genuine experience — but budget a night aboard each way.',
 			'Between islands, public bancas run on their own schedules from Bongao and Sitangkai. Chartering one for a day is normal practice and negotiated at the wharf.',
 		],
 		gettingAround: [
@@ -113,7 +113,7 @@ export const travelAreas: TravelArea[] = [
 			'Boats do everything else. There is no other way to Simunul, Sibutu, Sitangkai or Panampangan.',
 			'Sea conditions, not schedules, decide when boats run. Build slack into any island plan.',
 		],
-		languages: ['Sinama', 'Sama Bangingi', 'Tausug', 'Bahasa Sug'],
+		languages: ['Sinama', 'Sama Bangingi', 'Tausug'],
 		knownFor: [
 			'Bud Bongao, climbed by pilgrims and visitors alike',
 			'Panampangan Island’s sandbar',
@@ -204,9 +204,9 @@ export const travelAreas: TravelArea[] = [
 			'The province also carries the heaviest recent history in the region, and residents are aware that its name reaches outsiders attached to the 2009 massacre and the 2015 Mamasapano encounter. Both happened here. Neither describes the province, and both are part of why travel infrastructure never developed.',
 		],
 		gettingThere: [
-			'By road from Cotabato City through Datu Piang and Shariff Aguak, or from the Davao–General Santos corridor via Buluan and Datu Paglas.',
+			'By road from Cotabato City south on the highway through Datu Saudi-Ampatuan and Shariff Aguak, or from the Davao–General Santos corridor via Buluan and Datu Paglas.',
 			'Vans run the main corridor; the branch roads into the marsh towns are served by jeepneys and habal-habal.',
-			'There is no airport in the province; Awang and General Santos are the two realiztic arrival points.',
+			'There is no airport in the province; Awang and General Santos are the two realistic arrival points.',
 		],
 		gettingAround: [
 			'Vans on the highway, habal-habal off it.',
@@ -237,7 +237,7 @@ export const travelAreas: TravelArea[] = [
 		],
 		gettingThere: [
 			'Ferries from Zamboanga City to Isabela and to Lamitan, roughly 1 to 2 hours depending on the boat.',
-			'Fast craft and RORO both run the crossing; the fast craft are the usual choice.',
+			'Fast craft run to Isabela and RORO ferries to both Isabela and Lamitan; the fast craft to Isabela are the quickest.',
 			'Zamboanga connects by air to Manila, Cebu and Davao, so this is a two-leg journey for most travelers.',
 		],
 		gettingAround: [

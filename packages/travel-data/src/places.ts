@@ -64,7 +64,7 @@ export const places: Place[] = [
 		kind: 'sacred',
 		area: 'cotabato-city',
 		municipality: 'Cotabato City',
-		summary: 'The largest mosque in the Philippines, on the edge of the city at Kalanganan.',
+		summary: 'One of the largest mosques in the Philippines, on the edge of the city at Kalanganan.',
 		signature: true,
 		detail: [
 			'Four minarets, a gold central dome and a prayer hall built to hold several thousand people, standing in open ground on the western edge of the city. It was funded by the Sultan of Brunei, whose name it carries, and opened in 2011.',
@@ -107,7 +107,7 @@ export const places: Place[] = [
 			'The chambers have been used as shelter, as burial space and, in the twentieth century, during wartime. Development around the hill has affected access over the years and the state of the entrances varies.',
 		],
 		beforeYouGo: [
-			'Ask locally about current access before making the trip; it has opened and closed repeatedly.',
+			'The city repaired the caves and reopened them in June 2026, but access has opened and closed over the years; ask locally before making the trip.',
 			'Take a guide and a torch. This is not a lit tourist cave.',
 		],
 	},
@@ -133,7 +133,7 @@ export const places: Place[] = [
 		kind: 'sacred',
 		area: 'tawi-tawi',
 		municipality: 'Bongao',
-		summary: 'A 314-meter peak above the capital, climbed as a pilgrimage and for the view.',
+		summary: 'A limestone mountain above the capital, its view deck at 317 meters, climbed as a pilgrimage and for the view.',
 		signature: true,
 		detail: [
 			'The mountain over Bongao is the province’s landmark and its most important site at once. Near the summit are graves held sacred by local Muslims, and people climb to visit them, to pray and to make vows — so the path carries pilgrims and sightseers on the same steps.',
@@ -178,7 +178,7 @@ export const places: Place[] = [
 		signature: true,
 		detail: [
 			'Sheik Karim al-Makhdum, an Arab missionary, reached Simunul in 1380 and built a mosque at Tubig Indangan. That is the beginning of Islam in the Philippines as a settled presence — roughly 140 years before Magellan landed at Cebu, and the fact that reorders most visitors’ sense of the country’s history.',
-			'The building has been replaced over the centuries, but four of the original hardwood pillars survive and stand inside the present structure. Standing next to them is the whole visit. The site is a National Historical Landmark and the Sheik’s tomb is nearby.',
+			'The building has been replaced over the centuries, but four old hardwood pillars, which the National Museum dates to the 17th century, stand inside the present structure. Standing next to them is the whole visit. The site is a National Historical Landmark and the Sheik’s tomb is nearby.',
 		],
 		beforeYouGo: [
 			'Simunul is reached by boat from Bongao; there is no other way.',
@@ -200,7 +200,7 @@ export const places: Place[] = [
 			'It is a long way from anywhere and the journey is a large part of what you are signing up for.',
 		],
 		beforeYouGo: [
-			'Reached by boat from Bongao via Sibutu; count on the better part of a day each way.',
+			'Reached by boat from Bongao via Sibutu: about 1 hour 45 minutes on the Wita Ferries fast craft, 3 times a week, and several hours on the slower public boats.',
 			'People live here and their houses are what you would be photographing. Ask, every time.',
 			'Coordinate with the municipality. Arriving unannounced in a small town at the end of the country reads badly.',
 		],
@@ -213,7 +213,7 @@ export const places: Place[] = [
 		municipality: 'Turtle Islands',
 		summary: 'Green sea turtle nesting beaches, protected jointly with Malaysia.',
 		detail: [
-			'A cluster of islands west of Tawi-Tawi proper that form one of the most significant green sea turtle nesting grounds in Southeast Asia. Baguan is the main sanctuary island, and the whole group is managed as a transboundary protected area shared with Malaysia — the only arrangement of its kind in the region.',
+			'A cluster of islands north-west of Tawi-Tawi proper, off Sabah, that form one of the most significant green sea turtle nesting grounds in Southeast Asia. Baguan is the main sanctuary island, and the whole group is managed as a transboundary protected area shared with Malaysia — the only arrangement of its kind in the region.',
 			'Nesting happens year-round with seasonal peaks, and seeing it is a matter of being on the right beach at night with the people who are permitted to be there.',
 		],
 		beforeYouGo: [
@@ -370,7 +370,7 @@ export const places: Place[] = [
 		],
 		beforeYouGo: [
 			'A working mosque: cover up, shoes off inside, and a scarf for women in the prayer hall.',
-			'Reached from Cotabato City by van via Datu Piang; ask locally about the road and the current situation before setting out.',
+			'Reached from Cotabato City by bus on the General Santos highway; ask locally about the road and the current situation before setting out.',
 			'Do not treat the interior as a photo set. Ask.',
 		],
 	},
