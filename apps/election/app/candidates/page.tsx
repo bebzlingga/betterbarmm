@@ -85,12 +85,10 @@ export default function CandidatesPage() {
 			    not noticed. What it holds is the field that stood; who won is one
 			    line further down, on the page that carries the count.
 
-			    "On the ballot" is doing colloquial work here: the eight reserved
-			    seats are filled from a certified list and never printed on the
-			    paper, as the home page's ballot diagram says outright. The
-			    standfirst below carries that qualification — parties, sectoral
-			    nominees and district filers, named separately — so the headline can
-			    be the plain phrase people actually use for this. */}
+			    "On the ballot" is literal for 6 of the 8 reserved seats: the
+			    sectoral races were printed on every voter's ballot. Only the 2
+			    Non-Moro Indigenous Peoples seats were filled by tribal convention,
+			    and their members are on the result page rather than here. */}
 			<Masthead
 				label='Candidates & parties'
 				lines={['Everyone who stood', 'on the ballot.']}
@@ -117,7 +115,7 @@ export default function CandidatesPage() {
 						value: stats.sectoralCandidates,
 						label: 'Sectoral nominees',
 						count: true,
-						detail: 'From the regional certified list, for the seats never printed on a ballot.',
+						detail: 'From the regional certified list, for the 6 reserved seats voted on region-wide.',
 					},
 					{
 						value: districtRows.length,
@@ -136,7 +134,7 @@ export default function CandidatesPage() {
 					eyebrow={`The party vote · ${stats.regionalParties} entries`}
 					title={`${partyCountWord} entries,`}
 					titleMuted={`${blocCountWord} blocs.`}
-					lead={`One of these took your party vote, and the ${stats.partyRepresentativeSeats} party-representative seats were shared out in proportion to how the region voted. Open any entry for how it did in the count, its background, its chief-minister nominee, and the candidates who stood under it.`}
+					lead={`One of these took your party vote, and the ${stats.partyRepresentativeSeats} party-representative seats were shared out in proportion to how the region voted. Open any entry for how it did in the count, its background, and the candidates who stood under it.`}
 				/>
 
 				<div className='mt-12'>

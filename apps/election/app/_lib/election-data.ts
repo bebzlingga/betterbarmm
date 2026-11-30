@@ -259,24 +259,29 @@ export function resolveDistrictConfidence(
 // chief-minister nominee). Presentation layer only — the underlying facts and
 // their citations live in the supplement.
 
+// Named for what each bloc is, not for where it sat on a given day: the
+// labels were "Governing bloc (MILF)" and "Opposition coalition", which the
+// first session turned upside down — on 30 October 2026 BFP's Macacua was
+// elected Chief Minister and BGC's Rakim Speaker, each 51 to 27, with UBJP
+// on the 27.
 export type PartyBloc =
-  | "Governing bloc (MILF)"
-  | "Opposition coalition"
+  | "MILF party"
+  | "BARMM Grand Coalition"
   | "MNLF-linked"
   | "Other regional parties";
 
 export const blocOrder: PartyBloc[] = [
-  "Governing bloc (MILF)",
-  "Opposition coalition",
+  "MILF party",
+  "BARMM Grand Coalition",
   "MNLF-linked",
   "Other regional parties",
 ];
 
 export const blocSummary: Record<PartyBloc, string> = {
-  "Governing bloc (MILF)":
-    "The MILF-led incumbent bloc that has governed the transition authority.",
-  "Opposition coalition":
-    "The BARMM Grand Coalition, positioned as the main inclusive opposition.",
+  "MILF party":
+    "The Moro Islamic Liberation Front's party, which led the transition authority from 2019 until March 2025.",
+  "BARMM Grand Coalition":
+    "The alliance of provincial political parties that ran as the opposition to the MILF-led transition government.",
   "MNLF-linked": "Parties tied to the two Moro National Liberation Front factions.",
   "Other regional parties":
     "New and independent regional parliamentary parties on the ballot.",
@@ -295,11 +300,11 @@ type PartyPresentation = {
 
 const partyPresentation: Record<string, PartyPresentation> = {
   UBJP: {
-    bloc: "Governing bloc (MILF)",
+    bloc: "MILF party",
     dominantStatus: "dominant_majority",
     cmNominee: "Murad Ebrahim",
   },
-  BGC: { bloc: "Opposition coalition" },
+  BGC: { bloc: "BARMM Grand Coalition" },
   BAPA: { bloc: "MNLF-linked", cmNominee: "Omar Yasser Sema" },
   MAHARDIKA: { bloc: "MNLF-linked", cmNominee: "Tarhata Maglangit" },
   BFP: { bloc: "Other regional parties", dominantStatus: "dominant_minority" },

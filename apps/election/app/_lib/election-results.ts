@@ -23,7 +23,8 @@ export type ResultCandidate = {
   party_label: string;
   votes: number | null;
   won: boolean;
-  /** Sat in the appointed interim parliament before the election. */
+  /** A sitting member of the appointed interim parliament when the vote was held.
+   *  Former members who had left it before then are not marked. */
   interim_mp: boolean;
 };
 
@@ -87,6 +88,7 @@ type ElectionResults = {
     votes_cast: number;
     turnout_percent: number;
     source_id: string;
+    note?: string;
   };
   outcome: {
     majority_threshold: number;
@@ -94,6 +96,18 @@ type ElectionResults = {
     largest_party_seats: number;
     hung_parliament: boolean;
     chief_minister: string | null;
+    chief_minister_party_id?: string;
+    chief_minister_elected?: string;
+    chief_minister_vote?: {
+      for: number;
+      against: number;
+      abstained: number;
+      present: number;
+      runner_up: string;
+      runner_up_party_id: string;
+    };
+    speaker?: string;
+    speaker_party_id?: string;
     first_session: string;
     summary: string;
     source_ids: string[];
@@ -103,10 +117,15 @@ type ElectionResults = {
     seats: number;
     invalid_votes: number;
     invalid_note: string;
+    /** Votes for the disqualified Moro Ako: invalid for seats, but inside
+     *  the total COMELEC computes every party's percentage over. */
+    disqualified_votes: number;
+    disqualified_note?: string;
     parties: PartyLine[];
     elected_nominees: Array<{
       name: string;
       party_id: string;
+      /** Sitting in the interim parliament when the vote was held. */
       bta_incumbent: boolean;
     }>;
     source_ids: string[];
@@ -179,11 +198,11 @@ function seatedBlocs(): PartyTotal[] {
 // is why they sit with the results module rather than in the supplement.
 const resultsTimeline: TimelineEvent[] = [
   {
-    date: "2026-08-26",
+    date: "2026-08-25",
     event_type: "sectoral_selection",
     title: "Non-Moro Indigenous Peoples choose their two members",
     description:
-      "The Regional Inter-Tribal Convention in Cotabato City selected the two reserved Non-Moro Indigenous Peoples representatives by traditional process rather than by ballot.",
+      "The Non-Moro Indigenous Peoples Regional Inter-Tribal Convention, at the Pagana Convention Center in Cotabato City, selected the two reserved representatives by customary process rather than by ballot.",
     source_ids: ["mindanews_nmip", "inquirer_nmip"],
   },
   {
@@ -205,10 +224,10 @@ const resultsTimeline: TimelineEvent[] = [
   {
     date: "2026-10-30",
     event_type: "first_session",
-    title: "The elected Parliament takes office",
+    title: "The elected Parliament takes office and elects Macacua",
     description:
-      "The 80 members begin their term and elect a Chief Minister from among themselves.",
-    source_ids: ["bio_proclaimed"],
+      "The 80 members took office at noon and elected BFP's Abdulraof Macacua Chief Minister, 51 votes to 27 for UBJP's Murad Ebrahim, with BGC's Amer Zaakaria Rakim as Speaker by the same margin.",
+    source_ids: ["parliament_cm_elected"],
   },
 ];
 
@@ -320,10 +339,7 @@ export function getPartyResult(partyId: string) {
     .flatMap((race) => race.candidates)
     .filter((candidate) => candidate.won && candidate.party_id === partyId);
 
-  const prTotalVotes = results.proportional_representation.parties.reduce(
-    (sum, party) => sum + party.votes,
-    0,
-  );
+  const prTotalVotes = partyVoteTotal();
 
   return {
     disqualified: partyId === "MORO_AKO",
@@ -347,6 +363,17 @@ export function getPartyResult(partyId: string) {
       0,
     ),
   };
+}
+
+/**
+ * What a party's share of the party vote is a share of: every vote a party
+ * drew, Moro Ako's included. Its votes elect nobody, but COMELEC divides by
+ * them, and a share printed against a different total than the canvass's is
+ * a second set of percentages for the same count.
+ */
+export function partyVoteTotal(): number {
+  const pr = results.proportional_representation;
+  return pr.parties.reduce((sum, party) => sum + party.votes, 0) + pr.disqualified_votes;
 }
 
 /** The winner of a race, and by how much. */

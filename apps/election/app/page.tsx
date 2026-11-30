@@ -213,7 +213,7 @@ export default function Page() {
 					eyebrow='How it works'
 					title='One Parliament,'
 					titleMuted='three ways in.'
-					lead={`A voter marks two things and a third is reserved. Together they fill one ${stats.totalSeats}-seat chamber, and any government has to hold ${stats.majorityThreshold} of those seats to form.`}
+					lead={`A voter marks a party, a district candidate and the reserved seats for six sectors; two more seats are filled by tribal convention. Together they fill one ${stats.totalSeats}-seat chamber, and any government has to hold ${stats.majorityThreshold} of those seats to form.`}
 				/>
 
 				<Rise delay={0.1} distance={14}>
@@ -254,8 +254,8 @@ export default function Page() {
 					>
 						<p className='bb-body text-[var(--ink-2)]'>
 							One name wins the seat for the place you are registered in. The seats are not spread
-							evenly: Lanao del Sur returns nine of them, and Sulu returns none at all after the
-							Supreme Court excluded it from the region for election purposes.
+							evenly: Lanao del Sur returns 9 of them, and Sulu returns none at all after the
+							Supreme Court ruled on 9 September 2024 that Sulu is not part of the region.
 						</p>
 						<div className='mt-8'>
 							<DistrictSeatBars
@@ -269,13 +269,14 @@ export default function Page() {
 						seats={stats.sectoralOrReservedSeats}
 						total={stats.totalSeats}
 						title='The reserved seats'
-						voterAction='Filled from sector lists'
+						voterAction='You mark one per sector, two for settlers'
 						color='var(--ochre)'
 					>
 						<p className='bb-body text-[var(--ink-2)]'>
 							These are held for communities that a region-wide count would otherwise leave out.
-							The seats are fixed in the Organic Law, and the nominees for them appear on the
-							regional certified list.
+							The seats are fixed in the Organic Law. Six are on every voter&rsquo;s ballot, each
+							sector its own region-wide race; the 2 Non-Moro Indigenous Peoples seats are filled
+							by the tribes&rsquo; own convention, which chose its members on 25 August 2026.
 						</p>
 						{/* A list, not a grid of tiles.
 						 *
@@ -325,7 +326,7 @@ export default function Page() {
 					eyebrow='After the count'
 					title='The chamber elects'
 					titleMuted='its own Chief Minister.'
-					lead={`Nobody votes for a chief minister on the ballot. The ${stats.totalSeats} members elected on all three tracks do that themselves, on the first day of session — and on ${formatDate(outcome.first_session)} they will be doing it without a party holding a majority.`}
+					lead={`Nobody votes for a chief minister on the ballot. The ${stats.totalSeats} members elected on all three tracks do that themselves, on the first day of session — and on ${formatDate(outcome.first_session)} they did it without a party holding a majority.`}
 				/>
 
 				<div className='mt-12 grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16'>
@@ -338,9 +339,17 @@ export default function Page() {
 								vote end up being the same question: which bloc can get to {stats.majorityThreshold}.
 							</p>
 							<p className='mt-5 bb-body text-[var(--ink-2)]'>
-								The count answered it with a chamber where nobody can. The largest bloc holds{' '}
-								{outcome.largest_party_seats}, {shortfall} short, which puts the office in the
-								hands of whoever agrees with whom —{' '}
+								The count answered it with a chamber where nobody could. The largest bloc held{' '}
+								{outcome.largest_party_seats}, {shortfall} short, which put the office in the
+								hands of whoever could agree with whom
+								{outcome.chief_minister && outcome.chief_minister_vote ? (
+									<>
+										: on {formatDate(outcome.chief_minister_elected ?? outcome.first_session)} the
+										members elected BFP&rsquo;s {outcome.chief_minister},{' '}
+										{outcome.chief_minister_vote.for} votes to {outcome.chief_minister_vote.against}
+									</>
+								) : null}{' '}
+								—{' '}
 								<Link href='/results' className='rule-link text-[var(--ink)]'>
 									the seats, bloc by bloc
 								</Link>

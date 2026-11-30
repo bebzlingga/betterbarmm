@@ -4,8 +4,8 @@
    The workspace kept explaining the ballot in prose — "a voter fills three
    tracks", "the vote is for the party, and the party earns seats" — and a
    reader who has never held one still had to imagine the paper. This is the
-   paper: two lists, one oval each, and a footnote for the eight seats that
-   are not on it.
+   paper: the party list, the district list and the five sectoral races (eight
+   ovals in all), and a footnote for the two seats that are not on it.
 
    Nothing is marked. A filled oval beside a named party is a picture of a
    vote being cast for that party, which is not something a public registry
@@ -73,7 +73,8 @@ function Column({
 }
 
 /**
- * A facsimile of the two votes on one ballot, and a note on the third track.
+ * A facsimile of the three votes on one ballot, and a note on the two seats
+ * that are not on it.
  *
  * The party names are the real ballot entries because that half of the paper
  * is a fixed, region-wide list — every voter in the Bangsamoro sees the same
@@ -101,14 +102,14 @@ export function BallotDiagram({
 		<figure className='overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)]'>
 			<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-[var(--rule)] bg-[var(--paper-2)] px-6 py-4 sm:px-8'>
 				<p className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.18em] text-[var(--ink)]'>
-					One ballot, two marks
+					One ballot, 8 ovals
 				</p>
 				<p className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-[var(--brass)]'>
 					{electionDay}
 				</p>
 			</div>
 
-			<div className='grid gap-px bg-[var(--rule)] sm:grid-cols-2'>
+			<div className='grid gap-px bg-[var(--rule)] sm:grid-cols-2 lg:grid-cols-3'>
 				<Column
 					step='01'
 					title='The party vote'
@@ -123,23 +124,29 @@ export function BallotDiagram({
 					title='The district vote'
 					instruction='Mark one — your district only'
 					rows={['Candidate', 'Candidate', 'Candidate']}
-					footnote={`One name wins the seat for the place you are registered in. ${districtSeats} districts return a member this way, and the names printed on this half of the paper change from district to district.`}
+					footnote={`One name wins the seat for the place you are registered in. ${districtSeats} districts return a member this way, and the names printed on this part of the paper change from district to district.`}
+				/>
+
+				<Column
+					step='03'
+					title='The sectoral vote'
+					instruction='Mark one per sector — region-wide'
+					rows={['Settler communities — mark 2', 'Women', 'Youth', 'Ulama', 'Traditional leaders']}
+					footnote={`${reservedSeats - 2} of the ${reservedSeats} reserved seats are elected here, each sector its own region-wide race, so every voter marks 6 ovals in this part: 2 for settler communities and 1 for each of the other 4 sectors.`}
 				/>
 			</div>
 
 			<figcaption className='border-t border-[var(--rule)] bg-[var(--paper-2)] px-6 py-5 sm:px-8'>
 				{/* The full width of the ballot rather than a reading measure. This
-				    note is the third track — the eight seats that never appear on the
-				    paper above it — and held to 34em under a figure that runs the page
-				    it read as an aside about the diagram rather than as the rest of
-				    the diagram's own account. */}
+				    note is the one track that never reaches the paper above it — the
+				    2 Non-Moro Indigenous Peoples seats. */}
 				<p className='text-[0.8125rem] leading-7 text-[var(--ink-2)]'>
 					<span className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink)]'>
 						Not on the ballot ·{' '}
 					</span>
-					The remaining {reservedSeats} seats are reserved for named sectors — Non-Moro Indigenous
-					Peoples, settler communities, women, youth, traditional leaders, and the ulama. Their
-					nominees are on the regional certified list rather than in an oval you mark.
+					The last 2 of the {reservedSeats} reserved seats belong to the Non-Moro Indigenous Peoples,
+					who choose their members by their own customary process at a regional inter-tribal
+					convention rather than in an oval anyone marks.
 				</p>
 			</figcaption>
 		</figure>

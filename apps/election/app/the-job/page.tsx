@@ -137,7 +137,7 @@ export default function TheJobPage() {
 						title='They elect the Chief Minister between them'
 						cite='RA 11054, Article VII, Sections 30–35'
 						href={ORGANIC_LAW}
-						means='Your two marks are, between them, a vote on who leads the region. Reading a party’s bloc matters as much as reading the candidate — a seat is also a vote for a chief minister you never see on the paper.'
+						means='Your marks on the ballot are, between them, a vote on who leads the region. Reading a party’s bloc matters as much as reading the candidate — a seat is also a vote for a chief minister you never see on the paper.'
 					>
 						Nobody votes for a chief minister on the ballot. The {stats.totalSeats} members elected
 						across all three tracks do that themselves, on the first day of session, and a
@@ -326,7 +326,7 @@ export default function TheJobPage() {
 								How Parliament works
 							</a>
 							<Link href='/candidates' className='bb-btn bb-btn-ghost'>
-								Who is standing
+								Who stood
 							</Link>
 						</div>
 					</div>

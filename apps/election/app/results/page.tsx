@@ -8,6 +8,7 @@ import { formatDate, getElectionViewModel } from '../_lib/election-data'
 import {
 	blocColor,
 	getResultsViewModel,
+	partyVoteTotal,
 	share,
 	type ResultCandidate,
 	winnerOf,
@@ -87,7 +88,7 @@ function CandidateRow({
 					{candidate.name}
 					{candidate.interim_mp ? (
 						<span
-							title='Sat in the appointed interim parliament'
+							title='A sitting member of the appointed interim parliament when the vote was held'
 							className='ml-2 font-mono text-[0.5625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-3)]'
 						>
 							Interim MP
@@ -210,7 +211,8 @@ export default function ResultsPage() {
 	} = getResultsViewModel()
 	const { stats } = getElectionViewModel()
 
-	const prTotalVotes = proportional.parties.reduce((sum, party) => sum + party.votes, 0)
+	// Over every party vote, Moro Ako's included, as COMELEC computes the shares.
+	const prTotalVotes = partyVoteTotal()
 	const nomineesByParty = proportional.parties
 		.filter((party) => party.seats > 0)
 		.map((party) => ({
@@ -256,7 +258,7 @@ export default function ResultsPage() {
 						value: partiesWithSeats,
 						label: 'Parties with a seat',
 						count: true,
-						detail: `Of the ${regionalPartyCount} on the regional ballot. The BGC won its district seats through three component parties.`,
+						detail: `Of the ${regionalPartyCount} on the regional ballot. The BGC's 7 district seats were won by 2 of its component parties, SIAP and Al Ittihad-UKB.`,
 					},
 				]}
 			/>
@@ -378,13 +380,18 @@ export default function ResultsPage() {
 							{[
 								{
 									term: 'Chief Minister',
-									detail: 'Not yet chosen. The members elect one from among themselves.',
+									detail:
+										outcome.chief_minister && outcome.chief_minister_vote
+											? `${outcome.chief_minister} (BFP), elected by the members on ${formatDate(
+													outcome.chief_minister_elected ?? outcome.first_session,
+												)}, ${outcome.chief_minister_vote.for} votes to ${outcome.chief_minister_vote.against} for UBJP's Murad Ebrahim. A bloc of ${outcome.largest_party_seats} seats needed a coalition to get there.`
+											: 'Not yet chosen. The members elect one from among themselves.',
 								},
 								{
 									term: 'First session',
-									detail: `The elected Parliament takes office on ${formatDate(
+									detail: `The elected Parliament took office on ${formatDate(
 										outcome.first_session,
-									)}.`,
+									)}${outcome.speaker ? `, and elected ${outcome.speaker} (BGC) Speaker` : ''}.`,
 								},
 								{
 									term: 'Shortfall',
@@ -504,7 +511,7 @@ export default function ResultsPage() {
 																{nominee.name}
 																{nominee.bta_incumbent ? (
 																	<span
-																		title='Sat in the appointed interim parliament'
+																		title='A sitting member of the appointed interim parliament when the vote was held'
 																		className='ml-1.5 font-mono text-[0.5rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-3)]'
 																	>
 																		Interim
@@ -531,7 +538,7 @@ export default function ResultsPage() {
 					eyebrow={`The district vote · ${district.seats} seats`}
 					title='Every district,'
 					titleMuted='one name each.'
-					lead='One name takes the seat for the place you are registered in. Open any district for the full field and what each candidate polled. Sulu returns none of these: the Supreme Court excluded it from the region for election purposes.'
+					lead='One name takes the seat for the place you are registered in. Open any district for the full field and what each candidate polled. Sulu returns none of these: on 9 September 2024 the Supreme Court ruled that Sulu is not part of the region.'
 				/>
 
 				<div className='mt-12 grid gap-x-12 gap-y-12 lg:grid-cols-2'>
@@ -574,8 +581,8 @@ export default function ResultsPage() {
 					index='05'
 					eyebrow={`The reserved seats · ${sectoral.seats} seats`}
 					title='Reserved seats,'
-					titleMuted='never on the ballot.'
-					lead={`These are held for communities a region-wide count would otherwise leave out, and the nominees for them never appear on the ballot paper. ${sectoral.votes_note} Two of the eight are not voted on at all.`}
+					titleMuted='six of them on the ballot.'
+					lead={`These are held for communities a region-wide count would otherwise leave out. Six of the eight were on every voter's ballot — settler communities, women, youth, the ulama and traditional leaders. ${sectoral.votes_note} The other two, for the Non-Moro Indigenous Peoples, are not voted on at all.`}
 				/>
 
 				<div className='mt-12 grid gap-x-12 gap-y-4 lg:grid-cols-2'>

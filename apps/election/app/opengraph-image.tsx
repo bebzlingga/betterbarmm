@@ -82,7 +82,7 @@ export default function Image() {
 					<div style={{ width: '100%', height: 3, background: '#d3a95f', opacity: 0.5 }} />
 					<div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 24 }}>
 						<div style={{ color: '#cfc9bb' }}>
-							Parties, candidates and the eighty seats they are standing for.
+							Parties, candidates and the count that filled all 80 seats.
 						</div>
 						<div style={{ color: '#d3a95f', letterSpacing: 2 }}>election.betterbarmm.com</div>
 					</div>

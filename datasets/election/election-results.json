@@ -6,24 +6,38 @@
   "election_day": "2026-09-14",
   "status": "proclaimed",
   "confidence": "working",
-  "note": "Results of the 14 September 2026 Bangsamoro parliamentary election. The vote figures are the COMELEC certificate-of-canvass returns as published on barmmpelectionresults.comelec.gov.ph, transcribed here from the compiled tabulation rather than read off the COMELEC files one by one; the seat counts are as proclaimed by the COMELEC Regional Board of Canvassers on 16 September 2026. Re-check every figure against the COMELEC canvass before publishing any of it as final.",
+  "note": "Results of the 14 September 2026 Bangsamoro parliamentary election. The vote figures are the COMELEC certificate-of-canvass returns as published on barmmpelectionresults.comelec.gov.ph, transcribed here from the compiled tabulation; the seat counts are as proclaimed by the COMELEC Regional Board of Canvassers on 16 September 2026. On 30 November 2026 every party-vote, district and sectoral count here was checked against the COMELEC canvass files (data/coc/*.json on that site) and matched to the vote.",
   "turnout": {
     "registered_voters": 2393202,
     "votes_cast": 2018478,
     "turnout_percent": 84.34,
-    "source_id": "pna_turnout_2026"
+    "source_id": "pna_turnout_2026",
+    "note": "The registered-voter figure and 84.34% are COMELEC's as announced (PNA, BIO). The canvass file on the COMELEC results site carries 2,392,604, which would make it 84.36%."
   },
   "outcome": {
     "majority_threshold": 41,
     "largest_party_id": "BFP",
     "largest_party_seats": 31,
     "hung_parliament": true,
-    "chief_minister": null,
+    "chief_minister": "Abdulraof Macacua",
+    "chief_minister_party_id": "BFP",
+    "chief_minister_elected": "2026-10-30",
+    "chief_minister_vote": {
+      "for": 51,
+      "against": 27,
+      "abstained": 1,
+      "present": 79,
+      "runner_up": "Ahod Balawag Ebrahim (Murad Ebrahim)",
+      "runner_up_party_id": "UBJP"
+    },
+    "speaker": "Amer Zaakaria Rakim",
+    "speaker_party_id": "BGC",
     "first_session": "2026-10-30",
-    "summary": "No party reached the 41 seats a Chief Minister needs. BFP finished first on 31 seats and UBJP second on 30, leaving the chamber to be settled by coalition rather than by the count.",
+    "summary": "No party reached the 41 seats a Chief Minister needs. BFP finished first on 31 seats and UBJP second on 30, leaving the chamber to be settled by coalition rather than by the count. At the first session on 30 October 2026 the members elected BFP's Abdulraof Macacua Chief Minister, 51 votes to 27 for UBJP's Murad Ebrahim, and BGC's Amer Zaakaria Rakim Speaker, also 51 to 27.",
     "source_ids": [
       "afp_hung_parliament",
-      "bio_proclaimed"
+      "bio_proclaimed",
+      "parliament_cm_elected"
     ]
   },
   "party_totals": [
@@ -109,6 +123,8 @@
     "seats": 40,
     "invalid_votes": 126819,
     "invalid_note": "Includes 16,752 votes for Moro Ako, which was disqualified.",
+    "disqualified_votes": 16752,
+    "disqualified_note": "COMELEC computes each party's percentage over all 1,908,411 party votes, Moro Ako's included; the shares here follow it.",
     "parties": [
       {
         "party_id": "BFP",
@@ -302,7 +318,7 @@
       {
         "name": "Amir Balindong",
         "party_id": "UBJP",
-        "bta_incumbent": true
+        "bta_incumbent": false
       },
       {
         "name": "John Anthony Lim",
@@ -375,7 +391,7 @@
         "bta_incumbent": false
       },
       {
-        "name": "Amil Bahar Mawallil",
+        "name": "Amilbahar Mawallil",
         "party_id": "BGC",
         "bta_incumbent": false
       },
@@ -1018,7 +1034,7 @@
             "party_label": "United Bangsamoro Justice Party",
             "votes": 74193,
             "won": true,
-            "interim_mp": false
+            "interim_mp": true
           }
         ]
       },
@@ -1632,7 +1648,7 @@
             "interim_mp": false
           },
           {
-            "name": "Arnold Padayahag",
+            "name": "Arnold Padayhag",
             "party_id": "BGC",
             "party_label": "BARMM Grand Coalition",
             "votes": 270278,
@@ -1836,7 +1852,7 @@
         "invalid_votes": 412754,
         "candidates": [
           {
-            "name": "Sulfry Abbas",
+            "name": "Sulffy Abbas",
             "party_id": "UBJP",
             "party_label": "United Bangsamoro Justice Party",
             "votes": 651269,
@@ -1864,19 +1880,19 @@
     ],
     "non_moro_indigenous_peoples": {
       "seats": 2,
-      "method": "Chosen at the Regional Inter-Tribal Convention in Cotabato City on 26 August 2026, by traditional process rather than by ballot.",
+      "method": "Chosen at the Regional Inter-Tribal Convention in Cotabato City on 25 August 2026, by traditional process rather than by ballot.",
       "elected": [
         {
           "name": "Leticio Datuwata",
-          "group": "Lambiangan"
+          "group": "Lambangian"
         },
         {
-          "name": "Joe Ganna Jover",
+          "name": "Jo Genna Jover",
           "group": "Teduray"
         }
       ],
       "rotation": [
-        "Lambiangan and Teduray",
+        "Lambangian and Teduray",
         "Erumanen ne Menuvu and Dulangan Manobo",
         "Blaan and Higaonon"
       ],
@@ -1953,7 +1969,15 @@
       "publisher": "MindaNews",
       "type": "news",
       "url": "https://mindanews.com/peace-process/2026/09/38-of-80-elected-mps-are-former-or-incumbent-mps-oldest-mp-is-79-youngest-is-26/",
-      "date": "2026-09-24"
+      "date": "2026-09-21"
+    },
+    {
+      "id": "parliament_cm_elected",
+      "title": "Macacua elected Bangsamoro Chief Minister, Rakim named Speaker as first elected Parliament takes office",
+      "publisher": "Bangsamoro Parliament",
+      "type": "government_release",
+      "url": "https://parliament.bangsamoro.gov.ph/2026/10/30/macacua-elected-bangsamoro-chief-minister-rakim-named-speaker-as-first-elected-parliament-takes-office/",
+      "date": "2026-10-30"
     }
   ]
 }

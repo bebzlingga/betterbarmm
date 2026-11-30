@@ -4,7 +4,7 @@
   "note": "Supplementary, researched background context for the 2026 BARMM Parliamentary Elections. Every item is individually sourced and confidence-rated. This is secondary reference material and does NOT override the official COMELEC records in election.min.json. Party backgrounds are keyed by the party_id used in election.min.json.",
   "party_backgrounds": {
     "UBJP": {
-      "background": "The United Bangsamoro Justice Party (UBJP) is the political party of the Moro Islamic Liberation Front (MILF), organized by the MILF in 2014 and registered with the Commission on Elections (COMELEC) in May 2015 as its electoral vehicle. It is led by MILF chairman Ahod 'Al Haj Murad' Ebrahim, who served as the first interim chief minister of the MILF-led Bangsamoro Transition Authority from February 2019 to March 2025. COMELEC accredited UBJP as a regional parliamentary party in May 2026 over objections citing its MILF ties, then named it the 2026 election's 'dominant majority party' after it topped the poll body's ranking with 93.14 points for fielding the most candidates and maintaining one of the region's broadest organizational networks. Ebrahim heads the party as it contests the first regular BARMM parliamentary election set for September 14, 2026.",
+      "background": "The United Bangsamoro Justice Party (UBJP) is the political party of the Moro Islamic Liberation Front (MILF), organized by the MILF in 2014 and registered with the Commission on Elections (COMELEC) in May 2015 as its electoral vehicle. It is led by MILF chairman Ahod 'Al Haj Murad' Ebrahim, who served as the first interim chief minister of the MILF-led Bangsamoro Transition Authority from February 2019 to March 2025. COMELEC accredited UBJP as a regional parliamentary party in May 2026 over objections citing its MILF ties, then named it the 2026 election's 'dominant majority party' after it topped the poll body's ranking with 93.14 points for fielding the most candidates and maintaining one of the region's broadest organizational networks. Ebrahim led the party into the first regular BARMM parliamentary election on September 14, 2026, where it won 30 of the 80 seats, second to the BFP; on October 30, 2026 he lost the vote for Chief Minister to the BFP's Abdulraof Macacua, 27 to 51.",
       "leaders": [
         "Ahod 'Al-Haj Murad' Ebrahim (president / MILF chairman)",
         "Mohagher Iqbal (vice president)",
@@ -16,7 +16,7 @@
       "confidence": "high"
     },
     "BGC": {
-      "background": "The BARMM Grand Coalition (BGC) is a political alliance in the Bangsamoro Autonomous Region in Muslim Mindanao, formally launched on April 29, 2024 at Sarimanok Stadium in Marawi before a reported crowd of about 20,000. Built around traditional politicians and political families, it positions itself as an 'inclusive' alternative to the incumbent Moro Islamic Liberation Front-led regional government. Its member parties include the Bangsamoro People's Party of Basilan Representative Mujiv Hataman, Serbisyong Inklusibo–Alyansang Progresibo (SIAP) of Lanao del Sur Governor Mamintal 'Bombit' Adiong Jr., Al-Ittihad–UKB associated with Suharto 'Teng' Mangudadatu, and the Salaam party of Sulu Governor Sakur Tan, whom the coalition endorsed for Chief Minister. Accredited as a regional parliamentary political party, the BGC is contesting the Bangsamoro Parliament elections, which were postponed from 2025 to 2026.",
+      "background": "The BARMM Grand Coalition (BGC) is a political alliance in the Bangsamoro Autonomous Region in Muslim Mindanao, formally launched on April 29, 2024 at Sarimanok Stadium in Marawi before a reported crowd of about 20,000. Built around traditional politicians and political families, it positions itself as an 'inclusive' alternative to the incumbent Moro Islamic Liberation Front-led regional government. Its member parties include the Bangsamoro People's Party of Basilan Representative Mujiv Hataman, Serbisyong Inklusibo–Alyansang Progresibo (SIAP) of Lanao del Sur Governor Mamintal 'Bombit' Adiong Jr., Al-Ittihad–UKB associated with Suharto 'Teng' Mangudadatu, and the Salaam party of Sulu Governor Sakur Tan, whom the coalition endorsed for Chief Minister. Accredited as a regional parliamentary political party, the BGC contested the Bangsamoro Parliament election, postponed from 2025 to September 14, 2026, and won 15 of the 80 seats; on October 30, 2026 its second nominee, Amer Zaakaria Rakim, was elected Speaker, 51 to 27.",
       "leaders": [
         "Mujiv Hataman (BPP)",
         "Mamintal 'Bombit' Adiong Jr. (SIAP)",
@@ -28,7 +28,7 @@
       "confidence": "high"
     },
     "BAPA": {
-      "background": "The Bangsamoro Party (BAPA) is a BARMM regional party affiliated with the Muslimin Sema-led faction of the Moro National Liberation Front (MNLF), which since its 1996 peace agreement with Manila has split into rival wings. Launched on January 8, 2022 and tied to the MNLF's Executive Council of 15 (EC-15), it was billed as the first political party in the front's history. It is led by veteran MNLF figure Muslimin Sema, who also serves as the Bangsamoro government's labor minister and is a former Cotabato City mayor. The Commission on Elections accredited BAPA in November 2024 for the postponed May 2025 parliamentary polls, and it remains among the accredited major regional parties for the 2026 election, fielding Deputy Speaker Omar Yasser Sema — Muslimin Sema's son — as its first nominee.",
+      "background": "The Bangsamoro Party (BAPA) is a BARMM regional party affiliated with the Muslimin Sema-led faction of the Moro National Liberation Front (MNLF), which since its 1996 peace agreement with Manila has split into rival wings. Launched on January 8, 2022 and tied to the MNLF's Executive Council of 15 (EC-15), it was billed as the first political party in the front's history. It is led by veteran MNLF figure Muslimin Sema, who also serves as the Bangsamoro government's labor minister and is a former Cotabato City mayor. The Commission on Elections accredited BAPA in November 2024 for the postponed May 2025 parliamentary polls, and it was among the accredited major regional parties for the 2026 election, fielding Deputy Speaker Omar Yasser Sema — Muslimin Sema's son — as its first nominee.",
       "leaders": [
         "Muslimin Sema (MNLF-Sema faction)",
         "Omar Yasser Sema (chief-minister nominee)"
@@ -60,7 +60,7 @@
       "confidence": "medium"
     },
     "BEST": {
-      "background": "The Bangsamoro Empowerment and Social Transformation Party (BEST) is a regional parliamentary party contesting the first Bangsamoro Parliament election in the Bangsamoro Autonomous Region in Muslim Mindanao. It is led by president Al-Rashid Balt, who concurrently serves as director general of the Bangsamoro Ministry of Public Order and Safety and heads the party's slate as its top nominee. The Commission on Elections accredited BEST as one of nine 'major' regional parliamentary parties, a tier below the designated dominant majority (United Bangsamoro Justice Party) and dominant minority (Bangsamoro Federalist Party). It contests both proportional-representation and single-district seats with a full slate of 40 party-list nominees, and registered the highest number of women of any party — 19 female nominees, nearly half its slate.",
+      "background": "The Bangsamoro Empowerment and Social Transformation Party (BEST) is a regional parliamentary party contesting the first Bangsamoro Parliament election in the Bangsamoro Autonomous Region in Muslim Mindanao. It is led by president Al-Rashid Balt, who concurrently serves as director general of the Bangsamoro Ministry of Public Order and Safety and heads the party's slate as its top nominee. The Commission on Elections accredited BEST as one of nine 'major' regional parliamentary parties, a tier below the designated dominant majority (United Bangsamoro Justice Party) and dominant minority (Bangsamoro Federalist Party). It contested both proportional-representation and single-district seats with a full slate of 40 party-list nominees, and registered the highest number of women of any party — 19 female nominees, nearly half its slate.",
       "leaders": [
         "Al-Rashid Balt (president)"
       ],
@@ -70,7 +70,7 @@
       "confidence": "medium"
     },
     "ABOT": {
-      "background": "The Alliance of Bangsamoro Tri-People's Party (ABOT) is a regional parliamentary party contesting the first Bangsamoro Parliament election, set for September 14, 2026. It was among 13 regional parties that filed petitions for registration and accreditation with the Commission on Elections, which approved ABOT's bid. As its name signals, the party adopts a 'tri-people' framing invoking the region's three communities: Moro, Christian settlers, and non-Moro Indigenous (Lumad) peoples. Its party president is Samsodin C. Amella, who filed the party's petition and its manifestation of intent to participate. Contesting only the proportional-representation (party) seats rather than district or reserved contests, ABOT fielded 40 party nominees, 15 of them women.",
+      "background": "The Alliance of Bangsamoro Tri-People's Party (ABOT) is a regional parliamentary party that contested the first Bangsamoro Parliament election on September 14, 2026. It was among 13 regional parties that filed petitions for registration and accreditation with the Commission on Elections, which approved ABOT's bid. As its name signals, the party adopts a 'tri-people' framing invoking the region's three communities: Moro, Christian settlers, and non-Moro Indigenous (Lumad) peoples. Its party president is Samsodin C. Amella, who filed the party's petition and its manifestation of intent to participate. Contesting only the proportional-representation (party) seats rather than district or reserved contests, ABOT fielded 40 party nominees, 15 of them women.",
       "leaders": [
         "Samsodin C. Amella (president)"
       ],
@@ -98,7 +98,7 @@
       "confidence": "low"
     },
     "MORO_AKO": {
-      "background": "Moro Ako Party ('I Am A Moro Party') is a Marawi City-based regional political party in the Bangsamoro Autonomous Region in Muslim Mindanao, using green and gold as its colors. It presents itself as a vehicle for a younger, professional generation of Bangsamoro leaders — its nominees and members include lawyers, doctors, engineers and other professionals, along with student leaders and youth and women's organizations. The group is not entirely new to electoral politics: it previously ran nationally as 'OK Partylist' in the 2022 party-list election but won no seat. Accredited as a regional party by the Commission on Elections in 2024, it was the first regional party to formally file for the Bangsamoro parliamentary polls, submitting its documents on November 4, 2024. It contests the 2026 election in the party-representative (proportional-representation) category, led by its first nominee and chief-minister nominee, lawyer Najeeb Taib.",
+      "background": "Moro Ako Party ('I Am A Moro Party') is a Marawi City-based regional political party in the Bangsamoro Autonomous Region in Muslim Mindanao, using green and gold as its colors. It presents itself as a vehicle for a younger, professional generation of Bangsamoro leaders — its nominees and members include lawyers, doctors, engineers and other professionals, along with student leaders and youth and women's organizations. The group is not entirely new to electoral politics: it previously ran nationally as 'OK Partylist' in the 2022 party-list election but won no seat. Accredited as a regional party by the Commission on Elections in 2024, it was the first regional party to formally file for the Bangsamoro parliamentary polls, submitting its documents on November 4, 2024. It entered the 2026 election in the party-representative (proportional-representation) category, led by its first nominee and chief-minister nominee, lawyer Najeeb Taib, but COMELEC cancelled its registration and disqualified it with finality on September 12, 2026, two days before the vote; the 16,752 votes cast for it were set aside.",
       "leaders": [
         "Najeeb Taib (chief-minister nominee)"
       ],
@@ -108,7 +108,7 @@
       "confidence": "low"
     },
     "RAAYAT": {
-      "background": "The Bangsamoro Peoples' Democratic Party, also known as the Raayat Democratic Party (abbreviated 'Raayat'), is a regional political party established on August 7, 2020 in Zamboanga City and based in Lamitan, Basilan. It campaigns under the slogan 'Partido para sa lahat ng Bangsamoro' ('Party for all of Bangsamoro'). The party is led by president Jose Lorena, who serves as one of the deputy speakers of the Bangsamoro Parliament, with Nasser Mustafa as secretary-general. As an accredited regional parliamentary party — among the 13 on the tentative list published on May 13, 2026 — it is contesting the 2026 Bangsamoro Parliament election through proportional representation with a full slate of 40 nominees, and it put forward Nadia Lorena as its chief-minister nominee.",
+      "background": "The Bangsamoro Peoples' Democratic Party, also known as the Raayat Democratic Party (abbreviated 'Raayat'), is a regional political party established on August 7, 2020 in Zamboanga City and based in Lamitan, Basilan. It campaigns under the slogan 'Partido para sa lahat ng Bangsamoro' ('Party for all of Bangsamoro'). The party is led by president Jose Lorena, who serves as one of the deputy speakers of the Bangsamoro Parliament, with Nasser Mustafa as secretary-general. As an accredited regional parliamentary party — among the 13 on the tentative list published on May 13, 2026 — it contested the 2026 Bangsamoro Parliament election through proportional representation with a full slate of 40 nominees, and it put forward Nadia Lorena as its chief-minister nominee.",
       "leaders": [
         "Nadia Lorena (chief-minister nominee)"
       ],
@@ -128,7 +128,7 @@
       "confidence": "low"
     },
     "MUSHAWARA": {
-      "background": "The People's Consultative (Mushawara) Party is one of the accredited regional parliamentary parties contesting the September 14, 2026 Bangsamoro Parliament election, the region's first regular parliamentary polls. Its registered English name, 'People's Consultative Party', reflects the idea of consultation carried by the Arabic-derived term 'mushawara'. The party competes only in the proportional-representation contest for the 40 party-representative seats, fielding a full slate of 40 nominees headed by Alipikre Basher, 13 of them women. Its path to the ballot was uneven: the Commission on Elections initially dismissed its accreditation petition in late April 2026 for failing to meet a documentary requirement, but it was subsequently accredited and appears among the 13 parties on the tentative list published May 13, 2026. No detailed platform, founding history, or chief-minister preference was reported in accessible sources.",
+      "background": "The People's Consultative (Mushawara) Party was one of the accredited regional parliamentary parties in the September 14, 2026 Bangsamoro Parliament election, the region's first regular parliamentary polls. Its registered English name, 'People's Consultative Party', reflects the idea of consultation carried by the Arabic-derived term 'mushawara'. The party competed only in the proportional-representation contest for the 40 party-representative seats, fielding a full slate of 40 nominees headed by Alipikre Basher, 13 of them women. Its path to the ballot was uneven: the Commission on Elections initially dismissed its accreditation petition in late April 2026 for failing to meet a documentary requirement, but it was subsequently accredited and appears among the 13 parties on the tentative list published May 13, 2026. No detailed platform, founding history, or chief-minister preference was reported in accessible sources.",
       "leaders": [],
       "affiliation": "Regional parliamentary party",
       "source_url": "https://en.wikipedia.org/wiki/Nominees_in_the_2026_Bangsamoro_Parliament_election",
@@ -139,7 +139,7 @@
   "key_figures": [
     {
       "name": "Abdulraof Macacua",
-      "role": "Interim Chief Minister of BARMM (2025–present)",
+      "role": "Chief Minister of BARMM (interim from March 2025; elected by the Parliament on October 30, 2026)",
       "note": "Also known as 'Sammy Gambar'; chief of staff of the MILF's Bangsamoro Islamic Armed Forces and former Maguindanao del Norte governor. Appointed by President Marcos in March 2025, replacing Murad Ebrahim; the move triggered friction within the MILF.",
       "source_url": "https://pcij.org/2025/03/09/barmm-new-chief-minister/",
       "source_date": "2025-03-09",
@@ -148,7 +148,7 @@
     {
       "name": "Ahod 'Al-Haj Murad' Ebrahim",
       "role": "MILF chairman; UBJP president; former interim Chief Minister (2019–2025)",
-      "note": "Led the interim BTA government from 2019 until March 2025. He is UBJP's lead nominee and chief-minister aspirant; the marquee 2026 contest is widely framed as Ebrahim versus interim CM Macacua.",
+      "note": "Led the interim BTA government from 2019 until March 2025. He was UBJP's lead nominee and chief-minister candidate; the contest was widely framed as Ebrahim versus interim CM Macacua, and on October 30, 2026 Macacua won the Parliament's vote, 51 to 27.",
       "source_url": "https://www.manilatimes.net/2026/04/09/regions/showdown-for-chief-minister-shapes-up-between-ebrahim-and-macacua-in-1st-barmm-parliament-elections/2316423",
       "source_date": "2026-04-09",
       "confidence": "high"
@@ -220,7 +220,7 @@
     },
     {
       "topic": "Chief Minister selection",
-      "fact": "The Chief Minister is not directly elected by voters; the incoming 80-member Parliament chooses the Chief Minister from among its members, requiring a majority of 41. The 2026 contest is widely framed as a showdown between UBJP's Murad Ebrahim and interim CM Abdulraof Macacua, with the BARMM Grand Coalition as the main opposition bloc.",
+      "fact": "The Chief Minister is not directly elected by voters; the incoming 80-member Parliament chooses the Chief Minister from among its members, requiring a majority of 41. The 2026 contest was widely framed as a showdown between UBJP's Murad Ebrahim and interim CM Abdulraof Macacua; on October 30, 2026 the elected Parliament chose Macacua, 51 votes to 27.",
       "source_url": "https://www.manilatimes.net/2026/04/09/regions/showdown-for-chief-minister-shapes-up-between-ebrahim-and-macacua-in-1st-barmm-parliament-elections/2316423",
       "source_date": "2026-04-09",
       "confidence": "medium"
