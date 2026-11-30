@@ -22,7 +22,13 @@ Special Geographic Area's eight towns). Two guards keep the border honest:
 A project with no coordinates is placed by the one Bangsamoro town its
 description names, if an office that works in the region implemented it.
 Town names that also belong to places outside the region (Parang, Kapatagan,
-Tagoloan, Tuburan, Sultan Kudarat) never place a project on their own.
+Tagoloan, Tuburan, Sultan Kudarat) never place a project on their own, and
+Cotabato City is named only as "Cotabato City": a bare "Cotabato" is the
+province of Cotabato or a road (the Cotabato-Lanao Road). A town named only
+in a road's name ("Cotabato-Malabang-Lanao del Norte Road") does not place a
+project either: the road runs through other towns. A project that names
+Isabela City, outside the region, and no Bangsamoro town is left out, even
+though it also says "Basilan".
 
 Writes datasets/public-works/dpwh.json. Needs pyarrow (the copy is Parquet):
 
@@ -134,14 +140,38 @@ def locate(lon, lat):
 NAMES = sorted((k for k in by_key if k not in AMBIGUOUS and len(k) >= 4), key=len, reverse=True)
 
 
-def named_town(text):
-    """The one Bangsamoro town a description names, if exactly one area has it."""
+# A road named for the towns it joins: "Talitay-Maslabeng Road", "Maharlika
+# Highway (Cotabato-Malabang-Lanao del Norte Rd)". Up to four words a stop.
+SEG = r"[a-z.']+(?: [a-z.']+){0,3}"
+ROAD_NAME = re.compile(rf"{SEG}(?:\s*-\s*{SEG})+\s*(?:rd|road)\b", re.I)
+ISABELA_CITY = re.compile(r'\bisabela city\b', re.I)
+
+
+def towns_in(text):
+    """Every Bangsamoro town a stretch of text names, if exactly one area has it."""
     t = ' ' + re.sub(r'[^a-z0-9]+', ' ', text.lower()) + ' '
+    found = []
     for k in NAMES:
-        if f' {k} ' in t and len(by_key[k]) == 1:
-            area, town = by_key[k][0]
-            return area, town
-    return None
+        # The directory's key for Cotabato City is "cotabato"; only the city's full name names it.
+        phrase = 'cotabato city' if k == 'cotabato' else k
+        if f' {phrase} ' in t and len(by_key[k]) == 1:
+            found.append(by_key[k][0])
+            t = t.replace(f' {phrase} ', ' ')
+    return found
+
+
+def named_town(text):
+    """The one Bangsamoro town a description names, leaving out the towns a
+    road is named for."""
+    found = towns_in(ROAD_NAME.sub(' ', text))
+    return found[0] if found else None
+
+
+def road_town(text):
+    """The town a road is named for, when its name gives only one inside the
+    region ("Sibutu-Ligayan Road"). For a project with no point only."""
+    found = {town for m in ROAD_NAME.finditer(text) for town in towns_in(m.group(0))}
+    return found.pop() if len(found) == 1 else None
 
 
 def clean(name):
@@ -165,21 +195,25 @@ def num(v):
 table = pq.read_table(get(PARQUET, CACHE / 'all_details.parquet')).to_pylist()
 mirror = json.loads(urllib.request.urlopen(urllib.request.Request(MIRROR_API, headers=UA), timeout=60).read())
 
-projects, dropped = [], {'office outside, no Bangsamoro place named': 0, 'names a province outside': 0}
+projects, dropped = [], {'office outside, no Bangsamoro place named': 0, 'names a province outside': 0, 'names Isabela City and no Bangsamoro municipality': 0}
 for r in table:
     text = f"{r.get('description') or ''} {r.get('contractName') or ''}"
     office = r.get('province') or ''
     lat, lon = num(r.get('latitude')), num(r.get('longitude'))
     place, how = None, None
+    if ISABELA_CITY.search(text) and not named_town(text):
+        dropped['names Isabela City and no Bangsamoro municipality'] += 1
+        continue
     if lat is not None and lon is not None and 4.4 <= lat <= 8.4 and 119.2 <= lon <= 125.2:
         place = locate(lon, lat)
         how = 'coordinates'
         if place:
-            names_region = REGION_WORDS.search(text) or named_town(text)
+            bare = ROAD_NAME.sub(' ', text)  # a road's name is not where the project is
+            names_region = REGION_WORDS.search(bare) or named_town(text)
             if office not in OFFICES and place[0] != 'special-geographic-area' and not names_region:
                 dropped['office outside, no Bangsamoro place named'] += 1
                 continue
-            if ELSEWHERE.search(text) and not names_region:
+            if ELSEWHERE.search(bare) and not names_region:
                 dropped['names a province outside'] += 1
                 continue
             # A point is approximate and a description is written by the office that built it: the town it names wins.
@@ -188,9 +222,9 @@ for r in table:
                 how = 'both' if named == place else 'name'
                 place = named
     elif office in OFFICES:
-        place = named_town(text)
+        place = named_town(text) or road_town(text)
         how = 'name'
-        if place and ELSEWHERE.search(text):
+        if place and ELSEWHERE.search(ROAD_NAME.sub(' ', text)):
             place = None
     if not place:
         continue

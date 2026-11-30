@@ -132,8 +132,9 @@ export function WorksExplorer({
 								) : (
 									w.areaName
 								)}
-								{w.sourcePage ? ` · Act page ${w.sourcePage}` : ''}
+								{w.sourcePage ? ` · page ${w.sourcePage} of the Act’s PDF` : ''}
 							</p>
+							{w.note ? <p className='mt-1 text-[0.75rem] leading-5 text-[var(--ink-2)]'>{w.note}</p> : null}
 							{w.notice ? (
 								<p className='mt-2 text-[0.78125rem] leading-5 text-[var(--ink-2)]'>
 									Likely bid notice{' '}

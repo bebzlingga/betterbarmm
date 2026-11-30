@@ -45,9 +45,10 @@ export default async function PublicWorksHome({ searchParams }: { searchParams: 
 				/>
 				<p className='mt-10 max-w-[48rem] text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
 					A <strong className='font-semibold text-[var(--ink-2)]'>likely bid notice</strong> is a Ministry of Public Works
-					notice on PhilGEPS whose title shares the project&rsquo;s distinctive words, posted in its year or the next, for no
-					more than its amount. It is a lead to check, not a confirmed link. Sulu&rsquo;s projects are listed for the years it
-					was part of the region. DPWH&rsquo;s own contracts inside the region are on{' '}
+					notice on PhilGEPS whose title shares the project&rsquo;s distinctive words and kind of work, posted in its year or the
+					next, for no more than its amount. It is a lead to check, not a confirmed link. Sulu&rsquo;s projects are listed
+					through FY 2025, the last Act to fund them (Sec. 30). Page numbers are the page of the Act&rsquo;s PDF, not the number
+					printed on it. DPWH&rsquo;s own contracts inside the region are on{' '}
 					<a href='/dpwh' className='rule-link'>
 						DPWH projects
 					</a>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 		template: '%s / BetterBARMM Public Works',
 	},
 	description:
-		'Every road, bridge, water system and building the Bangsamoro budget has funded since FY 2020, where it is, what it cost, and the bid notice behind it.',
+		'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
 	/* Absolute, because everything below it is relative. Without a
 	   `metadataBase` the generated card resolves to a path rather than a URL,
 	   and a platform scraping the page has nothing to fetch — which is why a
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 		locale: 'en_PH',
 		title: 'BetterBARMM Public Works',
 		description:
-			'Every road, bridge, water system and building the Bangsamoro budget has funded since FY 2020, where it is, what it cost, and the bid notice behind it.',
+			'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
 	},
 
 	/* No canonical address here: anything the layout sets is inherited by
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 		card: 'summary_large_image',
 		title: 'BetterBARMM Public Works',
 		description:
-			'Every road, bridge, water system and building the Bangsamoro budget has funded since FY 2020, where it is, what it cost, and the bid notice behind it.',
+			'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
 	},
 }
 

@@ -22,6 +22,7 @@ export type Work = {
 	year: number
 	name: string
 	amount: number
+	/** The page of the Act's PDF it is printed on (not the page number printed on it). */
 	sourcePage: number | null
 	/** The heading the Act lists it under, e.g. "Lanao Del Sur I". */
 	heading: string
@@ -30,6 +31,8 @@ export type Work = {
 	areaName: string
 	town: { slug: string; name: string } | null
 	kinds: string[]
+	/** Where its placement needs saying, e.g. a name that gives no place. */
+	note: string | null
 	notice: { ref: string; title: string; date: string; budget: number | null; office: string; officeSlug: string } | null
 }
 
@@ -87,7 +90,7 @@ const towns = [
 	.sort((a, b) => b.name.length - a.name.length)
 
 /* ---- PhilGEPS: the Ministry of Public Works' notices that have titles ---- */
-type Notice = { ref: string; date: string; title: string; budget: number | null; office: string; officeSlug: string; words: Set<string> }
+type Notice = { ref: string; date: string; title: string; budget: number | null; office: string; officeSlug: string; words: Set<string>; kinds: string[] }
 
 const slugify = (name: string) =>
 	name
@@ -96,6 +99,8 @@ const slugify = (name: string) =>
 		.replace(/[^a-z0-9]+/g, '-')
 		.replace(/^-|-$/g, '')
 		.slice(0, 80)
+
+const kindsOf = (s: string) => KINDS.filter(([, re]) => re.test(s)).map(([k]) => k)
 
 const words = (s: string) => new Set((fold(s).match(/[a-z0-9]+/g) ?? []).filter((w) => w.length > 2 && !/^\d+$/.test(w)))
 
@@ -119,13 +124,20 @@ function readNotices(): Notice[] {
 				ref: n[c('ref')] as string,
 				date: n[c('date')] as string,
 				title: n[c('title')] as string,
-				budget: n[c('abc')] as number | null,
+				// A budget PhilGEPS leaves blank is unknown, not ₱0.
+				budget: (n[c('abc')] as number | null) || null,
 				office: raw.entities[e]!.name,
 				officeSlug: slugs[e]!,
 				words: words(n[c('title')] as string),
+				kinds: kindsOf(n[c('title')] as string),
 			}
 		})
 }
+
+/* The one row in seven Acts whose name places it nowhere: FY 2025's ₱520 million
+   "Installation of Solar Street Lights" (INF-0645). The Act prints it under its
+   Cotabato City heading, and it stays there, labelled. */
+const UNPLACED = new Set(['2025|Installation of Solar Street Lights'])
 
 type RawProject = { project: string; amount: number; source_page?: number }
 
@@ -152,6 +164,17 @@ export const works: Work[] = (() => {
 					// province), then any town anywhere.
 					const inHeading = (t: (typeof towns)[number]) =>
 						area === 'maguindanao' ? Boolean(t.area?.startsWith('maguindanao')) : area === null ? t.areaName === 'Sulu' : t.area === area
+					// The Act gives a project's location last ("Slope Protection, Pagayawan,
+					// Madalum" is in Madalum; Pagayawan is its barangay), so the last part of
+					// the name that names a municipality of its heading decides, before any
+					// longer name found earlier in it.
+					const located = text
+						.split(',')
+						.reverse()
+						// A municipality of the directory; a parent town (Midsayap for a Special
+						// Geographic Area barangay) only when nothing nearer is named.
+						.map((part) => towns.find((t) => inHeading(t) && t.slug && t.pattern.test(part)))
+						.find(Boolean) ?? towns.find((t) => inHeading(t) && t.pattern.test(text))
 					// Moved out of its heading only on the town the Act gives as its location,
 					// after the last comma ("…, Patikul"): a sitio called Parang is not Parang.
 					const tail = text.includes(',') ? text.slice(text.lastIndexOf(',') + 1) : ''
@@ -159,7 +182,7 @@ export const works: Work[] = (() => {
 					// Maguindanao heading it is Sulu's.
 					const cross = towns.filter((t) => t.pattern.test(tail))
 					const place =
-						towns.find((t) => inHeading(t) && t.pattern.test(text)) ??
+						located ??
 						(cross.length > 1 && !/maguindanao/i.test(group.province) ? cross.find((t) => t.areaName === 'Sulu') : undefined) ??
 						cross[0]
 					const town = place?.slug ? { slug: place.slug, name: place.name } : null
@@ -173,7 +196,10 @@ export const works: Work[] = (() => {
 						area: place ? place.area : area === 'maguindanao' ? null : area,
 						areaName: place?.areaName ?? areaName,
 						town,
-						kinds: KINDS.filter(([, re]) => re.test(p.project)).map(([k]) => k).slice(0, 2),
+						kinds: kindsOf(p.project).slice(0, 2),
+						note: UNPLACED.has(`${year}|${p.project.trim()}`)
+							? `Its name places it nowhere; the Act prints it under the ${group.province} heading, so it is counted there.`
+							: null,
 						notice: null,
 					})
 				}
@@ -191,12 +217,15 @@ export const works: Work[] = (() => {
 	for (const w of out) {
 		const mine = distinctive(words(w.name))
 		if (mine.size < 2) continue
+		const kinds = new Set(kindsOf(w.name))
 		let best: Notice | null = null
 		let score = 0
 		for (const n of new Set([...mine].flatMap((t) => byWord.get(t) ?? []))) {
 			const year = Number(n.date.slice(0, 4))
 			// Bid out in its own year or the next, for no more than its budget and not a sliver of it.
 			if (year !== w.year && year !== w.year + 1) continue
+			// The same kind of work: a water system is not a health station in the same barangay.
+			if (kinds.size && !n.kinds.some((k) => kinds.has(k))) continue
 			if (n.budget != null && (n.budget > w.amount * 1.1 || n.budget < w.amount * 0.5)) continue
 			const s = [...mine].filter((t) => n.words.has(t)).length / mine.size
 			if (s > score) [best, score] = [n, s]

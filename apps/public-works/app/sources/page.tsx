@@ -43,10 +43,14 @@ export default function SourcesPage() {
 				<section>
 					<h2 className={H2}>How each project is placed and typed</h2>
 					<p className={P}>
-						A project&rsquo;s town is the one its own name mentions, matched against the local government directory within
-						the province the Act lists it under. Before Maguindanao was split in 2022 the Acts list its two districts; their
-						projects are placed in Maguindanao del Norte or del Sur by town, and stay under &ldquo;Maguindanao&rdquo; where
-						no town is named. Its kind (road, bridge, water, flood control, building and so on) is read from the words of
+						A project&rsquo;s municipality is the one its own name gives as its location, matched against the local
+						government directory within the province the Act lists it under. The Act writes the location last (&ldquo;Slope
+						Protection, Pagayawan, Madalum&rdquo; is in Madalum, Pagayawan its barangay), so the last part of the name that
+						names a municipality decides. Before Maguindanao was split in 2022 the Acts list its two districts; their
+						projects are placed in Maguindanao del Norte or del Sur by municipality, and stay under &ldquo;Maguindanao&rdquo; where
+						none is named. One FY 2025 row, the ₱520 million &ldquo;Installation of Solar Street Lights&rdquo;, names no place at
+						all; the Act prints it under its Cotabato City heading, and it is counted there with a note saying so. Page numbers
+						are the page of the Act&rsquo;s PDF, not the number printed on it. Its kind (road, bridge, water, flood control, building and so on) is read from the words of
 						its name.
 					</p>
 				</section>
@@ -59,7 +63,8 @@ export default function SourcesPage() {
 						</a>
 						&rsquo;s PhilGEPS record, every Ministry of Public Works notice with a title. A notice is offered as a project&rsquo;s
 						likely notice when it shares at least four in five of the project&rsquo;s distinctive words (words that appear
-						in few project names, such as barangay and sitio names), was posted in the project&rsquo;s year or the next, and
+						in few project names, such as barangay and sitio names) and its kind of work (a road, a water system, a building),
+						was posted in the project&rsquo;s year or the next, and
 						its approved budget is between half and 110% of the project&rsquo;s amount. Only notices that reached an award,
 						or were posted on PhilGEPS&rsquo;s newer system, carry titles, so many projects that were bid out have no
 						match here. A match is a lead to check against the notice itself.
@@ -86,12 +91,16 @@ export default function SourcesPage() {
 					<h2 className={H2}>How a DPWH project is placed</h2>
 					<p className={P}>
 						The portal&rsquo;s &ldquo;province&rdquo; is the office that built a project, not where it is. A project is placed
-						in the Bangsamoro town its description names; failing that, in the town whose PSGC outline its map point falls in.
+						in the Bangsamoro municipality its description names; failing that, in the municipality whose PSGC outline its map
+						point falls in.
 						Points near a border are not trusted alone: a contract let by an office outside the region counts only when its
 						description names a place inside it, and one that names a province outside and nothing inside is left out
-						({Object.entries(dpwh.dropped).map(([why, n]) => `${n} ${why}`).join('; ')}). Town names that also belong to
+						({Object.entries(dpwh.dropped).map(([why, n]) => `${n} ${why}`).join('; ')}). Names that also belong to
 						places outside the region (Parang, Kapatagan, Tagoloan, Tuburan, Sultan Kudarat) never place a project on their
-						own. Each project says which way it was placed.
+						own; Cotabato City is placed only by its full name, since a bare &ldquo;Cotabato&rdquo; is the province of Cotabato or
+						a road. A municipality named only in a road&rsquo;s name (&ldquo;Cotabato-Malabang-Lanao del Norte Road&rdquo;) does
+						not move a project off its map point, and a project that names Isabela City, outside the region, and no Bangsamoro
+						municipality is left out even though it also says &ldquo;Basilan&rdquo;. Each project says which way it was placed.
 					</p>
 				</section>
 				<section>

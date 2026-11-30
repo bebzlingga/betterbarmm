@@ -31,7 +31,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
 						],
 					},
 				]}
-				blurb='Every road, bridge, water system and building the Bangsamoro budget has funded since FY 2020, where it is, what it cost, and the bid notice behind it.'
+				blurb='Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.'
 				note='Public works in the Bangsamoro'
 			/>
 		</div>
