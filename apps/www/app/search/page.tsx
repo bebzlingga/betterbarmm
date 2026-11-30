@@ -16,8 +16,8 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
 	return (
 		<main className='min-h-screen bg-[var(--paper)] text-[var(--ink)]'>
 			<SiteHeader />
-			<Masthead brand label='Search' lines={['Everything,', 'in one box.']} muted={[1]} size='display' />
-			<section className='bb-container dv-section'>
+			<Masthead brand label='Search' lines={['Everything,', 'in one box.']} muted={[1]} size='short' />
+			<section className='bb-container dv-section pt-12! md:pt-16!'>
 				<SiteSearch initial={q ?? ''} />
 			</section>
 			<GetInvolved />

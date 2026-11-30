@@ -1,6 +1,7 @@
 'use client'
 
 import {
+	ArrowDownIcon,
 	BedIcon,
 	CaretDownIcon,
 	CalendarCheckIcon,
@@ -70,6 +71,7 @@ export function Explorer({
 	const [kind, setKind] = useState<ExploreKind | null>((params.get('kind') as ExploreKind) || null)
 	const [area, setArea] = useState(params.get('area') ?? '')
 	const [query, setQuery] = useState(params.get('q') ?? '')
+	const [open, setOpen] = useState(false)
 
 	// Kept in the address bar without a navigation, so a filtered view can be shared.
 	const sync = (next: { kind?: ExploreKind | null; area?: string; q?: string }) => {
@@ -93,6 +95,10 @@ export function Explorer({
 		})
 	}, [places, kind, area, query])
 
+	const pop = open && !!query.trim()
+	const groups = new Map<string, CardPlace[]>()
+	if (pop) for (const p of shown) groups.set(p.kindLabel, [...(groups.get(p.kindLabel) ?? []), p])
+
 	const counts = useMemo(() => {
 		const out: Partial<Record<ExploreKind, number>> = {}
 		for (const p of places) if (!area || p.area === area) for (const k of [p.kind, ...p.also]) out[k] = (out[k] ?? 0) + 1
@@ -105,7 +111,18 @@ export function Explorer({
 			{/* ---- The header in the Discover look (user decision): the region's photographs turning under the navigation, the
 			    words centred over them, and the search as a white pill with the area beside it. ---- */}
 			<PageHero photos={photos} kicker={hero.kicker} title={hero.title} lede={hero.lede} center>
-				<form role='search' onSubmit={(e) => e.preventDefault()} className='mx-auto mt-9 w-full max-w-2xl'>
+				<form
+					role='search'
+					data-pop={pop || undefined}
+					onSubmit={(e) => {
+						e.preventDefault()
+						setOpen(false)
+					}}
+					onFocus={() => setOpen(true)}
+					onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setOpen(false)}
+					onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}
+					className='relative z-10 mx-auto mt-9 w-full max-w-2xl'
+				>
 					<span className='flex h-16 items-center gap-3 rounded-full bg-white pl-6 pr-2 text-[#191713] shadow-[0_24px_48px_-24px_rgba(0,0,0,0.7)]'>
 						<MagnifyingGlassIcon size={20} className='shrink-0 text-[#5c574c]' aria-hidden='true' />
 						<label htmlFor='travel-search' className='sr-only'>
@@ -160,6 +177,44 @@ export function Explorer({
 							<CaretDownIcon size={15} weight='bold' className='pointer-events-none absolute right-4 text-[#5c574c]' aria-hidden='true' />
 						</span>
 					</span>
+					{/* The matches float under the box as you type, grouped by kind (user decision); the cards below follow too. */}
+					{pop ? (
+						<div className='absolute inset-x-0 top-full mt-3 max-h-[min(30rem,62svh)] overflow-y-auto rounded-[1.5rem] bg-white p-2 text-left text-[#191713] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)] [scrollbar-width:thin]'>
+							{groups.size ? (
+								<>
+									{[...groups].map(([label, ps]) => (
+										<section key={label} className='py-1.5'>
+											<h2 className='px-4 pb-1 pt-2 font-[family-name:var(--font-display)] text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-[#8a2418]'>{label}</h2>
+											<ul>
+												{ps.slice(0, 4).map((p) => (
+													<li key={p.slug}>
+														<Link href={`/places/${p.slug}`} className='block rounded-xl px-4 py-2 hover:bg-[#f1ede6] focus:bg-[#f1ede6] focus:outline-none'>
+															<span className='block truncate text-[0.9375rem] font-semibold leading-6'>{p.name}</span>
+															<span className='block truncate text-[0.78125rem] text-[#5c574c]'>
+																{p.municipality}, {p.areaName}
+															</span>
+														</Link>
+													</li>
+												))}
+											</ul>
+										</section>
+									))}
+									<button
+										type='button'
+										onClick={() => {
+											setOpen(false)
+											document.getElementById('places')?.scrollIntoView({ behavior: 'smooth' })
+										}}
+										className='mt-1 flex w-full cursor-pointer items-center justify-end gap-1.5 rounded-xl border-t border-[#ece7dd] px-4 py-3 text-[0.8125rem] font-semibold text-[#8a2418] hover:bg-[#f1ede6]'
+									>
+										All {shown.length} {shown.length === 1 ? 'place' : 'places'} <ArrowDownIcon size={13} weight='bold' aria-hidden='true' />
+									</button>
+								</>
+							) : (
+								<p className='px-4 py-3 text-[0.875rem] text-[#5c574c]'>No places match.</p>
+							)}
+						</div>
+					) : null}
 				</form>
 				{WAYS_IN.length ? (
 					<nav aria-label='Plan the trip' className='mt-6 flex flex-wrap justify-center gap-2'>
@@ -205,7 +260,7 @@ export function Explorer({
 			</div>
 
 			{/* ---- The places ---- */}
-			<section className='bb-container pb-24 pt-14 lg:pb-32 lg:pt-16'>
+			<section id='places' className='bb-container scroll-mt-28 pb-24 pt-14 lg:pb-32 lg:pt-16'>
 				{/* The count is not shown (user decision); a screen reader still hears it change. */}
 				<p aria-live='polite' className='sr-only'>
 					{shown.length} of {places.length} places

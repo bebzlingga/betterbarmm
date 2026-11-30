@@ -1099,7 +1099,11 @@
   --paper-2: rgba(255, 255, 255, 0.08);
 }
 .dv-hero-tall { min-height: clamp(38rem, 96svh, 60rem); }
+/* While a search's results float under its box, the header lets them hang over the page below (each photograph
+   clips its own zoom instead). */
+.dv-hero:has([data-pop]) { overflow: visible; z-index: 30; }
 .dv-slide {
+  overflow: hidden;
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -1395,6 +1399,9 @@ a.tv-card:hover {
 /* A little more air in the crimson headers (user decision): above the words and below what they carry. */
 .dv-hero-plain > .bb-container { padding-top: calc(var(--tv-nav-h) + 4.75rem); padding-bottom: 5rem; }
 @media (min-width: 768px) { .dv-hero-plain:not(.dv-hero-center) > .bb-container { padding-bottom: 6.75rem; } }
+/* Only as tall as its words: the search page, whose box sits right under it (user decision). */
+.dv-hero.dv-hero-short { min-height: 0; }
+.dv-hero.dv-hero-short > .bb-container { padding-bottom: 4rem; }
 
 /* ---- Dropdowns in the travel look (user decision): the estate's Select (@betterbarmm/editorial, shared with the other
    workspaces, so restyled here for this site only) as a rounded pill like the search, its label a small display-face

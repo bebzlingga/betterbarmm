@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import { CARD } from './_lib/seo'
-import { AddressBookIcon, ArrowRightIcon, CoinsIcon, CompassIcon, MagnifyingGlassIcon } from '@phosphor-icons/react/ssr'
+import { AddressBookIcon, ArrowRightIcon, CoinsIcon, CompassIcon } from '@phosphor-icons/react/ssr'
 import Link from 'next/link'
 import { DiscoverGrid } from './_components/chapter-grid'
 import { DiscoverMarquee } from './_components/discover-marquee'
 import { SectionHead } from './_components/masthead'
 import { SiteHeader } from './_components/site-header'
 import { PhotoHero } from './_components/photo-hero'
+import { HomeSearch } from './_components/home-search'
 import { Directory } from './_components/directory'
 import { ExplainerFeature } from './_components/explainer-card'
 import { GetInvolved } from './_components/get-involved'
@@ -87,25 +88,7 @@ export default async function HomePage() {
 				}
 				lede='Bills, budgets, elections, procurement and every local government in the region, readable and traced back to the source.'
 			>
-				<form action='/search' role='search' className='mx-auto mt-9 w-full max-w-2xl'>
-					<span className='flex h-16 items-center gap-3 rounded-full bg-white pl-6 pr-2 text-[#191713] shadow-[0_24px_48px_-24px_rgba(0,0,0,0.7)]'>
-						<MagnifyingGlassIcon size={20} className='shrink-0 text-[#5c574c]' aria-hidden='true' />
-						<label className='sr-only' htmlFor='home-search'>
-							Search BetterBARMM
-						</label>
-						<input
-							id='home-search'
-							name='q'
-							type='search'
-							autoComplete='off'
-							placeholder='A bill, a town, a budget line, an official…'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
-						/>
-						<button type='submit' className='h-12 shrink-0 cursor-pointer rounded-full bg-[#8f2328] px-6 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition hover:brightness-110'>
-							Search
-						</button>
-					</span>
-				</form>
+				<HomeSearch />
 				<nav aria-label='Ways in' className='mt-6 flex flex-wrap justify-center gap-2'>
 					{[
 						{ href: 'https://budget.betterbarmm.com', label: 'The Budget workspace', icon: CoinsIcon },

@@ -62,6 +62,7 @@ export function PhotoHero({
 	lede,
 	center = false,
 	tall = false,
+	short = false,
 	aside,
 	showPhotos = false,
 	side,
@@ -79,6 +80,8 @@ export function PhotoHero({
 	center?: boolean
 	/** Nearly the first screen, as the front page's is. */
 	tall?: boolean
+	/** Only as tall as its words. */
+	short?: boolean
 	/** Beside the kicker and title, on their left: a seal or a logo. */
 	aside?: React.ReactNode
 	children?: React.ReactNode
@@ -90,7 +93,7 @@ export function PhotoHero({
 		(n > 1 ? { '--i': i, '--n': n, ...(n < 4 ? { animationName: `dv-fade-${n}` } : {}) } : { animation: 'none', opacity: 1 }) as React.CSSProperties
 
 	return (
-		<header className={`dv-hero ${tall ? 'dv-hero-tall' : ''} ${center ? 'dv-hero-center' : ''} ${shown.length ? '' : `dv-hero-plain ${BRAND_HEAD}`}`}>
+		<header className={`dv-hero ${tall ? 'dv-hero-tall' : ''} ${short ? 'dv-hero-short' : ''} ${center ? 'dv-hero-center' : ''} ${shown.length ? '' : `dv-hero-plain ${BRAND_HEAD}`}`}>
 			{shown.length ? null : <HeroPattern />}
 			{shown.map((p, i) => (
 				<figure key={p.source} className='dv-slide' style={turn(i)}>

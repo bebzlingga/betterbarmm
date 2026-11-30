@@ -37,8 +37,8 @@ type MastheadProps = {
    */
   scrollTo?: string
   scrollLabel?: string
-  /** The headline's type step. `display` is the front page's size. */
-  size?: 'display-md' | 'display'
+  /** The headline's type step. `display` is the front page's size; `short` keeps the band only as tall as its words. */
+  size?: 'display-md' | 'display' | 'short'
   /** Extra classes on the headline, for a step between the two sizes. */
   headlineClassName?: string
   /** Paint the band in the brand crimson, as the front page's masthead is. */
@@ -74,6 +74,7 @@ export function Masthead({
       photos={photos ?? photosFor(lines.join(' '))}
       kicker={label}
       tall={size === 'display'}
+      short={size === 'short'}
       aside={aside}
       title={lines.map((line, i) => (
         <span key={i} className={muted.includes(i) ? 'text-white/55' : undefined}>

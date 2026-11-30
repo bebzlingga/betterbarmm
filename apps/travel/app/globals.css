@@ -465,9 +465,13 @@ a.tv-card:hover {
   background: #10161b;
   color: #fff;
 }
+/* While the search's results float under its box, the header lets them hang over the page below (each photograph
+   clips its own zoom instead). */
+.dv-hero:has([data-pop]) { overflow: visible; z-index: 30; }
 .dv-slide {
   position: absolute;
   inset: 0;
+  overflow: hidden;
   z-index: -2;
   margin: 0;
   opacity: 0;
