@@ -13,10 +13,12 @@ import {
 	type StatusTone,
 } from './labels'
 import {
+	getActForBill,
 	getOfficialBill,
 	getOfficialBillForAct,
 	getOfficialMeasure,
 	getOfficialMeasuresByCategory,
+	getOfficialMeasuresMeta,
 } from './official-measures'
 import { getJournals } from './journal-data'
 
@@ -147,6 +149,8 @@ export type LegislationRecord = {
 
 	/** Relations between measures. */
 	originBillNumber?: number
+	/** Every bill an act names as its origin, for a consolidated act; empty for a BTA1 act. */
+	originBillNumbers?: number[]
 	becameActNumber?: number
 	amendsBaa: number[]
 	amendedByBaa: number[]
@@ -842,10 +846,21 @@ function loadActs(): LegislationRecord[] {
 			// for the rest of what has been captured. Resolved here rather than
 			// further down because the authors below are read off it.
 			const officialAct = getOfficialMeasure('acts', number)
-			const originBillNumber = parseMeasureNumber(relations?.origin_bill)
-			const originBill = originBillNumber
-				? getOfficialBill(originBillNumber)
-				: getOfficialBillForAct(number)
+			// The bills index holds the Transition Authority's second series only, numbered from 1 again in
+			// September 2022. A BTA1 act's origin bill ("Bill 7" for the flag) is a different measure from the
+			// index's Bill 7, so it is neither looked up nor linked.
+			const isFirstSeries = clean(basic.enacting_parliament).toUpperCase() === 'BTA1'
+			const capturedOrigin = isFirstSeries ? undefined : parseMeasureNumber(relations?.origin_bill)
+			const originBill = isFirstSeries
+				? undefined
+				: capturedOrigin
+					? getOfficialBill(capturedOrigin)
+					: getOfficialBillForAct(number)
+			const originBillNumber = capturedOrigin ?? originBill?.number
+			// Every bill a consolidated act names ("Parliament Bills 270 and 281"), so each links to it.
+			const originBillNumbers = isFirstSeries
+				? []
+				: [...new Set([...(clean(relations?.origin_bill).match(/\d+/g) ?? []).map(Number), ...(originBillNumber ? [originBillNumber] : [])])]
 			const capturedPrincipals = cleanArray(raw.authors_and_sponsors?.principal_authors)
 			const indexedPrincipals = officialAct?.principalAuthors ?? []
 			const legacyPrincipals = cleanArray(legacy?.principal_authors)
@@ -897,7 +912,8 @@ function loadActs(): LegislationRecord[] {
 				principalAuthors,
 				coAuthors,
 				isCabinetMeasure: isCabinetAuthor([...principalAuthors, ...coAuthors]),
-				originBillNumber: originBillNumber ?? originBill?.number,
+				originBillNumber,
+				originBillNumbers,
 				amendsBaa: parseMeasureNumbers(relations?.amends),
 				amendedByBaa: parseMeasureNumbers(relations?.amended_by),
 				repeals: clean(relations?.repeals) || undefined,
@@ -997,7 +1013,7 @@ function loadBills(actsByOriginBill: Map<number, number>): LegislationRecord[] {
 				principalAuthors,
 				coAuthors,
 				isCabinetMeasure: isCabinetAuthor([...principalAuthors, ...coAuthors]),
-				becameActNumber: actsByOriginBill.get(number),
+				becameActNumber: actsByOriginBill.get(number) ?? getActForBill(number),
 				amendsBaa: parseMeasureNumbers(raw.related_legislation?.amends),
 				amendedByBaa: [],
 				repeals: clean(raw.related_legislation?.repeals) || undefined,
@@ -1099,7 +1115,7 @@ function loadIndexedBills(
 				coAuthors: measure.coAuthors,
 				isCabinetMeasure: isCabinetAuthor(authors),
 				becameActNumber:
-					actsByOriginBill.get(measure.number) ?? parseMeasureNumber(measure.becameAct),
+					actsByOriginBill.get(measure.number) ?? getActForBill(measure.number),
 				amendsBaa: [],
 				amendedByBaa: [],
 				keyEffects: [],
@@ -1140,7 +1156,8 @@ function loadAdoptedResolutions(): LegislationRecord[] {
 				number,
 				clean(basic.official_title),
 			)
-			const status = describeStatus(clean(basic.current_status, 'Adopted'))
+			// Captured files shout "ADOPTED" where the index says "Adopted"; one status, one filter option.
+			const status = describeStatus(clean(basic.current_status, 'Adopted').replace(/^ADOPTED$/, 'Adopted'))
 			const split = splitTags(raw.impact?.impact_tags)
 			const types = split.types
 
@@ -1355,7 +1372,7 @@ const allRecords: Record<CategorySlug, LegislationRecord[]> = (() => {
 	// whole registry, so build the inverse index before parsing bills.
 	const actsByOriginBill = new Map<number, number>()
 	for (const act of acts) {
-		if (act.originBillNumber) actsByOriginBill.set(act.originBillNumber, act.number)
+		for (const bill of act.originBillNumbers ?? []) actsByOriginBill.set(bill, act.number)
 	}
 
 	const capturedAdopted = loadAdoptedResolutions()
@@ -1411,44 +1428,168 @@ function buildOptions(
 	)
 }
 
-const DATASET_COVERAGE: Record<CategorySlug, string> = {
-	acts: 'BAA 1–94 (2019–2026), complete',
-	bills: 'Bills 1–476 (2019 – Oct 2026), all accounted for: 465 read in full, 11 written from their titles',
-	resolutions: 'Every resolution Parliament lists — 578 adopted and 822 proposed',
-	'adopted-resolutions': 'Resolutions 1–578, all accounted for: 576 read in full, 2 written from their titles',
-	'proposed-resolutions': 'All 822 proposed resolutions Parliament lists, numbered up to 829 (Jun 2022 – Oct 2026), all accounted for: 718 read in full, 104 written from their titles',
-	journal: 'All 52 published journals (Mar 2019 – Mar 2023), read in full',
-	irr: 'Not yet captured',
+/* ============================================================
+   Coverage and gaps, counted from the records
+
+   Every figure below is counted from what the registry holds, so a refreshed
+   index moves the notes with it. Only what a count cannot know is written out:
+   why a document is missing, or which index row Parliament crossed.
+   ============================================================ */
+
+const MONTH_YEAR = new Intl.DateTimeFormat('en', { month: 'short', year: 'numeric', timeZone: 'UTC' })
+const monthYear = (iso: string) => MONTH_YEAR.format(new Date(`${iso}T00:00:00Z`))
+
+/** "Sep 2022 – Oct 2026", from the records' own dates. */
+function dateSpan(dates: string[]): string {
+	const sorted = dates.filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date)).sort()
+	return sorted.length ? `${monthYear(sorted[0]!)} – ${monthYear(sorted.at(-1)!)}` : 'undated'
 }
 
-const RESOLUTION_GAPS = [
-	'The two lists are read together here, so a resolution that was filed and later adopted appears twice — once on each roll, as Parliament lists it. The adopted/proposed filter separates them.',
-	'Every resolution Parliament lists is here. 576 of the 578 adopted ones have been read as documents; Nos. 265 and 550 have no PDF on Parliament’s site, so their entries are written from their titles and say so. No. 230’s posted PDF stops before its resolving clauses, and its reading says so. Of the proposed ones, the 104 with no document have entries written from their titles; the 718 with a PDF have been read as documents.',
-	'The proposed index lists 822 resolutions numbered up to 829. Nos. 781–784, 792, 793 and 826 are not published anywhere on Parliament’s site. Parliament’s homepage counter says 825; its own list has 822.',
-]
+/** "Nos. 781–784, 792 and 793": runs of 3 or more as a range. */
+function numberList(numbers: number[]): string {
+	const sorted = [...new Set(numbers)].sort((x, y) => x - y)
+	const parts: string[] = []
+	for (let i = 0; i < sorted.length; ) {
+		let j = i
+		while (j + 1 < sorted.length && sorted[j + 1] === sorted[j]! + 1) j++
+		if (j - i >= 2) parts.push(`${sorted[i]}–${sorted[j]}`)
+		else for (let k = i; k <= j; k++) parts.push(String(sorted[k]))
+		i = j + 1
+	}
+	const joined = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : (parts[0] ?? '')
+	return `${sorted.length === 1 ? 'No.' : 'Nos.'} ${joined}`
+}
 
-const DATASET_GAPS: Record<CategorySlug, string[]> = {
-	resolutions: RESOLUTION_GAPS,
-	acts: [
-		'Author metadata is available only for acts covered by the earlier hand-compiled catalog (BAA 1–89).',
-		'Parliament’s acts index repeats BAA 93’s title under BAA 94. The enacted text shows BAA 94 is the Pilgrimage Leave Act of 2026, and that is what is shown here.',
-	],
-	bills: [
-		'Every bill Parliament lists is here — all 476 — and 465 have been read as documents. Parliament’s homepage counter still says 475; its own list has 476. The other 11 have no readable document: Nos. 113, 125, 212, 307, 311, 313, 317, 318 and 361 have no PDF on Parliament’s site, and the pages for Nos. 115 and 154 link another measure’s PDF. Each of those 11 has an entry written from its title and index record, which says so in its first line.',
-		'Parliament’s index lists No. 323 twice; the second row is a stale copy of its own page. The first row, the live one, is shown, and the bill is counted once.',
-	],
-	'adopted-resolutions': [
-		'576 of the 578 adopted resolutions have been read as documents. Nos. 265 and 550 have no PDF on Parliament’s site, so their entries are written from their titles and say so. No. 230’s posted PDF stops before its resolving clauses, and its reading says so.',
-	],
-	'proposed-resolutions': [
-		'Every record carries what Parliament’s index publishes — number, title, status, authors, sitting, and history. 104 of the 822 have no document on Parliament’s site; each of those has an entry written from its title and index record, which says so in its first line. The other 718 have been read as documents.',
-		'The index lists 822 resolutions numbered up to 829. Nos. 781–784, 792, 793 and 826 are not published anywhere on Parliament’s site, which is why its homepage counter (825) and its list (822) disagree.',
-		'A resolution that has since been adopted appears here as filed and again under Adopted Resolutions, which is how Parliament lists them.',
-	],
-	journal: [
-		'Parliament has published no journal since Journal No. 22 of March 2023, and the published series has gaps within each Parliament.',
-	],
-	irr: ['Implementing rules for enacted acts have not been captured.'],
+/** How far a roll has been read: from its own documents, from its titles, or not yet. */
+function readTally(records: LegislationRecord[]) {
+	return {
+		total: records.length,
+		max: records.reduce((max, record) => Math.max(max, record.number), 0),
+		read: records.filter((record) => record.reading && record.reading.basis !== 'title').length,
+		fromTitle: records.filter((record) => record.reading?.basis === 'title').map((record) => record.number),
+		unread: records.filter((record) => !record.reading).map((record) => record.number),
+		missing: (() => {
+			const held = new Set(records.map((record) => record.number))
+			const max = records.reduce((m, record) => Math.max(m, record.number), 0)
+			return Array.from({ length: max }, (_, i) => i + 1).filter((n) => !held.has(n))
+		})(),
+		span: dateSpan(records.map((record) => record.dateIso ?? '')),
+	}
+}
+
+type Tally = ReturnType<typeof readTally>
+
+const readPhrase = (tally: Tally) =>
+	[
+		`${tally.read} read in full`,
+		tally.fromTitle.length ? `${tally.fromTitle.length} written from their titles` : '',
+		tally.unread.length ? `${tally.unread.length} not yet read (${numberList(tally.unread)})` : '',
+	]
+		.filter(Boolean)
+		.join(', ')
+
+/** " Nos. 579–582 are on the index but not yet read; …" — leading space, or empty when all are read. */
+const unreadNote = (tally: Tally) =>
+	tally.unread.length
+		? ` ${numberList(tally.unread)} ${tally.unread.length === 1 ? 'is' : 'are'} on the index but not yet read; ${tally.unread.length === 1 ? 'its entry carries' : 'their entries carry'} what the index publishes and nothing more.`
+		: ''
+
+function coverageFor(slug: CategorySlug): string {
+	const records = allRecords[slug]
+	switch (slug) {
+		case 'acts': {
+			const years = records.map((record) => record.year).filter((year) => /^\d{4}$/.test(year)).sort()
+			const tally = readTally(records)
+			return `BAA 1–${tally.max} (${years[0]}–${years.at(-1)})${tally.missing.length ? `, ${numberList(tally.missing)} missing` : ', complete'}`
+		}
+		case 'bills': {
+			const tally = readTally(records)
+			return `Bills 1–${tally.max}, the Transition Authority’s second series (${tally.span}): ${readPhrase(tally)}`
+		}
+		case 'resolutions':
+			return `Every resolution Parliament lists — ${allRecords['adopted-resolutions'].length} adopted and ${allRecords['proposed-resolutions'].length} proposed`
+		case 'adopted-resolutions': {
+			const tally = readTally(records)
+			return `Resolutions 1–${tally.max} (${tally.span}): ${readPhrase(tally)}`
+		}
+		case 'proposed-resolutions': {
+			const tally = readTally(records)
+			return `All ${tally.total} proposed resolutions Parliament lists, numbered up to ${tally.max} (${tally.span}): ${readPhrase(tally)}`
+		}
+		case 'journal': {
+			const journals = getJournals()
+			return `All ${journals.length} published journals (${dateSpan(journals.flatMap((journal) => journal.dates))}), read in full`
+		}
+		default:
+			return 'Not yet captured'
+	}
+}
+
+function adoptedGap(): string {
+	const tally = readTally(allRecords['adopted-resolutions'])
+	return [
+		`${tally.read} of the ${tally.total} adopted resolutions have been read as documents.`,
+		tally.fromTitle.length
+			? `${numberList(tally.fromTitle)} ${tally.fromTitle.length === 1 ? 'has' : 'have'} no PDF on Parliament’s site, so ${tally.fromTitle.length === 1 ? 'its entry is written from its title and says' : 'their entries are written from their titles and say'} so.`
+			: '',
+		'No. 230’s posted PDF stops before its resolving clauses, and its reading says so.',
+		unreadNote(tally).trim(),
+	]
+		.filter(Boolean)
+		.join(' ')
+}
+
+function proposedGaps(): string[] {
+	const tally = readTally(allRecords['proposed-resolutions'])
+	return [
+		`Every record carries what Parliament’s index publishes — number, title, status, authors, sitting, and history. ${tally.read} of the ${tally.total} have been read as documents. ${tally.fromTitle.length} have no document on Parliament’s site; each of those has an entry written from its title and index record, which says so in its first line.${unreadNote(tally)}`,
+		`The index lists ${tally.total} resolutions numbered up to ${tally.max}.${tally.missing.length ? ` ${numberList(tally.missing)} ${tally.missing.length === 1 ? 'is' : 'are'} not published anywhere on Parliament’s site.` : ''}`,
+	]
+}
+
+function gapsFor(slug: CategorySlug): string[] {
+	switch (slug) {
+		case 'resolutions':
+			return [
+				'The two lists are read together here, so a resolution that was filed and later adopted appears twice — once on each roll, as Parliament lists it. The adopted/proposed filter separates them.',
+				adoptedGap(),
+				...proposedGaps(),
+			]
+		case 'acts': {
+			const acts = allRecords.acts
+			const cabinetOnly = acts.filter((record) => record.authors.length > 0 && record.authors.every((name) => CABINET_AUTHOR.test(name.trim()))).length
+			const unauthored = acts.filter((record) => record.authors.length === 0).map((record) => record.number)
+			const firstSeries = acts.filter((record) => record.era === parliamentLabel('BTA1')).map((record) => record.number)
+			return [
+				`Authors come from Parliament’s acts index, which names them for ${unauthored.length ? `all but ${numberList(unauthored).replace(/^Nos?\. /, 'BAA ')}` : 'every act'}; ${cabinetOnly} of the ${acts.length} are credited to the Government of the Day alone.`,
+				firstSeries.length
+					? `${numberList(firstSeries).replace(/^Nos?\. /, 'BAA ')} were passed by the first Transition Authority, whose bills were numbered in a series of their own. Parliament’s bills index starts again at Bill 1 in September 2022, so those acts are not linked to a bill here, and their passage is dated only at ratification.`
+					: '',
+			].filter(Boolean)
+		}
+		case 'bills': {
+			const tally = readTally(allRecords.bills)
+			return [
+				`Every bill in Parliament’s index of the Transition Authority’s second series is here — all ${tally.total}, filed ${tally.span} — and ${tally.read} have been read as documents. Since the First Parliament convened on 30 October 2026, Parliament’s site no longer lists these bills as live; each shows the last stage the index recorded.`,
+				tally.fromTitle.length
+					? `${numberList(tally.fromTitle)} have no readable document on Parliament’s site: most have no PDF, and the pages for Nos. 115 and 154 link another measure’s PDF. Each has an entry written from its title and index record, which says so in its first line.${unreadNote(tally)}`
+					: '',
+				'Parliament’s index gives No. 97 the title and authors of No. 100, the Datu Alawaddin T. Bandon, Sr. Memorial Hospital bill. Its own link and its filed PDF are a revenue-sharing bill by MP Baintan Adil-Ampatuan, and that is what is shown here.',
+				'Parliament’s index lists No. 323 twice; the second row is a stale copy of its own page. The first row, the live one, is shown, and the bill is counted once.',
+			].filter(Boolean)
+		}
+		case 'adopted-resolutions':
+			return [adoptedGap()]
+		case 'proposed-resolutions':
+			return [
+				...proposedGaps(),
+				'A resolution that has since been adopted appears here as filed and again under Adopted Resolutions, which is how Parliament lists them.',
+			]
+		case 'journal':
+			return ['Parliament has published no journal since Journal No. 22 of March 2023, and the published series has gaps within each Parliament.']
+		default:
+			return ['Implementing rules for enacted acts have not been captured.']
+	}
 }
 
 /** How each source list is named where records from several are read together. */
@@ -1474,10 +1615,10 @@ export function getDataset(slug: CategorySlug): LegislationDataset {
 		metadata: {
 			datasetName: `${category.officialLabel} — Bangsamoro Legislative Registry`,
 			generatedAt: GENERATED_AT,
-			coverage: DATASET_COVERAGE[slug],
+			coverage: coverageFor(slug),
 			recordCount: records.length,
 			scopeNote: category.description,
-			knownGaps: DATASET_GAPS[slug],
+			knownGaps: gapsFor(slug),
 			sourceUrl: category.sourceUrl,
 		},
 		records,
@@ -1586,11 +1727,11 @@ export function getRecordNumbers(category: CategorySlug): number[] {
 export type RegistryScale = {
 	/** Every act, bill and resolution Parliament publishes an index for. */
 	listed: number
-	/** Measures read from their own documents, section by section. */
+	/** Measures read from their own documents, section by section — not the ones written from a title. */
 	read: number
 	/** Earliest and latest year carried by any record, e.g. "2019-2026". */
 	years: string
-	/** The date the registry was last rebuilt from source. */
+	/** The latest date Parliament's indexes were read. */
 	compiledOn: string
 }
 
@@ -1603,9 +1744,9 @@ export function getRegistryScale(): RegistryScale {
 
 	return {
 		listed: records.length,
-		read: records.filter((record) => record.reading).length,
+		read: records.filter((record) => record.reading && record.reading.basis !== 'title').length,
 		years: years.length > 0 ? `${years[0]}\u2013${years[years.length - 1]}` : '',
-		compiledOn: GENERATED_AT,
+		compiledOn: getOfficialMeasuresMeta().generatedAt,
 	}
 }
 

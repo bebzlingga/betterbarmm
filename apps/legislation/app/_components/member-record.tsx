@@ -85,20 +85,26 @@ function NoMeasures({
 	credited: number
 	total: number
 }) {
-	// A Member first elected in 2026 has filed nothing because they have not
-	// sat yet — not because the registry is missing their record.
+	// A Member first elected in 2026 has no Transition Authority record, and the
+	// First Parliament's measures are not linked to profiles yet.
 	if (member.elected && member.phases.length === 1) {
 		return (
 			<div className='tv-wash rounded-[var(--dv-r)] p-7 sm:p-10'>
-				<span className='badge badge-plain badge-idle'>Takes office 30 October 2026</span>
+				<span className='badge badge-plain badge-idle'>In office from 30 October 2026</span>
 				<h3 className='mt-4 max-w-2xl text-xl font-semibold leading-snug sm:text-2xl'>
-					Nothing filed yet — this Parliament has not sat.
+					No measures linked here yet.
 				</h3>
 				<p className='mt-4 max-w-2xl bb-body text-[var(--ink-2)]'>
 					{member.displayName} was elected on 14 September 2026 to the first Bangsamoro Parliament,
-					whose term begins at noon on 30 October 2026. Bills and resolutions they file will appear
-					here once Parliament publishes them.
+					which convened on 30 October 2026. This registry does not yet link the First
+					Parliament&rsquo;s bills and resolutions to Members&rsquo; profiles; Parliament&rsquo;s own
+					page for each Member lists what they have filed.
 				</p>
+				{member.profileUrl ? (
+					<a href={member.profileUrl} target='_blank' rel='noreferrer' className='dv-btn dv-btn-accent mt-7'>
+						Their page on Parliament&rsquo;s site
+					</a>
+				) : null}
 			</div>
 		)
 	}

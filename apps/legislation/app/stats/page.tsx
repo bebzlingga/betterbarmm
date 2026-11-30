@@ -101,7 +101,7 @@ export default function DataPage() {
 			<RegistryBand
 				label='The registry, counted'
 				title='Stats'
-				lead={`Parliament publishes its measures one at a time, never in aggregate. These are the registry’s own records counted: when bills were filed and laws passed, where the bills stand, who files them, and what they are about, across the ${billsCounted} bills and ${actsCounted} acts read in full.`}
+				lead={`Parliament publishes its measures one at a time, never in aggregate. These are the registry’s own records counted: when bills were filed and laws passed, where the bills stand, who files them, and what they are about, from the subject tags on ${billsCounted} bills and ${actsCounted} acts.`}
 				side={
 					<dl className='grid grid-cols-2 gap-3'>
 						{[
@@ -110,7 +110,7 @@ export default function DataPage() {
 							value: billsCounted.toLocaleString(),
 							detail: `All ${bills.records.length.toLocaleString()} in Parliament's index accounted for: ${billsRead.toLocaleString()} read in full, ${billsFromTitle} written from their titles.`,
 						},
-						{ label: 'Acts counted', value: actsCounted.toLocaleString(), detail: 'Autonomy acts in force, tagged the same way.' },
+						{ label: 'Acts counted', value: actsCounted.toLocaleString(), detail: 'Autonomy acts, tagged the same way.' },
 						{ label: 'Subjects', value: bills.sectors.length.toLocaleString(), detail: 'Policy areas the bills fall under. A measure can sit in more than one.' },
 						{
 							label: 'Largest subject',
@@ -173,16 +173,16 @@ export default function DataPage() {
 					title='What gets filed, and what gets passed'
 					lead={
 						health
-							? `Health leads the bills, ${health.count} of ${subjectTags} subject tags; among acts in force, governance and the budget lead. A measure can carry several subjects.`
+							? `Health leads the bills, ${health.count} of ${subjectTags} subject tags; among acts, governance and the budget lead. A measure can carry several subjects.`
 							: 'A measure can carry several subjects.'
 					}
 				/>
 				<Reveal delay={80}>
 					<div className='mt-8 grid gap-4 lg:grid-cols-2'>
-						<ChartCard title='Filed as bills' note={`${billsCounted} read in full`}>
+						<ChartCard title='Filed as bills' note={`${billsCounted} with a subject tag`}>
 							<SectorBars items={bills.sectors} />
 						</ChartCard>
-						<ChartCard title='Passed into law' note={`${actsCounted} acts in force`}>
+						<ChartCard title='Passed into law' note={`${actsCounted} acts`}>
 							<SectorBars items={acts.sectors} />
 						</ChartCard>
 					</div>
@@ -262,7 +262,7 @@ export default function DataPage() {
 									Browse all {bills.records.length.toLocaleString()} bills
 								</Link>
 								<Link href='/acts' className='bb-btn bb-btn-ghost'>
-									Browse the acts in force
+									Browse the acts
 								</Link>
 							</div>
 

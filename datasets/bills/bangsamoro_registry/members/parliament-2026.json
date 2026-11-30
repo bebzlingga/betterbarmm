@@ -2967,7 +2967,7 @@
    }
   },
   {
-   "ballotName": "Amil Bahar Mawallil",
+   "ballotName": "Amilbahar Mawallil",
    "fullName": "Amilbahar Saddalani Mawallil",
    "rosterName": "MAWALLIL, AMILBAHAR S.",
    "btaMember": "MAWALLIL, AMILBAHAR S.",
@@ -6277,9 +6277,9 @@
    ]
   },
   {
-   "ballotName": "Sulfry Abbas",
+   "ballotName": "Sulffy Abbas",
    "fullName": "Sulffy Villaflores Abbas",
-   "rosterName": "ABBAS, SULFRY",
+   "rosterName": "ABBAS, SULFFY",
    "btaMember": null,
    "seat": "sectoral",
    "seatLabel": "Sectoral representative",
@@ -6294,7 +6294,7 @@
     "Nominee of the UBJP Youth Sectoral Wing.",
     "At 26, the youngest of the 80 elected Members of Parliament."
    ],
-   "notes": "Name is spelled 'Sulffy' in the COMELEC candidate list, SunStar and Malaya; 'Sulfry' in winners.json looks like a typo. Age per MindaNews headline (article blocked; seen in search results only). No past office found.",
+   "notes": "Name is spelled 'Sulffy' in the COMELEC candidate list, SunStar and Malaya; 'Sulfry' in winners.json was a typo, corrected here (COMELEC RBOC, MindaNews, BIO, GMA). Age per MindaNews headline (article blocked; seen in search results only). No past office found.",
    "sources": [
     {
      "label": "COMELEC regional certified list of candidates, 13 May 2026",
@@ -6332,7 +6332,7 @@
    "photo": {
     "file": "abbas-sulffy-v.jpg",
     "source": {
-     "label": "Bangsamoro Parliament, member profile (ABBAS, SULFRY), official First Parliament portrait, read 2026-11-14",
+     "label": "Bangsamoro Parliament, member profile (ABBAS, SULFFY V.), official First Parliament portrait, read 2026-11-14",
      "url": "https://parliament.bangsamoro.gov.ph/member-parliament/abbas-sulffy-v/"
     }
    }
@@ -6346,7 +6346,7 @@
    "seatLabel": "Non-Moro indigenous peoples representative",
    "district": null,
    "sector": null,
-   "group": "Lambiangan",
+   "group": "Lambangian",
    "party": null,
    "partyLabel": null,
    "votes": null,
@@ -6395,9 +6395,9 @@
    }
   },
   {
-   "ballotName": "Joe Ganna Jover",
+   "ballotName": "Jo Genna Jover",
    "fullName": "Jo Genna Martin Jover",
-   "rosterName": "JOVER, JOE GANNA",
+   "rosterName": "JOVER, JO GENNA",
    "btaMember": null,
    "seat": "indigenous",
    "seatLabel": "Non-Moro indigenous peoples representative",
@@ -6415,7 +6415,7 @@
     "Member of the Kutawato Council for Justice and Peace.",
     "Won a 2015 N-Peace Award ('Untold Stories: Women Transforming their Communities') for organising Teduray communities to seek justice over incursions into ancestral lands."
    ],
-   "notes": "Name is 'Jo Genna M. Jover' / 'Jo Genna Martin Jover' in Rappler, SunStar, Vera Files and UP Law; 'Joe Ganna' in winners.json is a misspelling. Search snippets link her to South Upi and the Indigenous Women Resource Center, but no citable page confirmed it.",
+   "notes": "Name is 'Jo Genna M. Jover' / 'Jo Genna Martin Jover' in Rappler, SunStar, Vera Files and UP Law; 'Joe Ganna' in winners.json was a misspelling, corrected here. Search snippets link her to South Upi and the Indigenous Women Resource Center, but no citable page confirmed it.",
    "sources": [
     {
      "label": "Rappler, 25 Aug 2026",
@@ -6459,7 +6459,7 @@
    "photo": {
     "file": "jover-jo-genna-m.jpg",
     "source": {
-     "label": "Bangsamoro Parliament, member profile (JOVER, JOE GANNA), official First Parliament portrait, read 2026-11-14",
+     "label": "Bangsamoro Parliament, member profile (JOVER, JO GENNA M.), official First Parliament portrait, read 2026-11-14",
      "url": "https://parliament.bangsamoro.gov.ph/member-parliament/jover-jo-genna-m/"
     }
    }

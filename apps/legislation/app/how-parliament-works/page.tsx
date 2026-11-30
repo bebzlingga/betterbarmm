@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BillPath } from '../_components/bill-path'
-import type { BillStep } from '../_components/bill-path-steps'
+import { STANDING_ORDERS_STEPS } from '../_components/bill-path-steps'
 import { Block, Duty, Head, Point, Source, SourcePill } from '../_components/explainer'
 import { PageHeader } from '../_components/page-header'
 import { SittingCalendar, VoteComparison, type SittingMonth } from '../_components/parliament-diagrams'
@@ -135,122 +135,6 @@ const CHANGES: { topic: string; before: string; now: string; cite: string }[] = 
 	{ topic: 'Suspending a member', before: 'Up to 30 days', now: 'Up to 6 months', cite: 'Orders 122 and 125' },
 ]
 
-const STEPS: BillStep[] = [
-	{
-		label: 'Filed',
-		summary: 'A member, the government, or one day the people, hands it in.',
-		tone: 'filed',
-		detail: (
-			<>
-				The authors sign the bill and file it with the Parliament Secretary, with an electronic
-				copy, and it gets a number. A bill can cover one subject only: a rider tucked in on
-				something else is not allowed. Before it goes on the agenda the Parliament Secretary checks
-				that nothing in it is foreign to its title, and if it spends public money its explanatory
-				statement has to say roughly how much.{' '}
-				<a href='#kinds-of-bill' className='rule-link'>
-					Who can file what is below
-				</a>
-				.
-			</>
-		),
-	},
-	{
-		label: 'First reading',
-		summary: 'Number, title and author are read, the sponsor speaks, and it goes to a committee.',
-		tone: 'early',
-		detail: (
-			<>
-				This is new: the sponsorship speech now comes here, at first reading, before any committee
-				has looked at the bill. Nothing is debated and nothing is voted on. The Speaker refers the
-				bill to a committee, and the author of a Private Member Bill may ask for co-authors to be
-				added. If a committee chair thinks the bill went to the wrong committee, they can ask the
-				Committee on Standing Orders and Procedures to move it, and that committee has 5 days to
-				decide.
-			</>
-		),
-	},
-	{
-		label: 'Committee',
-		summary: 'A committee goes through it line by line — and anyone it affects can ask to be heard.',
-		tone: 'committee',
-		detail: (
-			<>
-				The committee examines the bill in detail, line by line. It may invite experts, ministries
-				and the public. And a person a bill particularly affects may petition to be heard, in person
-				or through a lawyer, which is a right the Transition Authority&rsquo;s rules never gave. The
-				committee can adopt the bill, amend it, revise it or reject it. It cannot swap in a
-				substitute bill of its own. Its report has to set out what members and resource persons
-				said and every amendment with its reason, and members sign it with support, reservation or
-				dissent. The report is made public.
-			</>
-		),
-		publicAction: {
-			text: 'This is the stage where an outsider can change a bill. If a bill affects you, you can petition the committee to be heard (Order 81).',
-			href: SOURCES.positionPapers,
-			label: 'Call for position papers',
-		},
-	},
-	{
-		label: 'Second reading',
-		summary: 'The whole Parliament questions it and amends it, then approves it by voice.',
-		tone: 'advancing',
-		detail: (
-			<>
-				The bill is read in full unless members have had copies for 3 calendar days. The committee
-				presents its report, members question the sponsor (interpellation), and then comes the
-				period of amendments. An amendment only counts if it was raised during interpellation, page
-				and line. And a member&rsquo;s amendment from the floor is now accepted or denied by the
-				sponsor, not put to a vote. The bill is approved by a majority of those present, by voice
-				&mdash; unless a member calls a division, which makes every member answer by name. Once a
-				bill passes or fails here, no bill with substantially the same provisions can come to a
-				second-reading vote in the same session period.
-			</>
-		),
-	},
-	{
-		label: 'Third reading',
-		summary: 'A final vote. Only the title is read, and nothing can change.',
-		tone: 'passed',
-		detail: (
-			<>
-				Members must have had printed copies for 3 calendar days, unless it is a certified or
-				emergency bill, which can be voted on the same day. The Parliament Secretary reads only the
-				title. The Speaker then has the roll called &mdash; by voice, by show of hands, or by
-				members standing or sitting. Anyone abstaining has to say so aloud and does not have to
-				explain. A show of hands is quicker than a call of names, and it may leave no record of who
-				voted which way.
-			</>
-		),
-	},
-	{
-		label: 'Signed',
-		summary: 'The Chief Minister signs within 30 days — or it becomes law anyway.',
-		tone: 'passed',
-		detail: (
-			<>
-				The Speaker attests the printed bill without delay and presents it to the Chief Minister.
-				The Chief Minister has 30 days from receiving it. If those days pass without a signature, it
-				becomes law as if it had been signed. Silence is not a veto here.
-			</>
-		),
-	},
-	{
-		label: 'In force',
-		summary: 'Published, then law 15 days later.',
-		tone: 'enacted',
-		detail: (
-			<>
-				The act takes effect 15 days after it is published in full in the Bangsamoro Gazette or in a
-				newspaper circulating in the region. The Speaker sends certified copies to the President and
-				to Congress, which keeps Manila informed. It is not an approval the act has to wait for.{' '}
-				<Link href='/acts' className='rule-link'>
-					Every act passed is listed here
-				</Link>
-				.
-			</>
-		),
-	},
-]
 
 function Term({ term, children }: { term: string; children: React.ReactNode }) {
 	return (
@@ -601,7 +485,7 @@ export default function HowParliamentWorksPage() {
 
 				<BillPath
 					id='the-bill-path'
-					steps={STEPS}
+					steps={STANDING_ORDERS_STEPS}
 					title='Seven stages, and one of them is yours.'
 					lead='The Standing Orders set out the path in seven paragraphs. Three things changed from the Transition Authority: the sponsor speaks at first reading, committees cannot substitute a bill, and the sponsor decides floor amendments.'
 					note={

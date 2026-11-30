@@ -53,9 +53,9 @@ export const categories: CategoryDefinition[] = [
 		label: 'Bills',
 		officialLabel: 'Bills',
 		abbreviation: 'Bill',
-		blurb: 'Proposed laws still moving through Parliament — not yet in force.',
+		blurb: 'Proposed laws filed in the Transition Authority, September 2022 to October 2026.',
 		description:
-			'A bill is a proposed law under consideration. It moves through first reading, committee study, second reading, and third reading before it can become a Bangsamoro Autonomy Act. Tracking bills shows what Parliament is working on right now, and what stalled.',
+			'A bill is a proposed law. It moves through first reading, committee study, second reading, and third reading before it can become a Bangsamoro Autonomy Act. The bills here were filed in the Bangsamoro Transition Authority between September 2022 and October 2026. Since the First Parliament convened on 30 October 2026, Parliament’s site no longer lists them as live; each shows the last stage it reached, and which became law.',
 		sourceUrl: 'https://parliament.bangsamoro.gov.ph/bills/',
 		status: 'live',
 	},

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { getCategory, recordHref, type CategorySlug } from './categories'
 import { getAllRecords, registryGeneratedAt, type LegislationRecord } from './legislation-data'
+import { getJournals } from './journal-data'
 import { capitaliseNameToken, parliamentLabel, type StatusTone } from './labels'
 import {
 	getOfficialMeasuresForAuthor,
@@ -731,9 +732,9 @@ for (const raw of electedFile?.members ?? []) {
 		else if (existing.photoUrl) elected.photoSource = undefined
 		// Listed under the new Parliament, a Member is what they were elected as.
 		// Positions held in the Transition Authority — Deputy Minister, Floor
-		// Leader — are not offices in this Parliament, which has not sat yet, so
-		// they stay on the record of the Parliaments they belong to and off the
-		// card. The seat won replaces the old representation the same way.
+		// Leader — are not offices in this Parliament, so they stay on the record
+		// of the Parliaments they belong to and off the card; offices in the new
+		// one come from its own site, below. The seat won replaces the old representation the same way.
 		existing.position = `Member of Parliament · ${elected.seat}`
 		existing.roleTitle = undefined
 		existing.representation = elected.where ?? existing.representation
@@ -1111,13 +1112,13 @@ export function getMembersDataset(): MembersDataset {
 			creditedActs,
 			creditedBills,
 		},
-		coverageNote: `The roster is complete, and so is the link between a member and the bills they filed: Parliament's own bills index names an author on all ${official.byCategory.bills ?? 0} of them, and this reads it. Acts and resolutions are the partial part — ${creditedIds.size} of ${measuresTotal} captured measures name their authors here.`,
+		coverageNote: `The roster is complete. Parliament's indexes name an author on every act, bill and resolution they list, and this reads them: ${creditedIds.size} of the ${measuresTotal} measures here name at least one person on the roster. The rest are credited to the Government of the Day alone, or to names the roster does not hold.`,
 		knownGaps: [
-			`Bill authorship comes from Parliament's bills index, which names an author on all ${official.byCategory.bills ?? 0} bills it lists. Only ${creditedBills} of those bills have a captured record here, so the rest appear on a profile with a status and a link to the official page, and nothing else.`,
-			`Authorship inside the registry's own records covers ${creditedIds.size} of ${measuresTotal} captured measures — ${creditedActs} autonomy acts and ${creditedBills} bills. Author credits for acts come from the hand-compiled catalog of BAA 1–89; acts outside that range carry no author list.`,
+			`Bill authorship comes from Parliament's bills index, which names an author on all ${official.byCategory.bills ?? 0} bills it lists, and every one of them has a record here. ${creditedBills} name a member of the roster; the other ${(official.byCategory.bills ?? 0) - creditedBills} name no one on the roster — almost all of them are credited to the Government of the Day alone.`,
+			`Act authorship comes from Parliament's acts index, which names authors for every act: ${creditedActs} of the ${getAllRecords().filter((record) => record.category === 'acts').length} acts name a member of the roster, and the rest name no one on the roster — almost all of them are credited to the Government of the Day alone.`,
 			'Measures Parliament credits to the “Government of the Day” are listed under that name rather than dropped, since they belong to no member. A measure credited to a committee still appears on no profile.',
-			`Parliament publishes a biography for ${allMembers.filter((member) => member.bio.length > 0).length} of the ${allMembers.length} members; the rest have an empty profile tab on their own official page. Nothing here is written about a member that they did not publish about themselves.`,
-			'Attendance and voting records come from the session journals, which have not been captured. Committee seats now come from the committee pages, and reflect current membership only.',
+			`Parliament publishes a biography for ${allMembers.filter((member) => member.phases.some((phase) => phase !== 'PARL1') && member.bio.length > 0).length} of the ${allMembers.filter((member) => member.phases.some((phase) => phase !== 'PARL1')).length} members of the Transition Authority; the rest have an empty profile tab on their own official page, and nothing is written here about them that they did not publish. The ${allMembers.filter((member) => member.phases.length === 1 && member.phases[0] === 'PARL1').length} Members first elected in 2026 are described from cited news and official sources instead.`,
+			`Attendance and named votes come from the ${getJournals().length} plenary journals Parliament has published, which stop at March 2023. Committee seats shown for the Transition Authority are its last rosters, as the committee pages listed them before the First Parliament.`,
 		],
 	}
 }

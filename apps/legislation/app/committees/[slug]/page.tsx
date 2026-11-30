@@ -165,9 +165,9 @@ export default async function CommitteePage({ params }: { params: Promise<{ slug
 								    has no other way to find out. */}
 								{committee.statutory ? (
 									<p className='mt-3 text-xs leading-5 text-[var(--ink-mute)]'>
-										One of the 17 statutory committees — the permanent committees the
-										Rules of the Parliament name themselves. What a measure is about
-										decides which of them it goes to.
+										One of the 17 statutory committees the Organic Law and the Standing
+										Orders provide for (Order 86). What a measure is about decides which
+										of them it goes to.
 									</p>
 								) : null}
 							</div>
@@ -257,7 +257,7 @@ export default async function CommitteePage({ params }: { params: Promise<{ slug
 						<details className='group rounded-[var(--dv-r)] border border-[var(--rule)] px-6 sm:px-8'>
 							<summary className='flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden'>
 								<span>
-									<span className='eyebrow block'>In the Transition Authority · 2019 to 2025</span>
+									<span className='eyebrow block'>In the Transition Authority · 2019 to 2026</span>
 									<span className='mt-1.5 block text-[0.8125rem] text-[var(--ink-3)]'>
 										{officers.length + members.length + exOfficio.length} seats on its last roster · {committee.reports.length} reports ·{' '}
 										{committee.referredBills.length + committee.referredResolutions.length} measures referred

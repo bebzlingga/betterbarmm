@@ -238,13 +238,13 @@ export default function CommitteesPage() {
 		{
 			key: 'subject',
 			title: 'Subject committees',
-			note: `The ${stats.statutory} the Rules name. Between them they cover what the Parliament can make laws on, so almost every bill lands in one of them.`,
+			note: `The ${stats.statutory} statutory committees the Organic Law and the Standing Orders provide for (Order 86). Between them they cover what the Parliament can make laws on, so almost every bill lands in one of them.`,
 			committees: listed.filter((committee) => committee.statutory),
 		},
 		{
 			key: 'house',
 			title: 'Committees that run the Parliament',
-			note: 'Its rules, its accounts, its ethics, its revenue measures, investigations of officials, and the one standing committee created for Marawi.',
+			note: 'Its rules, its accounts, its ethics, its revenue measures, investigations of officials, and the special committee on Marawi. The Standing Orders, in force from 10 December 2026, rename the Committee on Rules the Committee on Standing Orders and Procedures, chaired by the Speaker, and add a Special Committee on the Special Geographic Area (Order 87); Parliament’s site does not list either yet.',
 			committees: listed.filter((committee) => !committee.statutory),
 		},
 	]
@@ -273,7 +273,7 @@ export default function CommitteesPage() {
 		{
 			title: 'Ex-officio members',
 			Icon: UserCircleIcon,
-			detail: 'Seated by the office they hold rather than chosen for the subject: the Speaker, Deputy Speakers and floor leaders.',
+			detail: 'Seated by the office they hold rather than chosen for the subject. Under the Standing Orders the Speaker, both Whips and the Leader of the Loyal Opposition sit on every committee with a vote.',
 			figure: '',
 		},
 	]
@@ -286,7 +286,7 @@ export default function CommitteesPage() {
 				lead={
 					<>
 						<span className='font-semibold text-[var(--ink)]'>{first.committees.length || stats.total} committees of the First Parliament. </span>
-						{`A committee takes charge of one subject — health, public works, the budget — and does the detailed work on every measure under it; most of a bill’s life happens here, not on the floor. ${stats.statutory} of these ${stats.total} are permanent, and together they hold ${stats.referrals.toLocaleString()} referred measures and ${stats.reports} reports.`}
+						{`A committee takes charge of one subject — health, public works, the budget — and does the detailed work on every measure under it; most of a bill’s life happens here, not on the floor. ${stats.statutory} are statutory committees and the rest run the Parliament. Parliament’s site lists ${first.committees.length || stats.total}; the Standing Orders, in force from 10 December 2026, provide for 25. In the Transition Authority the same committees took ${stats.referrals.toLocaleString()} referred measures and filed ${stats.reports} reports.`}
 					</>
 				}
 			/>

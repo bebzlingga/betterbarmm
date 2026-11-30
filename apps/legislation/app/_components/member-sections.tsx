@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Block, Duty, Figure, Point } from './explainer'
 import { MemberPayFigures } from './member-pay'
+import { getRosterDataset } from '../_lib/members-data'
 
 /* ============================================================
    What a member actually does
@@ -28,6 +29,7 @@ import { MemberPayFigures } from './member-pay'
    ============================================================ */
 
 export function MemberSections() {
+	const held = getRosterDataset().stats.total
 	return (
 		<>
 		<Block
@@ -56,12 +58,12 @@ export function MemberSections() {
 				.
 			</Point>
 			<Point
-				title='77 seats are funded, and 157 people have held one'
+				title={`77 seats are funded, and ${held} people have held one`}
 				cite='BAA 85, Staffing Summary, Bangsamoro Transition Authority; registry roster'
 			>
 				The FY 2026 budget funds 77 member posts: 1 Speaker, 12 Deputy Speakers, 1 Floor Leader,
 				5 Deputy Floor Leaders and 58 Members of the Parliament. Across the three transition
-				parliaments, 157 people have held a seat at one time or another &mdash;{' '}
+				parliaments, {held} people have held a seat at one time or another &mdash;{' '}
 				<Link href='/members' className='rule-link'>
 					the full roster is here
 				</Link>
@@ -283,9 +285,12 @@ export function MemberSections() {
 			<Point title='What is not on this page' cite='Rules, AR 268'>
 				The rulebook does not set qualifications, a term length, or a removal procedure for
 				members &mdash; those sit in the Organic Law, whose published copy is a scanned image
-				this registry has not read line by line. Nor is there any published record of a
-				member&rsquo;s attendance: the Journal covers sittings up to March 2023 only. Where the
-				record does not exist, this registry says so rather than filling it in.
+				this registry has not read line by line. And attendance can be counted only as far as the
+				published journals go, which is March 2023 &mdash;{' '}
+				<Link href='/attendance' className='rule-link'>
+					the attendance record is here
+				</Link>
+				. Where the record does not exist, this registry says so rather than filling it in.
 			</Point>
 		</Block>
 

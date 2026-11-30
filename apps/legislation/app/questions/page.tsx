@@ -112,6 +112,9 @@ function Block({
 	)
 }
 
+const HOW = '/how-parliament-works'
+const BTA = '/how-parliament-works/transition-authority'
+
 export default function QuestionsPage() {
 	return (
 		<>
@@ -122,7 +125,7 @@ export default function QuestionsPage() {
 				eyebrow='The questions people actually ask'
 				title='Short answers first.'
 				titleMuted='The long ones are a click away.'
-				description='Most people come to a parliament with one specific question, not with an interest in parliamentary procedure. These are the ones that come up, answered in a line or two — with a link to the page that gives the whole answer and names the rule it rests on.'
+				description='Most people come to a parliament with one specific question, not with an interest in parliamentary procedure. These are the ones that come up, answered in a line or two under the Standing Orders the elected Parliament adopted on 24 November 2026, in force from 10 December 2026 — with a link to the page that gives the whole answer and names the Order it rests on.'
 			/>
 
 			<ReadingColumn sections={SECTIONS}>
@@ -130,36 +133,39 @@ export default function QuestionsPage() {
 					id='the-parliament'
 					label='The Parliament itself'
 					title='What this body actually is.'
-					lead='It is not a national legislature, not an elected one, and not only a legislature.'
+					lead='It is not a national legislature, and it does more than make laws: it elects the government.'
 				>
 					<Question ask='Is this the same as Congress?'>
 						No. Parliament makes law for the Bangsamoro region only, using powers a national law
 						handed it. It sends copies of everything it passes to the President and to Congress, but
 						that is notice — nobody in Manila has to approve a Bangsamoro law for it to take effect.{' '}
-						<Full href='/how-parliament-works/transition-authority#limits'>What holds it back</Full>.
+						<Full href={`${HOW}#limits`}>What holds it back</Full>.
 					</Question>
 					<Question ask='Did anyone vote for these 80 members?'>
-						Not yet. Every member of the Bangsamoro Transition Authority holds the seat by
-						appointment. The first election under the Bangsamoro Electoral Code changes that; until
-						then this is a government of appointees.{' '}
-						<Full href='/how-parliament-works/transition-authority#what-it-is'>What it is</Full>.
+						Yes. The 80 Members of the first Bangsamoro Parliament were elected on 14 September 2026
+						and took their seats on 30 October 2026. From 2019 until then, the region&rsquo;s laws
+						were made by the appointed Bangsamoro Transition Authority.{' '}
+						<Full href='/members/elected'>The First Parliament</Full> ·{' '}
+						<Full href={BTA}>How the Transition Authority worked</Full>.
 					</Question>
 					<Question ask='Who is actually in charge — the Speaker or the Chief Minister?'>
-						Both, of different things. The Speaker presides over the Parliament and its proceedings;
-						the Chief Minister leads the government that runs the region. During the transition the
-						same body holds both kinds of power, which is why the distinction gets blurred.{' '}
-						<Full href='/how-parliament-works/transition-authority#what-it-is'>What it is</Full>.
+						Both, of different things. The Speaker presides over Parliament and has to stay neutral in
+						debate. The Chief Minister, whom Parliament elects, leads the government — and the
+						government answers to Parliament, which can remove it by a vote of no confidence of
+						two-thirds of all members.{' '}
+						<Full href={`${HOW}#what-it-is`}>What it is</Full>.
 					</Question>
 					<Question ask='Who is the Wali?'>
-						The ceremonial head of the Bangsamoro. The Wali opens the inaugural session of a new
-						Parliament by sounding the agong, and does not run its business.{' '}
-						<Full href='/how-parliament-works/transition-authority#glossary'>The words they use</Full>.
+						The ceremonial head of the Bangsamoro. The Wali opens the first session of a new
+						Parliament by striking the agong, and does not run its business.{' '}
+						<Full href={`${HOW}#glossary`}>The words they use</Full>.
 					</Question>
 					<Question ask='Can Parliament simply change its own rules?'>
-						Most of them, yes — a majority of all members is enough, and the change can be proposed
-						by the Speaker, by any member, or by the Committee on Rules. The exception is anything
-						fixed by the Organic Law, which Parliament cannot touch.{' '}
-						<Full href='/how-parliament-works/transition-authority#limits'>What holds it back</Full>.
+						Most of them, yes. 41 members can amend any Standing Order except a provision that comes
+						from the Organic Law, which Parliament cannot touch, and an amendment takes effect 15 days
+						after it is published. A majority of the members present can also suspend a Standing Order
+						to pass a measure.{' '}
+						<Full href={`${HOW}#limits`}>What holds it back</Full>.
 					</Question>
 				</Block>
 
@@ -171,32 +177,31 @@ export default function QuestionsPage() {
 				>
 					<Question ask='What is the difference between a bill, an act, and a resolution?'>
 						A bill is a proposal. An act is a bill that made it all the way through and became law —
-						here they are called Bangsamoro Autonomy Acts. A resolution is Parliament saying
-						something in its own name: it does not become law and binds nobody outside the
-						Parliament. <Full href='/how-parliament-works/transition-authority#the-bill-path'>Both paths, step by step</Full>.
+						here they are called Bangsamoro Autonomy Acts. A resolution is Parliament stating a
+						position: it never becomes law.{' '}
+						<Full href={`${HOW}#the-bill-path`}>The path a bill takes</Full>.
 					</Question>
 					<Question ask='Who is allowed to file a bill?'>
-						A member holding no executive post, the Chief Minister or a cabinet minister, or a
-						committee that decided through its own inquiries that a law is needed. Which of the
-						three filed it tells you a lot about how far it is likely to get.{' '}
-						<Full href='/how-parliament-works/transition-authority#the-bill-path'>The path a bill takes</Full>.
+						The Government of the Day files Government Bills, which go first. A member who is not a
+						minister files a Private Member Bill. The Standing Orders also name a Popular Initiative,
+						a bill proposed by the people, but it cannot be used until Parliament provides for it.{' '}
+						<Full href={`${HOW}#kinds-of-bill`}>Kinds of bill</Full>.
 					</Question>
 					<Question ask='What happens if the Chief Minister refuses to sign a bill?'>
-						Refusing changes nothing on its own. Thirty days after a passed bill reaches the Chief
-						Minister it becomes law whether or not anyone signed it — the deadline works in the
-						bill&rsquo;s favor. <Full href='/how-parliament-works/transition-authority#limits'>What holds it back</Full>
-						.
+						Refusing changes nothing on its own. 30 days after a passed bill reaches the Chief Minister
+						it becomes law whether or not anyone signed it — the deadline works in the bill&rsquo;s
+						favor. <Full href={`${HOW}#the-bill-path`}>The path a bill takes</Full>.
 					</Question>
 					<Question ask='When does a new law actually start to apply to me?'>
-						Fifteen days after it is printed in full in a newspaper circulating in the region — not
-						the day it was passed, and not the day it was signed.{' '}
-						<Full href='/how-parliament-works/transition-authority#the-bill-path'>The path a bill takes</Full>.
+						15 days after it is published in full in the Bangsamoro Gazette or in a newspaper
+						circulating in the region — not the day it was passed, and not the day it was signed.{' '}
+						<Full href={`${HOW}#the-bill-path`}>The path a bill takes</Full>.
 					</Question>
 					<Question ask='Why are there so many resolutions and so few acts?'>
-						Because a resolution is much easier to pass and does much less. One that concerns
-						Parliament&rsquo;s own business, or expresses an opinion, sympathy, or commendation, can
-						skip the committee stage entirely and be adopted on the floor.{' '}
-						<Full href='/resolutions'>Every resolution on record</Full>.
+						Because a resolution is much easier to pass and does much less. Simple and concurrent
+						resolutions — on Parliament&rsquo;s own business, or expressing an opinion, sympathy or
+						commendation — do not go through the stages of legislation at all.{' '}
+						<Full href={`${HOW}#resolutions`}>Resolutions</Full>.
 					</Question>
 					<Question ask='A law was passed, so why has nothing changed?'>
 						Passing a law and putting it into effect are separate things. The detailed rules that
@@ -213,33 +218,35 @@ export default function QuestionsPage() {
 					lead='The honest answer to most questions here is that the record does not exist — and there is a rule that explains why.'
 				>
 					<Question ask='How do I find out how my member voted on something?'>
-						Usually you cannot, and that is not an oversight. Only the final vote on a bill is taken
-						name by name; almost everything else passes on a voice vote that records the outcome and
-						nobody&rsquo;s name.{' '}
-						<Full href='/how-parliament-works/transition-authority#voting-and-the-record'>Voting and the record</Full>.
+						Usually you cannot. Most questions, the final vote on a bill included, can be decided by
+						voice, show of hands, or members standing or sitting, which leave no names. A vote is taken
+						name by name only when a member calls a division — and in the election of the Chief
+						Minister and the Speaker, where every member&rsquo;s vote goes in the Journal.{' '}
+						<Full href={`${HOW}#voting-and-the-record`}>Voting and the record</Full>.
 					</Question>
 					<Question ask='Why are there only a handful of recorded votes on this site?'>
-						Because there are only a handful in the source. The rules require the Journal to write
-						down every vote taken name by name, and those are the ones that exist — the rest went
-						through by voice. Nothing has been left out here.{' '}
+						Because there are only a handful in the source. Parliament has published 52 journals, all
+						from the Transition Authority and none after March 2023, and its rules required every
+						vote taken name by name to be written down in full. Those are the ones shown; the rest went
+						through by voice.{' '}
 						<Full href='/journal'>The recorded votes</Full>.
 					</Question>
 					<Question ask='Where is the official record of a sitting kept?'>
 						In the Journal, Parliament&rsquo;s own written record of what happened. It must carry
-						the proclamation convening Parliament, the titles of measures presented, and every named
-						vote in full. <Full href='/journal'>The Journal</Full>.
+						every named vote in full, and the names of the members who answered the roll call and of
+						those who were absent.{' '}
+						<Full href={`${HOW}#voting-and-the-record`}>Voting and the record</Full>.
 					</Question>
 					<Question ask='Are sittings broadcast?'>
-						The rules say they should be — closed-circuit viewing in members&rsquo; offices, plus
-						broadcasting, recording, live streaming, feeds to news media, and closed captioning,
-						under rules the Speaker issues.{' '}
-						<Full href='/how-parliament-works/transition-authority#voting-and-the-record'>Voting and the record</Full>.
+						They have to be. Plenary sittings must be broadcast, recorded and livestreamed with
+						captions, and committee meetings streamed too — except executive sessions, which are
+						closed.{' '}
+						<Full href={`${HOW}#voting-and-the-record`}>Voting and the record</Full>.
 					</Question>
 					<Question ask='What language is any of this in?'>
-						Proceedings are recorded in the language they were spoken in and translated into
-						Filipino, Arabic, and English. A member may speak in any language used in the
-						Bangsamoro.{' '}
-						<Full href='/how-parliament-works/transition-authority#voting-and-the-record'>Voting and the record</Full>.
+						Proceedings are recorded as spoken and translated into Filipino, Arabic, and English. The
+						official records are kept in Filipino and English, with Arabic on request.{' '}
+						<Full href={`${HOW}#voting-and-the-record`}>Voting and the record</Full>.
 					</Question>
 				</Block>
 
@@ -250,36 +257,40 @@ export default function QuestionsPage() {
 					lead='There is one stage, and most effort aimed at the others is wasted. This is the most practical thing on the page.'
 				>
 					<Question ask='Can I attend a session, or speak at one?'>
-						You can watch — sittings are meant to be broadcast and live-streamed — but you cannot
-						speak on the floor. The one place the rules make room for an outsider is a committee
-						meeting. <Full href='/how-parliament-works/transition-authority#where-you-come-in'>Where you come in</Full>.
+						You can watch — sittings are open to the public unless Parliament announces otherwise,
+						and they are livestreamed — but you cannot speak on the floor. The place an outsider can
+						be heard is a committee.{' '}
+						<Full href={`${HOW}#where-you-come-in`}>Where you come in</Full>.
 					</Question>
 					<Question ask='There is a bill I want changed. Who do I write to?'>
-						The committee holding it, while it is still there. Once a bill leaves committee, only a
-						member can move a change for you, and at the final vote nothing can be changed at all.{' '}
-						<Outside href={SCHEDULES}>Committee schedules</Outside> say where a bill is being heard.
+						The committee holding it, while it is still there. On the floor, a member&rsquo;s
+						amendment is accepted or denied by the bill&rsquo;s sponsor, and at third reading nothing
+						can be changed at all. <Outside href={SCHEDULES}>Committee schedules</Outside> say where a
+						bill is being heard.
 					</Question>
 					<Question ask='What should a position paper actually say?'>
 						Name the measure, name the section, and give the wording you want instead. A committee
-						can rewrite text before it reports a bill back, so a specific proposed change is
-						something it can act on; a general statement of support or opposition is not.{' '}
-						<Outside href={POSITION_PAPERS}>Parliament&rsquo;s call for position papers</Outside>.
+						can adopt, amend, revise or reject a bill before it reports it back, so a specific
+						proposed change is something it can act on; a general statement of support or opposition
+						is not. <Outside href={POSITION_PAPERS}>Parliament&rsquo;s call for position papers</Outside>.
 					</Question>
 					<Question ask='Is a committee obliged to hear me?'>
-						No. The rules let a committee consult experts, ministries, and the public — they do not
-						require it, and a committee can report a measure out without hearing from anyone.{' '}
-						<Full href='/how-parliament-works/transition-authority#where-you-come-in'>Where you come in</Full>.
+						Whether to invite the public is up to the committee. But if a bill particularly affects
+						you, you can petition the committee to be heard, in person or through a lawyer (Order
+						81).{' '}
+						<Full href={`${HOW}#where-you-come-in`}>Where you come in</Full>.
 					</Question>
 					<Question ask='Question Hour sounds like my chance to ask something. Is it?'>
-						No. Question Hour is members questioning the Cabinet, in writing, submitted at least
-						three days in advance through the Secretary-General. There is no public microphone in
-						it. <Full href='/how-parliament-works/transition-authority#the-calendar'>The calendar</Full>.
+						No. Question Hour belongs to the Loyal Opposition: 60 minutes on the second Thursday of
+						each month, with its questions sent in writing to the Parliament Secretary on the first
+						Monday. There is no public microphone; the way in is through an opposition member.{' '}
+						<Full href={`${HOW}#question-hour`}>Question Hour</Full>.
 					</Question>
 					<Question ask='Can I just ask my member to do something?'>
 						You can, and the rulebook is on your side: a member&rsquo;s listed duties include
-						faithfully putting forward the demands of the people they represent and making
+						faithfully putting forward the demands and interests of their constituents and making
 						information about their legislative work public.{' '}
-						<Full href='/members'>Every member, and what they have filed</Full>.
+						<Full href='/members/elected'>Every Member of the First Parliament</Full>.
 					</Question>
 				</Block>
 
@@ -287,45 +298,47 @@ export default function QuestionsPage() {
 					id='powers'
 					label='Powers people miss'
 					title='The parts that surprise people.'
-					lead='Four powers that are in the rulebook, are rarely discussed, and can reach an ordinary person directly.'
+					lead='Powers that are in the Standing Orders, are rarely discussed, and can reach an ordinary person directly.'
 				>
 					<Question ask='Can a committee force me to show up?'>
-						Yes. A committee can order you to appear, and order you to hand over documents. Inside
-						the region the Sergeant-at-Arms delivers the order; outside it, the local police do.{' '}
-						<Full href='/how-parliament-works/transition-authority#committees'>Committees</Full>.
+						Yes. A committee can summon you and order documents produced, by a subpoena its chair signs
+						and the Speaker approves. Inside the region the Sergeant-at-Arms serves it; outside it, the
+						local police do.{' '}
+						<Full href={`${HOW}#committees`}>Committees</Full>.
 					</Question>
 					<Question ask='And what if I ignore it?'>
-						Parliament and its committees can hold a person in contempt — defined as behavior
-						defying their authority and dignity, or getting in the way of their work.{' '}
-						<Full href='/how-parliament-works/transition-authority#committees'>Committees</Full>.
+						A witness who refuses to testify, lies, or holds back documents can be cited in contempt
+						and detained until they comply.{' '}
+						<Full href={`${HOW}#committees`}>Committees</Full>.
 					</Question>
 					<Question ask='Can a member be arrested?'>
 						Yes, in most circumstances. The protection is narrow: it applies only while Parliament
-						is in session, and only to offences carrying no more than six years&rsquo; imprisonment.{' '}
-						<Full href='/how-parliament-works/transition-authority#members'>Members</Full>.
+						is in session, and only to offences punishable by no more than 6 years.{' '}
+						<Full href={`${HOW}#members`}>Rules on members</Full>.
 					</Question>
 					<Question ask='Can a member vote on something they stand to profit from?'>
-						No. A member with a conflict of interest, or who stands to gain or lose financially on a
-						measure, must take no part in the proceedings on it at all.{' '}
-						<Full href='/how-parliament-works/transition-authority#members'>Members</Full>.
+						No. A member may not vote on a measure in which they have a personal financial interest,
+						and another member can move to have that vote disallowed.{' '}
+						<Full href={`${HOW}#members`}>Rules on members</Full>.
 					</Question>
 					<Question ask='Can Parliament punish its own members?'>
-						Yes, without anyone outside being involved. A majority of all members can censure or
-						reprimand a member; two thirds can suspend one for up to six months.{' '}
-						<Full href='/how-parliament-works/transition-authority#members'>Members</Full>.
+						Yes, without anyone outside being involved. A majority of all members can reprimand or
+						censure a member; two-thirds can suspend one for up to 6 months, or expel one.{' '}
+						<Full href={`${HOW}#members`}>Rules on members</Full>.
 					</Question>
 				</Block>
 
 				<Reveal>
-<section>
+					<section>
 						<Head label='Where the full answers are' title='The pages behind these answers' />
 						<div className='mt-8 flex flex-wrap gap-2.5'>
-							<SourcePill href='/how-parliament-works'>Powers, limits, and the rulebook</SourcePill>
-							<SourcePill href='/how-parliament-works/transition-authority#the-bill-path'>How a measure becomes law</SourcePill>
+							<SourcePill href={HOW}>How the elected Parliament works</SourcePill>
+							<SourcePill href={`${HOW}#the-bill-path`}>How a bill becomes law</SourcePill>
+							<SourcePill href={BTA}>The Transition Authority&rsquo;s rules, 2019–2026</SourcePill>
 						</div>
 						<p className='mt-8 bb-body text-[var(--ink-3)]'>
-							Every answer above is short on purpose. The two pages behind it carry the same ground
-							in full, and name the rule each point rests on — where they and this page differ, they
+							Every answer above is short on purpose. The pages behind it carry the same ground in
+							full, and name the Order each point rests on — where they and this page differ, they
 							are right.
 						</p>
 					</section>

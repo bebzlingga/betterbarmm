@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 
    The section that matters most is the one on voting: the rules require the
    Journal to record "all nominal voting" in full, which is why a named vote
-   can be shown for seven measures and no others.
+   can be shown for 8 measures and no others.
    ============================================================ */
 
 const SOURCES = {
@@ -298,7 +298,7 @@ export default function TransitionAuthorityRulesPage() {
 					id='voting-and-the-record'
 					label='Voting and the record'
 					title='How votes are recorded'
-					lead='There are two kinds of vote and only one leaves names. This is the most useful thing on the page: it is why you can see how members voted on seven measures and on nothing else.'
+					lead='There are two kinds of vote and only one leaves names. This is the most useful thing on the page: it is why you can see how members voted on 8 measures and on nothing else.'
 				>
 					<VoteComparison />
 
@@ -322,7 +322,7 @@ export default function TransitionAuthorityRulesPage() {
 						<Link href='/journal' className='rule-link'>
 							a named vote
 						</Link>{' '}
-						for seven measures and nothing else. Everything else was a shouted vote, so no
+						for 8 measures and nothing else. Everything else was a shouted vote, so no
 						member&rsquo;s position was ever written down.
 					</Point>
 					<Point title='Everything is kept in three languages' cite='Rules, Rule I, Section 4'>

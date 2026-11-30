@@ -13,7 +13,7 @@ import {
 import type { Icon } from '@phosphor-icons/react'
 import Link from 'next/link'
 import { BillFunnel, type FunnelSlice } from './_components/bill-funnel'
-import { BILL_PATH_STEPS } from './_components/bill-path-steps'
+import { STANDING_ORDERS_STEPS } from './_components/bill-path-steps'
 import { DidYouKnow } from './_components/did-you-know'
 import { MemberPayFigures } from './_components/member-pay'
 import { ChangeCard, groupByMeasure } from './_components/change-card'
@@ -22,7 +22,7 @@ import { StatFigures } from './_components/stat-band'
 import { Reveal } from './_components/reveal'
 import { getChanges } from './_lib/changes'
 import { getCategoryCounts, getDataset } from './_lib/legislation-data'
-import { getOfficialMeasuresByCategory, type OfficialMeasure } from './_lib/official-measures'
+import { getFirstParliamentMeasures, getOfficialMeasuresByCategory, type OfficialMeasure } from './_lib/official-measures'
 
 /** Each stage of the path, by its label, as a picture of it. */
 const STEP_ICON: Record<string, Icon> = {
@@ -44,8 +44,10 @@ const SHOW_DID_YOU_KNOW = false
 export default function HomePage() {
 	const counts = getCategoryCounts()
 	const bills = getDataset('bills')
+	const acts = getDataset('acts')
+	const firstParliamentBills = getFirstParliamentMeasures().filter((measure) => measure.kind === 'Bill').length
 
-	const codes = getDataset('acts').records.filter((record) => record.types.some((type) => type.value === 'priority_code'))
+	const codes = acts.records.filter((record) => record.types.some((type) => type.value === 'priority_code'))
 	const priorityCodes = codes.length
 	// "Bangsamoro Civil Service Code of 2021" → "Civil Service", "Indigenous Peoples' Act of 2024" → "Indigenous Peoples", oldest first.
 	const codeNames = [...codes]
@@ -59,14 +61,15 @@ export default function HomePage() {
 		return Number(filed ?? m.dateIso.slice(0, 4)) || null
 	}
 	const thisYear = new Date().getFullYear()
-	const byYear = (category: Parameters<typeof getOfficialMeasuresByCategory>[0]) => {
+	const series = (years: Array<number | null>) => {
 		const counts = new Map<number, number>()
-		for (const m of getOfficialMeasuresByCategory(category)) {
-			const y = yearOf(m)
-			if (y && y >= 2019 && y <= thisYear) counts.set(y, (counts.get(y) ?? 0) + 1)
-		}
+		for (const y of years) if (y && y >= 2019 && y <= thisYear) counts.set(y, (counts.get(y) ?? 0) + 1)
 		return Array.from({ length: thisYear - 2018 }, (_, i) => ({ year: 2019 + i, value: counts.get(2019 + i) ?? 0 }))
 	}
+	const byYear = (category: Parameters<typeof getOfficialMeasuresByCategory>[0]) =>
+		series(getOfficialMeasuresByCategory(category).map(yearOf))
+	// Acts by the registry's own ratification dates: the acts index misdates at least one (BAA 79 as 2026).
+	const actsByYear = series(acts.records.map((record) => Number(record.year) || null))
 
 	const countBillsWhere = (predicate: (status: string) => boolean) =>
 		bills.records.filter((record) => predicate(record.status.toLowerCase())).length
@@ -100,13 +103,13 @@ export default function HomePage() {
 			label: 'In committee',
 			count: committee,
 			color: 'var(--funnel-3)',
-			note: 'Being gone through line by line — the stage you can act at.',
+			note: 'Being gone through line by line in committee, or debated on the floor.',
 		},
 		{
 			label: 'Approved',
 			count: approved,
 			color: 'var(--funnel-4)',
-			note: 'Passed on third reading and on its way to becoming law.',
+			note: 'Passed on third reading.',
 		},
 		{
 			label: 'Archived',
@@ -155,7 +158,7 @@ export default function HomePage() {
 						label: 'Bangsamoro Autonomy Acts',
 						value: counts.acts.toLocaleString(),
 						detail: 'Regional laws ratified since 2019.',
-						series: byYear('acts'),
+						series: actsByYear,
 					},
 					{
 						label: 'Priority codes',
@@ -167,7 +170,7 @@ export default function HomePage() {
 					{
 						label: 'Bills',
 						value: counts.bills.toLocaleString(),
-						detail: 'Every bill filed in the current Parliament.',
+						detail: `Filed in the Transition Authority, September 2022 to October 2026. The First Parliament has filed ${firstParliamentBills === 0 ? 'none' : firstParliamentBills.toLocaleString()} so far.`,
 						series: byYear('bills'),
 					},
 					{
@@ -179,7 +182,7 @@ export default function HomePage() {
 					{
 						label: 'Proposed resolutions',
 						value: counts['proposed-resolutions'].toLocaleString(),
-						detail: 'Every resolution filed, adopted or not.',
+						detail: 'Every resolution filed since June 2022, adopted or not.',
 						series: byYear('proposed-resolutions'),
 					},
 				]}
@@ -196,7 +199,7 @@ export default function HomePage() {
 			<div className='bb-container dv-section'>
 				<BandSectionTitle
 					title='Most bills never make it'
-					lead={`Of the ${totalBills.toLocaleString()} bills tracked here, ${approved} have been approved on third reading. Nearly all the rest are sitting in a committee, the one stage Parliament's own rules open to the public.`}
+					lead={`Of the ${totalBills.toLocaleString()} bills the Transition Authority filed from September 2022 to October 2026, ${approved} were approved on third reading. Nearly all the rest stopped at first reading or in committee, which is where Parliament's index last recorded them.`}
 				/>
 
 				{/* The headline count on the left, in the brand crimson, with the ways out; where every other bill is on the
@@ -213,7 +216,7 @@ export default function HomePage() {
 								<span className='num text-[1.125rem] font-semibold text-white/75'>of {totalBills.toLocaleString()}</span>
 							</p>
 							<p className='mt-3 text-[0.875rem] leading-[1.6] text-white/85'>
-								{Math.round((approved / totalBills) * 100)}% of the bills tracked here. The rest are still somewhere in the sequence.
+								{Math.round((approved / totalBills) * 100)}% of the bills the Transition Authority filed. The rest stopped at an earlier stage.
 							</p>
 							<div className='mt-auto grid gap-2.5 pt-8'>
 								<Link href='/bills' className='dv-btn dv-btn-light justify-center !text-[0.875rem]'>
@@ -241,15 +244,15 @@ export default function HomePage() {
 			<section className='bb-container dv-section'>
 				<BandSectionTitle
 					title='Seven steps, and one of them is yours'
-					lead='Parliament publishes the path a bill takes as thirteen steps of rules citations. Here it is said plainly, with the one point where its own rules say a committee may ask the public in.'
+					lead='The Standing Orders the elected Parliament adopted on 24 November 2026, in force from 10 December 2026, set out the path a bill takes in Order 78. Here it is said plainly, with the one point where a person a bill affects can ask to be heard.'
 				/>
 
 				{/* The seven stages as rounded cards, numbered in the order a bill takes them, each with its icon. The one stage a
 				    member of the public can act at is filled in the brand crimson and says so, with the way in. */}
 				<Reveal>
 					<ol className='relative mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-[repeat(2,minmax(0,1fr))_minmax(0,1.6fr)_repeat(4,minmax(0,1fr))]'>
-						{BILL_PATH_STEPS.map((step, index) => {
-							const yours = index === BILL_PATH_STEPS.findIndex((s) => s.publicAction?.href.startsWith('http'))
+						{STANDING_ORDERS_STEPS.map((step, index) => {
+							const yours = index === STANDING_ORDERS_STEPS.findIndex((s) => s.publicAction?.href.startsWith('http'))
 							const Glyph = STEP_ICON[step.label] ?? FileTextIcon
 							return (
 								<li

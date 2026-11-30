@@ -142,7 +142,7 @@ export default function AboutPage() {
 				counts['adopted-resolutions'] +
 				counts['proposed-resolutions']
 			).toLocaleString(),
-			detail: 'Every measure this registry has captured, across all five archives.',
+			detail: 'Every measure this registry has captured: the acts, the bills, and both lists of resolutions.',
 		},
 		...categories.map((category) => ({
 			label: category.officialLabel,
@@ -161,6 +161,8 @@ export default function AboutPage() {
 		}
 	}
 	const sectors = Array.from(sectorTally.entries()).sort((a, b) => b[1].count - a[1].count)
+	// Journals are not measures, so their records live outside the datasets; the count is what says they are held.
+	const captured = categories.filter((category) => counts[category.slug] > 0).length
 
 	return (
 		<>
@@ -223,12 +225,12 @@ export default function AboutPage() {
 				<div className='bb-container py-[clamp(4.5rem,9vw,8rem)]'>
 					<Head
 						label='Inventory'
-						title='Six archives, three captured'
-						lead='Each archive Parliament publishes, what this registry holds of it, and every gap it knows about.'
+						title={`${categories.length} lists, ${captured} captured`}
+						lead='Each archive Parliament publishes, with its adopted and proposed resolutions read as one list: what this registry holds of it, and every gap it knows about.'
 					/>
 					<div className='mt-10 grid gap-4'>
 						{datasets.map(({ category, dataset }, index) => {
-							const held = dataset.records.length
+							const held = counts[category.slug]
 							return (
 								<Reveal key={category.slug} delay={index * 50}>
 									<div className='grid gap-5 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)_8rem] lg:items-start lg:gap-10'>

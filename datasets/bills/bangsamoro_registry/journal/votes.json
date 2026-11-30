@@ -2,15 +2,15 @@
  "meta": {
   "record_type": "recorded_votes",
   "captured": "2026-08-15",
-  "note": "Named votes read out of the 52 published journals. Parliament records a vote by name only on a nominal voting (roll call); everything else is carried by viva voce, where the journal records that the Body approved the measure and no individual position exists to report. Seven roll calls appear in the whole published record.",
+  "note": "Named votes read out of the 52 published journals. Parliament records a vote by name only on a nominal voting (roll call); everything else is carried by viva voce, where the journal records that the Body approved the measure and no individual position exists to report. Eight roll calls appear in the whole published record.",
   "known_gaps": [
    "Journals stop at No. 22 (March 2023) for BTA2 and none are published for BTA3, so no measure after March 2023 can have a vote here.",
    "Every roll call found is on a BTA-era bill numbered below 286, which is outside the range Parliament\u2019s bills index publishes \u2014 so each is linked to the act it became, by title, rather than to a captured bill record.",
    "Journal No. 12 of December 2022 prints 54 names in favor of Bill 127 but states a tally of 53. The roll is carried as published and flagged; neither number is corrected here.",
-   "Dates corrected 2 October 2026 from the journals' own timestamps: Bill 29 was voted on 8 March 2023, and Bills 127 and 128 on 22 December 2022 \u2014 each after a sitting that began the day before was suspended overnight and resumed.",
-   "Journal No. 54 of BTA1 (24 February 2021) records an eighth roll call \u2014 the Bangsamoro Civil Service Code, Cabinet Bill No. 59, approved on third reading 65 in favor, 0 against, 0 abstentions \u2014 which is not yet carried here by name. It is in journal/sessions.json."
+   "Dates corrected 2 October 2026 from the journals' own timestamps: Bill 29 was voted on 8 March 2023, and Bills 127 and 128 on 22 December 2022 \u2014 each after a sitting that began the day before was suspended overnight and resumed."
   ],
-  "count": 7
+  "count": 8,
+  "updated": "2026-11-30: Journal No. 54 roll call on Cabinet Bill No. 59 (BAA 17) added by name, read from the PDF text layer"
  },
  "votes": [
   {
@@ -619,6 +619,104 @@
     "journal_title": "Journal No. 49 for January 19, 2021 Plenary Session",
     "journal_url": "https://parliament.bangsamoro.gov.ph/journals/journal-no-49-for-january-19-2021-plenary-session/",
     "pdf_url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2022/06/Journal-No.-49.pdf"
+   }
+  },
+  {
+   "measure": {
+    "kind": "Cabinet Bill",
+    "number": 59,
+    "title_as_read": "AN ACT PROVIDING FOR THE BANGSAMORO CIVIL SERVICE COSE OF THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)",
+    "became_act": 17,
+    "act_title": "AN ACT PROVIDING FOR THE BANGSAMORO CIVIL SERVICE CODE OF THE BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)",
+    "link_basis": "title match against the acts index, checked against the ratification date (24 February 2021)",
+    "link_confidence": 0.9
+   },
+   "vote": {
+    "date": "2021-02-24",
+    "kind": "nominal voting (roll call)",
+    "stage": "Third and Final Reading",
+    "result": "approved",
+    "tally_as_stated": {
+     "favor": 65,
+     "against": 0,
+     "abstained": 0
+    },
+    "in_favor": [
+     "Akmad I. Abas",
+     "Haron M. Abas",
+     "Basit S. Abbas",
+     "Ziaur-Rahman Alonto Adiong",
+     "Abdulla A. Ahang",
+     "Ibrahim D. Ali",
+     "Lanang T. Ali, Jr",
+     "Eddie M. Alih",
+     "Zesar H. Alil",
+     "Baintan A. Ampatuan",
+     "Susana S. Anayatin",
+     "Muslima A. Asmawil",
+     "Hamid Aminoddin D. Barra",
+     "Anna Tarhata S. Basman",
+     "Mohammad Zainoden P. Bato",
+     "Abraham T. Burahan",
+     "Bai Maleiha B. Candao",
+     "Musa K.S. Diamla",
+     "Saffrulah M. Dipatuan",
+     "Ahod B. Ebrahim",
+     "Hadji Abduladzis M. Esmael",
+     "Abdullah E. Gayak",
+     "Eduard U. Guerra",
+     "Hatimil E. Hassan",
+     "Abdullah B. Hashim",
+     "Mohagher M. Iqbal",
+     "Rasul E. Ismael",
+     "Raissa H. Jajurie",
+     "Muslimin A. Jakilan",
+     "Bainon G. Karon",
+     "Maisara D. Latiph",
+     "Mussolini S. Lidasan",
+     "Don Mustapha A. Loong",
+     "Jose I. Lorena",
+     "Abdulraof A. Macacua",
+     "Jamel D. Macaraya",
+     "Marjanie S. Macasalong",
+     "Khadafeh G. Mangudadatu",
+     "Malik A. Mantawil",
+     "Datu Tucao O. Mastura",
+     "Sittie Shahara I. Mastura",
+     "Amilbahar S. Mawallil",
+     "Rasol Y. Mitmug, Jr",
+     "Abdulmuhmin A. Mujahid",
+     "Suwaib L. Oranon",
+     "Ubaida C. Pacasem",
+     "Abdulwahab M. Pak",
+     "Diamila D. Ramos",
+     "Sultan Edrieza H.N. Rimbang",
+     "Modayao M. Sacar",
+     "Said Z. Salendab",
+     "Al-Syed A. Sali",
+     "Romeo C. Saliga",
+     "Ali O. Salik",
+     "Ali B. Sangki",
+     "Alzad T. Sattar",
+     "Omar Yasser C. Sema",
+     "Romeo K. Sema",
+     "Aida M. Silongan",
+     "Ali B. Solaiman",
+     "Paisalin P. Tago",
+     "Nabil A. Tan",
+     "Sahie S. Udjah",
+     "Melanio U. Ulama",
+     "Narciso C. Yu Ekey"
+    ],
+    "against": [],
+    "abstained": [],
+    "roll_matches_stated_tally": true
+   },
+   "source": {
+    "journal_number": "54",
+    "journal_title": "Journal No. 54 of February 24, 2021 Plenary Session",
+    "journal_url": "https://parliament.bangsamoro.gov.ph/journals/journal-no-54-of-february-24-2021-plenary-session/",
+    "pdf_url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2022/06/Journal-No.-54.pdf"
    }
   }
  ]

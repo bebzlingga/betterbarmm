@@ -154,7 +154,7 @@ function VoteRow({ named, name, answer }: { named: boolean; name: string; answer
  * What each kind of vote leaves behind.
  *
  * The page's most important claim is that you can see how members voted on
- * seven measures and on nothing else. That is a claim about two record
+ * 8 measures and on nothing else. That is a claim about two record
  * formats, so it is shown as two records.
  */
 type VotePanel = { kind: string; when: string; note: string; rows?: { named: boolean; name: string; answer: string }[] }
@@ -179,7 +179,7 @@ export function VoteComparison({ shouted, named }: { shouted?: Partial<VotePanel
 				},
 				{
 					kind: 'Vote by name',
-					when: 'Third reading — 7 measures on record',
+					when: 'Third reading — 8 measures on record',
 					rows: [
 						{ named: true, name: 'Member A', answer: 'Yes' },
 						{ named: true, name: 'Member B', answer: 'No' },

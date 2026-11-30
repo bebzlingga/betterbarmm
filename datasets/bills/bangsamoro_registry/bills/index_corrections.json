@@ -1,0 +1,23 @@
+{
+	"note": "Index rows Parliament has crossed with another measure, corrected from the measure's own filed copy. Bill 97: the bills index gives it the title and authors of Bill 100 (the Datu Alawaddin T. Bandon, Sr. Memorial Hospital, which became BAA 76); the index's own URL for No. 97 and the PDF filed under the number are MP Baintan Adil-Ampatuan's revenue-sharing bill, and the title and authors here are read off that PDF's cover. Read by apps/legislation (official-measures.ts) and the Brain (packages/ai corpus.ts).",
+	"corrections": {
+		"bills-97": {
+			"title": "AN ACT DETAILING THE SHARES OF LOCAL GOVERNMENT UNITS IN THE SEVENTY-FIVE PERCENT (75%) SHARE OF THE BANGSAMORO GOVERNMENT IN THE NATIONAL TAXES, FEES, AND CHARGES COLLECTED IN THE BANGSAMORO AUTONOMOUS REGION AND FOR OTHER PURPOSES",
+			"principalAuthors": [
+				"AMPATUAN, BAINTAN A."
+			],
+			"coAuthors": [
+				"MAWALLIL, AMILBAHAR S.",
+				"ALAMIA, LAISA M.",
+				"AMBOLODTO, SUHARTO M.",
+				"LOONG, DON MUSTAPHA A.",
+				"MITMUG, RASOL Y., JR.",
+				"ISMAEL, RASUL E.",
+				"RAMOS, DIAMILA D.",
+				"ANAYATIN, SUSANA S.",
+				"HADJI ABDULLAH, KHALID M.",
+				"MATALAM, JAAFAR APOLLO MIKHAIL L."
+			]
+		}
+	}
+}

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { CategorySlug } from './categories'
 import { describeStatus, type StatusTone } from './labels'
+import corrections from '../../../../datasets/bills/bangsamoro_registry/bills/index_corrections.json'
 
 /* ============================================================
    Parliament's own indexes
@@ -145,8 +146,8 @@ const files = SOURCES.map((source) => ({
  * Parliament's indexes list some measures twice. Bill 323 has a stale
  * "Filed" page beside its current one, and until October 2026 Bill 474's
  * number also carried a superseded page for the halal bill refiled as 475; in
- * both the first entry is the live one. The acts index gives BAA 94 the title of BAA 93 — the enacted
- * text is the Pilgrimage Leave Act — so an act repeating an earlier act's
+ * both the first entry is the live one. Until November 2026 the acts index gave BAA 94 the title of BAA 93 (the
+ * enacted text is the Pilgrimage Leave Act); in case it happens again, an act repeating an earlier act's
  * title and ratification date is dropped and the captured title stands in.
  * (The title alone repeats legitimately: BAA 63, 75 and 91 are all
  * supplemental appropriations acts.)
@@ -159,6 +160,10 @@ const firstListing = (measure: OfficialMeasure) => {
 	for (const key of keys) seen.add(key)
 	return true
 }
+
+/** Index rows Parliament has crossed with another measure (Bill 97), corrected from the measure's own filed copy; see the file's note. */
+const INDEX_CORRECTIONS = (corrections as { corrections: Record<string, Pick<OfficialMeasure, 'title' | 'principalAuthors' | 'coAuthors'>> })
+	.corrections as Partial<Record<string, Pick<OfficialMeasure, 'title' | 'principalAuthors' | 'coAuthors'>>>
 
 const measures: OfficialMeasure[] = files.flatMap(({ source, data }) =>
 	// `bills` was the key the first capture wrote; `measures` is the shared one.
@@ -189,6 +194,7 @@ const measures: OfficialMeasure[] = files.flatMap(({ source, data }) =>
 				history: toStringArray(raw.history),
 				committeeReferrals: toStringValue(raw.committee_referrals),
 				becameAct: toStringValue(raw.became_act),
+				...INDEX_CORRECTIONS[`${source.category}-${number}`],
 			}
 		})
 		.filter((measure): measure is OfficialMeasure => measure !== null)
@@ -278,19 +284,36 @@ const actTitleKey = (title: string) =>
 		.replace(/[^A-Z0-9]+/g, ' ')
 		.trim()
 
-const billByAct = (() => {
+/**
+ * The act each bill became, by the bills index: its own history line ("BAA No. 82 – 11/12/2025", "Approved as BAA
+ * No. 33") first, then the title in `became_act`. The history line also names the second bill of a consolidated
+ * pair (Bills 347 and 351 both end "BAA No. 77"), which the act's own record lists only once.
+ *
+ * The bills index holds the Transition Authority's second series only, numbered from 1 in September 2022, so it can
+ * name acts from BAA 32 on. A BTA1 act's bill is a different measure from the index entry of the same number.
+ */
+const actForBill = (() => {
 	const actNumberByTitle = new Map<string, number>()
 	for (const measure of measures) {
-		if (measure.category !== 'acts') continue
-		actNumberByTitle.set(actTitleKey(measure.title), measure.number)
+		if (measure.category === 'acts') actNumberByTitle.set(actTitleKey(measure.title), measure.number)
 	}
+	const index = new Map<number, number>()
+	for (const measure of measures) {
+		if (measure.category !== 'bills') continue
+		const fromHistory = measure.history.map((line) => line.match(/^(?:Approved as )?BAA No\.?\s*(\d+)/i)?.[1]).find(Boolean)
+		const act = fromHistory ? Number(fromHistory) : measure.becameAct ? actNumberByTitle.get(actTitleKey(measure.becameAct)) : undefined
+		if (act !== undefined) index.set(measure.number, act)
+	}
+	return index
+})()
 
+const billByAct = (() => {
 	const index = new Map<number, OfficialMeasure>()
 
 	for (const measure of measures) {
-		if (measure.category !== 'bills' || !measure.becameAct) continue
+		if (measure.category !== 'bills') continue
 
-		const act = actNumberByTitle.get(actTitleKey(measure.becameAct))
+		const act = actForBill.get(measure.number)
 		if (act === undefined) continue
 
 		const existing = index.get(act)
@@ -303,6 +326,11 @@ const billByAct = (() => {
 
 export function getOfficialBillForAct(actNumber: number): OfficialMeasure | undefined {
 	return billByAct.get(actNumber)
+}
+
+/** The act a bill of the Transition Authority's 2022–2026 series became, where the bills index says. */
+export function getActForBill(billNumber: number): number | undefined {
+	return actForBill.get(billNumber)
 }
 
 /**

@@ -37,6 +37,10 @@ const nextConfig: NextConfig = {
 				permanent: true,
 			},
 			{ source: '/what-members-do', destination: '/how-parliament-works#the-job', permanent: true },
+			// Two Members' names were misspelt in the election result the roster was first built from; their profile
+			// slugs follow the corrected roster names, and the old ones keep landing.
+			{ source: '/members/abbas-sulfry/:path*', destination: '/members/abbas-sulffy/:path*', permanent: true },
+			{ source: '/members/jover-joe-ganna/:path*', destination: '/members/jover-jo-genna/:path*', permanent: true },
 		]
 	},
 }

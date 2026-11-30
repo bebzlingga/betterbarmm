@@ -295,12 +295,17 @@ const SESSION_ORDINALS: Record<string, string> = {
 	sixth: '6th',
 }
 
-/** The years each sitting covers, as the registry writes them. */
+/**
+ * The years each regular session of the Transition Authority's second and third sittings covered. Parliament's own
+ * slugs are not a safe source for them: it files the 2nd Regular Session (June 2023 – June 2024, by the dates of the
+ * resolutions adopted in it) under "second-regular-2022-2023", and leaves the 4th open-ended though it adjourned
+ * sine die in October 2026.
+ */
 const SESSION_SPANS: Record<string, string> = {
 	'1st': '2022-2023',
-	'2nd': '2022-2023',
+	'2nd': '2023-2024',
 	'3rd': '2024-2025',
-	'4th': '2025-',
+	'4th': '2025-2026',
 }
 
 const writeSession = (ordinal: string, span: string) => `${ordinal} Regular Session (${span})`
@@ -309,26 +314,26 @@ export function sessionLabel(value: string): string {
 	const raw = value.trim()
 	if (!raw) return raw
 
-	// Already spelled out — "4th Regular Session (2025-)".
-	if (/^\d+(?:st|nd|rd|th)\s+regular\s+session/i.test(raw)) return raw
+	const lower = raw.toLowerCase()
 
-	// Slugged — "fourth-regular-session-2025", "second-regular-2022-2023".
-	const slug = raw.toLowerCase().match(/^([a-z]+)-regular(?:-session)?-(\d{4})(?:-(\d{4}))?$/)
-	if (slug) {
-		const ordinal = SESSION_ORDINALS[slug[1]]
-		if (ordinal) return writeSession(ordinal, slug[3] ? `${slug[2]}-${slug[3]}` : `${slug[2]}-`)
+	// The first Transition Authority's sessions are slugged without years — "first-regular" — and would otherwise be
+	// read as the second sitting's sessions of the same ordinal.
+	const firstSeries = lower.match(/^([a-z]+)-regular$/)
+	if (firstSeries) {
+		const ordinal = SESSION_ORDINALS[firstSeries[1]!]
+		if (ordinal) return `${ordinal} Regular Session (first Transition Authority, 2019-2022)`
 	}
 
-	// A registry file that names its sitting only in passing — "(listed under
-	// 4th session index)". The ordinal is the whole of what it says.
-	const aside = raw.match(/(\d+)(?:st|nd|rd|th)\s+session/i)
-	if (aside) {
-		const ordinal = Object.values(SESSION_ORDINALS).find((entry) => entry.startsWith(aside[1]))
-		const span = ordinal ? SESSION_SPANS[ordinal] : undefined
-		if (ordinal && span) return writeSession(ordinal, span)
-	}
+	// Slugged ("fourth-regular-session-2025"), spelled out ("4th Regular Session (2025-)"), or named only in passing
+	// ("(listed under 4th session index)"): the ordinal is what all three agree on.
+	const spelled = lower.match(/^(\d+(?:st|nd|rd|th))\s+regular\s+session/)?.[1]
+	const aside = lower.match(/(\d+)(?:st|nd|rd|th)\s+session/)?.[1]
+	const ordinal =
+		SESSION_ORDINALS[lower.match(/^([a-z]+)-regular(?:-session)?-\d{4}/)?.[1] ?? ''] ??
+		Object.values(SESSION_ORDINALS).find((entry) => entry === spelled || (aside !== undefined && entry.startsWith(aside)))
+	const span = ordinal ? SESSION_SPANS[ordinal] : undefined
 
-	return raw
+	return ordinal && span ? writeSession(ordinal, span) : raw
 }
 
 export const typeLabel = (value: string) => TYPE_LABELS[value] ?? humanizeSnake(value)
@@ -443,7 +448,7 @@ export function describeStatus(status: string): {
 			// two halves of that life differ, so they are told apart by color.
 			tone: value.includes('committee') ? 'committee' : 'advancing',
 			meaning:
-				'Under committee study or floor debate. Amendments are still possible, and this is the stage where public input carries the most weight.',
+				'Under committee study or floor debate, the stage at which a measure can be amended and a committee can hear the public.',
 		}
 	}
 
@@ -474,7 +479,7 @@ export function describeStatus(status: string): {
 			short: 'In committee',
 			tone: 'committee',
 			meaning:
-				'Referred to a committee for study. It moves further only if that committee reports it back, and this is the stage where public input carries the most weight.',
+				'Referred to a committee for study. It moves further only if that committee reports it back.',
 		}
 	}
 
