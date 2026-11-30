@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { budgetFor, FISCAL_YEARS, LATEST_YEAR, type ProgramLine } from '@betterbarmm/budget-data'
 import { lguProvinces } from '@betterbarmm/lgu-data'
+import raw2020 from '../../../../datasets/budget/BAA03_FY2020_budget.json'
 import { buyers, type Buyer } from './bids'
 
 /* ============================================================
@@ -33,10 +34,25 @@ export const spending = years.map((year) => {
 export const latestYear = LATEST_YEAR
 export const latest = budgetFor(LATEST_YEAR).findOffice(OFFICE)!
 
-const operations = (year: number) => budgetFor(year).findOffice(OFFICE)!.programs.find((p) => /^Operations/i.test(p.name))?.children ?? []
+/* The FY 2020 Act prints the ministry's lines one level deeper than its
+   program table: each hospital and cluster under the 2 headings. The Budget
+   workspace reads the table, so that year is read here from the detail. */
+type DetailLine = { name: string; total: number | null; children?: DetailLine[] }
+const fromDetail = (l: DetailLine): ProgramLine => {
+	const children = l.children?.map(fromDetail)
+	const total = l.total ?? children?.reduce((s, c) => s + c.total, 0) ?? 0
+	return { name: l.name, total, personnel_services: 0, mooe: 0, capital_outlays: 0, category: 'program', cost_structure: null, children } as ProgramLine
+}
+const detail2020 = ((raw2020 as unknown as { agencies: { name: string; appropriations_by_program_detail?: DetailLine[] }[] }).agencies.find((a) => a.name === 'Ministry of Health')?.appropriations_by_program_detail ?? []).map(fromDetail)
+
+const operations = (year: number) =>
+	(year === 2020 && detail2020.length ? detail2020 : budgetFor(year).findOffice(OFFICE)!.programs).find((p) => /^Operations/i.test(p.name))?.children ?? []
 
 /** What the ministry does with the money: the programs under Operations, largest first. */
 export const programs: ProgramLine[] = [...operations(LATEST_YEAR)].sort((a, b) => b.total - a.total)
+
+/** Sulu's provincial health office, which the Act still funds though Sulu left the region in 2024. */
+export const suluOffice = programs.flatMap((p) => p.children ?? []).find((c) => /\bSulu\b/i.test(c.name) && /IPHO|health office/i.test(c.name)) ?? null
 
 /** Every line whose name matches, each year, at whatever depth the Act prints it. A match is not looked inside. */
 export function lineSeries(name: RegExp): number[] {
@@ -47,7 +63,8 @@ export function lineSeries(name: RegExp): number[] {
 /* ---- The hospitals in the budget ---------------------------------------
    The Act names each hospital the ministry runs, with its own amount. Names
    are matched across years once punctuation, titles and initials are set
-   aside; two hospitals renamed on being upgraded are joined by hand. */
+   aside; the 4 hospitals renamed since FY 2020 are joined by hand. "Ibadah
+   Friendly Hospital" is a program that certifies hospitals, not one. */
 
 const hospitalKey = (name: string) =>
 	name
@@ -55,18 +72,24 @@ const hospitalKey = (name: string) =>
 		.replace(/[̀-ͯ]/g, '')
 		.toLowerCase()
 		.replace(/[^a-z ]/g, ' ')
-		.replace(/\b(dr|al|haj|hadji|jr|sr|t|b)\b/g, ' ')
+		.replace(/\b(dr|al|haj|hadj|hadji|jr|sr|t|b)\b/g, ' ')
 		.replace(/\s+/g, ' ')
 		.trim()
 
 const RENAMED: Record<string, string> = {
 	'tamparan district hospital': 'tamparan provincial hospital',
 	'unayan municipal hospital': 'unayan district hospital',
+	// Dinaig is Datu Odin Sinsuat's old name.
+	'dinaig municipal hospital': 'datu odin sinsuat district hospital',
+	'parang iranon district hospital': 'iranon district hospital',
+	// The FY 2020 Act's misprint.
+	'sumisip municipl hospital': 'sumisip municipal hospital',
 }
 
 export type BudgetHospital = { key: string; name: string; series: (number | null)[]; latest: number | null; buyer: Buyer | null }
 
 const IS_HOSPITAL = /hospital|medical cent(er|re)|sanitarium|infirmary/i
+const NOT_HOSPITAL = /ibadah/i
 
 export const healthBuyers = buyers(/MINISTRY OF HEALTH|HOSPITAL|HEALTH OFFICE|SANITARIUM/i)
 
@@ -74,7 +97,7 @@ export const budgetHospitals: BudgetHospital[] = (() => {
 	const found = new Map<string, { name: string; byYear: Record<number, number> }>()
 	const walk = (lines: ProgramLine[], year: number) => {
 		for (const l of lines) {
-			if (IS_HOSPITAL.test(l.name)) {
+			if (IS_HOSPITAL.test(l.name) && !NOT_HOSPITAL.test(l.name)) {
 				let key = hospitalKey(l.name)
 				key = RENAMED[key] ?? key
 				const h = found.get(key) ?? found.set(key, { name: l.name, byYear: {} }).get(key)!

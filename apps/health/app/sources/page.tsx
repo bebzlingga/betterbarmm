@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
-import { Masthead } from '../_components/parts'
+import { Masthead, longDate } from '../_components/parts'
 import { BUDGET_URL, countsSource, mapSource, years } from '../_lib/health'
+import { mapGeneratedAt } from '../_lib/towns'
 
 export const metadata: Metadata = {
 	title: 'Sources',
@@ -23,7 +24,8 @@ export default function SourcesPage() {
 						<a href={BUDGET_URL} className='rule-link'>
 							Budget workspace&rsquo;s extraction
 						</a>{' '}
-						of the Acts. An appropriation is money set aside, not money spent. The Acts still fund Sulu&rsquo;s health office and
+						of the Acts; for FY 2020, whose Act prints its hospitals one level below its program table, the hospitals and
+						clusters are read from that level. An appropriation is money set aside, not money spent. The Acts still fund Sulu&rsquo;s health office and
 						hospitals, which left the region in 2024, and they are shown as printed.
 					</p>
 				</section>
@@ -53,7 +55,8 @@ export default function SourcesPage() {
 							Humanitarian OpenStreetMap Team&rsquo;s export
 						</a>{' '}
 						of the Philippines&rsquo; health facilities. Map data © OpenStreetMap contributors, available under the Open Database
-						License. Volunteers map what they know, so many hospitals are missing.
+						License. Only places named as a hospital, infirmary or polyclinic are kept, so the list is shorter than the map&rsquo;s.
+						Volunteers map what they know, so many hospitals are missing.
 					</p>
 				</section>
 				<section>
@@ -76,7 +79,9 @@ export default function SourcesPage() {
 						<a href='https://betterbarmm.com/preparedness' className='rule-link'>
 							Preparedness
 						</a>{' '}
-						map. Map data © OpenStreetMap contributors, under the Open Database License. It holds only what someone has mapped.
+						map, read from OpenStreetMap on {longDate(mapGeneratedAt)}. It counts every place tagged a hospital, some health units
+						and clinics among them. Map data © OpenStreetMap contributors, under the Open Database License. It holds only what
+						someone has mapped.
 					</p>
 				</section>
 				<section>
@@ -84,10 +89,11 @@ export default function SourcesPage() {
 					<p className={P}>
 						The targets of the 2nd Bangsamoro Development Plan 2023–2028 for health, water and sanitation, and the latest figure for
 						each, as gathered for{' '}
-						<a href='https://betterbarmm.com/plan' className='rule-link'>
+						<a href='https://betterbarmm.com/development-plan' className='rule-link'>
 							the plan scorecard
 						</a>{' '}
-						from the plan, its midterm update and the Bangsamoro Development Reports. Each card links to the page its figure is printed
+						from the plan, its midterm update and the Bangsamoro Development Reports; the yearly health targets are the Bangsamoro
+						Development Report 2024&rsquo;s Table 16. Each figure is read against the target for its own year, as the scorecard reads it. Each card links to the page its figure is printed
 						on. Most of the ministry&rsquo;s figures come from its facility reporting, not from surveys; stunting is from a national
 						survey.
 					</p>

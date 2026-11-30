@@ -5,7 +5,7 @@ import { PROCUREMENT } from './_lib/bids'
 import { fmt, indicators } from './_lib/plan'
 import { offersTotal } from './_lib/services'
 import { mapPoints, regionStations, towns } from './_lib/towns'
-import { BUDGET_URL, KIND_LABELS, budgetHospitals, countsSource, facilityAreas, facilityTotal, healthBuyers, kindCount, latest, latestYear, lineSeries, programs, spending, years } from './_lib/health'
+import { BUDGET_URL, KIND_LABELS, budgetHospitals, countsSource, facilityAreas, facilityTotal, healthBuyers, kindCount, latest, latestYear, lineSeries, programs, spending, suluOffice, years } from './_lib/health'
 
 const H2 = 'text-[1.75rem] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)]'
 const NOTE = 'max-w-[38rem] text-[0.875rem] leading-6 text-[var(--ink-3)] lg:text-right'
@@ -57,7 +57,8 @@ export default function HealthHome() {
 				<div className='flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-16'>
 					<h2 className={H2}>Against the plan</h2>
 					<p className={NOTE}>
-						What the regional plan aims for, beside the latest figure published. Lower is better for deaths and stunting, higher for
+						What the regional plan aims for, beside the latest figure published, read against the target for that figure&rsquo;s year.
+						Lower is better for deaths and stunting, higher for
 						immunisation.
 					</p>
 				</div>
@@ -72,10 +73,10 @@ export default function HealthHome() {
 								<p className='mt-2 text-[0.8125rem] font-semibold leading-snug text-[var(--ink)]'>{i.name}</p>
 								<p className='mt-1 text-[0.75rem] text-[var(--ink-3)]'>
 									{i.latest ? `${i.latest.year}` : ''}
-									{i.target ? ` · target ${fmt(i, i.direction === 'up' ? i.target.low : i.target.high)} by ${i.target.year}` : ''}
+									{i.against ? ` · target ${fmt(i, i.direction === 'up' ? i.against.low : i.against.high)} for ${i.against.year}` : ''}
 								</p>
 								<p className={`mt-2 text-[0.75rem] font-semibold ${i.reading === 'short' ? 'text-[var(--accent)]' : 'text-[var(--ink-2)]'}`}>
-									{i.reading === 'short' ? 'Short of the target' : i.reading === 'past' ? 'Past the target' : 'No target'}
+									{i.reading === 'short' ? 'Short of the target' : i.reading === 'past' ? 'Past the target' : i.reading === 'not-compared' ? 'Not comparable' : 'No target'}
 								</p>
 							</li>
 						))}
@@ -140,6 +141,9 @@ export default function HealthHome() {
 					<p className={NOTE}>
 						The ministry&rsquo;s two programs and what the Act lists under each, largest first. Administration and support (
 						{peso(latest.totals.total - programs.reduce((s, p) => s + p.total, 0))}) are left out.
+						{suluOffice
+							? ` The Act still funds Sulu’s provincial health office (${peso(suluOffice.total)}) and its hospitals, though Sulu left the region in 2024; the facility count below leaves Sulu out.`
+							: ''}
 					</p>
 				</div>
 				<div className='mt-10 grid gap-10 lg:grid-cols-2'>

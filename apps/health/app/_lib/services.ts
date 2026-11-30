@@ -17,7 +17,12 @@ type Office = { slug: string; name: string; acronym: string | null; website: str
 export type Offer = { kind: 'program' | 'service'; name: string; summary: string | null; for: string[]; how: string | null; requirements: string[]; fee: string | null; time: string | null; source: string }
 
 const MOH = 'ministry-of-health'
-const forHealth = (slug: string, x: { for: string[]; category?: string }) => slug === MOH || x.category === 'health' || x.for.includes('patients')
+/* The ministry's charter also lists its office's own counter work: booking its
+   rooms, paying its claims, taking deliveries from suppliers and managing its
+   contractors. None is care, so none is counted here; nor is free Wi-Fi. */
+const NOT_HEALTH = /conference rooms|official documents|payment of claims|delivery of supplies|acceptance of supplies|notice to proceed|pre-construction|site inspection|certificate of completion|work suspension|variation order|wi-?fi/i
+const forHealth = (slug: string, x: { name: string; for: string[]; category?: string }) =>
+	!NOT_HEALTH.test(x.name) && (slug === MOH || x.category === 'health' || x.for.includes('patients'))
 
 export const AUDIENCE: Record<string, string> = {
 	everyone: 'Everyone',

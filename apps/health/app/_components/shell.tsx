@@ -17,8 +17,11 @@ export function Shell({ children }: { children: React.ReactNode }) {
 						title: 'Health',
 						links: [
 							{ href: '/', label: 'Overview' },
-							{ href: '/facilities', label: 'Facilities' },
+							{ href: '/towns', label: 'Towns' },
+							{ href: '/map', label: 'Map' },
 							{ href: '/hospitals', label: 'Hospitals' },
+							{ href: '/plan', label: 'Against the plan' },
+							{ href: '/services', label: 'Services' },
 							{ href: '/sources', label: 'Sources' },
 						],
 					},

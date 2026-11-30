@@ -16,7 +16,7 @@ const TD = 'px-3 py-2 align-top'
 const short = (n: number) => peso(n).replace('₱', '')
 
 export default function HospitalsPage() {
-	// The FY 2020 Act names none; a column of dashes says nothing the note under the table does not.
+	// A year whose Act names no hospital would be a column of dashes.
 	const cols = years.map((y, i) => ({ y, i })).filter(({ i }) => budgetHospitals.some((h) => h.series[i] != null))
 	return (
 		<>
@@ -70,9 +70,11 @@ export default function HospitalsPage() {
 					</table>
 				</div>
 				<p className='mt-6 max-w-[48rem] text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
-					The FY 2020 Act funds the ministry&rsquo;s hospitals in bulk rather than by name. Two hospitals renamed on being upgraded
-					are shown under their new names: Tamparan District, now Provincial, and Unayan Municipal, now District. The Acts still
-					fund Sulu&rsquo;s hospitals, which are listed as printed. Every line, with its page, is in the{' '}
+					The FY 2020 Act prints its hospitals one level below its program table, and they are read from there. 4 hospitals renamed
+					since are shown under their current names: Dinaig Municipal, now Datu Odin Sinsuat District; Parang Iranon District, now
+					Iranon District; Tamparan District, now Provincial; and Unayan Municipal, now District. &ldquo;Ibadah Friendly
+					Hospital&rdquo;, in the FY 2024 and FY 2025 Acts, is a program that certifies hospitals, not a hospital, and is left out.
+					The Acts still fund Sulu&rsquo;s hospitals, which are listed as printed. Every line, with its page, is in the{' '}
 					<a href={BUDGET_URL} className='rule-link'>
 						Budget workspace
 					</a>
@@ -85,8 +87,9 @@ export default function HospitalsPage() {
 					<div className='flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-16'>
 						<h2 className={H2}>On the map</h2>
 						<p className='max-w-[38rem] text-[0.875rem] leading-6 text-[var(--ink-3)] lg:text-right'>
-							Hospitals, government and private, that volunteers have mapped and named on OpenStreetMap, outside Sulu. Only what
-							has been mapped, so not a complete list.
+							{mappedHospitals.length} hospitals, infirmaries and polyclinics, government and private, that volunteers have mapped
+							and named as one on OpenStreetMap, outside Sulu, from the Humanitarian OpenStreetMap Team&rsquo;s export. Only what has
+							been mapped, so not a complete list. The map page reads OpenStreetMap afresh and marks more places as hospitals.
 						</p>
 					</div>
 					<ul className='mt-8 grid gap-px border border-[var(--rule)] bg-[var(--rule)] sm:grid-cols-2 lg:grid-cols-3'>
