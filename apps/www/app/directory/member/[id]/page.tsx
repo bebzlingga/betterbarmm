@@ -127,7 +127,7 @@ export default async function MemberPage({ params }: { params: Promise<{ id: str
 
 	return (
 		<DirectoryDialog id={memberId(m)} name={m.fullName} narrow>
-			<section className='bb-container py-12 lg:py-14'>
+			<section className='bb-container py-12 md:py-18'>
 				<div className='grid gap-10 md:grid-cols-[18rem_minmax(0,1fr)] lg:gap-14'>
 					{/* The picture and the seat. */}
 					<aside>
