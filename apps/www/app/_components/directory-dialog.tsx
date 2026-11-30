@@ -3,9 +3,9 @@ import { OverlayDialog } from './overlay-dialog'
 /** An office, a province, a town or the Parliament list, as a panel over the directory. */
 export function DirectoryDialog({ id, name, narrow = false, children }: { id: string; name: string; narrow?: boolean; children: React.ReactNode }) {
 	// A Member's profile is one column of text beside a portrait: a narrower panel, its sides as deep as its top and
-	// bottom (the profile's md:py-18) (user decision).
+	// bottom (the profile's md:py-18), at most 70% of the window wide (user decision).
 	const sides = narrow
-		? 'md:max-w-[68rem]! [&_.bb-container]:px-6! md:[&_.bb-container]:px-18!'
+		? 'md:max-w-[70vw]! [&_.bb-container]:px-6! md:[&_.bb-container]:px-18!'
 		: '[&_.bb-container]:px-6! md:[&_.bb-container]:px-10! lg:[&_.bb-container]:px-12!'
 	return (
 		<OverlayDialog
