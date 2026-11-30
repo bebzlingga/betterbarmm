@@ -63,7 +63,7 @@ export function Masthead({
 			<CoverWall first={covers} />
 			<span aria-hidden='true' className='dv-hero-shade' />
 			<div
-				className={`bb-container relative flex min-h-[inherit] flex-col ${center ? 'items-center justify-center pb-16 pt-[calc(var(--tv-nav-h)+3rem)] text-center' : 'justify-end pb-16 pt-[calc(var(--tv-nav-h)+4rem)] md:pb-20'}`}
+				className={`bb-container relative flex min-h-[inherit] flex-col ${center ? 'items-center justify-center pb-16 pt-[calc(var(--tv-nav-h)+3rem)] text-center' : 'justify-end pb-[clamp(3.5rem,6.5vw,6rem)] pt-[calc(var(--tv-nav-h)+3rem)]'}`}
 			>
 				<div className={`flex flex-wrap items-center gap-x-6 gap-y-3 ${center ? 'justify-center' : 'justify-between'}`}>
 					<p className='font-[family-name:var(--font-display)] text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-[#f1c453]'>{kicker}</p>

@@ -35,7 +35,7 @@
   isolation: isolate;
   overflow: hidden;
   margin-top: calc(-1 * var(--tv-nav-h) - 1px);
-  min-height: clamp(30rem, 74svh, 46rem);
+  min-height: clamp(28rem, 68svh, 42rem);
   background: #10161b;
   color: #fff;
 }
