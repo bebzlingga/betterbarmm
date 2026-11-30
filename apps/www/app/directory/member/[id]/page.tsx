@@ -126,7 +126,7 @@ export default async function MemberPage({ params }: { params: Promise<{ id: str
 	const background = (m.background ?? []).filter((line) => !family.some((r) => r.name && line.includes(r.name.replace(/\s*'[^']*'\s*/g, ' ').trim())))
 
 	return (
-		<DirectoryDialog id={memberId(m)} name={m.fullName}>
+		<DirectoryDialog id={memberId(m)} name={m.fullName} narrow>
 			<section className='bb-container py-12 lg:py-14'>
 				<div className='grid gap-10 md:grid-cols-[18rem_minmax(0,1fr)] lg:gap-14'>
 					{/* The picture and the seat. */}
