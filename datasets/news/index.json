@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-11-28T23:28:58.605Z",
+ "generatedAt": "2026-11-30T05:06:55.732Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google News’s index of them and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -253,9 +253,28 @@
    "via": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFZROWM3RkJBQzY0dHlKdTRGX1BkLXBoX0d5dzAwWmNUc05pVUZzVkRUdHpqcVdYdll2NjE2UGU1eGdQWGpjRTlLckhMN0RQNktWaGdTS1JaVllGeXNuOXAwMmpIWEZFaWJhdDBhX0c4MTZVQ214NlF2ZlpkQkFyZm5LTG9vYkJNZUNVUUpXZ2ZLMThPSkpMYVVVdUE2Wk5tVFRWOTZSVkF6UFh5MFd5cEdmZmhwaUZUbXR3UE1FYkVDcV9EVGo2bzNMbGZJRno0OVVzem9VamN6QnJYVWxNekE2Zk4?oc=5",
    "title": "Minor mag. 1.8 earthquake - Cotabato City, 11 km north of Parang, Philippines, on Saturday, Nov 28, 2026, at 02:49 pm (Manila time)",
    "reason": "not a news report"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato",
+   "via": null,
+   "title": "Pastor, companion hurt as gunmen fire at van in North Cotabato",
+   "reason": "not about the region: Matalam, Cotabato province"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2349265/kidapawan-village-chair-shot-dead-inside-garage",
+   "via": null,
+   "title": "Kidapawan village chair shot dead inside garage",
+   "reason": "not about the region: Kidapawan City, Cotabato province"
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0MvSTATQvpHrfs19ZqUUb13btFw6xgfpab9T6HWYKkZ9oFXhmqnbDcqrfkwv5uek2l&id=100068735708353",
+   "via": null,
+   "title": "UPDATE: Binawian na ng buhay habang ginagamot sa ospital ang kapitan ng East Patadon, Kidapawan City na si Chairman Jaynodin Patadon Isla.",
+   "reason": "not about the region: Kidapawan City, Cotabato province"
   }
  ],
  "weeks": [
+  "2026-11-30",
   "2026-11-23",
   "2026-11-16",
   "2026-11-09",

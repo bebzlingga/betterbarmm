@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-11-30",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,40 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-11-29",
+   "type": "road",
+   "kind": "Road crash",
+   "title": "5 killed, 2 hurt as an SUV hits the guardrail and plunges off the highway in Sitio Gubat, Kurintem, Datu Odin Sinsuat",
+   "summary": "A Mitsubishi Montero carrying 7 people home to Barangay Capiton from Koronadal City lost control and crashed into the guardrail before plunging down a lower part of the roadside in Sitio Gubat, Barangay Kurintem, Datu Odin Sinsuat, Maguindanao del Norte, at about 7:30 p.m. on Sunday, 29 November 2026. The driver and 4 passengers were declared dead on arrival at the Datu Odin Sinsuat District Hospital; the 2 injured passengers were moved to the Cotabato Regional and Medical Center in Cotabato City. Police said the driver lost control of the steering wheel; the victims had not been named.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Datu Odin Sinsuat",
+   "barangay": "Kurintem",
+   "deaths": 5,
+   "injured": 2,
+   "missing": 0,
+   "vehicles": [
+    "SUV"
+   ],
+   "lat": 7.0236,
+   "lon": 124.3157,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2349258/5-killed-2-hurt-as-suv-crashes-into-guardrail-in-maguindanao-del-norte",
+     "title": "5 killed, 2 hurt as SUV crashes into guardrail in Maguindanao del Norte",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "PhilNews",
+     "url": "https://philnews.ph/2026/11/30/5-killed-2-hurt-after-suv-crashes-into-guardrail-in-maguindanao-del-norte/",
+     "title": "5 Killed, 2 Hurt After SUV Crashes Into Guardrail in Maguindanao del Norte",
+     "date": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-29-datu-odin-sinsuat-road"
+  },
   {
    "date": "2026-11-28",
    "type": "shooting",
@@ -37,6 +71,38 @@
     }
    ],
    "id": "2026-11-28-cotabato-shooting"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Armed groups clash two nights running in Gadungan, Talitay; 100 families flee and troops recover 3 high-powered firearms",
+   "summary": "Still unidentified armed groups clashed on the evenings of Friday and Saturday, 27 and 28 November 2026, in Talitay, Maguindanao del Norte, and at least 100 families from Barangay Gadungan fled to safer ground. The Army's 1st Mechanized Infantry Battalion recovered 3 high-powered firearms in a clearing operation on Sunday the 29th; the military said they were believed used in earlier indiscriminate firing in the area. No deaths or injuries were reported.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Talitay",
+   "barangay": "Gadungan",
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.0352,
+   "lon": 124.3745,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2349041/army-recovers-3-firearms-in-maguindanao-del-norte-clash-site",
+     "title": "Army recovers 3 firearms in Maguindanao del Norte clash site",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02k73SWs3eWQV3MzRF18UcfBXrdMVNTYJARtmTNAxBv3sAmB5LFtcR7K2tUA46kye9l&id=100068735708353",
+     "title": "Tatlong matataas na kalibre ng armas, narekober ng militar matapos ang bakbakan sa Talitay, Maguindanao del Norte",
+     "date": "2026-11-29"
+    }
+   ],
+   "id": "2026-11-27-talitay-shooting"
   },
   {
    "date": "2026-11-26",
@@ -2865,7 +2931,7 @@
      "date": "2026-08-17"
     }
    ],
-   "id": "2026-08-17-pagagawan-shooting"
+   "id": "2026-08-17-datu-montawal-shooting"
   },
   {
    "date": "2026-08-12",
@@ -4343,8 +4409,8 @@
    "date": "2026-03-03",
    "type": "shooting",
    "kind": "Shooting",
-   "title": "Retired police officer and companion killed in ambush in Datu Montawal",
-   "summary": "A retired police officer who once headed the Pikit police and a companion were shot dead while travelling toward Pikit, Cotabato, when gunmen fired on their pickup truck on the national highway in Barangay Pagagawan, Datu Montawal, Maguindanao del Sur, at about 2:30 p.m. on Tuesday, March 3, 2026. Both were declared dead on arrival at the University of Southern Mindanao Hospital in Kabacan; police were investigating the motive.",
+   "title": "Retired police officer and companion killed in Maguindanao del Sur ambush",
+   "summary": "Retired police officer Elias Dandan, a former police chief of Pikit and Matalam known for anti-drug operations, and his companion Raymund Bioy were shot dead when a gunman aboard a minivan fired on their vehicle in Barangay Pagagawan, Datu Montawal, Maguindanao del Sur, at about 2:30 p.m. on Tuesday, March 3, 2026, as they travelled toward Pikit, Cotabato. Both died of multiple gunshot wounds before reaching hospital; police were investigating the motive.",
    "province": "Maguindanao del Sur",
    "municipality": "Datu Montawal",
    "barangay": "Pagagawan",
@@ -4377,7 +4443,7 @@
      "date": "2026-03-04"
     }
    ],
-   "id": "2026-03-03-pagagawan-shooting",
+   "id": "2026-03-03-datu-montawal-shooting",
    "image": {
     "url": "https://images.gmanews.tv/regionaltv2023/content_images/article/shooting_2026_03_04_18_50_46.jpeg",
     "outlet": "GMA Regional TV",

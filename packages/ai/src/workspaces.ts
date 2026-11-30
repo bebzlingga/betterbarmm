@@ -31,6 +31,7 @@ import week20261102 from '../../../datasets/news/weeks/2026-11-02.json'
 import week20261109 from '../../../datasets/news/weeks/2026-11-09.json'
 import week20261116 from '../../../datasets/news/weeks/2026-11-16.json'
 import week20261123 from '../../../datasets/news/weeks/2026-11-23.json'
+import week20261130 from '../../../datasets/news/weeks/2026-11-30.json'
 import scholarshipsFile from '../../../datasets/opportunities/scholarships.json'
 import jobsFile from '../../../datasets/opportunities/jobs.json'
 import facilitiesFile from '../../../datasets/preparedness/facilities.json'
@@ -273,6 +274,7 @@ const BUNDLED: Record<string, Week> = {
 	'2026-11-09': week20261109,
 	'2026-11-16': week20261116,
 	'2026-11-23': week20261123,
+	'2026-11-30': week20261130,
 } as unknown as Record<string, Week>
 
 /** The weeks `datasets/news/index.json` lists that have no import above. */
