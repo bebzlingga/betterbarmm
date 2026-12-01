@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-01T05:27:43.491Z",
+ "generatedAt": "2026-12-01T12:16:50.330Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google News’s index of them and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -283,6 +283,18 @@
    "via": "Inquirer",
    "title": "75 firearms recovered in anti-gun drive in Soccsksargen",
    "reason": "not about the region: Soccsksargen (Region 12) police figures"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2350131/bomb-experts-recover-two-81-mm-mortar-shells-in-north-cotabato",
+   "via": "Inquirer",
+   "title": "Bomb experts recover two 81 mm mortar shells in North Cotabato",
+   "reason": "not about the region: Libungan and another North Cotabato municipality, Region 12"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/01/2573896/defenses-decision-put-vp-sara-duterte-stand-desperate-move-prosecution",
+   "via": "Philstar",
+   "title": "Defense's decision to put VP Sara Duterte on stand is desperate move — prosecution",
+   "reason": "not about the region: the Vice President's trial, a Lanao del Sur representative quoted"
   }
  ],
  "weeks": [
