@@ -1823,6 +1823,23 @@
   transform: rotate(180deg);
 }
 
+/* A switch open: the strip turns the panel's white, so the two read as one sheet
+   (user decision). Important, to outrank each app's clear strip over a dark header. */
+.utility-bar:has(.utility-bar-switch[open]) {
+  background: var(--paper) !important;
+  border-bottom-color: var(--rule-soft) !important;
+}
+.utility-bar:has(.utility-bar-switch[open]) :is(.utility-bar-link, summary, nav > button):not(:hover) {
+  color: var(--ink-3) !important;
+}
+.utility-bar:has(.utility-bar-switch[open]) :is(.utility-bar-link, summary):hover,
+.utility-bar:has(.utility-bar-switch[open]) .utility-bar-switch[open] summary {
+  color: var(--accent) !important;
+}
+.utility-bar:has(.utility-bar-switch[open]) summary span {
+  color: inherit !important;
+}
+
 /* The strip as the workspaces set it: on the light panel, a touch taller,
    carrying the theme switch and Contribute at its right end. Its rows
    stretch so Contribute runs the full height; the links and the switch stay

@@ -189,3 +189,4 @@ export async function listSchoolNeeds(opts: { school?: string; limit?: number } 
 	if (error) return []
 	return (data ?? []) as unknown as SchoolNeed[]
 }
+export { getAnalytics, type AnalyticsReport, type Tally } from './analytics'

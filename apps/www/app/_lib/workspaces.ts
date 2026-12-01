@@ -27,7 +27,7 @@ const SECTOR_TOPIC: Record<string, Topic> = {
 
 /** A record of a different kind: a page on this site rather than a workspace of its own. */
 export type Project = {
-	key: 'accidents' | 'preparedness' | 'plan' | 'crafts' | 'data' | 'services'
+	key: 'accidents' | 'preparedness' | 'plan' | 'crafts' | 'data' | 'analytics' | 'services'
 	label: string
 	topic: Topic
 	href?: string
@@ -179,6 +179,15 @@ export const projects: Project[] = [
 		href: '/data',
 		measure: 'CSV and JSON',
 		blurb: 'The records underneath every workspace as tables anyone can download, each with its source and every column described.',
+		state: 'live',
+	},
+	{
+		key: 'analytics',
+		label: 'Analytics',
+		topic: 'data',
+		href: '/analytics',
+		measure: 'Our own count',
+		blurb: 'What is read across BetterBARMM: each workspace and page, where readers come from, on what, and when, counted by the site itself.',
 		state: 'live',
 	},
 	{

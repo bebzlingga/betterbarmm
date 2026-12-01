@@ -1,80 +1,33 @@
 'use client'
 
 import { BrainIcon, XIcon } from '@phosphor-icons/react'
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useState } from 'react'
 import type { brain } from '../_lib/brain'
 import { BrainMap } from './brain-map'
+import { useHashDialog } from './hash-dialog'
 
 /* ============================================================
    The brain, over whatever page is open
 
-   Opened by `#brain` in the address — a link anywhere, the nav, or
-   a pasted URL — and closed by Escape, the close button or the back
-   button. The map's data is fetched the first time it opens, so no
-   page pays for it otherwise.
-
-   A Next <Link> to "#brain" changes the address with pushState,
-   which fires no hashchange, so clicks on such links are caught here
-   and announced as one.
+   Opened by `#brain` in the address (see `useHashDialog`). The map's
+   data is fetched the first time it opens, so no page pays for it
+   otherwise.
    ============================================================ */
 
 type Data = ReturnType<typeof brain>
-const HASH = '#brain'
-
-const subscribe = (on: () => void) => {
-	window.addEventListener('hashchange', on)
-	window.addEventListener('popstate', on)
-	return () => {
-		window.removeEventListener('hashchange', on)
-		window.removeEventListener('popstate', on)
-	}
-}
-const announce = () => window.dispatchEvent(new HashChangeEvent('hashchange'))
 
 export function BrainDialog() {
-	const open = useSyncExternalStore(subscribe, () => window.location.hash === HASH, () => false)
+	const { open, ref, close } = useHashDialog('#brain')
 	const [data, setData] = useState<Data | null>(null)
 	const [failed, setFailed] = useState(false)
-	const ref = useRef<HTMLDialogElement>(null)
-
-	// Every link to #brain, wherever it is, opens the dialog in place.
-	useEffect(() => {
-		const click = (e: MouseEvent) => {
-			const a = (e.target as HTMLElement | null)?.closest('a')
-			if (!a || !a.getAttribute('href')?.endsWith(HASH) || e.metaKey || e.ctrlKey) return
-			e.preventDefault()
-			if (window.location.hash !== HASH) window.history.pushState(null, '', HASH)
-			announce()
-		}
-		document.addEventListener('click', click, true)
-		return () => document.removeEventListener('click', click, true)
-	}, [])
 
 	useEffect(() => {
-		const d = ref.current
-		if (!d) return
-		if (open) {
-			if (!d.open) {
-				d.showModal()
-				// A modal focuses its first control, the close button, which then wears a focus ring; focus the dialog instead.
-				d.focus({ preventScroll: true })
-			}
-			document.documentElement.style.overflow = 'hidden'
-			if (!data)
-				fetch('/brain.json')
-					.then((r) => r.json())
-					.then(setData)
-					.catch(() => setFailed(true))
-		} else {
-			if (d.open) d.close()
-			document.documentElement.style.overflow = ''
-		}
+		if (open && !data)
+			fetch('/brain.json')
+				.then((r) => r.json())
+				.then(setData)
+				.catch(() => setFailed(true))
 	}, [open, data])
-
-	const close = () => {
-		window.history.pushState(null, '', window.location.pathname + window.location.search)
-		announce()
-	}
 
 	return (
 		<dialog

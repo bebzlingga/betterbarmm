@@ -11,7 +11,7 @@ import { EASE, ScrollProgress, UtilityBar, BrandLogo, UtilityMenuLinks, ESTATE_L
 import { ThemeToggle } from './theme-toggle'
 
 type SiteHeaderProps = {
-	activeItem?: 'discover' | 'this-week' | 'news' | 'accidents' | 'preparedness' | 'services' | 'data' | 'directory' | 'crafts' | 'places' | 'explainers' | 'jo' | 'about' | 'contribute'
+	activeItem?: 'discover' | 'this-week' | 'news' | 'accidents' | 'preparedness' | 'services' | 'data' | 'directory' | 'crafts' | 'analytics' | 'places' | 'explainers' | 'jo' | 'about' | 'contribute'
 }
 
 const discoverSections = [
@@ -155,7 +155,7 @@ export function SiteHeader({ activeItem }: SiteHeaderProps) {
 		<>
 			<UtilityBar
 					current='home'
-					project={activeItem === 'accidents' || activeItem === 'preparedness' || activeItem === 'crafts' || activeItem === 'data' ? activeItem : undefined}
+					project={activeItem === 'accidents' || activeItem === 'preparedness' || activeItem === 'crafts' || activeItem === 'data' || activeItem === 'analytics' ? activeItem : undefined}
 					className='bb-strip site-strip bg-[var(--paper-2)]'
 					switchIcon={<SquaresFourIcon size={13} weight='bold' aria-hidden='true' />}
 					end={

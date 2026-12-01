@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { DM_Sans, Outfit } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { AskDock } from '@betterbarmm/ai/dock'
-import { MotionProvider } from '@betterbarmm/editorial'
+import { MotionProvider, PageBeacon } from '@betterbarmm/editorial'
 import { themeInitScript } from './_components/theme-toggle'
 import './globals.css'
 
@@ -81,6 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 			<body className='min-h-full bg-[var(--paper)] antialiased'>
 				<MotionProvider>{children}</MotionProvider>
 				<Analytics />
+				<PageBeacon />
 				<AskDock />
 			</body>
 		</html>

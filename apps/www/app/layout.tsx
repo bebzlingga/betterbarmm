@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
 import { BrainDialog } from './_components/brain-dialog'
+import { ShowcaseDialog } from './_components/showcase-dialog'
 import { DM_Sans, Outfit } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { AskDock } from '@betterbarmm/ai/dock'
-import { MotionProvider } from '@betterbarmm/editorial'
+import { MotionProvider, PageBeacon } from '@betterbarmm/editorial'
 import { WwwFooter } from './_components/www-footer'
 import { themeInitScript } from './_components/theme-toggle'
 import './globals.css'
@@ -129,8 +130,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <WwwFooter />
         </MotionProvider>
         <Analytics />
+        <PageBeacon />
         <AskDock />
         <BrainDialog />
+        <ShowcaseDialog />
       </body>
     </html>
   )

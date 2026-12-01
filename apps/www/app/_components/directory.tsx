@@ -2,6 +2,7 @@ import {
 	ArrowRightIcon,
 	ArrowUpRightIcon,
 	BooksIcon,
+	ChartLineIcon,
 	BriefcaseIcon,
 	BuildingsIcon,
 	CalculatorIcon,
@@ -61,6 +62,7 @@ const ICONS: Record<string, Icon> = {
 	Library: BooksIcon,
 	Crafts: SpiralIcon,
 	'Open Data': DatabaseIcon,
+	Analytics: ChartLineIcon,
 	'Social & Welfare': HandHeartIcon,
 	'Business & Economy': StorefrontIcon,
 	'Taxes & Finance': CalculatorIcon,
@@ -147,8 +149,9 @@ export function Directory({ workspaces, projects }: { workspaces: Workspace[]; p
 	const items = ordered.map((e) => ({
 		key: e.label,
 		topic: e.topic,
-		wide: e.topic === 'data',
-		node: <Card entry={e} topic={titles[e.topic]} feature={e.topic === 'data'} />,
+		// Open data is the wide crimson card; Analytics, also data, an ordinary one beside the rest.
+		wide: e.label === 'Open Data',
+		node: <Card entry={e} topic={titles[e.topic]} feature={e.label === 'Open Data'} />,
 	}))
 	const topics = TOPICS.map((t) => ({ key: t.key, title: t.title, count: entries.filter((e) => e.topic === t.key).length })).filter((t) => t.count)
 	return <DirectoryGrid topics={topics} items={items} />

@@ -122,6 +122,7 @@ export function brain() {
 		{ id: 'w-services', label: 'Programs & services', kind: 'workspace', note: 'What each regional office, province, city and town offers the public: who it is for, what to bring, the fee and how long it takes, with each place’s head, numbers and email beside it.', href: '/services' },
 		{ id: 'w-discover', label: 'Discover', kind: 'workspace', note: 'How the Bangsamoro came to be, how its government works, and the explainers.', href: '/discover' },
 		{ id: 'p-plan', project: true, label: 'Plan scorecard', kind: 'workspace', note: 'The regional development plan’s targets beside the latest published figures, area by area.', href: '/development-plan' },
+		{ id: 'p-analytics', project: true, label: 'Analytics', kind: 'workspace', note: 'What is read across the site, counted by BetterBARMM itself: views and visitors by workspace and page, where readers come from, their device, country and city, and the hours they read.', href: '/analytics' },
 		{ id: 'p-data', project: true, label: 'Open data', kind: 'workspace', note: 'The records behind every workspace as tables anyone can download, CSV and JSON, each with its source.', href: '/data' },
 
 		{ id: 'd-measures', label: 'Acts, bills & resolutions', kind: 'dataset', count: acts + bills + adopted + proposed + first, unit: 'measures', note: `${acts} acts, ${bills} bills, ${adopted} adopted and ${proposed} proposed resolutions of the Transition Authority, and ${first} of the First Parliament's own, with authors and status.` },

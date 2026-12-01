@@ -1,4 +1,4 @@
-import { BooksIcon, BrainIcon, BuildingsIcon, GraduationCapIcon, MapPinAreaIcon, CheckSquareOffsetIcon, CoinsIcon, DatabaseIcon, DiamondsFourIcon, FolderOpenIcon, HouseIcon, ScrollIcon, ShoppingCartIcon, SirenIcon, TargetIcon, UmbrellaIcon } from '@phosphor-icons/react/ssr'
+import { BooksIcon, BrainIcon, BuildingsIcon, ChartLineIcon, GraduationCapIcon, MapPinAreaIcon, CheckSquareOffsetIcon, CoinsIcon, DatabaseIcon, DiamondsFourIcon, FolderOpenIcon, HouseIcon, ScrollIcon, ShoppingCartIcon, SirenIcon, TargetIcon, UmbrellaIcon } from '@phosphor-icons/react/ssr'
 import { GlobalSearch } from './global-search'
 import { SwitchCloser } from './switch-closer'
 
@@ -63,7 +63,7 @@ const PROJECTS = [
 	{ key: 'plan', href: 'https://betterbarmm.com/development-plan', label: 'Plan scorecard', icon: TargetIcon, blurb: 'The regional plan’s targets beside the latest figures' },
 	{ key: 'crafts', href: 'https://betterbarmm.com/crafts', label: 'Crafts', icon: DiamondsFourIcon, blurb: 'Weaves, mats, brass and gongs, and where each is made' },
 	{ key: 'data', href: 'https://betterbarmm.com/data', label: 'Open data', icon: DatabaseIcon, blurb: 'Every workspace’s records as tables to download' },
-	// A dialog, not a page: the landing site opens it over whatever page is open.
+	{ key: 'analytics', href: 'https://betterbarmm.com/analytics', label: 'Analytics', icon: ChartLineIcon, blurb: 'What is read across the site: workspaces, pages, where readers come from' },
 	{ key: 'brain', href: 'https://betterbarmm.com/#brain', label: 'Brain', icon: BrainIcon, blurb: 'A map of every source, dataset and workspace on the site' },
 ] as const
 
