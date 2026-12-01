@@ -148,7 +148,7 @@ def fetch(url: str, attempts: int = 3) -> str:
             request = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(request, timeout=60) as response:
                 return response.read().decode("utf-8", "replace")
-        except (urllib.error.URLError, TimeoutError) as error:
+        except OSError as error:  # URLError, timeouts and a connection reset mid-read alike
             if attempt == attempts:
                 raise
             print(f"  retry {attempt} for {url} ({error})", file=sys.stderr)

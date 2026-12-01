@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-01",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -50,6 +50,18 @@
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02icsmUxZU2JZurQL2wTcDCHQFpHQphFpzw18svUcHVmrv52XRuQpnMkxnix2A288Yl&id=100068735708353",
      "title": "LOOK: Clearing operation, ikinasa matapos ang panibagong engkwentro sa Sultan Kudarat, Maguindanao del Norte",
      "date": "2026-11-30"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "Philstar",
+     "title": "Villagers displaced in Muslim factions clash",
+     "url": "https://www.philstar.com/nation/2026/12/01/2573721/villagers-displaced-muslim-factions-clash"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "title": "Higit 3,000 indibidwal, apektado ng bakbakan sa tri-boundary ng Cotabato City at katabing dalawang bayan ng Maguindanao del Norte",
+     "url": "https://www.facebook.com/reel/1822913252252966/"
     }
    ],
    "id": "2026-11-30-sultan-kudarat-shooting"
@@ -59,7 +71,7 @@
    "type": "shooting",
    "kind": "Shooting",
    "title": "Ustadz wounded by 2 gunmen on Gonzalo Javier Street, Rosary Heights 7, Cotabato City",
-   "summary": "A 41-year-old ustadz, identified only as alias Abdul, a resident of Datu Saudi Ampatuan, Maguindanao del Sur, was wounded when 2 still unidentified men shot him on Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City, at about 1:30 p.m. on Monday, 30 November 2026, 2 days after a nurse was shot along Oblate Drive in the same barangay.",
+   "summary": "A 41-year-old ustadz from Madia, Datu Saudi Ampatuan, Maguindanao del Sur, identified by police only by an alias, was wounded in the left side of the neck when 2 men on a red Honda ADV motorcycle fired on the minivan he was riding with his wife on Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City, shortly after 1 p.m. on Monday, 30 November 2026, as the couple went home from a wedding at the Cotabato City Hall. The gunmen fled towards Kakar, Poblacion 8; police recovered a .45-calibre shell and are looking into a personal dispute. It came 2 days after a nurse was shot along Oblate Drive in the same barangay.",
    "province": "Cotabato City",
    "municipality": "Cotabato City",
    "barangay": "Rosary Heights 7",
@@ -76,6 +88,12 @@
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02LPYN6GADh7ktzh5cS1qesfo1fn9hyYLpzk7CrtvZjxTjURCUFMsneioE1MSjDG9Sl&id=100068735708353",
      "title": "Ustadz, sugatan sa pamamaril sa Rosary Heights 7, Cotabato City",
      "date": "2026-11-30"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "NewsLine Philippines",
+     "title": "Ustadz Shot While Riding Minivan In Cotabato City",
+     "url": "https://newsline.ph/ustadz-shot-while-riding-minivan-in-cotabato-city/"
     }
    ],
    "id": "2026-11-30-cotabato-shooting"
@@ -102,16 +120,48 @@
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0y2mdpNXoFbydmkNw9VsejEEXxrGckDoSjjWWjHzf36azzbA9riLn1VEWUUbDFtdl&id=100068735708353",
      "title": "LOOK: Pinagtulungan ng mga residenteng dalhin sa ospital ang isang lalaking biktima ng pamamaril sa Barangay Sapakan, Rajah Buayan, Maguindanao del Sur, pasado alas 6:00 ng gabi kanina.",
      "date": "2026-11-30"
+    },
+    {
+     "date": "2026-11-30",
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "title": "LOOK: Pinagtulungan ng mga residenteng dalhin sa ospital ang isang lalaking biktima ng pamamaril sa Barangay Sapakan, Rajah Buayan, Maguindanao del Sur",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid025pUUpVJMefDVdowZF7jS7ebu7hfpHKrFhEpQSk35W6MnWLrYS3Y8KwBKjBPAVKAEl&id=100068735708353"
     }
    ],
    "id": "2026-11-30-rajah-buayan-shooting"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Sand-business operator shot dead in Sitio Riverside, Dinganen, Buldon",
+   "summary": "Aljay Mamon, 41, a married operator of a sand business, was shot by a still unidentified gunman in Sitio Riverside, Barangay Dinganen, Buldon, Maguindanao del Norte, at about 12:01 p.m. on Monday, 30 November 2026. His family took him to Garcesa Hospital in Pigcawayan, North Cotabato, and then to the Cotabato Regional Medical Center in Cotabato City, where he was declared dead on arrival. The Buldon police, the 2nd Mechanized Rifle Battalion and the provincial mobile force mounted a hot pursuit; the suspect, the firearm and the motive had not been identified.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Buldon",
+   "barangay": "Dinganen",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.4118,
+   "lon": 124.4136,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02fC1Eq8pyJRkJ9BfWhMgdFgmbQqyiWM3KvfbTb9KvDxMCdWa9mrqM1MizF8UUqS9Yl&id=100068735708353",
+     "title": "LOOK: Lalaki, patay sa pamamaril sa Buldon, Maguindanao del Norte",
+     "date": "2026-12-01"
+    }
+   ],
+   "id": "2026-11-30-buldon-shooting"
   },
   {
    "date": "2026-11-29",
    "type": "road",
    "kind": "Road crash",
    "title": "5 killed, 2 hurt as an SUV hits the guardrail and plunges off the highway in Sitio Gubat, Kurintem, Datu Odin Sinsuat",
-   "summary": "A Mitsubishi Montero carrying 7 people home to Barangay Capiton from Koronadal City lost control and crashed into the guardrail before plunging down a lower part of the roadside in Sitio Gubat, Barangay Kurintem, Datu Odin Sinsuat, Maguindanao del Norte, at about 7:30 p.m. on Sunday, 29 November 2026. The driver and 4 passengers were declared dead on arrival at the Datu Odin Sinsuat District Hospital; the 2 injured passengers were moved to the Cotabato Regional and Medical Center in Cotabato City. Police said the driver lost control of the steering wheel; the victims had not been named.",
+   "summary": "A grey Mitsubishi Montero Sport carrying 7 people home to Magelco, Barangay Capiton, Datu Odin Sinsuat, from Koronadal City crashed into the guardrail of the Cotabato–Shariff Aguak Highway and plunged down the embankment in Sitio Gubat, Barangay Kurintem, Datu Odin Sinsuat, Maguindanao del Norte, at about 7:30 p.m. on Sunday, 29 November 2026. The driver, Amir Hashim Karim Lim, 20, and passengers Jordan Ampad Katug, 45, Russel Antemano, Rasul Katug Karim Sr., 46, and Rasul Katug Karim Jr., 19, were declared dead on arrival at the Datu Odin Sinsuat District Hospital; 2 passengers aged 15 and 16 were moved to the Cotabato Regional and Medical Center in Cotabato City. Police said the driver lost control of the steering wheel.",
    "province": "Maguindanao del Norte",
    "municipality": "Datu Odin Sinsuat",
    "barangay": "Kurintem",
@@ -148,6 +198,18 @@
      "url": "https://www.manilatimes.net/2026/11/30/news/5-dead-2-injured-in-maguindanao-car-crash/2479778/amp",
      "title": "5 dead, 2 injured in Maguindanao car crash",
      "date": "2026-11-30"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "The Manila Times",
+     "title": "5 dead, 2 severely injured in Maguindanao car crash",
+     "url": "https://www.manilatimes.net/2026/12/01/regions/5-dead-2-severely-injured-in-maguindanao-car-crash/2480306"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "Philstar",
+     "title": "Maguindanao del Norte road mishap leaves 5 dead",
+     "url": "https://www.philstar.com/nation/2026/12/01/2573718/maguindanao-del-norte-road-mishap-leaves-5-dead"
     }
    ],
    "id": "2026-11-29-datu-odin-sinsuat-road"
@@ -176,6 +238,12 @@
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TaWEmaTYXeviWYs7DPnDQ8JzfVUhGvH7ix1ezA3CPDkBniHyUacm3nP9LKXD8sJsl&id=100068735708353",
      "title": "Love triangle, posibleng motibo sa pamamaril sa isang nurse sa Cotabato City ayon sa PNP",
      "date": "2026-11-29"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "PhilNews",
+     "title": "Midwife Killed, Nurse Wounded in Separate Gun Attacks in Tacurong & Cotabato City",
+     "url": "https://philnews.ph/2026/12/01/midwife-killed-nurse-wounded-in-separate-gun-attacks-in-tacurong-cotabato-city/"
     }
    ],
    "id": "2026-11-28-cotabato-shooting"
@@ -208,6 +276,12 @@
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02k73SWs3eWQV3MzRF18UcfBXrdMVNTYJARtmTNAxBv3sAmB5LFtcR7K2tUA46kye9l&id=100068735708353",
      "title": "Tatlong matataas na kalibre ng armas, narekober ng militar matapos ang bakbakan sa Talitay, Maguindanao del Norte",
      "date": "2026-11-29"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "title": "DALAWA pang mga baril ang na-recover ng Army sa lugar ng bakbakan ng armadong grupo sa Talitay, Maguindanao del Norte",
+     "url": "https://www.facebook.com/reel/2155825378366151/"
     }
    ],
    "id": "2026-11-27-talitay-shooting"

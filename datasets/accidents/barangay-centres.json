@@ -682,6 +682,11 @@
   "Mapayag|Datu Anggal Midtimbang|Maguindanao del Sur": null,
   "Sambolawan|Sultan Kudarat|Maguindanao del Norte": null,
   "Gadungan|Talitay|Maguindanao del Norte": null,
-  "Sapakan|Rajah Buayan|Maguindanao del Sur": null
+  "Sapakan|Rajah Buayan|Maguindanao del Sur": null,
+  "Dinganen|Buldon|Maguindanao del Norte": {
+   "lat": 7.4118,
+   "lon": 124.4136,
+   "matched": "Dinganen, Buldon, Maguindanao del Norte, Bangsamoro, 9615, Philippines"
+  }
  }
 }
