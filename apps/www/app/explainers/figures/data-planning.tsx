@@ -1,4 +1,5 @@
 import { CheckIcon, MinusIcon, XIcon } from '@phosphor-icons/react/ssr'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    Graphics for "How data can shape the Bangsamoro's future"
@@ -29,7 +30,7 @@ export function Cycle() {
 		<figure className={FIG}>
 			<p className={KICKER}>The planning cycle</p>
 			<p className={TITLE}>Every step runs on numbers. A step with old or missing numbers is a guess.</p>
-			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-cols-2 lg:grid-cols-4 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg) [&>li+li]:!mt-0' style={byColumns(CYCLE.length, { sm: 2, lg: 4 })}>
 				{CYCLE.map((c, i) => (
 					<li key={c.step} className='relative flex flex-col border border-[var(--rule)] bg-[var(--paper-2)] p-4'>
 						<span className='flex items-baseline gap-2'>
@@ -118,7 +119,7 @@ export function Shows() {
 		<figure className={FIG}>
 			<p className={KICKER}>What the numbers show</p>
 			<p className={TITLE}>Three things a planner can only see with current data.</p>
-			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-cols-3 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-flow-col sm:grid-cols-3 sm:grid-rows-(--rows-sm) [&>li+li]:!mt-0' style={byColumns(SHOWS.length, { sm: 3 })}>
 				{SHOWS.map(({ job, Pic, how }, i) => (
 					<li key={job} className='flex flex-col border border-[var(--rule)] bg-[var(--paper-2)] p-4'>
 						<Pic />

@@ -31,6 +31,7 @@ import { LguBreadcrumb } from '../../_components/lgu-parts'
 import { DocToc, type TocItem } from '../../_components/doc-toc'
 import { VERDICT_MEANS, VerdictTag } from '../verdict'
 import { OrdinanceActions } from './actions'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    One ordinance
@@ -245,7 +246,7 @@ function Highlights({ items }: { items: NonNullable<Ordinance['highlights']> }) 
 	const cols = ['', 'lg:grid-cols-1', 'lg:grid-cols-2', 'lg:grid-cols-3', 'lg:grid-cols-4'][Math.min(items.length, 4)]
 	return (
 		<div className='bb-container pt-12 lg:pt-16'>
-			<ul aria-label='Highlights' className={`grid gap-3 sm:grid-cols-2 ${cols}`}>
+			<ul aria-label='Highlights' className={`grid gap-3 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-rows-(--rows-lg) ${cols}`} style={byColumns(items.length, { sm: 2, lg: Math.min(items.length, 4) })}>
 				{items.map((h, i) => (
 					<li
 						key={h.label}

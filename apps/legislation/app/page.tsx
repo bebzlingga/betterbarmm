@@ -23,6 +23,7 @@ import { Reveal } from './_components/reveal'
 import { getChanges } from './_lib/changes'
 import { getCategoryCounts, getDataset } from './_lib/legislation-data'
 import { getFirstParliamentMeasures, getOfficialMeasuresByCategory, type OfficialMeasure } from './_lib/official-measures'
+import { byColumns } from '@betterbarmm/editorial'
 
 /** Each stage of the path, by its label, as a picture of it. */
 const STEP_ICON: Record<string, Icon> = {
@@ -250,7 +251,7 @@ export default function HomePage() {
 				{/* The seven stages as rounded cards, numbered in the order a bill takes them, each with its icon. The one stage a
 				    member of the public can act at is filled in the brand crimson and says so, with the way in. */}
 				<Reveal>
-					<ol className='relative mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-[repeat(2,minmax(0,1fr))_minmax(0,1.6fr)_repeat(4,minmax(0,1fr))]'>
+					<ol className='relative mt-10 grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg) xl:grid-cols-[repeat(2,minmax(0,1fr))_minmax(0,1.6fr)_repeat(4,minmax(0,1fr))] xl:grid-rows-(--rows-xl)' style={byColumns(STANDING_ORDERS_STEPS.length, { sm: 2, lg: 4, xl: 7 })}>
 						{STANDING_ORDERS_STEPS.map((step, index) => {
 							const yours = index === STANDING_ORDERS_STEPS.findIndex((s) => s.publicAction?.href.startsWith('http'))
 							const Glyph = STEP_ICON[step.label] ?? FileTextIcon

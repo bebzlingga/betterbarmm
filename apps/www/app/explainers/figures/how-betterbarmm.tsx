@@ -1,4 +1,5 @@
 import { ArrowRightIcon, ArrowUpRightIcon } from '@phosphor-icons/react/ssr'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    Graphics for "How BetterBARMM brings the records together"
@@ -27,7 +28,7 @@ export function Pipeline() {
 		<figure className={FIG}>
 			<p className={KICKER}>From a page to a record</p>
 			<p className='mt-2 text-[0.9375rem] font-bold leading-snug text-[var(--ink)]'>Every record passes through the same six steps.</p>
-			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-cols-2 lg:grid-cols-3 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-3 !pl-0 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-3 lg:grid-rows-(--rows-lg) [&>li+li]:!mt-0' style={byColumns(STEPS.length, { sm: 2, lg: 3 })}>
 				{STEPS.map((step, i) => (
 					<li key={step.what} className='flex flex-col border border-[var(--rule)] bg-[var(--paper-2)] p-4'>
 						<span className='flex items-center gap-2'>

@@ -6,6 +6,7 @@ import { fmt, indicators } from './_lib/plan'
 import { offersTotal } from './_lib/services'
 import { mapPoints, regionStations, towns } from './_lib/towns'
 import { BUDGET_URL, KIND_LABELS, budgetHospitals, countsSource, facilityAreas, facilityTotal, healthBuyers, kindCount, latest, latestYear, lineSeries, programs, spending, suluOffice, years } from './_lib/health'
+import { byColumns } from '@betterbarmm/editorial'
 
 const H2 = 'text-[1.75rem] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)]'
 const NOTE = 'max-w-[38rem] text-[0.875rem] leading-6 text-[var(--ink-3)] lg:text-right'
@@ -96,7 +97,7 @@ export default function HealthHome() {
 							for each one.
 						</p>
 					</div>
-					<ol className='mt-10 grid gap-x-10 gap-y-0 sm:grid-cols-2'>
+					<ol className='mt-10 grid gap-x-10 gap-y-0 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm)' style={byColumns(stretched.length, { sm: 2 })}>
 						{stretched.map((t) => (
 							<li key={`${t.area}/${t.slug}`} className='flex items-baseline justify-between gap-4 border-b border-[var(--rule)] py-3 text-[0.875rem]'>
 								<Link href={`/towns/${t.area}/${t.slug}`} className='rule-link font-semibold'>

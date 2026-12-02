@@ -1,5 +1,6 @@
 import { BILL_PATH_STEPS } from './bill-path-steps'
 import { TONE_FILL, TONE_HALO } from './timeline'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    The seven stages, named and nothing more
@@ -117,7 +118,7 @@ export function BillPathPreview() {
 				<span className='bill-path-head absolute size-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--accent)] shadow-[0_0_12px_2px_var(--accent)]' />
 			</span>
 
-			<ol className='relative grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-4 lg:grid-cols-7'>
+			<ol className='relative grid grid-flow-col grid-cols-2 grid-rows-(--rows-base) gap-x-4 gap-y-7 sm:grid-cols-4 sm:grid-rows-(--rows-sm) lg:grid-cols-7 lg:grid-rows-(--rows-lg)' style={byColumns(BILL_PATH_STEPS.length, { base: 2, sm: 4, lg: 7 })}>
 				{BILL_PATH_STEPS.map((step, index) => {
 					const timing = `var(--bill-path-cycle) linear infinite`
 

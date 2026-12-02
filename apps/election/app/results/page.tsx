@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Rise, SectionHead, Stagger, StaggerItem } from '@betterbarmm/editorial'
+import { Rise, SectionHead, Stagger, StaggerItem, byColumns } from '@betterbarmm/editorial'
 import { ElectionShell } from '../_components/election-shell'
 import { Masthead } from '../_components/masthead'
 import { PartyMark } from '../_components/marks'
@@ -498,7 +498,7 @@ export default function ResultsPage() {
 														{party.nominees.length === 1 ? 'seat' : 'seats'}
 													</p>
 												</div>
-												<ol className='mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2'>
+												<ol className='mt-4 grid gap-x-8 gap-y-2 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm)' style={byColumns(party.nominees.length, { sm: 2 })}>
 													{party.nominees.map((nominee, index) => (
 														<li
 															key={nominee.name}

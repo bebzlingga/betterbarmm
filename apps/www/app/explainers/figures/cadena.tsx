@@ -1,4 +1,5 @@
 import { CheckIcon, ClockIcon, LinkIcon, MinusIcon } from '@phosphor-icons/react/ssr'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    Graphics for the CADENA explainer
@@ -77,7 +78,7 @@ export function PesoTrail() {
 			<p className='mt-2 text-[0.9375rem] font-bold leading-snug text-[var(--ink)]'>
 				Every record carries the same linkage ID, so a line item can be traced to the contractor it paid.
 			</p>
-			<ol className='!mt-6 grid !list-none gap-0 !pl-0 sm:grid-cols-2 lg:grid-cols-4 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-0 !pl-0 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg) [&>li+li]:!mt-0' style={byColumns(TRAIL.length, { sm: 2, lg: 4 })}>
 				{TRAIL.map((step, i) => (
 					<li key={step.stage} className='relative flex gap-3 pb-6 pr-4'>
 						<span className='flex flex-col items-center'>
@@ -187,7 +188,7 @@ export function BillPath() {
 		<figure className={FIG}>
 			<p className={KICKER}>Where the bill stands</p>
 			<p className='mt-2 text-[0.9375rem] font-bold leading-snug text-[var(--ink)]'>Passed by one chamber, held in a House committee since May.</p>
-			<ol className='!mt-6 grid !list-none gap-4 !pl-0 sm:grid-cols-3 lg:grid-cols-6 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-4 !pl-0 sm:grid-flow-col sm:grid-cols-3 sm:grid-rows-(--rows-sm) lg:grid-cols-6 lg:grid-rows-(--rows-lg) [&>li+li]:!mt-0' style={byColumns(PATH.length, { sm: 3, lg: 6 })}>
 				{PATH.map((step) => (
 					<li key={step.what} className='border-t-2 pt-3' style={{ borderColor: step.state === 'next' ? 'var(--rule)' : 'var(--accent)' }}>
 						<span

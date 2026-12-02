@@ -6,6 +6,7 @@ import { photo } from '../_components/discover-media'
 import { BADGE, CARD, CARD_FOOT, ICON_TILE, PageBand, SectionTitle } from '../_components/page-band'
 import { QuoteBand } from '../_components/quote-band'
 import { SiteHeader } from '../_components/site-header'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = pageMeta({
 	title: 'Contribute',
@@ -177,7 +178,7 @@ export default function ContributePage() {
 			{/* ---- What happens next: the four steps as numbered cards, joined by an arrow on a wide screen. ---- */}
 			<section id='next' aria-labelledby='next-title' className='bb-container scroll-mt-4 bb-section'>
 				<SectionTitle id='next' title='Four steps, and none of them hidden' lead='Where what you send goes, from your email to the page.' />
-				<ol className='mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
+				<ol className='mt-8 grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg)' style={byColumns(whatHappens.length, { sm: 2, lg: 4 })}>
 					{whatHappens.map((step, i) => (
 						<li key={step.title} className='relative flex flex-col rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-6'>
 							<span className='num text-[2.5rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--accent)]'>{String(i + 1).padStart(2, '0')}</span>

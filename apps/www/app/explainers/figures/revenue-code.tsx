@@ -1,4 +1,5 @@
 import { CheckIcon, ClockIcon, ProhibitIcon } from '@phosphor-icons/react/ssr'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    Graphics for the priority codes explainer
@@ -29,7 +30,7 @@ export function Codes() {
 		<figure className={FIG}>
 			<p className={KICKER}>The seven priority codes</p>
 			<p className='mt-2 text-[0.9375rem] font-bold leading-snug text-[var(--ink)]'>Six became law in the transition. The Revenue Code did not.</p>
-			<ol className='!mt-6 grid !list-none gap-px border border-[var(--rule)] bg-[var(--rule)] !pl-0 sm:grid-cols-2 [&>li+li]:!mt-0'>
+			<ol className='!mt-6 grid !list-none gap-px border border-[var(--rule)] bg-[var(--rule)] !pl-0 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) [&>li+li]:!mt-0' style={byColumns(CODES.length, { sm: 2 })}>
 				{CODES.map((c) => {
 					const passed = c.act !== null
 					return (

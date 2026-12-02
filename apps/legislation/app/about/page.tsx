@@ -30,6 +30,7 @@ import { PageHeader } from '../_components/page-header'
 import { Reveal } from '../_components/reveal'
 import { categories } from '../_lib/categories'
 import { getCategoryCounts, getDataset } from '../_lib/legislation-data'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = {
 	title: 'About',
@@ -197,7 +198,7 @@ export default function AboutPage() {
 					title='Four steps, in order'
 					lead='How a record gets here from Parliament’s archives, and what each step does to it.'
 				/>
-				<ol className='mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
+				<ol className='mt-10 grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg)' style={byColumns(steps.length, { sm: 2, lg: 4 })}>
 					{steps.map(({ icon: Glyph, ...item }, index) => (
 						<li key={item.step}>
 							<Reveal delay={index * 50} className='h-full'>

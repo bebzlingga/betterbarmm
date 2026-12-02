@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef } from 'react'
-import { Rise, TimelineRail } from '@betterbarmm/editorial'
+import { Rise, TimelineRail, byColumns } from '@betterbarmm/editorial'
 
 export type Step = {
   title: string
@@ -50,11 +50,13 @@ export function StepList({
       // every cell and one down the middle, with nothing closing the outside.
       // The first column keeps the container's own left edge, so the steps line
       // up with the section head above them rather than sitting inside it.
-      <ol className='grid border-t border-[var(--rule)] sm:grid-cols-2'>
+      // Read down each column, then across (user decision): the left column is the first half, so the rule down the
+      // middle goes on those rather than on every odd cell.
+      <ol className='grid border-t border-[var(--rule)] sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm)' style={byColumns(steps.length, { sm: 2 })}>
         {steps.map((step, index) => (
           <li
             key={step.title}
-            className='flex flex-col border-b border-[var(--rule)] py-7 sm:[&:nth-child(odd)]:border-r sm:[&:nth-child(odd)]:pr-9 sm:[&:nth-child(even)]:pl-9'
+            className={`flex flex-col border-b border-[var(--rule)] py-7 ${index < Math.ceil(steps.length / 2) ? 'sm:border-r sm:pr-9' : 'sm:pl-9'}`}
           >
             <Rise delay={index * 0.05} distance={16}>
               <p className='num text-[0.8125rem] font-semibold text-[var(--brass)]'>

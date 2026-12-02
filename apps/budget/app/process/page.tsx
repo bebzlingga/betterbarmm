@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { budget, formatNumber, budgetFor } from '@betterbarmm/budget-data'
 import { Masthead } from '../_components/budget-parts'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = {
 	title: 'The budget process',
@@ -151,7 +152,7 @@ export default function ProcessPage() {
 			{/* The four phases as cards, numbered in the order a budget takes them; each opens its phase below (user
 			    decision: the index in the margin is gone, the cards are the way down). */}
 			<section className='bb-container pt-[clamp(3.75rem,7vw,6.5rem)]'>
-				<ol className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
+				<ol className='grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg)' style={byColumns(PHASES.length, { sm: 2, lg: 4 })}>
 					{PHASES.map((phase, index) => (
 						<li key={phase.phase}>
 							<a
@@ -186,7 +187,7 @@ export default function ProcessPage() {
 						</div>
 						<p className='mt-4 max-w-4xl text-[1rem] leading-[1.7] text-[var(--ink-2)]'>{phase.what}</p>
 
-						<ol className='mt-8 grid gap-3 md:grid-cols-2'>
+						<ol className='mt-8 grid gap-3 md:grid-flow-col md:grid-cols-2 md:grid-rows-(--rows-md)' style={byColumns(phase.steps.length, { md: 2 })}>
 							{phase.steps.map((step, at) => (
 								<li key={step} className='flex gap-4 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5'>
 									<span className='num grid size-8 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-[0.75rem] font-black text-white'>{at + 1}</span>

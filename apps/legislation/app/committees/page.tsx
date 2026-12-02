@@ -18,6 +18,7 @@ import { Reveal } from '../_components/reveal'
 import { getCommitteesDataset, type Committee } from '../_lib/committees-data'
 import { getFirstParliament } from '../_lib/members-data'
 import { toDisplayTitle } from '../_lib/labels'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = {
 	title: 'Committees',
@@ -393,7 +394,7 @@ export default function CommitteesPage() {
 					</div>
 				</Reveal>
 
-				<div className='mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3'>
+				<div className='mt-12 grid gap-5 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-3 lg:grid-rows-(--rows-lg)' style={byColumns(stages.length, { sm: 2, lg: 3 })}>
 					{stages.map((stage, index) => (
 						<Reveal key={stage.label} delay={index * 60}>
 							<div className='tv-card h-full sm:!p-7'>

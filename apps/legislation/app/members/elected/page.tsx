@@ -4,6 +4,7 @@ import { MEMBER_CARD_FOOT, MemberAvatar, MemberPortrait } from '../../_component
 import { BandSectionTitle, RegistryBand } from '../../_components/registry-band'
 import { ProfileDialog } from '../../_components/profile-dialog'
 import { getElectedMembers, getFirstParliament, type ElectedSeat, type FirstParliamentPerson, type Member } from '../../_lib/members-data'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = {
 	title: 'First Parliament',
@@ -437,7 +438,7 @@ export default function ElectedPage() {
 				side={
 					/* The make-up at a glance, and a way down to each kind of seat: a cream card on the header's right. */
 					<nav aria-label='Seats' className='rounded-[var(--dv-r)] bg-[#f6f1ea] p-3 text-[#1d1a16] shadow-[0_30px_60px_-30px_rgba(0,0,0,0.5)] sm:p-4'>
-						<ol className='grid grid-cols-2 gap-2'>
+						<ol className='grid grid-flow-col grid-cols-2 grid-rows-(--rows-base) gap-2' style={byColumns(SEATS.length, { base: 2 })}>
 							{SEATS.map((s) => {
 								const count = members.filter((m) => m.elected.seat === s.seat).length
 								return (

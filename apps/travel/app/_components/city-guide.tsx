@@ -16,6 +16,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { CityGuide, CityPlace } from '@betterbarmm/travel-data/cities'
 import type { CityPhoto } from '../_lib/city-photos'
 import { TileMap, type MapCategory, type MapPin } from './tile-map'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    A city, as a travel app shows one
@@ -448,7 +449,7 @@ export function CityGuideView({
 				{/* ---- Events ---- */}
 				{guide.events.length ? (
 					<Section id='events' title='When things happen'>
-						<ol className='grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2'>
+						<ol className='grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-flow-col md:grid-cols-2 md:grid-rows-(--rows-md)' style={byColumns(guide.events.length, { md: 2 })}>
 							{guide.events.map((e) => (
 								<li key={e.name} className='flex gap-4 bg-[var(--paper-2)] p-5'>
 									<CalendarBlankIcon size={22} className='mt-0.5 shrink-0 text-[var(--accent)]' aria-hidden='true' />

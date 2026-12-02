@@ -7,6 +7,7 @@ import { CARD, ICON_TILE, PageBand, SectionTitle } from '../_components/page-ban
 import { datasets } from '../_lib/open-data'
 import { SiteHeader } from '../_components/site-header'
 import { projects, workspaces } from '../_lib/workspaces'
+import { byColumns } from '@betterbarmm/editorial'
 
 export const metadata: Metadata = pageMeta({
 	title: 'About',
@@ -123,7 +124,7 @@ export default function AboutPage() {
 			{/* ---- How it works ---- */}
 			<section id='rules' aria-labelledby='rules-title' className='bb-container scroll-mt-4 bb-section'>
 				<SectionTitle id='rules' title='Four rules, on every page' lead='What a reader can hold every page on this site to.' />
-				<ul className='mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
+				<ul className='mt-8 grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-cols-4 lg:grid-rows-(--rows-lg)' style={byColumns(principles.length, { sm: 2, lg: 4 })}>
 					{principles.map((p, i) => (
 						<li key={p.title} className={CARD}>
 							<div className='flex flex-1 flex-col p-6'>

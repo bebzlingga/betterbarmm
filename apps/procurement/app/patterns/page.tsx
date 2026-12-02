@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { byColumns } from '@betterbarmm/editorial'
 import Link from 'next/link'
 import { Masthead, longDate, peso } from '../_components/parts'
 import { SVP_CEILING, blacklistedSuppliers, bunching, dominantSuppliers, overBudget, sameDayClusters, supplierHref } from '../_lib/philgeps'
@@ -177,9 +178,10 @@ export default function PatternsPage() {
 
 			{/* The five at a glance, each a way down to its section. */}
 			<nav aria-label='The patterns' className='border-b border-[var(--rule)]'>
-				<ol className='bb-container grid grid-cols-2 lg:grid-cols-4'>
+				{/* Read down each column, then across (user decision): below a laptop the left column is the first two. */}
+				<ol className='bb-container grid grid-flow-col grid-cols-2 grid-rows-(--rows-base) lg:grid-cols-4 lg:grid-rows-(--rows-lg)' style={byColumns(4, { base: 2, lg: 4 })}>
 					{PATTERNS.slice(0, 4).map((p, i) => (
-						<li key={p.id} className='border-[var(--rule)] max-lg:border-b max-lg:odd:border-r lg:border-r lg:first:border-l'>
+						<li key={p.id} className={`border-[var(--rule)] max-lg:border-b ${i < 2 ? 'max-lg:border-r' : ''} lg:border-r lg:first:border-l`}>
 							<a href={`#${p.id}`} className='group flex h-full flex-col px-5 py-5 transition sm:px-8 sm:py-7 hover:bg-[var(--paper-2)]'>
 								<span className='bb-label'>{String(i + 1).padStart(2, '0')}</span>
 								<span className='mt-3 min-h-[2.75em] text-[0.8125rem] sm:text-[0.875rem] font-bold leading-snug text-[var(--ink)] group-hover:text-[var(--accent)]'>{p.title}</span>

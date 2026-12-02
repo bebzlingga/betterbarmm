@@ -19,6 +19,7 @@ import { Rail } from '../../_components/rail'
 import { StayCard } from '../../_components/stay-card'
 import { commonsSrcSet, commonsThumb } from '../../_lib/commons'
 import { DESTINATIONS, findDestination, type Shot } from '../../_lib/discover'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    Discover: one destination, shown the way a travel app shows it
@@ -161,7 +162,7 @@ export default async function DiscoverPage({ params }: { params: Promise<{ area:
 
 				<h2 className='mt-16 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-3)]'>Known for</h2>
 				{/* One row at a wide screen, however many lines the area has. */}
-				<ol className={`mt-4 grid gap-4 sm:grid-cols-2 ${['lg:grid-cols-2', 'lg:grid-cols-3', 'lg:grid-cols-4', 'lg:grid-cols-5'][Math.min(Math.max(area.knownFor.length, 2), 5) - 2]}`}>
+				<ol className={`mt-4 grid gap-4 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) lg:grid-rows-(--rows-lg) ${['lg:grid-cols-2', 'lg:grid-cols-3', 'lg:grid-cols-4', 'lg:grid-cols-5'][Math.min(Math.max(area.knownFor.length, 2), 5) - 2]}`} style={byColumns(area.knownFor.length, { sm: 2, lg: Math.min(Math.max(area.knownFor.length, 2), 5) })}>
 					{area.knownFor.map((k, n) => {
 						// Each line on a photograph of a place it names (user decision); the place is named on the tile.
 						const k1 = destination.knownFor?.[n]

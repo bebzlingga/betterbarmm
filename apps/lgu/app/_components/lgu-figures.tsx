@@ -1,5 +1,6 @@
 import { CoinsIcon, TrendDownIcon, TrendUpIcon } from '@phosphor-icons/react/ssr'
 import { formatNumber } from '@betterbarmm/lgu-data'
+import { byColumns } from '@betterbarmm/editorial'
 
 /* ============================================================
    A town in figures
@@ -195,7 +196,7 @@ export function BarangayCards({
 	const rest = rows.filter((row) => row.population == null).sort((a, b) => a.name.localeCompare(b.name))
 	const top = counted[0]?.population ?? 1
 	return (
-		<ol className='grid gap-3 sm:grid-cols-2 xl:grid-cols-3'>
+		<ol className='grid gap-3 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows-sm) xl:grid-cols-3 xl:grid-rows-(--rows-xl)' style={byColumns(rows.length, { sm: 2, xl: 3 })}>
 			{[...counted, ...rest].map((row, i) => (
 				<li key={row.key} className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-4 py-3.5'>
 					<div className='flex items-baseline justify-between gap-3'>
