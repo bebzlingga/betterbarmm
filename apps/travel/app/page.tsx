@@ -6,6 +6,7 @@ import { legsForArea, travelAreas } from '@betterbarmm/travel-data'
 import { EXPLORE_KINDS, exploreEats, explorePlaces } from '@betterbarmm/travel-data/explore'
 import { AirplaneTiltIcon, ArrowRightIcon, BedIcon, BoatIcon, CalendarCheckIcon, CarIcon, ForkKnifeIcon, PathIcon, SunHorizonIcon, CompassIcon as CompassIconSsr } from '@phosphor-icons/react/ssr'
 import { Explorer } from './_components/explorer'
+import { PhotoCredit } from './_components/explore-card'
 import { PageHero, heroFromPlace, type HeroPhoto } from './_components/page-hero'
 import { Rail } from './_components/rail'
 import { StayCard } from './_components/stay-card'
@@ -100,6 +101,8 @@ export default function TravelHome() {
 	const byPhoto = [...exploreEats].sort((a, b) => Number(!!b.image) - Number(!!a.image))
 	const firstOfArea = byPhoto.filter((eat) => byPhoto.find((other) => other.area === eat.area) === eat)
 	const eatsShown = [...new Set([...firstOfArea, ...byPhoto])].slice(0, 10)
+	// A photo for the card to the rest: one of the places the row leaves out, so it does not repeat a card beside it.
+	const eatsCover = exploreEats.find((e) => e.image && !eatsShown.includes(e)) ?? exploreEats.find((e) => e.image)
 	const areas = travelAreas.map((area) => ({ slug: area.slug, name: area.name }))
 	const photos = HERO_SHOTS.map(([slug, image]) => heroFromPlace(explorePlaces.find((p) => p.slug === slug), image))
 
@@ -167,11 +170,25 @@ export default function TravelHome() {
 								<StayCard stay={eat} />
 							</ul>
 						))}
-						<Link href='/eat' className='dv-card group !aspect-auto flex w-[min(80vw,19rem)] flex-col justify-center rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-8'>
-							<span className='font-[family-name:var(--font-display)] text-[1.25rem] font-bold text-[var(--ink)]'>All {exploreEats.length} places to eat</span>
-							<span className='mt-1 text-[0.875rem] text-[var(--ink-3)]'>Area by area</span>
-							<ArrowRightIcon size={22} weight='bold' className='mt-5 text-[var(--ink)] transition group-hover:translate-x-1' aria-hidden='true' />
-						</Link>
+						{/* The way to the rest, on a photo of a place the row does not show (user decision), its words at the foot. */}
+						{/* A box rather than one link: the photo's credit is a link of its own, so the title's link stretches over the card instead. */}
+						<div className='dv-card group relative !aspect-auto flex w-[min(80vw,19rem)] flex-col justify-end overflow-hidden rounded-[1.25rem] bg-[var(--ink)] p-7'>
+							{eatsCover?.image ? (
+								// eslint-disable-next-line @next/next/no-img-element
+								<img decoding='async' src={commonsThumb(eatsCover.image.url, 500, eatsCover.image.width)} alt='' loading='lazy' className='absolute inset-0 size-full object-cover lg:transition lg:duration-500 lg:group-hover:scale-[1.04]' />
+							) : null}
+							<span aria-hidden='true' className='absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent' />
+							<Link href='/eat' className='relative font-[family-name:var(--font-display)] text-[1.375rem] font-bold leading-tight text-white after:absolute after:inset-[-100rem] after:content-[""]'>
+								All {exploreEats.length} places to eat
+							</Link>
+							<span className='pointer-events-none relative mt-1 flex items-center justify-between gap-3 text-[0.875rem] text-white/80'>
+								Area by area
+								<ArrowRightIcon size={22} weight='bold' className='text-white transition group-hover:translate-x-1' aria-hidden='true' />
+							</span>
+							{eatsCover?.image ? (
+								<PhotoCredit photo={{ author: eatsCover.image.author, license: eatsCover.image.license, page: eatsCover.image.page }} className='absolute left-3 top-3 z-10' />
+							) : null}
+						</div>
 					</Rail>
 				) : null}
 			</div>
