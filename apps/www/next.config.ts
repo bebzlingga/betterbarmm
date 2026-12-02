@@ -37,6 +37,12 @@ const nextConfig: NextConfig = {
 		'/explainers': ['./app/explainers/articles/**'],
 		'/explainers/**': ['./app/explainers/articles/**'],
 	},
+	/* The assistant reads the explainers and the news weeks through path.join(process.cwd(), …), which the tracer
+	   cannot narrow, so it pulled in the whole app folder: public/ alone (maps, data files, photos) took the function
+	   past Vercel's 250 MB. Nothing it reads is in public/, which Vercel serves statically anyway. */
+	outputFileTracingExcludes: {
+		'/api/ask': ['./public/**'],
+	},
 }
 
 export default nextConfig
