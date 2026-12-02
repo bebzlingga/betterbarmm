@@ -1,0 +1,168 @@
+{
+ "acronym": "MSSD",
+ "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "MSSD’s Budget and Financial Accountability Reports page, on its site but not linked from its Transparency Seal page. Read twice, rendered in a browser and from the raw HTML; both list the same 19 packages.",
+ "sections": [
+  {
+   "key": "II",
+   "title": "Budget and Financial Accountability Reports (BFARS)",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 GAAB-CA BFARS (1st Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-1st-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 GAAB-CA BFARS (2nd Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-2nd-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 GAAB-CA BFARS (3rd Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 GAAB-CA BFARS (4th Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 Supplemental Funds BFARS (3rd Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2024 Supplemental Funds BFARS (4th Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 GAAB BFARS (1st Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 GAAB BFARS (2nd Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 GAAB BFARS (3rd Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-3rd-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 GAAB BFARS (4th Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 General Appropriations Act CA – BFARS 1st Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 General Appropriations Act CA – BFARS 2nd Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 Supplemental Funds BFARS (4th Quarter)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 Supplemental Funds BFARS 1st Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2025 Supplemental Funds BFARS 2nd Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2026 General Appropriations Act – BFARS 1st Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-1st-quarter/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — 2026 General Appropriations Act – BFARS 2nd Quarter",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-2nd-quarter/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — Supplementary Report for Contingent Fund (ERP) (ao Dec 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-erp-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Budget and Financial Accountability Reports (BFARS) — Supplementary Report for Contingent Fund (ao Dec 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    }
+   ]
+  }
+ ]
+}

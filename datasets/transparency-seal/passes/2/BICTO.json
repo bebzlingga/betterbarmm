@@ -1,0 +1,14 @@
+{
+  "acronym": "BICTO",
+  "page": "https://bicto.bangsamoro.gov.ph/pages/transparency-seal.html",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Reached from the home page's 'TRANSPARENCY SEAL' main-menu item and the seal badge (/pages/transparency-seal.html; the browser ends on /pages/transparency-seal). The page has no documents at all: under 'FINANCIAL DOCUMENTS' it shows FY 2026 (CURRENT YEAR), FY 2025 (TO BE UPLOADED) and FY 2024 (TO BE UPLOADED), each with the same 8 cards — Annual Procurement Plan (APP), Budget Execution Documents (BED), Budget Accountability Reports (BAR), Statement of Allotments, Obligations & Balances (SAOB), Quarterly Physical Report of Operations, Gender & Development (GAD) Budget, Statement of Assets, Liabilities & Net Worth (SALN), COA Annual Audit Report — and every card reads 'No document uploaded yet.' (static HTML, no script loads documents). The page's heading still reads 'DBM Compliance with Sec. 91 (Transparency Seal) R.A. No. 10633 (General Appropriations Act FY 2014)'. It has no mandate/officials, PBB, FOI, citizen's charter or AAPSI items (mandate, citizen's charter and similar pages exist elsewhere in the site's ABOUT US menu but are not on the seal page).",
+  "sections": [
+    { "key": "II", "title": "FINANCIAL DOCUMENTS — Budget Accountability Reports (BAR); Statement of Allotments, Obligations & Balances (SAOB); Quarterly Physical Report of Operations; COA Annual Audit Report (FY 2026, FY 2025, FY 2024)", "pending": true, "documents": [] },
+    { "key": "III", "title": "FINANCIAL DOCUMENTS — Budget Execution Documents (BED): Physical & Financial Plans (FY 2026, FY 2025, FY 2024)", "pending": true, "documents": [] },
+    { "key": "V", "title": "FINANCIAL DOCUMENTS — Annual Procurement Plan (APP): Per RA 9184 & GPPB Guidelines (FY 2026, FY 2025, FY 2024)", "pending": true, "documents": [] },
+    { "key": "VIII", "title": "FINANCIAL DOCUMENTS — Statement of Assets, Liabilities & Net Worth (SALN): Per RA 6713 (FY 2026, FY 2025, FY 2024)", "pending": true, "documents": [] },
+    { "key": "other", "title": "FINANCIAL DOCUMENTS — Gender & Development (GAD) Budget: Per PCW Circular (FY 2026, FY 2025, FY 2024)", "pending": true, "documents": [] }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "BCPCH",
+  "page": "https://bcpch.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page. bcpch.bangsamoro.gov.ph is up (200). Its home page shows a Transparency Seal image (wp-content/uploads/2022/11/transparency-seal-300x300-1.png) beside the Chairperson's message, but the image is not a link. The menus (About, Programs, Bangsamoro People, Highlights, Procurement, Digital Gazette, Digital Publications, Forms and Brochures, Contact Us) have no Transparency item. /transparency-seal/, /transparency/, /transparency-seal-2/ are 404 ('Page not found'). The Yoast sitemap (/sitemap_index.xml, 94 URLs) holds no transparency/seal/FOI/budget page; the only related page is /procurement/. Site search for 'seal' finds nothing; for 'transparency' only news posts (BAC meeting, Citizen's Charter workshop, financial reporting automation, a pre-bid conference) and the Digital Gazette page. The alternative address https://bch.bangsamoro.gov.ph/ (linked from CSEA's footer) is a bare Apache 'Index of /' listing containing only cgi-bin/; every other path there returns HTTP 500.",
+  "sections": []
+}

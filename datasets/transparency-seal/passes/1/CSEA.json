@@ -1,0 +1,75 @@
+{
+  "acronym": "CSEA",
+  "page": "https://csea.bangsamoro.gov.ph/seal-of-transparency/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "The page is a skeleton: 13 collapsible headings (I–XIII) with no links at all, no iframes and no Drive embeds, in the raw HTML or after rendering. Item II lists FY 2025 FAR No. 1/1-Continuing/2A/3/4/5/6/14/18 by quarter (and fund: Regular Agency Fund, Trust Receipts, PHILMECH, PCSO, PCA) as plain text only; items III–XIII each hold only a placeholder ('content 3.' … 'content 13.'). The WordPress page search finds no other seal page on the site.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. AGENCY'S MANDATE AND FUNCTIONS; NAMES OF ITS OFFICIALS WITH THEIR POSITION AND DESIGNATION, AND CONTACT INFORMATION (A. Mandates, Vision, Mission, Powers and Functions; B. List of Officials: Board of Directors, Office of the Administrator, Deputy Administrators, Regional Officials — headings only, no links)",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "II",
+      "title": "II. ANNUAL FINANCIAL REPORTS — A. Financial Accountability Report (BFAR), a. FY 2025: FAR No. 1, 1-Continuing, 3, 4, 5, 6, 14, 14-Continuing, 18, 2A by quarter — names listed as text, no links",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "III",
+      "title": "III. DBM APPROVED BUDGET AND CORRESPONDING TARGETS (placeholder 'content 3.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "IV",
+      "title": "IV. MAJOR PROJECTS, PROGRAMS AND ACTIVITIES, BENEFICIARIES, AND STATUS OF IMPLEMENTATION (placeholder 'content 4.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "V",
+      "title": "V. ANNUAL PROCUREMENT PLAN; VI. PROCUREMENT MONITORING REPORT (PMR) (placeholders 'content 5.', 'content 6.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "X",
+      "title": "VII. QMS ISO CERTIFICATION BY AN INTERNATIONAL CERTIFYING BODY (ICB) (placeholder 'content 7.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "VII",
+      "title": "VIII. SYSTEM OF RANKING DELIVERY UNITS (placeholder 'content 8.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "VIII",
+      "title": "IX. THE AGENCY REVIEW AND COMPLIANCE PROCEDURE OF STATEMENTS AND FINANCIAL DISCLOSURES; XII. STATEMENT OF ASSETS, LIABILITIES AND NETWORTH (placeholders 'content 9.', 'content 12.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "IX",
+      "title": "X. FREEDOM OF INFORMATION (FOI) (placeholder 'content 10.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "XI. CDA CITIZEN'S CHARTER HANDBOOK (placeholder 'content 11.')",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "XIII. COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD (placeholder 'content 13.')",
+      "pending": false,
+      "documents": []
+    }
+  ]
+}

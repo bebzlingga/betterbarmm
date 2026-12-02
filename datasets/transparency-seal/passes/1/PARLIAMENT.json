@@ -1,0 +1,8 @@
+{
+  "acronym": "PARLIAMENT",
+  "page": "https://parliament.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Blocked: the whole site (seal page and homepage) now answers HTTP 403 with a 'Checking your browser... Javascript required' proof-of-work (HASHCASH) bot challenge, to plain HTTP with a desktop browser User-Agent (curl and Python, retried) and to headless Chrome alike. Not bypassed, per the brief. The ~61 PDF links seen in an earlier plain-HTTP fetch could not be re-read; this file lists nothing.",
+  "sections": []
+}

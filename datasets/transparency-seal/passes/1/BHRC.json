@@ -1,0 +1,94 @@
+{
+  "acronym": "BHRC",
+  "page": "https://bhrc.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Items i–vi in plain Elementor sections (no tabs). The only document is the FY 2026 APP (a DearFlip flipbook whose PDF answers 200). Item ii lists FY 2024, 2023, 2022 and 2021 with nothing after them; items iii, v and the FY 2021–2025 APPs say '(To be Upload)'. The Organizational Chart page answers 200 but shows only 'Sorry! No photo gallery found'.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "i - Agency mandates and functions, names of its officials with their position and designation and contact information",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Logo",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-logo/",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Mandates",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-mandates/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "Vision and Mission",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-vision-and-mision/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "Organizational Chart",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-organizational-chart/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": true,
+          "note": "page answers 200 but shows 'Sorry! No photo gallery found'"
+        },
+        {
+          "label": "Directories",
+          "url": "https://bhrc.bangsamoro.gov.ph/contact-us/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "ii - Anual Financial Reports",
+      "pending": false,
+      "documents": [],
+      "note": "Headings FY 2024, FY 2023, FY 2022 and FY 2021, each followed only by a colon; no documents."
+    },
+    {
+      "key": "III",
+      "title": "iii - Agency Approved Budget and Corresponding Targets",
+      "pending": true,
+      "documents": [],
+      "note": "FY 2024 – Approved Budget (To be Upload), GAAB Budget (To be Upload); FY 2023, FY 2022, FY 2021 – (To be Upload)."
+    },
+    {
+      "key": "VI",
+      "title": "iv - Projects, Programs and Activities, Beneficiaries and status of implementation as identified in Special provisions; v - Status of Implementation and program/project evaluation and/or assessment reports",
+      "pending": true,
+      "documents": [],
+      "note": "iv says 'N/A'; v lists 'Quality Management Systems – (To be Upload)' and 'Annual Reports – (To be Upload)'."
+    },
+    {
+      "key": "V",
+      "title": "vi - Annual Procurement Plan",
+      "pending": true,
+      "documents": [
+        {
+          "label": "FY 2026 — Annual Procurement Plan (Download PDF File)",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/02/APP2026_signed.pdf",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        }
+      ],
+      "note": "FY 2025, FY 2024, FY 2023, FY 2022 and FY 2021 each say (To be Upload)."
+    }
+  ]
+}

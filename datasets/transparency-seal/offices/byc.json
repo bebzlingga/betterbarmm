@@ -1,0 +1,116 @@
+{
+ "office": {
+  "acronym": "BYC",
+  "slug": "bangsamoro-youth-commission",
+  "name": "Bangsamoro Youth Commission",
+  "site": "https://byc.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://byc.bangsamoro.gov.ph/transparency/",
+ "notes": [
+  "Seal page is the main-menu 'Transparency' item (TRANSPARENCY SEAL, five accordions). 'APPROVED BUDGETS AND CORRESPONDING TARGETS' and 'AGENCY OPERATIONAL MANUAL' each show a 'View' item with no link. Item II heading is 'FINANCIAL AND PHYSICAL ACCOUNTABILITY REPORTS' but holds only annual accomplishment reports (no BFAR/FAR). The F.Y 2024 and F.Y 2025 links are files named CY 2024/CY 2025. All links answered HTTP 200.",
+  "A working seal page exists: the home page's main menu item 'Transparency' links to /transparency/ (200), headed 'TRANSPARENCY SEAL' (page last modified 2026-08-17). /transparency-seal/ and /transparency-seal-2/ are 404. The page is a 5-item accordion. Under 'APPROVED BUDGETS AND CORRESPONDING TARGETS' and 'AGENCY OPERATIONAL MANUAL' the only content is the word 'View' with no link behind it (checked in raw HTML). The 'FINANCIAL AND PHYSICAL ACCOUNTABILITY REPORTS' item holds only annual accomplishment reports, no BFARs/FARs. All 6 links answered 200/206.",
+  "Checked main menu (Home, News and Updates, BYC-ReAP, Resources, Contact Us, Transparency, About Us, Directory, Organizational Structure), footer, Yoast sitemap (15 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, procurement, charter: news posts only). Transparency (/transparency/) is the seal page, read separately. The only other document page, Resources (/downloadable-files/), holds 'Research, Plans, and Publications' (7: BAA 10, BAA 13, Bangsamoro Action Plan on Youth, Peace, and Security 2024-2028, Bangsamoro Youth Assessment Study 2024, Afkar 2024, Bangsamoro Youth Transition Priority Agenda 2020-2022, Bangsamoro Youth Development Plan 2025-2030) and 52 'Commission Proper Resolutions' — laws, sector plans and resolutions, no office reports. No procurement page.",
+  "WordPress site. Checked the menu (Home, News and Updates, BYC-ReAP, Resources, Contact Us, Transparency, About Us, Directory, Organizational Structure), footer, page-sitemap.xml (15 pages) and searches ?s=BFAR and annual procurement plan (nothing found), financial report, accomplishment, citizen (news only). The \"Transparency\" menu page (/transparency/) is the Transparency Seal page itself (heading TRANSPARENCY SEAL, with its annual accomplishment reports 2022–2025), so not re-listed. The only other document page, Resources (/downloadable-files/), holds \"Research, Plans, and Publications\" (BAA 10 and 13, BAPYPS 2024–2028, Youth Assessment Study 2024, Afkar 2024, BYTPA 2020–2022, BYDP 2025–2030) and about 50 Commission Proper resolutions (2021–2025): no BFAR, accomplishment, budget, procurement or charter documents, so no section. No procurement page.",
+  "Item I from its own website: 3 page(s), found three ways (the links in its home page’s HTML, 4 candidates; its sitemap, 8; its home page as a browser shows it, 4), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "MANDATE, VISION, MISSION; ORGANIZATION SRUCTURE"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MANDATE, VISION, MISSION — View",
+     "url": "https://byc.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "ORGANIZATION SRUCTURE — View",
+     "url": "https://byc.bangsamoro.gov.ph/organizational-structure/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "FINANCIAL AND PHYSICAL ACCOUNTABILITY REPORTS"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2022",
+     "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/ANNUAL-ACCOMPLISHMENT-REPORT-F.Y-2022-3.pdf",
+     "fy": 2022,
+     "kind": "report",
+     "seen": 2
+    },
+    {
+     "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2023",
+     "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/2023-BYC-ANNUAL-ACCOMPLISHMENT-REPORT-_-F.Y-2023-3.pdf",
+     "fy": 2023,
+     "kind": "report",
+     "seen": 2
+    },
+    {
+     "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2024",
+     "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/BYC-ANNUAL-ACCOMPLISHMENT-REPORT-FOR-CY-2024-2.pdf",
+     "fy": 2024,
+     "kind": "report",
+     "seen": 2
+    },
+    {
+     "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2025",
+     "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/ANNUAL-ACCOMPLISHMENT-REPORT-CY-2025-1.pdf",
+     "fy": 2025,
+     "kind": "report",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "APPROVED BUDGETS AND CORRESPONDING TARGETS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "AGENCY OPERATIONAL MANUAL"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "About pages"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Officials — Directory",
+     "url": "https://byc.bangsamoro.gov.ph/directory/",
+     "kind": "officials",
+     "page": "https://byc.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "acronym": "MTIT",
+ "page": "https://mtit.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "No report pages on the site. Main menu has only Home, Office Bureaus, Officials, Attached Agency, Events, Job Opportunities, About Us. Footer “Downloads” (/resources/downloadable-forms/) and the footer Transparency Seal image link (/good-governance-program/transparency-seal) both return 404. wp-sitemap.xml lists 21 pages (about, bureaus, officials, demo/sample pages, knowledge base) and 10 posts — none with document links (all scanned for PDF/Drive links). Site search for BFAR, financial report, accomplishment, procurement, transparency, citizen’s charter, budget, report finds nothing but FAQ/news items. REST API is login-only.",
+ "sections": []
+}

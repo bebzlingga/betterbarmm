@@ -1,0 +1,8 @@
+{
+  "acronym": "PARLIAMENT",
+  "page": "https://parliament.bangsamoro.gov.ph/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Every request (home page, sitemap.xml, wp-sitemap.xml) answered HTTP 403 with a 'Checking your browser...' proof-of-work challenge page; per the brief I did not try to get past it, so no page on the site could be read.",
+  "sections": []
+}

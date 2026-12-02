@@ -1,0 +1,312 @@
+{
+ "name": "Transparency Seal pages",
+ "checked": "2026-12-01",
+ "note": "Every Bangsamoro Government office with a page under the Transparency Seal (DBM National Budget Circular 542), found from its own website. \"read\" pages are read into their own file in this folder; the rest are linked as found.",
+ "offices": [
+  {
+   "acronym": "OCM",
+   "name": "Office of the Chief Minister",
+   "slug": "office-of-the-chief-minister",
+   "site": "https://bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": null,
+   "name": "Bangsamoro Parliament",
+   "slug": "bangsamoro-parliament",
+   "site": "https://parliament.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://parliament.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MBHTE",
+   "name": "Ministry of Basic, Higher and Technical Education",
+   "slug": "ministry-of-basic-higher-and-technical-education",
+   "site": "https://mbhte.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://mbhte.bangsamoro.gov.ph/transparency/transparency-seal"
+  },
+  {
+   "acronym": "MOH",
+   "name": "Ministry of Health",
+   "slug": "ministry-of-health",
+   "site": "https://moh.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://moh.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MSSD",
+   "name": "Ministry of Social Services and Development",
+   "slug": "ministry-of-social-services-and-development",
+   "site": "https://mssd.barmm.gov.ph/",
+   "status": "posted",
+   "page": "https://mssd.barmm.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MAFAR",
+   "name": "Ministry of Agriculture, Fisheries and Agrarian Reform",
+   "slug": "ministry-of-agriculture-fisheries-and-agrarian-reform",
+   "site": "https://mafar.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://mafar.bangsamoro.gov.ph/transparency/"
+  },
+  {
+   "acronym": "MPW",
+   "name": "Ministry of Public Works",
+   "slug": "ministry-of-public-works",
+   "site": "https://mpw.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://mpw.bangsamoro.gov.ph/transparency/"
+  },
+  {
+   "acronym": "MILG",
+   "name": "Ministry of the Interior and Local Government",
+   "slug": "ministry-of-the-interior-and-local-government",
+   "site": "https://www.milgbarmm.com/",
+   "status": "broken",
+   "page": "https://www.milgbarmm.com/transparency-seal",
+   "note": "Its website links a Transparency Seal page that is not there."
+  },
+  {
+   "acronym": "MHSD",
+   "name": "Ministry of Human Settlements and Development",
+   "slug": "ministry-of-human-settlements-and-development",
+   "site": "https://mhsd.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://mhsd.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MENRE",
+   "name": "Ministry of Environment, Natural Resources and Energy",
+   "slug": "ministry-of-environment-natural-resources-and-energy",
+   "site": "https://menre.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://menre.bangsamoro.gov.ph/?page_id=122"
+  },
+  {
+   "acronym": "MTIT",
+   "name": "Ministry of Trade, Investments and Tourism",
+   "slug": "ministry-of-trade-investments-and-tourism",
+   "site": "https://mtit.bangsamoro.gov.ph/",
+   "status": "broken",
+   "page": "https://mtit.bangsamoro.gov.ph/good-governance-program/transparency-seal",
+   "note": "Its website links a Transparency Seal page that is not there."
+  },
+  {
+   "acronym": "MOTC",
+   "name": "Ministry of Transportation and Communications",
+   "slug": "ministry-of-transportation-and-communications",
+   "site": "https://motc.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://motc.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MOST",
+   "name": "Ministry of Science and Technology",
+   "slug": "ministry-of-science-and-technology",
+   "site": "https://most.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://most.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MFBM",
+   "name": "Ministry of Finance, and Budget and Management",
+   "slug": "ministry-of-finance-and-budget-and-management",
+   "site": "https://mfbm.bangsamoro.gov.ph/",
+   "status": "read",
+   "page": "https://mfbm.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "MOLE",
+   "name": "Ministry of Labor and Employment",
+   "slug": "ministry-of-labor-and-employment",
+   "site": "https://mole.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://mole.bangsamoro.gov.ph/transparency-seal-2/"
+  },
+  {
+   "acronym": "MPOS",
+   "name": "Ministry of Public Order and Safety",
+   "slug": "ministry-of-public-order-and-safety",
+   "site": "https://mpos.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://mpos.bangsamoro.gov.ph/transparency-seal-2/"
+  },
+  {
+   "acronym": "MIPA",
+   "name": "Ministry of Indigenous Peoples' Affairs",
+   "slug": "ministry-of-indigenous-peoples-affairs",
+   "site": null,
+   "status": "no-site",
+   "page": null,
+   "note": "It has no website of its own."
+  },
+  {
+   "acronym": "BPDA",
+   "name": "Bangsamoro Planning and Development Authority",
+   "slug": "bangsamoro-planning-and-development-authority",
+   "site": "https://bpda.bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "SGADA",
+   "name": "Special Geographic Area Development Authority",
+   "slug": "special-geographic-area-development-authority",
+   "site": null,
+   "status": "no-site",
+   "page": null,
+   "note": "It has no website of its own."
+  },
+  {
+   "acronym": "BPA",
+   "name": "Bangsamoro Pilgrimage Authority",
+   "slug": "bangsamoro-pilgrimage-authority",
+   "site": "https://bpa.bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "Its Transparency Seal link opens only a picture of the seal."
+  },
+  {
+   "acronym": "BDI",
+   "name": "Bangsamoro Darul-Ifta'",
+   "slug": "bangsamoro-darul-ifta",
+   "site": "https://bdi.bangsamoro.gov.ph/",
+   "status": "building",
+   "page": null,
+   "note": "Its website is down for maintenance."
+  },
+  {
+   "acronym": "BHRC",
+   "name": "Bangsamoro Human Rights Commission",
+   "slug": "bangsamoro-human-rights-commission",
+   "site": "https://bhrc.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://bhrc.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "BCPCH",
+   "name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+   "slug": "bangsamoro-commission-for-the-preservation-of-cultural-heritage",
+   "site": "https://bcpch.bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "BWC",
+   "name": "Bangsamoro Women Commission",
+   "slug": "bangsamoro-women-commission",
+   "site": "https://bwc.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://bwc.bangsamoro.gov.ph/transparency-seal-3/"
+  },
+  {
+   "acronym": "BYC",
+   "name": "Bangsamoro Youth Commission",
+   "slug": "bangsamoro-youth-commission",
+   "site": "https://byc.bangsamoro.gov.ph",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "BSC",
+   "name": "Bangsamoro Sports Commission",
+   "slug": "bangsamoro-sports-commission",
+   "site": "https://bsc.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://bsc.bangsamoro.gov.ph/transparency-seal/"
+  },
+  {
+   "acronym": "BAGO",
+   "name": "Bangsamoro Attorney-General's Office",
+   "slug": "bangsamoro-attorney-general-s-office",
+   "site": "https://bago.bangsamoro.gov.ph/",
+   "status": "posted",
+   "page": "https://bago.bangsamoro.gov.ph/transparency/"
+  },
+  {
+   "acronym": "CSEA",
+   "name": "Cooperatives and Social Enterprise Authority",
+   "slug": "cooperatives-and-social-enterprise-authority",
+   "site": "https://csea.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://csea.bangsamoro.gov.ph/seal-of-transparency/"
+  },
+  {
+   "acronym": "BIO",
+   "name": "Bangsamoro Information Office",
+   "slug": "bangsamoro-information-office",
+   "site": "https://bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "DAB",
+   "name": "Development Academy of the Bangsamoro",
+   "slug": "development-academy-of-the-bangsamoro",
+   "site": "https://dab.bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "BICTO",
+   "name": "Bangsamoro Information and Communications Technology Office",
+   "slug": "bangsamoro-information-and-communications-technology-office",
+   "site": "https://bicto.bangsamoro.gov.ph",
+   "status": "posted",
+   "page": "https://bicto.bangsamoro.gov.ph/pages/transparency-seal"
+  },
+  {
+   "acronym": "BBOI",
+   "name": "Bangsamoro Board of Investments",
+   "slug": "bangsamoro-board-of-investments",
+   "site": "https://bboi.bangsamoro.gov.ph/",
+   "status": "building",
+   "page": null,
+   "note": "Its website is under construction."
+  },
+  {
+   "acronym": "OSC",
+   "name": "Office for Settler Communities",
+   "slug": "office-for-settler-communities",
+   "site": "https://osc.bangsamoro.gov.ph/",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "BSHS",
+   "name": "Bangsamoro Science High School",
+   "slug": "bangsamoro-science-high-school",
+   "site": "https://bshs.bangsamoro.gov.ph",
+   "status": "none",
+   "page": null,
+   "note": "No Transparency Seal page could be found on its website."
+  },
+  {
+   "acronym": "BAFTI",
+   "name": "Bangsamoro Agriculture and Fisheries Training Institute",
+   "slug": "bangsamoro-agriculture-and-fisheries-training-institute",
+   "site": null,
+   "status": "no-site",
+   "page": null,
+   "note": "It has no website of its own."
+  },
+  {
+   "acronym": null,
+   "name": "Office of the Wali of Bangsamoro",
+   "slug": "office-of-the-wali-of-bangsamoro",
+   "site": "https://wali.bangsamoro.gov.ph/",
+   "status": "building",
+   "page": null,
+   "note": "Its website is under construction."
+  }
+ ]
+}

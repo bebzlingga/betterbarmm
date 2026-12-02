@@ -1,0 +1,72 @@
+{
+ "acronym": "MAFAR",
+ "page": "https://mafar.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 6 page(s), found three ways (the links in its home page’s HTML, 7 candidates; its sitemap, 18; its home page as a browser shows it, 7), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mafar.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — About Us",
+     "url": "https://mafar.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Vision, Mission and Mandate",
+     "url": "https://mafar.bangsamoro.gov.ph/vision-mission-mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://mafar.bangsamoro.gov.ph/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Directory of Officials",
+     "url": "https://mafar.bangsamoro.gov.ph/directory-of-officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate",
+     "url": "https://mafar.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "passes": [
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Regional Officials",
+     "url": "https://mafar.bangsamoro.gov.ph/regional-officials/",
+     "kind": "officials",
+     "passes": [
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

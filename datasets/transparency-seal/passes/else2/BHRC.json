@@ -1,0 +1,66 @@
+{
+  "acronym": "BHRC",
+  "page": "https://bhrc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "WordPress site. Checked the main menu (About Us and its sub-items, Releases, Publications, Transparency Seal, Provinces, Services, Contact), the footer, wp-sitemap.xml (25 pages) and searches ?s=BFAR (nothing found), financial report, accomplishment, annual procurement plan, procurement, report (news posts only). Services page is empty; its Filing a Complaint link points to https://localhost/bhrcreferralsystem/…, and Requesting Assistance / Issuance of Clearance go to \"this-page-is-under-construction\". Releases and Feature Story are press statements/news. No procurement, BFAR or FOI page outside the Transparency Seal page (not re-listed here).",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Publications › BHRC Reports",
+      "url": "https://bhrc.bangsamoro.gov.ph/publications/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "BHRC Annual Accomplishment Report 2024",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/BHRC-ANNUAL-ACCOMPLISHMENT-REPORT-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Awang: Human Rights Landscape of the Bangsamoro Beyond the Bangsamoro",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2024/11/A4-Awang-Human-Rights-Landscape-of-the-Bangsamoro-Beyond-the-Bangsamoro-Document-A4.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Democracy in the Bangsamoro: Special Monitoring Report on Electoral Processes in the BARMM",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/DEMOCRACY-IN-THE-BANGSAMORO_-SPECIAL-MONITORING-REPORT-ON-ELECTORAL-PROCESSES-IN-THE-BARMM.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Towards Inclusive Development: Gender and Human Rights in the Bangsamoro",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/TOWARDS-INCLUSIVE-DEVELOPMENT_-GENDER-AND-HUMAN-RIGHTS-IN-THE-BANGSAMORO.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Rahma: Humanity Behind Bars",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/RAHMA_HUMANITY-BEHIND-BARS.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ],
+      "note": "Each report is a DearFlip flipbook inside an accordion; URLs are the flipbooks' PDF sources. The same page also has a \"BHRC Guidelines\" accordion with 5 guideline PDFs (Rules of Procedure, Witness Protection Program, Children Ombud, GAD Ombud, Financial and Legal Assistance), not listed as they are not reports."
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter",
+      "url": "https://bhrc.bangsamoro.gov.ph/citizens-charter/",
+      "pending": false,
+      "documents": [],
+      "note": "Menu page exists but its content area is empty (no text, file or embed)."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "acronym": "MENRE",
+ "page": "https://menre.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "No sitemap (wp-sitemap/sitemap_index/sitemap.xml all 404); checked the main menu (Good Governance, Bulletin, Issuances, IEC Materials), home-page links and site search (BFAR, financial report, accomplishment report, annual procurement plan, transparency, citizen’s charter, budget, FOI, audit). Good Governance › Freedom of Information Manual links to foi.gov.ph. Not listed: Issuances (memoranda/orders), Bulletin › Notices (one EIA public-scoping notice), Publications (Al-Khalifa newsletter flipbook), home-page PDFs (2022 GHG Inventory for the BGC; RSOBER 2023), BSOBEA pages. Search also surfaces two unlinked draft seal pages, not listed: ?page_id=11541 “Transparency Seal” (lorem-ipsum headings I–VI, no documents) and ?page_id=11622 “MENRE Transparency Seal Compliance” (2022–2026 BFARS tabs whose Download buttons point to facebook.com and to MFBM’s own “26-FAR-As-of-June-30-2026.pdf” — template placeholders). Footer spam links ignored.",
+ "sections": [
+  {
+   "key": "II",
+   "title": "Bulletin › Accomplishment Reports",
+   "url": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+   "pending": false,
+   "note": "Also lists “MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2024” as plain text with no link.",
+   "documents": [
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2020",
+     "url": "https://drive.google.com/file/d/1ZblYGqHaMbwAK7fIV_89sXM4FDO7pT7v/view",
+     "fy": 2020,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2021",
+     "url": "https://drive.google.com/file/d/10XrBR-4i5q2TbrL3chxKw4rdWOKbJpEh/view",
+     "fy": 2021,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "MENRE Physical Accomplishment Report as of September 30, 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/11/updated_AR_2023_asofseptember2023_3rdquarter-1.pptx",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "MENRE Financial Accomplishment Report as of June 16, 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/08/2023-BG-STATUS-AS-OF-JUNE-16-2023.pptx",
+     "fy": 2023,
+     "asOf": "2023-06-16",
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2022-2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/06/DAPAT-MENRE-2024.pptx",
+     "fy": null,
+     "asOf": null,
+     "kind": "report",
+     "dead": false,
+     "note": "file name is DAPAT-MENRE-2024.pptx"
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2024",
+     "url": "https://drive.google.com/file/d/1EvsmrgTZJZlvpeWDnMoVfgmywJZyBg7j/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "MENRE-BARMM Annual Procurement Plan for FY-2020 (page found by site search; not in menus)",
+   "url": "https://menre.bangsamoro.gov.ph/?page_id=6939",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2020 (flipbook)",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/2020.pdf",
+     "fy": 2020,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "XI",
+   "title": "Good Governance › Citizen’s Charter",
+   "url": "https://menre.bangsamoro.gov.ph/?page_id=127",
+   "pending": true,
+   "note": "“This page will be updated soon.”",
+   "documents": []
+  },
+  {
+   "key": "other",
+   "title": "Good Governance › Manual of Operation",
+   "url": "https://menre.bangsamoro.gov.ph/?page_id=129",
+   "pending": true,
+   "note": "“This page will be updated soon.”",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "Bulletin › BAC Announcements",
+   "url": "https://menre.bangsamoro.gov.ph/?page_id=2647",
+   "pending": false,
+   "note": "Procurement notices, not listed: 65 links (59 distinct files) — Invitation to Bid 41, Notice of Award 15, Notice of Negotiated Procurement 6, Supplemental Bid 1, Request for Expression of Interest 1; uploads Nov 2022–2026.",
+   "documents": []
+  }
+ ]
+}

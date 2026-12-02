@@ -1,0 +1,74 @@
+{
+ "acronym": "MOH",
+ "page": "https://moh.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Menus read: About, News, Resources, Opportunities (Procurement Activities, Job Openings), Transparency Seal; wp-sitemap (pages and 3d-flip-book); site search ?s=BFAR / financial report / accomplishment / annual procurement plan. No BFAR, financial, accomplishment-report or APP page outside the seal page. The home page's FOI icon links to /foi, which is 404 (dead). Sitemap-only pages: /downloads/ (heading only, empty), /bid-bulletin/ (two project titles, no files), /health-statistic/ (empty). Site search also finds /501-2/, an older unlinked 'Transparency Seal' page whose item list (GAA 2021–2024, BED 2 physical plans, APPs 2019–2024, contracts awarded CY 2024) is plain text with no document links except a Vision/Mission page link.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Citizen’s Charter (linked from Resources; flipbook)",
+   "url": "https://moh.bangsamoro.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter – Ministry of Health (V1; PDF behind the 3D flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/10/CITIZENS-CHARTER_MOH_V1.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "title": "Resources",
+   "url": "https://moh.bangsamoro.gov.ph/resources/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter (Read Here → flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/10/CITIZENS-CHARTER_MOH_V1.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    },
+    {
+     "label": "7 Priority Areas with Islamic Perspective (Read Here → flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2025/10/7-PRIORITY-AREAS-MOH-WITH-ISLAMIC-PERSPECTIVE-1_compressed.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "ppa",
+     "dead": false
+    },
+    {
+     "label": "BARMM Maternal Health Strategy Roadmap and Acceleration Plan to End Preventable Maternal Mortalities 2026–2030 (flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/08/UNFPA-Roadmap-and-Acceleration-Plan-BARMM-MNCHN_Final-Version-2-20260626-1.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "BARMM Maternal Health Strategy Roadmap and Acceleration Plan 2026–2030 — presentation (second flipbook on the same page)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/08/Presentation_UNFPA-BARMM-MNCHN-Roadmap-and-Acceleration-Plan_Final-V2-20260626-1-1.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    }
+   ],
+   "note": "Three cards with \"Read Here →\" buttons; PDFs were taken from the flipbook pages' network requests."
+  },
+  {
+   "key": "V",
+   "title": "Opportunities › Procurement Activities",
+   "url": "https://moh.bangsamoro.gov.ph/procurement/",
+   "pending": false,
+   "documents": [],
+   "note": "Three embedded Airtable views (INVITATION TO BID, NOTICE OF AWARD, BID BULLETIN); each shows \"0 records\". No APP or PMR."
+  }
+ ]
+}

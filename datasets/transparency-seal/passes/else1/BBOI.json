@@ -1,0 +1,8 @@
+{
+  "acronym": "BBOI",
+  "page": "https://bboi.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Site still under construction: every path tried (home, /sitemap.xml, /wp-sitemap.xml, /?s=report, /reports/, /procurement/) returns HTTP 200 with the same holding page titled '… is under construction'. No menu, no report pages.",
+  "sections": []
+}

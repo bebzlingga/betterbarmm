@@ -1,0 +1,8 @@
+{
+  "acronym": "OSC",
+  "page": "https://osc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page. osc.bangsamoro.gov.ph is up: a small static HTML site (Bootstrap template) whose menu is About Us (About OSC, Our Team & Structure, Partners & Agencies, OSC Official Logo, Director's Corner), Activities, Articles, Media, Accomplishments (2021–2024 pages) and Downloads (3 settler-organization certification forms). Nothing on the home page mentions transparency, a seal or FOI. /transparency-seal/, /transparency/, /transparency-seal-2/, /transparency-seal, /sitemap.xml and /wp-sitemap.xml all return 404; the site has no search (?s= just returns the home page).",
+  "sections": []
+}

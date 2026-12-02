@@ -1,0 +1,30 @@
+{
+  "acronym": "BAGO",
+  "page": "https://bago.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Custom (non-WordPress) site; no sitemap (sitemap.xml/wp-sitemap.xml 404) and no site search beyond the Resources file search. Checked every menu item: About (Attorney General, Assistant AG, Special Programs & Events, News, Logo, Organizational Structure, Vision and Mission, Core values), Resources, Citizen's Charter, the PRIME-HRM pages, Procurement, Transparency Seal, Legal Opinions, Contact Us. Report-type pages exist but are empty: Procurement's 4 categories (Invitation to Bid, Request for Quotation, Annual Procurement Plan, Procurement Monitoring Report) each say 'No procurement documents found' with 'No available year'; the Citizen's Charter page has only its heading 'BAGO Citizen's Charter', no document or image; the Resources page is an empty file table (searches for 'report', 'charter' and 'a' return nothing); Legal Opinions lists nothing. Not listed as reports: the 4 PRIME-HRM pages each show one HR policy PDF (RSP: media/prime/BAGO_MSP.pdf; PM: BAGO_SPMS_Policy.pdf; L&D: BAGO_LD_Policy.pdf; R&R: BAGO_PRAISE_Policy_Redacted.pdf). The BFARs and audited financial statements are only on the Transparency Seal page (not relisted).",
+  "sections": [
+    {
+      "key": "V",
+      "title": "Procurement (Invitation to Bid / Request for Quotation / Annual Procurement Plan / Procurement Monitoring Report)",
+      "url": "https://bago.bangsamoro.gov.ph/content/Procument/",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "Citizen's Charter (BAGO Citizen's Charter)",
+      "url": "https://bago.bangsamoro.gov.ph/content/citizencharter/",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Resources (file table: Title / File Type / Date Uploaded / Download)",
+      "url": "https://bago.bangsamoro.gov.ph/transparency/file/",
+      "pending": false,
+      "documents": []
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "acronym": "BWC",
+  "page": "https://bwc.bangsamoro.gov.ph/transparency-seal-3/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Static Elementor page; the FAR/BAR forms sit in per-FY tabs (all panels are in the HTML). 73 quarter rows show '(View/Download)' as plain text with no link and are not listed. 4 rows (3 Drive files) link files that answer 401, not shared publicly: FAR No. 3: Aging of Due and Demandable Obligations — FY 2024 2nd Quarter; FAR No. 4: Monthly Report of Disbursement — FY 2024 2nd Quarter; FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2024 2nd Quarter; FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2024 2nd Quarter. Several Drive links are reused across forms: FAR No. 6 rows for FY 2022 Q1, FY 2023 Q1, FY 2024 Q1–Q4 and FY 2025 Q1 point to the FAR No. 5 files, and FAR No. 3, 5 and 6 FY 2023 Q1 point to the BAR No. 1 FY 2022 Q1 file ('1stQBAR2022.pdf'); FAR No. 1 FY 2021 Q1 and FY 2022 Q1 share one file ('1stQFAR.pdf'); BAR No. 1 FY 2021 Q1 links a file named '1stQFAR1.pdf'. Shared URLs are listed once with alsoAs; 'file' gives each Drive file's own name. The 'C. Contact information' link (/contact-us/) is a 404. The page has no SALN, FOI, PBB, QMS or AAPSI items.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. Agency's Legal Basis, Mandate, Vision, Mission, Position, Designation and Contact information",
+      "pending": false,
+      "documents": [
+        {
+          "label": "A. Agency's Legal Basis, Mandates, Vision and Mission and Functions (View)",
+          "url": "https://bwc.bangsamoro.gov.ph/about-us/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false,
+          "note": "the linked page shows only the Vision and Mission"
+        },
+        {
+          "label": "B. Position, Designation (View)",
+          "url": "https://bwc.bangsamoro.gov.ph/key-officials/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        },
+        {
+          "label": "C. Contact information (View)",
+          "url": "https://bwc.bangsamoro.gov.ph/contact-us/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": true
+        },
+        {
+          "label": "VII. Organizational Structure (View)",
+          "url": "https://bwc.bangsamoro.gov.ph/organizational-structure/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false,
+          "note": "page shows one chart image, wp-content/uploads/2026/01/OC.png"
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "II. Annual Financial Reports",
+      "pending": false,
+      "documents": [
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2026 1st Quarter",
+          "url": "https://drive.google.com/file/d/1QiU6VPnpgNPas29wIYCuJGboyVWNBGDA/view",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "1st Quarter FAR No. 1.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2026 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1-L1OGlMgf-fmVYxdMw98cgqe3cuLPCZV/view",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "2nd Quarter-Far 1-2.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1noBR9oZVhMz1XqOGsRMNVr1fitq8PLeX/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "3rd QUARTER FARs (1&2).pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2025 1st Quarter",
+          "url": "https://drive.google.com/file/d/1rWUMEcEFHh1Ga9gaQFe95HJQuVdFitjG/view",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR NO.1-1st QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2025 4th Quarter",
+          "url": "https://drive.google.com/file/d/1WDjb1P-fmZnG6tZnhEqG8-pX-xf4r6wV/view",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "4thFAR1Quarter2025.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2024 1st Quarter",
+          "url": "https://drive.google.com/file/d/1a2QxvYS8k6EeGLSViy9HIgPAGx0jBGlf/view",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR NO. 1 - 1st Quarter.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2024 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1AMemAvophDSKOfthrLKoJRWJQ0sa4D90/view",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR NO. 1- 2nd Quarter.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2024 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1R7Bm0Q25qDyH-lI8EveVZl3UaWVNQfW_/view",
+          "fy": 2024,
+          "asOf": "2024-09-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR NO. 1-3RD QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2024 4th Quarter",
+          "url": "https://drive.google.com/file/d/1ZcvsC4jDXShPNXz7LcxXuJoKmPw16OuX/view",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR NO.1-4th QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2023 1st Quarter",
+          "url": "https://drive.google.com/file/d/1KyMQ6Q3zz3QfZgqW9DpxKInkib66q__q/view",
+          "fy": 2023,
+          "asOf": "2023-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "March 31, 2023.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2023 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1UKqwr8BDOhLN2CTRPIr3PoWkzaSaQAfy/view",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "June 30, 2023.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2023 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1aCRxf6w53xOqA08bC0Twa0Back8Gr0jd/view",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "September 30, 2023.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/14tcjjLi8cUl9zis0vS0cbgHL-fq1VmuC/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "1stQFAR.pdf",
+          "alsoAs": [
+            "FAR No. 1 & 2: SAODB — FY 2021 1st Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 2 — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1x_EgSkEY9n64U31vupRQledFfSsoy09G/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "FAR22022.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1fuQvvfFo68bPUOmNHFGngfAVuQKmKbu4/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "2QSAODB.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/16aiKeAhCsTyCgjoKjnytM8qYf-xIPhvB/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "2021SAODB3Q.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2020 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1nNJ63-9NMBwCw7Wi0I5GSTSsoXDYAoOE/view",
+          "fy": 2020,
+          "asOf": "2020-09-30",
+          "kind": "far1",
+          "dead": false,
+          "file": "3rd Quarter SAODB - September 30, 2020.pdf"
+        },
+        {
+          "label": "FAR No. 1 & 2: SAODB — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/137KaNQWzmVYblveo3gBizrJMJeEhAJXi/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "far1",
+          "dead": false,
+          "file": "4th Quarter SAODB - December 31, 2020.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/18aZ7Hux9mbu5FnT99zNjvdfin6m4pnBb/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "bar1",
+          "dead": false,
+          "file": "3rd QUARTER BAR.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1_U-bOiwLkcknVlKCHfAkyoC2QmYON-53/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "bar1",
+          "dead": false,
+          "file": "1stQBAR2022.pdf",
+          "alsoAs": [
+            "FAR No. 3: Aging of Due and Demandable Obligations — FY 2023 1st Quarter",
+            "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2023 1st Quarter",
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2023 1st Quarter"
+          ]
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1_z9FOWOOVDrlQknAgnI0JIVyl0CHJssr/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "bar1",
+          "dead": false,
+          "file": "1stQFAR1.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/12eAANhDvk-nWh-6OPjwgw-Ub8pbqkW08/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "bar1",
+          "dead": false,
+          "file": "20212QPRO.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1WMdoELy83thdvNT4N2dzrS8NZelANCEr/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "bar1",
+          "dead": false,
+          "file": "2021QPRO3rdQ.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2020 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1OfXNQsg1cpMddx0CHxfBQc2WQ25KPYHm/view",
+          "fy": 2020,
+          "asOf": "2020-06-30",
+          "kind": "bar1",
+          "dead": false,
+          "file": "2QPRO.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2020 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1JEM1_nMgmaplN6qsGhh1KLewz8NxcHun/view",
+          "fy": 2020,
+          "asOf": "2020-09-30",
+          "kind": "bar1",
+          "dead": false,
+          "file": "3rd Quarterly Report-September 30, 2020.pdf"
+        },
+        {
+          "label": "BAR No. 1: Quarterly Physical Report of Operations — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/1nyEepV7rKaEp6-igxN7waYTb2Nzk1oIe/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "bar1",
+          "dead": false,
+          "file": "4th Quarterly Report-Decemeber 31, 2020.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2026 1st Quarter",
+          "url": "https://drive.google.com/file/d/1PUMrNxvm-JhPcTY7ZcbspPGaHQzWd_zW/view",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "1st Quarter 2026_FAR No. 3.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2026 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1EYecjWrwHvCHo_wWS_-70CO5RbNNVcym/view",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far3",
+          "dead": false,
+          "file": "2nd Quarter-Far 3.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1Ls28h_lGZDliMa1IVyLvO6R5w9AiF1Lv/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far3",
+          "dead": false,
+          "file": "3rd QUARTER FARs (3).pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2025 1st Quarter",
+          "url": "https://drive.google.com/file/d/1I-KUseNA2IeQGAG8-XE1o04cuL_8WOuN/view",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR NO.3-1st QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2025 4th Quarter",
+          "url": "https://drive.google.com/file/d/1MMYnV1pD-4NRAHq4ZL3sLOoOmRex7xOd/view",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR NO. 3-A.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2024 1st Quarter",
+          "url": "https://drive.google.com/file/d/1FGuKDGA5HdrTDgYJiEXbpZ9yP4UfpMy2/view",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR NO. 3 - 1st Quarter.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2024 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1P48BNeHFs2D5yPe0Doq9dFsEx3MuM89U/view",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "far3",
+          "dead": false,
+          "restricted": true
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2024 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1zYA6sihStjNaLLEbFGGIh-WFqFjvt_bM/view",
+          "fy": 2024,
+          "asOf": "2024-09-30",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR NO. 3-3RD QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2024 4th Quarter",
+          "url": "https://drive.google.com/file/d/1tw_wuJbHu7lJ0nixfXcV54_29jp_EX8-/view",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR NO.3-4th QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1rV7rynGYkufp1zteM9r8bDaQMuIYW9GC/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "FAR32022.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1LeVOJcbVwKdkvSC9Jq02y3D1xW8WxYSP/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "far3",
+          "dead": false,
+          "file": "ADDO.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1j6_zIv23MliqlZOpyT342J1ydplMPXWF/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far3",
+          "dead": false,
+          "file": "2QADDO.pdf"
+        },
+        {
+          "label": "FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1hgk7nLzG0MqWVUWfGcpKWqLz90iBRkjh/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "far3",
+          "dead": false,
+          "file": "2021ADDO3Q.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2026 1st Quarter",
+          "url": "https://drive.google.com/file/d/1niMzY4Jya-AMVc8gT0qg7t5GxqgyvFc-/view",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "1st Quarter 2026_FAR No. 4.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2026 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1lfpVx2kKAhh2BeNYB44RqRa5BsTj9ckj/view",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far4",
+          "dead": false,
+          "file": "2nd Quarter-FAR 4.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1riIwZwfKqdt3ATC0nbJ9ABI7Vp6rYKwX/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far4",
+          "dead": false,
+          "file": "3rd QUARTER FAR (4).pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2025 1st Quarter",
+          "url": "https://drive.google.com/file/d/1_jrrpH5Guu-OI8Y9XxM-2oSFZsS5pCT9/view",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR NO.4-1st QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2025 4th Quarter",
+          "url": "https://drive.google.com/file/d/1VkXLNHLWj4ttMCQ_Co31zDySqx_RgeQI/view",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR NO. 4_OCT-DEC.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2024 1st Quarter",
+          "url": "https://drive.google.com/file/d/14EIiVwtUTQIz77tPln3lmBXQf_pHSJ54/view",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR NO 4 - 1st Quarter.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2024 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1EK69D6L-TMibMFCEpNgwc3y-NB4AzB1v/view",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "far4",
+          "dead": false,
+          "restricted": true
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2024 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1jb5Jcii2Xwrxhf6eUh1m0ETZfoXH6CDj/view",
+          "fy": 2024,
+          "asOf": "2024-09-30",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR NO. 4-3RD QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2024 4th Quarter",
+          "url": "https://drive.google.com/file/d/1U8SZRZMU_VwcjX5YHVfhbKgv9T7FvDKf/view",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR NO.4-4th QUARTER.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1AOa0fFMY-OdfJGNGbgCe7tOt3yIqZ2Xs/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "FAR42022.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1Y49J4MaLH6siqwhg8o0tlDulXru2eBF6/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "MRD.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1-7N1SBP_6-yp8xpUbQdz0b7y3ZeZC86S/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far4",
+          "dead": false,
+          "file": "2QMRD.pdf"
+        },
+        {
+          "label": "FAR No. 4: Monthly Report of Disbursement — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/1KPxxriSiT7Q5CuHNMEzVHBI-wI4nRlE4/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "far4",
+          "dead": false,
+          "file": "4th Quarter MRD-December 31,2020.pdf"
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2026 1st Quarter",
+          "url": "https://drive.google.com/file/d/1Cgsz9kWiEUj1d0cg2uOigQ98S2nBaXMe/view",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "1st Quarter 2026_FAR No. 5.pdf"
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2026 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1zdmskkOp5thwC_UnZ-8ZZeeGYxaQbont/view",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far5",
+          "dead": false,
+          "file": "2nd Quarter-Far 5.pdf"
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/19JGKPxXT_-QlyrlrZiqGnJ50j1UzGQFp/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far5",
+          "dead": false,
+          "file": "3rd QUARTER FARs (5).pdf"
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2025 1st Quarter",
+          "url": "https://drive.google.com/file/d/180Fw27NkR_648dth0zNLYKhwcUE-s87r/view",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR NO.5-1st QUARTER.pdf",
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2025 1st Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2025 4th Quarter",
+          "url": "https://drive.google.com/file/d/15O-ehMENe7VUnligQFeEIUixBWudc28m/view",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR NO. 5.pdf"
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2024 1st Quarter",
+          "url": "https://drive.google.com/file/d/1G39cRyjYw2QXTBUu-GwHZAvTNLdujtzT/view",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR NO. 5 - 1st Quarter.pdf",
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2024 1st Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2024 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1X0fdMsSBQkN5eCYxzdIDoAd4Dwixy961/view",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "far5",
+          "dead": false,
+          "restricted": true,
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2024 2nd Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2024 3rd Quarter",
+          "url": "https://drive.google.com/file/d/16cfF3Kuy8-qoFAefuuiDoQSvwErcGQnd/view",
+          "fy": 2024,
+          "asOf": "2024-09-30",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR NO. 5-3RD QUARTER.pdf",
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2024 3rd Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2024 4th Quarter",
+          "url": "https://drive.google.com/file/d/1cL8y6lPB9j4JgY2VrQYo0V98EZ4W84VH/view",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR NO.5-4th QUARTER.pdf",
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2024 4th Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/16Pb9kmNdB94AM8q8sitspmgUZFzKJiJy/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far5",
+          "dead": false,
+          "file": "FAR52022.pdf",
+          "alsoAs": [
+            "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2022 1st Quarter"
+          ]
+        },
+        {
+          "label": "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2026 1st Quarter",
+          "url": "https://drive.google.com/file/d/12sfISG7vyl5avxmDI_gF4GLF6wdscbTo/view",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far6",
+          "dead": false,
+          "file": "1st Quarter 2026_FAR No. 6.pdf"
+        },
+        {
+          "label": "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2026 2nd Quarter",
+          "url": "https://drive.google.com/file/d/14IuqEuAnyXM8qg7CuIlKWT4XzXGSmcgL/view",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far6",
+          "dead": false,
+          "file": "2nd Quarter-Far 6.pdf"
+        },
+        {
+          "label": "FAR No. 6: Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds — FY 2026 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1YCqw9dxw5kxlWgmeBW-j37O0SSoHE37g/view",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far6",
+          "dead": false,
+          "file": "3rd QUARTER FARs (6).pdf"
+        },
+        {
+          "label": "Supplemental Budget — As of December 2025",
+          "url": "https://drive.google.com/file/d/1JThVk9rBml0bkyueNrdhtm_1EaWiaHWA/view",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "other",
+          "dead": false,
+          "file": "Supplemental As of December 2025.pdf"
+        }
+      ],
+      "note": "Sub-headings A.1 FAR No. 1 & 2: SAODB; A.2 BAR No. 1; A.3 FAR No. 3; A.4 FAR No. 4; A.5 FAR No. 5; A.5 FAR No. 6 (the office numbers both A.5); Supplemental Budget; and 'Annual Report/Accomplishment Report', an empty heading."
+    },
+    {
+      "key": "III",
+      "title": "III. DBM Approved budgets and corresponding targets",
+      "pending": false,
+      "documents": [],
+      "note": "Says only 'Note: BWC-BARMM is not DBM'."
+    },
+    {
+      "key": "VI",
+      "title": "Iv. status of implementation and program/projects evaluation and/or assessment reports",
+      "pending": false,
+      "documents": [],
+      "note": "Text 'Programs and Activities' with no link."
+    },
+    {
+      "key": "V",
+      "title": "v. annual procurement plan, contracts awarded and the name of contractors/suppliers/consultants",
+      "pending": false,
+      "documents": [],
+      "note": "'Annual procurement plan, contracts awarded (N/A)' and 'Name of contractors/suppliers/consultants (N/A)'."
+    },
+    {
+      "key": "XI",
+      "title": "VIII. Services (Citizens Charter)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "VIII. Services (Citizens Charter) — BWC Citizens Charter",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2026/09/BWC-CITIZENS-CHARTER.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false,
+          "via": "https://bwc.bangsamoro.gov.ph/citizens-charter/"
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "vi. compliance to memo circular 2 series of 2012; compliance to administrative order no. 6 (VII. Organizational Structure, VIII. Services, IX. Agency/Office Issuances, X. Recruitment and Vacancies)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "vi. compliance to memo circular 2 series of 2012 — Updated Calendar of Activities (an embedded Google Calendar)",
+          "url": "https://bwc.bangsamoro.gov.ph/calendar-of-activities/",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2026 — Joint Memorandum Circular No. 001 s. 2026 - Guidelines on the Localization and Integration of Republic Act 9710: The Magna Carta of Women in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM)",
+          "url": "https://drive.google.com/file/d/112oPstBveVBDbi_uKEN8d02W43ZCfpeR/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "JMC-Guidelines on the Localization and Integration of Republic Act 9710 The Magna Carta of Women in the BARMM.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2025 — Memorandum Circular No. 001 s. 2025 - Inter-Agency Preparatory Meeting for the Observance of the 2025 National Women's Month Celebration",
+          "url": "https://drive.google.com/file/d/1-dgnDXq77-GaBbo6phn_apbpoQQxdWpC/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MC_NO._001_WOMEN'S_MONTH.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2025 — Memorandum Circular No. 002 s. 2025 - Submission of 2026 GAD Plan and Budget",
+          "url": "https://drive.google.com/file/d/19O3Sd_4H-7xfO1EP1zl3mWPhaHJwm9Ux/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MC_NO._002_GPB_2026.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2025 — Memorandum Circular No. 003 s. 2025 - Submission of 2024 GAD Accomplishment Report",
+          "url": "https://drive.google.com/file/d/1i_rp6UgkQR2jpkmVCwzTdN-aS8Xg7Ty2/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MEMO_002_GAD_AR.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2024 — Memorandum Circular No. 006 s. 2024 - Dissemination of Guidelines on the Certification of Women Sectoral Organizations for Sectoral Representative Elections in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2024/05/BWC-MEMO-CIRCULAR-No.-006.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "via": "https://bwc.bangsamoro.gov.ph/memo-circular-no-006/?preview=true"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2024 — Memorandum Circular No. 005 s. 2024 - Participation in the 2024 Women's Month Culmination Program",
+          "url": "https://drive.google.com/file/d/1b_s3sjPUyayeTGRr99OBeOXEFkgtqz1R/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MEMORANDUM CIRCULAR NO. 005 S.2024 - PARTICIPATION IN THE 2024 WOMEN'S MONTH CULMINATION PROGRAM.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2024 — Memorandum Circular No. 003 s. 2024 - GAD Planning ang Budgeting Forum",
+          "url": "https://drive.google.com/file/d/1EhJgqOT_dBzQ8OMXF59x7VsWfmFjez58/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MEMORANDUM CIRCULAR NO. 003 S.2024_GAD PLANNING AND BUDGETING FORUM.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2024 — Memorandum Circular No. 002 s. 2024 - Orientation Workshop on the GAD Focal Point System (GFPS)",
+          "url": "https://drive.google.com/file/d/11CUU75yD9-ur5L4VqyIosRJ49MZQVIU3/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MEMORANDUM CIRCULAR NO. 002 S.2024_ORIENTATION WORKSHOP ON THE GFPS.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2024 — Memorandum Circular No. 001 s. 2024 - Submission of 2023 GAD Accomplishment Reports",
+          "url": "https://drive.google.com/file/d/1asW3JRc6rMZkr1YMQlnDIcXioZBrgIAM/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "MEMORANDUM CIRCULAR 001_SUBMISSION OF 2023 GAD ACCOMPLISHMENT REPORTS.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2023 — BWC-MFBM-BPDA Joint Memorandum Circular No. 2023-001: Guidelines for the Preparation and Submission of the Annual GAD Plans and Budget (GPBs) and ARs to Implement the Magna Carta of Women in the BARMM",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2024/04/BWC-MFBM-BPDA-JMC-2023-01.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "via": "https://bwc.bangsamoro.gov.ph/bwc-mfbm-bpda-joint-memorandum-circular-no-2023-001/"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2022 — Memorandum Circular No. 009 s. 2022 - Guidelines for the Preparation and Submission of 2023 GPB",
+          "url": "https://drive.google.com/file/d/1AIVo_DFnKrD26z_HqMBLDxEH_JRmwziS/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "Guidelines for the Preparation and submission of the 2023 GPB.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2021 — Memorandum Circular No. 001 s. 2021 - Guidelines for the Creation, Strengthening and Institutionalized of GAD Focal point System (GFPS)",
+          "url": "https://drive.google.com/file/d/1tFDiykZHJ0HJpMlm6d4ytcHjV7u5XN_z/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "Memo.pdf"
+        },
+        {
+          "label": "IX. Agency/Office Issuances › Memorandum Circular 2021 — Memorandum Circular No. 007 s. 2021 - Enhanced Guidelines for the Preparation and Submission of 2022 GPB",
+          "url": "https://drive.google.com/file/d/1GTuzN5H4AGllzwBg0D3qru68P9VDezrq/view",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "file": "Enhanced Guidelines.pdf"
+        }
+      ],
+      "note": "'compliance to administrative order no. 6' heads items VII–X; VII is listed under I and VIII under XI. 'X. Recruitment and Vacancies – (No Vacancy)' has no link. IX links to the Memorandum Circular page (/memo-circulars/), whose 13 issuances are listed here; 2 of them link to post pages on the BWC site whose PDF is given as url and the post as via."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+ "office": {
+  "acronym": "MOTC",
+  "slug": "ministry-of-transportation-and-communications",
+  "name": "Ministry of Transportation and Communications",
+  "site": "https://motc.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://motc.bangsamoro.gov.ph/transparency-seal/",
+ "notes": [
+  "The page has only two items: I (mandate/vision/mission and list of officials, both links to site pages) and II (BFARs, in two tabs \"2026 BFARS\" and \"2025 BFARS\", 3 files each, all direct Google Drive download links). No other seal item (budget, APP, PPAs, PBB, SALN, FOI, MARC, citizen’s charter, AAPSI) appears on the page. The 2025 tab’s files are FY 2025 continuing (\"Extended\") and FY 2025 supplemental (BAA No. 75) funds reported as of 2026 quarters. Drive links were not opened.",
+  "Reached from the home page (seal banner and footer 'TRANSPARENCY' link), both /transparency-seal/; not in the main menu. The page has only two items: I (mandate/officials) and II (BFARs in two Divi tabs, '2026 BFARS' and '2025 BFARS', both opened). Nothing for items III–XII. BFAR links are Google Drive direct-download links (uc?export=download). Own-site links 200.",
+  "Menu: About Us, Sectoral Offices (BAA, BLTO, BLTFRB, BMARINA, CABB, BTC, BPMA — each only a Facebook feed), Publication (blank), Transparency (the seal page). Older pages from the sitemap — /2019-2/ (Special Order 2019), /memorandum-2019/, /memorandum/, /regional-special-orders/ — show unrendered \"[table id=…]\" shortcodes and no documents. Site search ?s=BFAR / financial report / annual procurement plan returned only the Transparency Seal page; no citizen's charter, accomplishment report or APP page.",
+  "Checked main menu (About Us, Sectoral Offices, News, Publication, Contact Us), footer, wp-sitemap.xml (39 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, transparency, citizen’s charter, budget, report — only news posts and the seal page). Menu “Publication” (/issuances/) is an empty page; Regional Special Orders and Memorandum pages hold no documents. No report page apart from the Transparency Seal page (not re-listed). A news post “Invitation to Bid!” (/9958-2/) links one Google Doc.",
+  "Item I from its own website: 3 page(s), found three ways (the links in its home page’s HTML, 5 candidates; its sitemap, 0; its home page as a browser shows it, 5), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. AGENCY’S MANDATE, VISION, MISSION AND LIST OF OFFICIALS",
+    "I. Agency’s Mandate, Vision, Mission and List of Officials"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "A. Mandate, Mission, Vision",
+     "url": "https://motc.bangsamoro.gov.ph/about-us/mandate-vision-mission/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "B. List of Officials",
+     "url": "https://motc.bangsamoro.gov.ph/key-officials/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. ANNUAL FINANCIAL REPORT — Budget and Financial Accountability Reports (BFARS)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFARs FY 2026 (Regular and Contingent Funds) as of March 31, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=1elNO5S6yQPBZAjEs01UUkc8wy2iq7Oks",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2026 (Regular and Contingent Funds) as of June 30, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=1ZDLgmhx0uivM1oI2Cyh-v_-DGV8aziJs",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2026 Supplemental Funds (BAA No. 91) as of June 30, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=1xVYk4pj6vF7GATzdS74ryh-rV_rKsdoq",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 Extended (Regular and Contingent Funds) as of March 31, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=10AZfLScbkkIysYm7UZyKT_3tSVOSfYh1",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 Extended (Regular and Contingent Funds) as of June 30, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=1rUgIxi9ZdOKcPK6ftfBCeI3NrBxxqATh",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 Supplemental Funds (BAA No. 75) as of June 30, 2026",
+     "url": "https://drive.google.com/uc?export=download&id=12e_4zQ2oUJu8qpM2ZmAODsjbTKcYqWk4",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Bids and Awards (home-page link /bids-and-awards/)",
+    "Publication (menu; page /issuances/)",
+    "Bids and Awards (home-page tile)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://motc.bangsamoro.gov.ph/organizational-structure/",
+     "kind": "structure",
+     "page": "https://motc.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "office": {
+  "acronym": "BBOI",
+  "slug": "bangsamoro-board-of-investments",
+  "name": "Bangsamoro Board of Investments",
+  "site": "https://bboi.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bboi.bangsamoro.gov.ph/",
+ "notes": [
+  "No seal page. The site is still under construction: every path (home, /transparency-seal/, /transparency/, /transparency-seal-2/, /sitemap.xml, /?s=transparency) returns HTTP 200 with the same holding page 'Bangsamoro Board of Investments Official Website is under construction — Thank you for being patient. We are doing some work on the site and will be back shortly. © 2025 – Maintained by the BBOI's ICT Team'; its only links are Facebook, Twitter, Instagram, email, phone and the WordPress login.",
+  "Site still under construction: every path tried (home, /sitemap.xml, /wp-sitemap.xml, /?s=report, /reports/, /procurement/) returns HTTP 200 with the same holding page titled '… is under construction'. No menu, no report pages.",
+  "The whole public site shows the 'Bangsamoro Board of Investments Official Website is under construction' page (UnderConstructionPage WordPress plugin); every address, including /transparency-seal/, /?s=report and the sitemaps, returns that same page, so there are no menus, report pages or documents to list. The WordPress REST page index still names 9 pages (investments-registration, about-us-2, vision-mission, iec-materials, meet-the-team, our-mandate, news-2, contact-us, home), none of them a reports/transparency/procurement page; they are not viewable by the public and were not opened."
+ ],
+ "sections": []
+}

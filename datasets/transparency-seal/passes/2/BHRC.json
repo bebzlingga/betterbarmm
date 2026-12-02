@@ -1,0 +1,89 @@
+{
+  "acronym": "BHRC",
+  "page": "https://bhrc.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Home page nav \"TRANSPARENCY SEAL\" links to /transparency-seal/. Six accordion items (i–vi). ii lists FY 2024, 2023, 2022, 2021 with empty \":\" lines and no links. iii says \"(To be Upload)\" for FY 2021–2024 (Approved Budget and GAAB Budget for FY 2024). iv says \"N/A\"; v lists Quality Management Systems and Annual Reports, both \"(To be Upload)\" — iv and v are filed together under VI. vi APP: FY 2026 is an embedded DearFlip flipbook (no link; source PDF APP2026_signed.pdf), FY 2021–2025 \"(To be Upload)\". No SALN, PBB, FOI, charter or AAPSI items on the page.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "i - Agency mandates and functions, names of its officials with their position and designation and contact information",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Logo",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-logo/",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Mandates",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-mandates/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "Vision and Mission",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-vision-and-mision/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "Organizational Chart",
+          "url": "https://bhrc.bangsamoro.gov.ph/bhrc-organizational-chart/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        },
+        {
+          "label": "Directories",
+          "url": "https://bhrc.bangsamoro.gov.ph/contact-us/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "ii - Anual Financial Reports",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "III",
+      "title": "iii - Agency Approved Budget and Corresponding Targets",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "V",
+      "title": "vi - Annual Procurement Plan",
+      "pending": true,
+      "documents": [
+        {
+          "label": "vi - Annual Procurement Plan — FY 2026 (embedded flipbook)",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/02/APP2026_signed.pdf",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "VI",
+      "title": "iv - Projects, Programs and Activities, Beneficiaries and status of implementation as identified in Special provisions; v - Status of Implementation and program/project evaluation and/or assessment reports",
+      "pending": true,
+      "documents": []
+    }
+  ]
+}

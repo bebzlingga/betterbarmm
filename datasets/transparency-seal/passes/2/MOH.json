@@ -1,0 +1,79 @@
+{
+ "acronym": "MOH",
+ "page": "https://moh.bangsamoro.gov.ph/transparency-seal/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Home page nav 'Transparency Seal' → /transparency-seal/, as last found. Almost every 'View →' / year button on the page is a placeholder link to '#' (I: Mandate, Vision, Mission, List of Officials; II: FAR No. 1 SAAODB, Summary Report on Disbursements, FAR No. 5, Financial Plan, Annual Report for 2024/2025/2026; III: Budget 2026, Targets/MFOs/GAA Targets 2026; IV: Projects and Programs, Beneficiaries, Status of Implementation 2026; V: APP 2026; VI: ranking; VII: QMS certificate). Only the three BAR No. 1 buttons lead anywhere: Google Drive PDFs named 'BAR1- CY 2024 ANNUAL.pdf', 'BAR1- - CY 2025 ANNUAL w Extended Fund.pdf' and 'BAR1 - AS OF 2ND QUARTER 2026.pdf' (asOf taken from those file names). Office IV 'Projects, Programs and Activities' (programs, beneficiaries, status) is put under key VI; office VI ranking is key VII; office VII QMS is key X.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "I. AGENCY'S MANDATE, VISION, MISSION AND LIST OF OFFICIALS",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "II",
+   "title": "II. ANNUAL FINANCIAL REPORTS — A. FOR NGA/SUCS; B. FOR GOCC/WD",
+   "pending": false,
+   "documents": [
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2024",
+     "url": "https://drive.google.com/file/d/1jgug17fzrP8O51YeKTKhSUu0ARi6NBR5/view",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bar1",
+     "dead": false,
+     "driveName": "BAR1- CY 2024 ANNUAL.pdf"
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2025",
+     "url": "https://drive.google.com/file/d/13Wt_RpNWh2D4vRci0Wphd9-fyA4hmjXV/view",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bar1",
+     "dead": false,
+     "driveName": "BAR1- - CY 2025 ANNUAL w Extended Fund.pdf"
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2026",
+     "url": "https://drive.google.com/file/d/1yiWaAyge9dCZMCOSImIRtc3w1QInQRsD/view",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false,
+     "driveName": "BAR1 - AS OF 2ND QUARTER 2026.pdf"
+    }
+   ]
+  },
+  {
+   "key": "III",
+   "title": "III. DBM APPROVED BUDGET AND TARGETS",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "VI",
+   "title": "IV. PROJECTS, PROGRAMS AND ACTIVITIES (Projects and Programs; Beneficiaries; Status of Implementation)",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "V. ANNUAL PROCUREMENT PLAN",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "VII",
+   "title": "VI. SYSTEM OF RANKING DELIVERY UNITS AND INDIVIDUALS (to be posted by October 30, 2026)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "X",
+   "title": "VII. QUALITY MANAGEMENT SYSTEM",
+   "pending": false,
+   "documents": []
+  }
+ ]
+}

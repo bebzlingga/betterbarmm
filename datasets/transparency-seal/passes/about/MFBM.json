@@ -1,0 +1,43 @@
+{
+ "acronym": "MFBM",
+ "page": "https://mfbm.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 3 page(s), found three ways (the links in its home page’s HTML, 5 candidates; its sitemap, 0; its home page as a browser shows it, 5), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mfbm.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — Mandate, Mission, Vision",
+     "url": "https://mfbm.bangsamoro.gov.ph/mandate-mission-vision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Powers and Functions",
+     "url": "https://mfbm.bangsamoro.gov.ph/powers-and-functions/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Officials — Office of the Minister",
+     "url": "https://mfbm.bangsamoro.gov.ph/mfbm-offices/office-of-the-minister/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

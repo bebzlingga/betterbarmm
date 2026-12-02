@@ -50,7 +50,8 @@ assert.ok(
 const SPANS = new Set(['Yearly total', 'Office years'])
 assert.ok(
 	spend
-		.filter((entry) => entry.kind !== 'Sector' && !SPANS.has(entry.kind))
+		// Transparency Seal rows are an office's own reports, each dated by the report it was read from, not by an Act.
+		.filter((entry) => entry.kind !== 'Sector' && entry.kind !== 'Transparency Seal' && !SPANS.has(entry.kind))
 		.every((entry) => entry.note.includes('FY 2026')),
 	'a budget row does not say which year it is',
 )

@@ -1,0 +1,17 @@
+{
+ "office": {
+  "acronym": "MTIT",
+  "slug": "ministry-of-trade-investments-and-tourism",
+  "name": "Ministry of Trade, Investments and Tourism",
+  "site": "https://mtit.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mtit.bangsamoro.gov.ph/good-governance-program/transparency-seal",
+ "notes": [
+  "No working seal page. The home page's header badge (img 'transparency seal logo', title 'Transparency Seal') links to /good-governance-program/transparency-seal, which is HTTP 404 ('SORRY, THE PAGE YOU ARE LOOKING FOR CANNOT BE FOUND'). /transparency-seal/, /transparency/, /transparency-seal-2/ are all 404 as well. The WordPress sitemap (/wp-sitemap.xml, 58 URLs; the page list holds about-us, minister, bureaus, privacy/terms, demo and sample pages) has no transparency, seal, FOI, budget or procurement page, and the site search for 'transparency' returns only a knowledge-base Q&A about fair trade. The main menu (Home, Office Bureaus, Officials, Attached Agency, Events, Job Opportunities, About Us) has no Transparency item. The adjacent FOI badge links to foi.gov.ph requests for the national Department of Trade and Industry.",
+  "No report page found. The header's Downloads link (/resources/downloadable-forms/) and Transparency Seal badge (/good-governance-program/transparency-seal) both answer 404, as do /resources/, /good-governance-program/, /procurement/, /bids-and-awards/, /reports/, /publications/, /downloads/, /citizens-charter/. The WordPress sitemap lists only about/officials/bureau pages, knowledge-base Q&As and demo pages. Site search for BFAR, financial report, accomplishment report, annual procurement plan, citizen charter, procurement, budget and transparency returned nothing relevant.",
+  "No report pages on the site. Main menu has only Home, Office Bureaus, Officials, Attached Agency, Events, Job Opportunities, About Us. Footer “Downloads” (/resources/downloadable-forms/) and the footer Transparency Seal image link (/good-governance-program/transparency-seal) both return 404. wp-sitemap.xml lists 21 pages (about, bureaus, officials, demo/sample pages, knowledge base) and 10 posts — none with document links (all scanned for PDF/Drive links). Site search for BFAR, financial report, accomplishment, procurement, transparency, citizen’s charter, budget, report finds nothing but FAQ/news items. REST API is login-only."
+ ],
+ "sections": []
+}

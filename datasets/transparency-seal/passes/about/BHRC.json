@@ -1,0 +1,61 @@
+{
+ "acronym": "BHRC",
+ "page": "https://bhrc.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 5 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://bhrc.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — ABOUT US",
+     "url": "https://bhrc.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — BHRC MANDATES",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-mandates/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — BHRC VISION and MISSION",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-vision-and-mision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Organizational structure — BHRC ORGANIZATIONAL CHART",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-organizational-chart/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Officials — BHRC COMMISSION PROPER",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-commissionrer-en-banc/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

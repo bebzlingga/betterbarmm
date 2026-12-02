@@ -1,0 +1,302 @@
+{
+ "checked": "2026-12-02",
+ "offices": [
+  {
+   "slug": "bago",
+   "acronym": "BAGO",
+   "name": "Bangsamoro Attorney-General's Office",
+   "documents": 9,
+   "posted": 2,
+   "elsewhere": 1,
+   "dead": 0
+  },
+  {
+   "slug": "bboi",
+   "acronym": "BBOI",
+   "name": "Bangsamoro Board of Investments",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bcpch",
+   "acronym": "BCPCH",
+   "name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bdi",
+   "acronym": "BDI",
+   "name": "Bangsamoro Darul-Ifta'",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bhrc",
+   "acronym": "BHRC",
+   "name": "Bangsamoro Human Rights Commission",
+   "documents": 13,
+   "posted": 2,
+   "elsewhere": 7,
+   "dead": 0
+  },
+  {
+   "slug": "bicto",
+   "acronym": "BICTO",
+   "name": "Bangsamoro Information and Communications Technology Office",
+   "documents": 6,
+   "posted": 0,
+   "elsewhere": 6,
+   "dead": 0
+  },
+  {
+   "slug": "bio",
+   "acronym": "BIO",
+   "name": "Bangsamoro Information Office",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bpa",
+   "acronym": "BPA",
+   "name": "Bangsamoro Pilgrimage Authority",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bpda",
+   "acronym": "BPDA",
+   "name": "Bangsamoro Planning and Development Authority",
+   "documents": 39,
+   "posted": 2,
+   "elsewhere": 1,
+   "dead": 0
+  },
+  {
+   "slug": "bsc",
+   "acronym": "BSC",
+   "name": "Bangsamoro Sports Commission",
+   "documents": 41,
+   "posted": 1,
+   "elsewhere": 3,
+   "dead": 0
+  },
+  {
+   "slug": "bshs",
+   "acronym": "BSHS",
+   "name": "Bangsamoro Science High School",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "bwc",
+   "acronym": "BWC",
+   "name": "Bangsamoro Women Commission",
+   "documents": 101,
+   "posted": 3,
+   "elsewhere": 14,
+   "dead": 1
+  },
+  {
+   "slug": "byc",
+   "acronym": "BYC",
+   "name": "Bangsamoro Youth Commission",
+   "documents": 7,
+   "posted": 2,
+   "elsewhere": 1,
+   "dead": 0
+  },
+  {
+   "slug": "csea",
+   "acronym": "CSEA",
+   "name": "Cooperatives and Social Enterprise Authority",
+   "documents": 10,
+   "posted": 0,
+   "elsewhere": 10,
+   "dead": 7
+  },
+  {
+   "slug": "dab",
+   "acronym": "DAB",
+   "name": "Development Academy of the Bangsamoro",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "mafar",
+   "acronym": "MAFAR",
+   "name": "Ministry of Agriculture, Fisheries and Agrarian Reform",
+   "documents": 170,
+   "posted": 4,
+   "elsewhere": 16,
+   "dead": 0
+  },
+  {
+   "slug": "mbhte",
+   "acronym": "MBHTE",
+   "name": "Ministry of Basic, Higher and Technical Education",
+   "documents": 25,
+   "posted": 1,
+   "elsewhere": 10,
+   "dead": 0
+  },
+  {
+   "slug": "menre",
+   "acronym": "MENRE",
+   "name": "Ministry of Environment, Natural Resources and Energy",
+   "documents": 31,
+   "posted": 4,
+   "elsewhere": 11,
+   "dead": 2
+  },
+  {
+   "slug": "mfbm",
+   "acronym": "MFBM",
+   "name": "Ministry of Finance, and Budget and Management",
+   "documents": 148,
+   "posted": 0,
+   "elsewhere": 148,
+   "dead": 0
+  },
+  {
+   "slug": "mhsd",
+   "acronym": "MHSD",
+   "name": "Ministry of Human Settlements and Development",
+   "documents": 78,
+   "posted": 6,
+   "elsewhere": 2,
+   "dead": 1
+  },
+  {
+   "slug": "milg",
+   "acronym": "MILG",
+   "name": "Ministry of the Interior and Local Government",
+   "documents": 10,
+   "posted": 0,
+   "elsewhere": 10,
+   "dead": 1
+  },
+  {
+   "slug": "moh",
+   "acronym": "MOH",
+   "name": "Ministry of Health",
+   "documents": 9,
+   "posted": 1,
+   "elsewhere": 6,
+   "dead": 0
+  },
+  {
+   "slug": "mole",
+   "acronym": "MOLE",
+   "name": "Ministry of Labor and Employment",
+   "documents": 7,
+   "posted": 0,
+   "elsewhere": 7,
+   "dead": 0
+  },
+  {
+   "slug": "most",
+   "acronym": "MOST",
+   "name": "Ministry of Science and Technology",
+   "documents": 58,
+   "posted": 6,
+   "elsewhere": 14,
+   "dead": 0
+  },
+  {
+   "slug": "motc",
+   "acronym": "MOTC",
+   "name": "Ministry of Transportation and Communications",
+   "documents": 9,
+   "posted": 2,
+   "elsewhere": 1,
+   "dead": 0
+  },
+  {
+   "slug": "mpos",
+   "acronym": "MPOS",
+   "name": "Ministry of Public Order and Safety",
+   "documents": 65,
+   "posted": 1,
+   "elsewhere": 63,
+   "dead": 0
+  },
+  {
+   "slug": "mpw",
+   "acronym": "MPW",
+   "name": "Ministry of Public Works",
+   "documents": 20,
+   "posted": 0,
+   "elsewhere": 20,
+   "dead": 0
+  },
+  {
+   "slug": "mssd",
+   "acronym": "MSSD",
+   "name": "Ministry of Social Services and Development",
+   "documents": 440,
+   "posted": 4,
+   "elsewhere": 23,
+   "dead": 0
+  },
+  {
+   "slug": "mtit",
+   "acronym": "MTIT",
+   "name": "Ministry of Trade, Investments and Tourism",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "ocm",
+   "acronym": "OCM",
+   "name": "Office of the Chief Minister",
+   "documents": 20,
+   "posted": 3,
+   "elsewhere": 3,
+   "dead": 0
+  },
+  {
+   "slug": "osc",
+   "acronym": "OSC",
+   "name": "Office for Settler Communities",
+   "documents": 5,
+   "posted": 0,
+   "elsewhere": 5,
+   "dead": 0
+  },
+  {
+   "slug": "parliament",
+   "acronym": "Parliament",
+   "name": "Bangsamoro Parliament",
+   "documents": 33,
+   "posted": 3,
+   "elsewhere": 0,
+   "dead": 0
+  },
+  {
+   "slug": "wali",
+   "acronym": "Wali",
+   "name": "Office of the Wali of Bangsamoro",
+   "documents": 0,
+   "posted": 0,
+   "elsewhere": 0,
+   "dead": 0
+  }
+ ]
+}

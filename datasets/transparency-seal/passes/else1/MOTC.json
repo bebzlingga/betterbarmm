@@ -1,0 +1,25 @@
+{
+  "acronym": "MOTC",
+  "page": "https://motc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Menu: About Us, Sectoral Offices (BAA, BLTO, BLTFRB, BMARINA, CABB, BTC, BPMA — each only a Facebook feed), Publication (blank), Transparency (the seal page). Older pages from the sitemap — /2019-2/ (Special Order 2019), /memorandum-2019/, /memorandum/, /regional-special-orders/ — show unrendered \"[table id=…]\" shortcodes and no documents. Site search ?s=BFAR / financial report / annual procurement plan returned only the Transparency Seal page; no citizen's charter, accomplishment report or APP page.",
+  "sections": [
+    {
+      "key": "V",
+      "title": "Bids and Awards (home-page link /bids-and-awards/)",
+      "url": "https://motc.bangsamoro.gov.ph/bids-and-awards/",
+      "pending": false,
+      "documents": [],
+      "note": "Procurement notices only: Invitation to Bid 43 (Sep 2024–May 2026), Request for Quotation 4 (Mar 2022–Sep 2023), Notice of Amendment 1 (Nov 2025); Notice of Award list empty. One ITB (\"Office Vehicle for BPMA (SUV)\") links back to the page itself. No APP or PMR."
+    },
+    {
+      "key": "other",
+      "title": "Publication (menu; page /issuances/)",
+      "url": "https://motc.bangsamoro.gov.ph/issuances/",
+      "pending": false,
+      "documents": [],
+      "note": "Blank page."
+    }
+  ]
+}

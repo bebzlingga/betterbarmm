@@ -1,0 +1,17 @@
+{
+ "office": {
+  "acronym": "BCPCH",
+  "slug": "bangsamoro-commission-for-the-preservation-of-cultural-heritage",
+  "name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+  "site": "https://bcpch.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bcpch.bangsamoro.gov.ph/",
+ "notes": [
+  "No seal page. bcpch.bangsamoro.gov.ph is up (200). Its home page shows a Transparency Seal image (wp-content/uploads/2022/11/transparency-seal-300x300-1.png) beside the Chairperson's message, but the image is not a link. The menus (About, Programs, Bangsamoro People, Highlights, Procurement, Digital Gazette, Digital Publications, Forms and Brochures, Contact Us) have no Transparency item. /transparency-seal/, /transparency/, /transparency-seal-2/ are 404 ('Page not found'). The Yoast sitemap (/sitemap_index.xml, 94 URLs) holds no transparency/seal/FOI/budget page; the only related page is /procurement/. Site search for 'seal' finds nothing; for 'transparency' only news posts (BAC meeting, Citizen's Charter workshop, financial reporting automation, a pre-bid conference) and the Digital Gazette page. The alternative address https://bch.bangsamoro.gov.ph/ (linked from CSEA's footer) is a bare Apache 'Index of /' listing containing only cgi-bin/; every other path there returns HTTP 500.",
+  "No Transparency Seal page. Checked main menu (incl. Resources submenu), footer, Yoast sitemap (77 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, transparency, charter: only news posts or nothing). Resources › Digital Gazette lists Commission resolutions 2021–2026 (not reports); Digital Publications are cultural magazines; Forms and Brochures are application forms and brochures. bch.bangsamoro.gov.ph shows an empty 'Index of /'. Only procurement page found.",
+  "WordPress site (Yoast sitemap_index.xml read: 77 pages). Checked the main menu (About Us, Cultural Programs, GAMABA, Bangsamoro People, Cultural Communities, Highlights, Resources, Contact Us), the footer and searches ?s=BFAR, annual procurement plan (nothing found), financial report, accomplishment, transparency, citizen (news posts only). The site has no Transparency Seal, financial report, citizen's charter or FOI page. Resources also holds: Digital Gazette (Commission en banc approved resolutions 2021–2026, about 160 PDF/Drive links), Digital Publications (cultural books/flipbooks), Forms and Brochures (PRECUP forms on OneDrive, NCCA GAMABA forms, TLO application, museum tour form) and Traditional Leaders' Organization Certification (guidelines + form); none are reports, so not listed. The alternate address https://bch.bangsamoro.gov.ph/ serves only an Apache \"Index of /\" listing with an empty cgi-bin/ folder; its sitemap URLs return HTTP 500."
+ ],
+ "sections": []
+}

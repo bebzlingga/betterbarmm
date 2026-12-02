@@ -1,0 +1,8 @@
+{
+  "acronym": "DAB",
+  "page": "https://dab.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page. dab.bangsamoro.gov.ph is up (200). Its home page shows a Transparency Seal image (wp-content/uploads/2023/10/transparency-seal_0.jpg) in a 3-column row, but the image is not a link; next to it is an FOI badge linking to www.foi.gov.ph. The menu (About DAB: DAB in Brief, Strategic Goals, FAQ, Organizational Structure; Training; Bulletin; Contact Us) has no Transparency item. /transparency-seal/, /transparency/, /transparency-seal-2/ are 404. The WordPress sitemap (/wp-sitemap.xml, 43 URLs) has no transparency/seal/FOI/budget page; the only related page is /procurement/. Site search for 'transparency' and 'seal' returns only news posts.",
+  "sections": []
+}

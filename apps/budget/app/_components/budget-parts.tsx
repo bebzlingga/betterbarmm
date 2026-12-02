@@ -30,6 +30,7 @@ export function Masthead({
 	mark,
 	center = false,
 	aside,
+	wideLead = false,
 	children,
 }: {
 	back?: { href: string; label: string }
@@ -57,6 +58,8 @@ export function Masthead({
 	 * where it has the whole measure.
 	 */
 	aside?: React.ReactNode
+	/** A longer lead set smaller and wider, so it runs to fewer lines (the Transparency Seal office pages). */
+	wideLead?: boolean
 	children?: React.ReactNode
 }) {
 	/* Every page opens on the crimson header under the clear bars (user decision: the travel look, as the registry's).
@@ -96,7 +99,7 @@ export function Masthead({
 							{title}
 							{titleMuted ? <span className='block text-white/55'>{titleMuted}</span> : null}
 						</h1>
-						{lead ? <div className={`mt-5 max-w-3xl text-[1.0625rem] leading-relaxed text-white/85 md:text-[1.125rem] ${center ? 'mx-auto' : ''}`}>{lead}</div> : null}
+						{lead ? <div className={`mt-5 leading-relaxed text-white/85 ${wideLead ? 'max-w-5xl text-[0.9375rem] md:text-[1rem]' : 'max-w-3xl text-[1.0625rem] md:text-[1.125rem]'} ${center ? 'mx-auto' : ''}`}>{lead}</div> : null}
 						{center ? children : null}
 					</div>
 					{aside ? <div className='mt-10 min-w-0 lg:mt-0'>{aside}</div> : null}
@@ -117,9 +120,13 @@ export function Masthead({
 export function StatRow({
 	stats,
 	delay = 0.4,
+	even = false,
 }: {
-	stats: { value: number; label: string; money?: boolean; decimals?: number; suffix?: string }[]
+	/** `grow`: this card's share of the row on a wide screen, against 1 for the others (for a page that sizes its cards itself). */
+	stats: { value: number; label: string; money?: boolean; decimals?: number; suffix?: string; grow?: number }[]
 	delay?: number
+	/** Every card the same width on a wide screen, the lead one included (the Transparency Seal office pages). */
+	even?: boolean
 }) {
 	return (
 		<Rise delay={delay} distance={14}>
@@ -129,7 +136,8 @@ export function StatRow({
 				{stats.map((stat, i) => (
 					<div
 						key={stat.label}
-						className={`flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 lg:min-w-[12rem] lg:flex-1 lg:p-6 ${i === 0 ? 'col-span-2 lg:flex-[2]' : ''}`}
+						className={`flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 lg:min-w-[12rem] lg:flex-1 lg:p-6 ${i === 0 ? `col-span-2 ${even ? '' : 'lg:flex-[2]'}` : ''}`}
+						style={stat.grow ? { flexGrow: stat.grow } : undefined}
 					>
 						<dt className='order-2 mt-2 text-[0.78125rem] leading-[1.5] text-[var(--ink-3)]'>{stat.label}</dt>
 						<dd className='money order-1 font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.4vw,2.125rem)] font-extrabold leading-none tracking-[-0.03em] text-[var(--ink)]'>

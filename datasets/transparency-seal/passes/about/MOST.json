@@ -1,0 +1,52 @@
+{
+ "acronym": "MOST",
+ "page": "https://most.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 6 candidates; its sitemap, 0; its home page as a browser shows it, 6), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://most.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — About Us",
+     "url": "https://most.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Vision",
+     "url": "https://most.bangsamoro.gov.ph/vision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission",
+     "url": "https://most.bangsamoro.gov.ph/mission/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate",
+     "url": "https://most.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

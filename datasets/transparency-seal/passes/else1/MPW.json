@@ -1,0 +1,154 @@
+{
+ "acronym": "MPW",
+ "page": "https://mpw.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked the main menu (Articles, Transparency › Transparency Seal / Reports / Procurement, Careers, Issuances › Ministry Orders / Memorandum Orders / Special Orders / Downloads, About Us), the footer, the Yoast page sitemap and the site search (BFAR, financial/accomplishment report, APP: only news stories and the menu pages). Issuances › Downloads ('Downloadable Forms / Templates') says 'To be updated.' The Transparency Seal page /transparency/ was read separately.",
+ "sections": [
+  {
+   "key": "II",
+   "title": "Transparency › Reports",
+   "url": "https://mpw.bangsamoro.gov.ph/reports/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2026, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2026-as-of-March-31-2026.pdf",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2026, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2026-as-of-June-30-2026.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2025, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2025-as-of-March-31-2026.pdf",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2025, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2025-as-of-June-30-2026.pdf",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2024, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2024-as-of-March-31-2026.pdf",
+     "fy": 2024,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2024, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2024-as-of-June-30-2026.pdf",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2023, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2023-as-of-March-31-2026.pdf",
+     "fy": 2023,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2023, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2023-as-of-June-30-2026.pdf",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2022, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2022-as-of-March-31-2026.pdf",
+     "fy": 2022,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2022, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2022-as-of-June-30-2026.pdf",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2021, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2021-as-of-March-31-2026.pdf",
+     "fy": 2021,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2021, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2021-as-of-June-30-2026.pdf",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2020, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2020-as-of-March-31-2026.pdf",
+     "fy": 2020,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Physical Accountability Reports — Quarterly Reports of Operations (BAR No. 1), Fiscal Year 2020, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/MPW-BAR-No.1-FY-2020-as-of-June-30-2026.pdf",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Financial Accountability Reports — All Appropriations, Fiscal Year 2026, as of 1st Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-1ST-QTR-04302026.pdf",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Financial Accountability Reports — All Appropriations, Fiscal Year 2026, as of 2nd Quarter 2026",
+     "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-2ND-QTR-08042026.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false
+    }
+   ],
+   "note": "Two tables, rows by fiscal year, columns 'as of 1st/2nd/3rd/4th Quarter 2026'. Physical Accountability Reports (BAR No. 1): FY 2020–2026 each filed as of Q1 and Q2 2026; Q3 and Q4 cells say 'To be updated'. Financial Accountability Reports: one row 'All Appropriations' (2026), Q1 and Q2 filed, Q3–Q4 'To be updated'."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement",
+   "url": "https://mpw.bangsamoro.gov.ph/procurement/",
+   "pending": true,
+   "documents": [],
+   "note": "Invitation to Bid table (Google Sheets–backed DataTable): 179 notices, published 24 Jul 2025 – 25 Nov 2026 (117 Public Bidding, 24 Small Value Procurement, 38 Negotiated Procurement - Small Value Procurement (Sec. 53.9); 9 active), each with a Google Drive folder. Annual Procurement Plan and Procurement Monitoring Report tables: rows 'as of June 30, 2026' for Regular Infrastructure and for Goods and Services, all 'To be updated'."
+  }
+ ]
+}

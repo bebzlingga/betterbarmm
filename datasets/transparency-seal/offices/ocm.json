@@ -1,0 +1,260 @@
+{
+ "office": {
+  "acronym": "OCM",
+  "slug": "office-of-the-chief-minister",
+  "name": "Office of the Chief Minister",
+  "site": "https://bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bangsamoro.gov.ph/transparency-seal-2-2/",
+ "notes": [
+  "Seal page reached from the main menu (Transparency > Transparency Seal) at /transparency-seal-2-2/. Content stops at FY 2021 (all files uploaded 2022/03). Item II also carries the BFARs of three other offices, labelled on the page as OFFICE OF THE WA'LI OF BANGSAMORO, BANGSAMORO INFORMATION AND COMMUNICATIONS OFFICE (file name says BICTO) and COOPERATIVE AND SOCIAL ENTERPRISE AUTHORITY; kept under II with the owner in the label. Placeholder links that only point back to the homepage (https://bangsamoro.gov.ph/) are not listed as documents: III 'Corresponding Target' for 2021, 2020 and 2019; every 'to be updated' line; XI 'Updated Calendar of Activities' and 'Signed Memoranda of Agreement/Understanding…'; XII 'Services (Citizens Charter)' and 'Agency/Office Issuances'. BED F.Y. 2019 heading has no link. The page skips number VIII. 'Recruitment and Vacancies' links to jobs.bangsamoro.gov.ph, which redirects to jobs.barmm.gov.ph. All listed links answered HTTP 200.",
+  "A working seal page exists. The home page's menu (Transparency > Transparency Seal, and the 'Transparency' item) links to /transparency-seal-2-2/, which answers 200. The old address /transparency-seal/ is still a redirect loop (/transparency-seal/ -> 301 /transparency/ -> 301 /transparency-seal/ …), and /transparency-seal-2/ is 404. The page has not been updated since about March 2022 (all files under wp-content/uploads/2022/03; latest BFARs F.Y. 2021, latest approved budget 2021). Item II's BFAR list also carries the FY 2021/2020 BFARs of the Office of the Wa'li, of 'BANGSAMORO INFORMATION AND COMMUNICATIONS OFFICE' (file named BICTO-…) and of CSEA, which were then attached to OCM; they are listed here as they appear. Links that only point back to the home page (https://bangsamoro.gov.ph) are placeholders, not documents, and are left out: 'Corresponding Target' under 2021, 2020 and 2019 in item III; every 'to be updated' in items IV, V, VI, VII, IX, X; both items under XI ('Updated Calendar of Activities', 'Signed Memoranda of Agreement/Understanding…'); and 'Services (Citizens Charter)' and 'Agency/Office Issuances' under XII. Item XII's 'Organizational Structure' points to the Key Officials page, not an organisational chart. BED F.Y. 2019 is an empty heading. The page has no item VIII (numbering jumps from VII to IX). All document links answered 200/206.",
+  "The Office of the Chief Minister's site, shared with the Bangsamoro Information Office (BIO): news, BARMM Ngayon, Radyo Bangsamoro, feature stories and the 'Resources › Newsletter' page (6 issues of the Merdeka newsletter, Dec 2022–Dec 2023, not reports, not listed) are BIO's; the report pages below are OCM's. Checked: the main menu (Officials, About Us, News, Issuances, Transparency › Procurement / Transparency Seal, Resources › Downloadable Forms / Speeches / Newsletter), the footer, page-sitemap.xml (All in One SEO) and the site search (?s=BFAR, financial report, accomplishment report, annual procurement plan, citizen's charter, transparency, annual report: only news stories, the seal page and the charter page come up). Not listed: Resources › Downloadable Forms (blank PDS, IPCR/OPCR 2025 and Standardized Documentary Checklist forms, plus an SDC transmittal Drive folder); Issuances in the menu goes to officialgazette.bangsamoro.gov.ph, and the site's own /issuances/ says 'THIS PAGE WILL BE UPDATED SOON'. Pages in the sitemap only, empty: /document-library/, /document-search/, /transparency/procurement/, /transparency/procurement/bac-minutes-of-bid-conference/, /special-programs-2/ and /gender-and-development/ ('To be updated'). The old address /transparency-seal/ loops (301 to /transparency/, which 301s back). /citizens-charter-2023/ (sitemap only) embeds the same charter PDF as the menu's charter page. The Transparency Seal page /transparency-seal-2-2/ was read separately and is not repeated here.",
+  "Menus read: About Us, Transparency (Transparency Seal, Procurement), Resources (Downloadable Forms, Newsletter); sitemap page-sitemap.xml; site search ?s=BFAR / financial report / accomplishment / annual procurement plan (results are BIO news posts only). No BFAR, FAR, accomplishment-report or APP page exists outside the seal page. Not listed: Resources › Downloadable Forms (PDS, blank IPCR/OPCR 2025 templates, SDC forms, an embedded Drive folder holding only 'SDC Transmittal.docx'); Resources › Newsletter (6 'Merdeka' newsletter issues 2022–2023); CM-ACTS page (one explainer video). Empty pages found in the sitemap: /document-library/ and /document-search/ (unrendered [doc_library] shortcode), /transparency/procurement/, /transparency/procurement/bac-minutes-of-bid-conference/, /gender-and-development/, /gazette/, /special-programs-2/. /citizens-charter-2023/ is an orphan duplicate of the charter page (same PDF). The old /transparency-seal/ address fails with a redirect loop. The site is shared with the Bangsamoro Information Office: news, BARMM Ngayon, Radyo Bangsamoro and the newsletter are BIO's; the pages listed here (charter, BAC, GAD corner) are OCM's own.",
+  "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. Mission, Vision, Mandates and Directory of Officials"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Mission, Vision, Mandate",
+     "url": "https://bangsamoro.gov.ph/about-us/vision-mission/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "Key Officials and Directory",
+     "url": "https://bangsamoro.gov.ph/officials/key-officials/",
+     "kind": "officials",
+     "alsoAs": [
+      "XII. Compliance to Administrative Order No. 62 Series of 2012 — Organizational Structure"
+     ],
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. Annual Financial Report — Budget and Financial Accountability Reports (BFAR); Budget Execution Documents (BED)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2020-Continuing-Appropriations-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2021-APPROPIATIONS-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2020-continuing-Appropriations-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Bangsamoro Information and Communications Office (file named BICTO; not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BICTO-F.Y2021-APPROPRIATIONS-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 5",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2020-Continuing-Appro-FARs.pdf",
+     "fy": 2021,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2020: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.-2020-APPROPRIATIONS-BFARs.pdf",
+     "fy": 2020,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFAR F.Y. 2019: FAR No. 1, FAR No. 1-A",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y-2019-APPROPRIATIONS-BFARs.pdf",
+     "fy": 2019,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Budget Execution Documents (BED) F.Y. 2021: BED No. 1, BED No. 1-A, BED No. 2, BED No. 3",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BEDs-2021.pdf",
+     "fy": 2021,
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Budget Execution Documents (BED) F.Y. 2020: BED No. 1, BED No. 3",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BEDs-2020.pdf",
+     "fy": 2020,
+     "kind": "other",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. Approved Budgets and Corresponding Targets"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "2021 Approved Budget",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY2021-APPROPRIATIONS_ii.pdf",
+     "fy": 2021,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "2020 Approved Budget",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY-2020-Appropriations.pdf",
+     "fy": 2020,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "2019 Approved Budget",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY-2019-ARMM.pdf",
+     "fy": 2019,
+     "kind": "budget",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. Major Program/Projects Categorized in Accordance with the Five Key Results"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "V. Annual Procurement Plan, Contracts awarded and the name of contractors/suppliers/consultants"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "VII. System of Ranking Delivery Units and Individuals"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "IX",
+   "title": "Freedom of Information",
+   "heading": [
+    "IX. Freedom of Information (FOI) Program Compliance"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "VI. QMS Certification by an International Certifying Body (ICB); X. Management Accountability Report"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "XI. Compliance to Memo Circular No. 2 Series of 2012; XII. Compliance to Administrative Order No. 62 Series of 2012"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "XII. Recruitment and Vacancies",
+     "url": "https://jobs.bangsamoro.gov.ph/?__BARMM-WEBSITE",
+     "kind": "other",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "About Us › Citizen's Charter (OCM Citizen's Charter)",
+    "Transparency › Procurement (OCM – Bids and Awards Committee)",
+    "Bids and Awards Commitee (older procurement page, in the sitemap only)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "OCM Citizen's Charter — 1st Edition 2023",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2023/08/OCM-Citizens-Charter-1st-Edition-2023.docx.pdf",
+     "kind": "charter",
+     "page": "https://bangsamoro.gov.ph/citizens-charter-2023-2/",
+     "item": "XI",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bangsamoro.gov.ph/about-us/organizational-structure/",
+     "kind": "structure",
+     "page": "https://bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Legal Basis & Mandate",
+     "url": "https://bangsamoro.gov.ph/about-us/legal-basis-mandate/",
+     "kind": "mandate",
+     "page": "https://bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

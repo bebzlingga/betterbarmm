@@ -1,0 +1,34 @@
+{
+ "acronym": "CSEA",
+ "page": "https://csea.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 12 candidates; its sitemap, 0; its home page as a browser shows it, 12), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://csea.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Officials — CSEA Key Officials",
+     "url": "https://csea.bangsamoro.gov.ph/csea-key-officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Chart",
+     "url": "https://csea.bangsamoro.gov.ph/organizational-chart/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

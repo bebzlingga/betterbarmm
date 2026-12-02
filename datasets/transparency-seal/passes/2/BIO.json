@@ -1,0 +1,8 @@
+{
+  "acronym": "BIO",
+  "page": "https://bangsamoro.gov.ph/transparency-seal-2-2/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page of BIO's own. BIO has no website of its own: bio.bangsamoro.gov.ph (linked from BICTO's footer) does not resolve in DNS, and other offices' footers link BIO to facebook.com/biobarmm. On the shared bangsamoro.gov.ph site the only seal page is OCM's (/transparency-seal-2-2/, reached from the menu Transparency > Transparency Seal; the old /transparency-seal/ is still a 301 loop with /transparency/). That page has no BIO entry: its item II lists BFARs for the Office of the Chief Minister, the Office of the Wa'li, 'BANGSAMORO INFORMATION AND COMMUNICATIONS OFFICE' (the file is named BICTO-F.Y2021-APPROPRIATIONS-BFARs.pdf, i.e. BICTO, not BIO) and CSEA — see OCM.json. The site's search for 'transparency' and 'information office' returns only news stories and the ICT Office page. So BIO's seal documents, if any, are not on the web.",
+  "sections": []
+}

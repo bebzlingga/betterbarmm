@@ -1,0 +1,122 @@
+{
+  "acronym": "MENRE",
+  "page": "https://menre.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Site has no WordPress sitemap (404); pages found through the menu (About, Good Governance, Bulletin, Issuances, Online Services) and site search. Issuances (Administrative Order, Memorandum Circular, Memorandum Order, Special Order), Advisories (\"Coming Soon\") and Notices (one public-scoping notice PDF) are not reports and are not listed. A second, draft \"Transparency Seal\" page (?page_id=11541, dated 2026-06-23) holds only placeholder lorem-ipsum text; the live seal page is ?page_id=122. The home page timed out under headless Chrome (networkidle); pages were read from raw HTML and re-rendered with a load wait.",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Good Governance › Accomplishment Reports",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+      "pending": false,
+      "documents": [
+        {
+          "label": "MENRE-BARMM Annual Procurement Plan for FY-2020",
+          "url": "https://drive.google.com/file/d/1ZblYGqHaMbwAK7fIV_89sXM4FDO7pT7v/view",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "MENRE-BARMM Annual Procurement Plan for FY-2021",
+          "url": "https://drive.google.com/file/d/10XrBR-4i5q2TbrL3chxKw4rdWOKbJpEh/view",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "MENRE Physical Accomplishment Report as of September 30, 2023",
+          "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/11/updated_AR_2023_asofseptember2023_3rdquarter-1.pptx",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "MENRE Financial Accomplishment Report as of June 16, 2023",
+          "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/08/2023-BG-STATUS-AS-OF-JUNE-16-2023.pptx",
+          "fy": 2023,
+          "asOf": "2023-06-16",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2022-2023",
+          "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/06/DAPAT-MENRE-2024.pptx",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2024",
+          "url": "https://onedrive.live.com/edit?id=7459059321925228!85733&resid=7459059321925228!85733&ithint=file%2cpptx&authkey=!AK0bPe1NqrPiUyo&wdo=2&cid=7459059321925228",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "MENRE-BARMM Annual Procurement Plan for FY-2024",
+          "url": "https://drive.google.com/file/d/1EvsmrgTZJZlvpeWDnMoVfgmywJZyBg7j/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        }
+      ],
+      "note": "Mixed list: three APPs (Drive), two 2023 accomplishment decks (PowerPoint), two DAPAT decks (one on OneDrive)."
+    },
+    {
+      "key": "V",
+      "title": "MENRE-BARMM Annual Procurement Plan for FY-2020 (page found by site search)",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=6939",
+      "pending": false,
+      "documents": [],
+      "note": "Title only; the FY-2020 APP file itself is on the Accomplishment Reports page."
+    },
+    {
+      "key": "V",
+      "title": "Bulletin › BAC Announcements",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=2647",
+      "pending": false,
+      "documents": [],
+      "note": "About 60 procurement notices (invitations to bid/re-bid, notices of award, negotiated procurement, RFQ, REOI, one supplemental bid bulletin), Nov 2022–2026; no APP or PMR."
+    },
+    {
+      "key": "XI",
+      "title": "About › Citizen’s Charter",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=127",
+      "pending": true,
+      "documents": [],
+      "note": "\"This page will be updated soon.\""
+    },
+    {
+      "key": "other",
+      "title": "About › Manual of Operation",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=129",
+      "pending": true,
+      "documents": [],
+      "note": "\"This page will be updated soon.\""
+    },
+    {
+      "key": "other",
+      "title": "Publications",
+      "url": "https://menre.bangsamoro.gov.ph/?page_id=11717",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Al-Khalifa, The Official Newsletter of MENRE (inaugural issue)",
+          "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/10/AL-KHALIFA-MENREs-Inaugural-Newsletter.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ]
+    }
+  ]
+}

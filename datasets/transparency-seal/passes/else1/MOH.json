@@ -1,0 +1,42 @@
+{
+ "acronym": "MOH",
+ "page": "https://moh.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked the main menu (About MOH, News and Events, Resources, Opportunities › Procurement Activities / Job Openings, Transparency Seal), the footer, wp-sitemap.xml (pages and 3D flip books) and the site search. The home page's FOI icon links /foi, which is 404. Pages in the sitemap only: /downloads/ and /health-statistic/ are empty; /bid-bulletin/ shows 2 project titles with no file ('CONSTRUCTION OF (2) TW-STOREY NIP BUILDING (PHASE1)', 'CONSTRCTION OF IT AND KMITS SERVER ROOMUNDER 2024 QRF'). Resources also offers two plans as flip books, not listed as reports: 7 Priority Areas with Islamic Perspective and the BARMM Maternal Health Strategy Roadmap and Acceleration Plan 2026–2030 (with its presentation). The site search turns up a second, older page titled 'Transparency Seal' at /501-2/ (listed below). The current Transparency Seal page /transparency-seal/ was read separately.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Resources › Citizen's Charter",
+   "url": "https://moh.bangsamoro.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter – Ministry of Health (CITIZENS-CHARTER_MOH_V1.pdf)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/10/CITIZENS-CHARTER_MOH_V1.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ],
+   "note": "The page shows mandate, vision, mission and service pledge as text, and the charter itself in a 3D flip book; the PDF address is taken from the flip book's network request."
+  },
+  {
+   "key": "V",
+   "title": "Opportunities › Procurement Activities",
+   "url": "https://moh.bangsamoro.gov.ph/procurement/",
+   "pending": false,
+   "documents": [],
+   "note": "Three embedded Airtable views — INVITATION TO BID, NOTICE OF AWARD, BID BULLETIN — each shows '0 records'. No APP or PMR."
+  },
+  {
+   "key": "other",
+   "title": "Transparency Seal (older page, found by the site search, not in the menu)",
+   "url": "https://moh.bangsamoro.gov.ph/501-2/",
+   "pending": false,
+   "documents": [],
+   "note": "Lists about 80 seal items by name — GAA 2021–2024, BED 2 Physical Plans 2021–2024, APPs 2019–2024, contracts awarded CY 2022/2024, PMR 1st/2nd Semester 2023, HFEP status reports 2020/2022, FAR No. 1 2019–2023, FAR 4, BAR No. 1, FAR No. 5, Financial Plan 2019/2023, SALN compliance certificates 2020–2023, FOI manual/registries 2021–2023 — but none of them is a link (only '*Vision / Mission' links to a page), so no document can be opened."
+  }
+ ]
+}

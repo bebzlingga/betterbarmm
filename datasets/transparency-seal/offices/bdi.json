@@ -1,0 +1,17 @@
+{
+ "office": {
+  "acronym": "BDI",
+  "slug": "bangsamoro-darul-ifta",
+  "name": "Bangsamoro Darul-Ifta'",
+  "site": "https://bdi.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": false,
+ "page": "https://bdi.bangsamoro.gov.ph/maintenance",
+ "notes": [
+  "Site down for maintenance: every path (home, /transparency-seal/, /transparency/, /transparency-seal-2/, /sitemap.xml, /?s=…) redirects to /maintenance (title 'Maintenance Mode'), which reads only \"We'll be back soon! Our website is currently undergoing scheduled maintenance to improve your experience. We'll be back online shortly.\" with no links. No navigation or seal page could be seen.",
+  "Site down for maintenance on 2026-12-01: the home page, sitemap.xml, wp-sitemap.xml and sitemap_index.xml all redirect to /maintenance ('Maintenance Mode'). Nothing could be read.",
+  "Every address (home, /transparency, sitemaps) redirects to https://bdi.bangsamoro.gov.ph/maintenance (\"Maintenance Mode\"). No menus, sitemap or search reachable. Not worked around."
+ ],
+ "sections": []
+}

@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRightIcon, BookOpenTextIcon, BuildingsIcon, CalendarBlankIcon, CaretDownIcon, ChartPieSliceIcon, CoinsIcon, HardHatIcon, ListChecksIcon, QuestionIcon, type Icon } from '@phosphor-icons/react'
+import { ArrowRightIcon, BookOpenTextIcon, BuildingsIcon, CalendarBlankIcon, CaretDownIcon, ChartPieSliceIcon, CoinsIcon, HardHatIcon, ListChecksIcon, QuestionIcon, SealCheckIcon, type Icon } from '@phosphor-icons/react'
 import { EASE, ScrollProgress, BrandLogo, UtilityMenuLinks } from '@betterbarmm/editorial'
 import { AnimatePresence, motion } from 'motion/react'
 import { FISCAL_YEARS, LATEST_YEAR, yearFrom } from '@betterbarmm/budget-data/years'
@@ -44,6 +44,8 @@ const sections = [
 	{ href: '/projects', label: 'Projects', note: 'What is being built', icon: HardHatIcon },
 	/* Not a cut of the Act but the other side of it: what pays for it. Here because a reader asks it next. */
 	{ href: '/revenue', label: 'Revenue', note: 'Where it comes from', icon: CoinsIcon },
+	/* What the offices themselves publish about their money, read and charted: the Act from the other end. */
+	{ href: '/transparency', label: 'Transparency', note: 'What offices report', icon: SealCheckIcon },
 ] as const
 
 /* How the Act is made and what its words mean: read once, not used to find a figure, so one menu between them. */

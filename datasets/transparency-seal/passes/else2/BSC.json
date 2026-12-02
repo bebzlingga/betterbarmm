@@ -1,0 +1,8 @@
+{
+  "acronym": "BSC",
+  "page": "https://bsc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "WordPress site with no sitemap (wp-sitemap.xml and Yoast sitemaps 404); pages listed via the public /wp-json/wp/v2/pages index (22 pages). Checked the menu (About Us and sub-items, Key Officials, Chairperson's/Commissioner's Corner, Publications, Transparency Seal), footer banners (Transparency Seal, FOI → foi.gov.ph, GAD Corner) and searches ?s=BFAR, financial report, accomplishment, procurement (only the seal page and news), annual procurement plan (nothing). No report page outside the Transparency Seal page (not re-listed). Publications only has \"Resolution Commending\" tabs FY 2025 (RN-001-2025.pdf), FY 2024 (RN-072-2024…pdf) and FY 2023 \"TO BE UPDATED\"; GAD Corner says \"UNDER MAINTENANCE\"; BSC 12 Point Agenda and /elementor-1142/ are empty.",
+  "sections": []
+}

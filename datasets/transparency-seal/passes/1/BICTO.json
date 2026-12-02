@@ -1,0 +1,39 @@
+{
+  "acronym": "BICTO",
+  "page": "https://bicto.bangsamoro.gov.ph/pages/transparency-seal",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Static page (no JS-built content). 'Financial Documents' is a year accordion — FY 2026 ('Current Year'), FY 2025 and FY 2024 (both tagged 'To be uploaded') — each with the same 8 categories, and all 24 slots read 'No document uploaded yet.' No document links anywhere on the page. Mandate, mission/vision, citizen's charter and procurement exist as separate site pages (in the nav) but the seal page does not list them.",
+  "sections": [
+    {
+      "key": "V",
+      "title": "Financial Documents — Annual Procurement Plan (APP) (Per RA 9184 & GPPB Guidelines), FY 2024–2026: 'No document uploaded yet.'",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "III",
+      "title": "Financial Documents — Budget Execution Documents (BED) (Physical & Financial Plans), FY 2024–2026: 'No document uploaded yet.'",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "II",
+      "title": "Financial Documents — Budget Accountability Reports (BAR) (Quarterly Reports); Statement of Allotments, Obligations & Balances (SAOB) (Monthly Reports); Quarterly Physical Report of Operations (Performance & Delivery); COA Annual Audit Report, FY 2024–2026: 'No document uploaded yet.'",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "VIII",
+      "title": "Financial Documents — Statement of Assets, Liabilities & Net Worth (SALN) (Per RA 6713), FY 2024–2026: 'No document uploaded yet.'",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Financial Documents — Gender & Development (GAD) Budget (Per PCW Circular), FY 2024–2026: 'No document uploaded yet.'",
+      "pending": true,
+      "documents": []
+    }
+  ]
+}

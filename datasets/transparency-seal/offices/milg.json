@@ -1,0 +1,119 @@
+{
+ "office": {
+  "acronym": "MILG",
+  "slug": "ministry-of-the-interior-and-local-government",
+  "name": "Ministry of the Interior and Local Government",
+  "site": "https://www.milgbarmm.com/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://www.milgbarmm.com/transparency-seal",
+ "notes": [
+  "No working seal page. https://milg.bangsamoro.gov.ph/ redirects (301) to milgbarmm.com, whose home page carries an unlabelled seal badge linking to /transparency-seal; that page answers HTTP 404 and reads 'The page you are looking for is under construction. Go back to homepage'. The site is a Next.js app that answers every path with the same shell, so /transparency/, /transparency-seal-2/ and /sitemap.xml give no seal page either (sitemap.xml returns the HTML shell, not a sitemap). The menus (Who We Are, Issuances, Reports & Resources, Local Government Units) have no Transparency item. Outside any seal page, Reports & Resources > BFAR (https://www.milgbarmm.com/resources/bfar) lists 3 files, all published Nov 25, 2026: 'BFAR 3RD QUARTER FY 2026' (https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf), 'BFAR 3RD QUARTER EXTENDED FY 2025' (…BFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf) and 'BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025' (…BFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf); and every page's footer has a Citizen's Charter 'Download now' link (Citizen_s_Charter_2019 PDF). Bid opportunities are under Issuances > Bid Opportunities. None of these is presented as the Transparency Seal.",
+  "A Next.js site fed by api.milgbarmm.com; no sitemap.xml (404) and no site search. Checked the main menu (Who We Are, News & Updates, Issuances, Reports & Resources › Accomplishments / Resources & Downloads / Downloadable Forms / BFAR, Local Government Units, Careers, FAQs, Contact) and the home page/footer. Files are served through the site's own /api/document?url=<S3 address>. Not listed: Downloadable Forms (4 blank forms); Local Government Units › Facts and Figures says 'under construction' (HTTP 404); Programs & Projects is text only. The Transparency Seal page /transparency-seal was read separately.",
+  "Next.js site; no sitemap or robots.txt (404) and no site search. Menus read from the site's own navigation API: Issuances (Joint Circulars, Memorandum Circulars, Bid Opportunities, Legal Opinion, Advisories), Resources (Accomplishments, Resources & Downloads, Downloadable Forms, BFAR), News & Events. The Transparency Seal link (header/footer badge → /transparency-seal) shows \"The page you are looking for is under construction\" (HTTP 404); /facts-and-figures, /leagues and /local-officials are the same. Not listed: Resources › Downloadable Forms (SEAL nomination form, PDS and guide, work experience sheet). The footer's Citizen's Charter 'Download now' link is dead (404: \"This document is currently unavailable\").",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 5 candidates; its sitemap, 0; its home page as a browser shows it, 6), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Reports & Resources › BFAR",
+    "Reports & Resources › Accomplishments",
+    "Reports & Resources › Resources & Downloads"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFAR 3RD QUARTER FY 2026",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "bfar",
+     "page": "https://www.milgbarmm.com/resources/bfar",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFAR 3RD QUARTER EXTENDED FY 2025",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf",
+     "fy": 2025,
+     "kind": "bfar",
+     "page": "https://www.milgbarmm.com/resources/bfar",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf",
+     "fy": 2025,
+     "kind": "bfar",
+     "page": "https://www.milgbarmm.com/resources/bfar",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FY 2025 MILG Accomplishment Report",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FFY%25202025%2520MILG%2520Accomplishment%2520Rreport_HQ0Fcv_3p1dzi.pdf",
+     "fy": 2025,
+     "kind": "report",
+     "page": "https://www.milgbarmm.com/resources/accomplishments",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FY 2019-2023 Accomplishment Report",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2F2019-2023%2520Accomplishment%2520Report_k17MBG_pFJiw8.pdf",
+     "kind": "report",
+     "page": "https://www.milgbarmm.com/resources/accomplishments",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FY 2023 Annual Accomplishment Report",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FAccomplishments%2FFY%25202023%2520MILG%2520Annual%2520Accomplishment%2520Report-compressed_Lr00Os.pdf",
+     "fy": 2023,
+     "kind": "report",
+     "page": "https://www.milgbarmm.com/resources/accomplishments",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FY 2024 Annual Accomplishment Report",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FAccomplishments%2FFY%25202024%2520MILG%2520Annual%2520Accomplishment%2520Report%2520Compressed_5PPOHR.pdf",
+     "fy": 2024,
+     "kind": "report",
+     "page": "https://www.milgbarmm.com/resources/accomplishments",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Citizen's Charter (Citizen_s_Charter_2019.pdf)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-app-content.s3.amazonaws.com%2FCitizen_s_Charter_2019_3d6eeeb8a8.pdf%3Fupdated_at%3D2023-01-02T04%3A31%3A25.628Z",
+     "kind": "charter",
+     "page": "https://www.milgbarmm.com/",
+     "item": "XI",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Mandate, vision and mission — About",
+     "url": "https://www.milgbarmm.com/about/",
+     "kind": "mandate",
+     "page": "https://www.milgbarmm.com/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Key Officials",
+     "url": "https://www.milgbarmm.com/about/key-officials/",
+     "kind": "officials",
+     "page": "https://www.milgbarmm.com/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

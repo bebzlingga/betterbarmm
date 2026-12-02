@@ -1,0 +1,419 @@
+{
+  "acronym": "MOST",
+  "page": "https://most.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "https://most.bangsamoro.gov.ph/transparency redirects to the same /transparency-seal/ page. Item II links six public Google Drive folders (GAAB, 2025 SDF, 2025, 2024 SDF, 2024, 2023 SDF); their files are listed individually (labels are the Drive file names, folder name first). The folder labelled \"GAAB\" holds only 2024 reports (FAR No. 1, 1-A, 1-B, 3-A, 3, 4), separate files (different ids) from those in the \"2024\" folder; the \"2023 SDF\" folder also holds 2020–2022 SDF FAR 3-A files. The \"APPROPRIATION\" files are FAR No. 1 statements (SAAODB) — checked on 2025 APPROPRIATION.pdf, whose title page reads \"Statement of Appropriations, Allotments, Obligations, Disbursements and Balances as of December 31, 2025\". \"iv. Physical Plan\" and \"v. Financial Plan\" open the same Google Sheet (same tab). The page’s own numbering differs from NBC 542: its IV (PPAs, beneficiaries and status) is mapped to VI, its VI (ranking) to VII, its XII (Citizen’s Charter) to XI. Headings VI (System of Ranking), VII/VII.A (Agency Operations Manual) and IX (Updated Calendar of Activities) are empty; there is no VIII. No FOI, SALN, MARC/QMS or AAPSI item on the seal page (an e-FOI sidebar banner only links to foi.gov.ph).",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. Agency's Mandate, Vision, Mission and List of Officials",
+      "pending": false,
+      "documents": [
+        {
+          "label": "I.A. The Agency's Mandate and functions",
+          "url": "https://drive.google.com/file/d/13_xZq3QfywcoZU1fkmWUcf_FtnGOPA6Q/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "I.B. Position, designation and contact information",
+          "url": "https://drive.google.com/file/d/19OVnVy1xaipApheqQhKZemdxB_CrkMBn/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "II. Quarterly and Annual Financial Reports",
+      "pending": false,
+      "documents": [
+        {
+          "label": "GAAB (Drive folder) — 2024 APPROPRIATION.pdf",
+          "url": "https://drive.google.com/file/d/1hRA5i0ratx4RRH5fYCwraDbwUSlozgGH/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "GAAB (Drive folder) — 2024 FAR NO. 1-A.pdf",
+          "url": "https://drive.google.com/file/d/15notlAkO50qelzPLvG0iYUTuIXBqyvAg/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "GAAB (Drive folder) — 2024 FAR NO. 1-B.pdf",
+          "url": "https://drive.google.com/file/d/14wx2ukYcHFwBqhfFWS6RNDzCbKkG9fwR/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "GAAB (Drive folder) — 2024 FAR NO. 3-A.pdf",
+          "url": "https://drive.google.com/file/d/16OgCK0LE7s2qZmhsEZo8d55lCnpSXFvb/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "GAAB (Drive folder) — 2024 GAAB FAR NO. 3.pdf",
+          "url": "https://drive.google.com/file/d/1CQxg_GQzd1uYzNe1zU8_Bi7-WclNzF7e/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "GAAB (Drive folder) — 2024 GAAB FAR NO. 4.pdf",
+          "url": "https://drive.google.com/file/d/18aQ7liqQlK4LHzMEpNEZLluOzpU59sy2/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "2025 SDF (Drive folder) — 2025 SF APPROPRIATION.pdf",
+          "url": "https://drive.google.com/file/d/11NCCJ7NOhMXU14m_-ZmsNN3pmN_yrSKy/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "2025 SDF (Drive folder) — 2025 SF FAR BO.1-A.pdf",
+          "url": "https://drive.google.com/file/d/1UKzhFMyqhni61OiAk27u_0ViJ2UlwAFk/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "2025 SDF (Drive folder) — 2025 SF FAR NO. 3.pdf",
+          "url": "https://drive.google.com/file/d/1Gbv273bSTUXiosZgUie5kAbaXWmhZiIL/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2025 SDF (Drive folder) — 2025 SF FAR NO. 4.pdf",
+          "url": "https://drive.google.com/file/d/1B0bpvsBPBC6baBP1N2wC8HWaGF1B_h_t/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "2025 SDF (Drive folder) — 2025 SF FAR NO.1-B.pdf",
+          "url": "https://drive.google.com/file/d/1bwMJ91p5lzjX_LdTWG4KlV6eWKE9RbPd/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "2025 (Drive folder) — 2025 APPROPRIATION.pdf",
+          "url": "https://drive.google.com/file/d/133vkvIIDbuVkeJwgYo1OOFiT5X2gcH1h/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "2025 (Drive folder) — 2025 FAR NO. 1-A.pdf",
+          "url": "https://drive.google.com/file/d/1BimCaIUQueIx5VbpiuSprloR16iLeK1K/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "2025 (Drive folder) — FAR NO. 1-B 2025.pdf",
+          "url": "https://drive.google.com/file/d/1MmmchrO5WgK9XJiZW3fTov5upx1x83Zo/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "2025 (Drive folder) — FAR NO. 3.pdf",
+          "url": "https://drive.google.com/file/d/1W-apoRaLJgoOIRJJftzMR86sGYlPrHti/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 1-A.pdf",
+          "url": "https://drive.google.com/file/d/1P0Hz4dN1aqbNENbu9ZiKLPRNYMgHFjPF/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 1-B.pdf",
+          "url": "https://drive.google.com/file/d/1hTW7jwuUWJlvsjofA3NARP4PSS-MpEoe/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 1.pdf",
+          "url": "https://drive.google.com/file/d/1OJGIOOxGGYFUNri1LbvPIC2ejj2kGGL8/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 3.pdf",
+          "url": "https://drive.google.com/file/d/1qubUEuO-QbN1sEWZoczPIBFxb_tuRP_g/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 4.pdf",
+          "url": "https://drive.google.com/file/d/1JSnC3qIZkXhlQ2u2dCj_SWVxKb3lh6Gf/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "2024 (Drive folder) — 2024 APPROPRIATION.pdf",
+          "url": "https://drive.google.com/file/d/1xVkww4sHLxGJg96D8W1NxOflpnjKJFl6/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "2024 (Drive folder) — 2024 FAR NO. 1-A.pdf",
+          "url": "https://drive.google.com/file/d/1IQOMSP8y5nprfA_TUcEj5ZsxubTh3c4j/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "2024 (Drive folder) — 2024 FAR NO. 1-B.pdf",
+          "url": "https://drive.google.com/file/d/1dR9xqISxfcM47EcOfya6pbLVKfGtCf7Y/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "2024 (Drive folder) — 2024 FAR NO. 3.pdf",
+          "url": "https://drive.google.com/file/d/1V4MGmpxVWLHS_3IsuZ8Cc87MRaCgSGrb/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2024 (Drive folder) — 2024 FAR NO. 4.pdf",
+          "url": "https://drive.google.com/file/d/1mpvKziXi3k_rp0gCUcz1MquMj9ekvH-L/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2020 SDF FAR NO. 3-A.pdf",
+          "url": "https://drive.google.com/file/d/1oaP4UmoHIrfpNrlbw1FGbbGGa-tFzA5y/view",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2021 SDF FAR NO. 3-A.pdf",
+          "url": "https://drive.google.com/file/d/12ditdcq8GwcCO8-hwcUKiJxfYCzTcwGj/view",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2022 SDF FAR NO. 3-A.pdf",
+          "url": "https://drive.google.com/file/d/1iFS3s_hQDBHokMmEjnlb3zw9XimdlJaC/view",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2023 SDF FAR NO. 1-A.pdf",
+          "url": "https://drive.google.com/file/d/1YT7tPAxsXt5LcC07dpbaoD984ptl9V99/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2023 SDF FAR NO. 1-B.pdf",
+          "url": "https://drive.google.com/file/d/1PH99au5wkJ-SkPO1Bts09qPcGYjIXtKg/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2023 SDF FAR NO. 1.pdf",
+          "url": "https://drive.google.com/file/d/1etRVE6Z1HZ0pDWORC0g6Bye4kZte6ez7/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2023 SDF FAR NO. 3-A.pdf",
+          "url": "https://drive.google.com/file/d/1yGnSbKbEN9VQvS_u2k9NKgeOjXuTQ2Q_/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "2023 SDF (Drive folder) — 2023 SDF- CURRENT OBLI FAR NO. 03.pdf",
+          "url": "https://drive.google.com/file/d/10HlhxODA3RRU-dQ0VCBspISkMlVc64mi/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "iv. Physical Plan",
+          "url": "https://docs.google.com/spreadsheets/d/1HvvHDnanXYcp4ecErOuZNsHB-drfWLYL/edit?pli=1&gid=683399434#gid=683399434",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false,
+          "alsoAs": [
+            "v. Financial Plan"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "III",
+      "title": "III. MOST-BARMM Approved Budgets and Corresponding Targets (Current Year Only)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "III.A. Approved Budget",
+          "url": "https://drive.google.com/file/d/1dl_6-j09oaYm1dFDJrVctsaL3OdVyLNz/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "III.B. Corresponding Target",
+          "url": "https://drive.google.com/file/d/1G1bS_CXevkW_1jNJDGnJGlPGvPOUefoD/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "targets",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "V",
+      "title": "V. Annual Procurement Plan",
+      "pending": false,
+      "documents": [
+        {
+          "label": "V. Annual Procurement Plan",
+          "url": "https://drive.google.com/file/d/1NZrt4ObANPnnX18WsXJx-KJuq26lckSz/view?usp=sharing",
+          "fy": null,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "VI",
+      "title": "IV. Projects, Programs and Activities, Benificiaries, and Status of Implementation",
+      "pending": false,
+      "documents": [
+        {
+          "label": "IV. Projects, Programs and Activities, Benificiaries, and Status of Implementation",
+          "url": "https://drive.google.com/file/d/1HPIWRzHeAOtCCibotjFdDMVYrVGslW66/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "ppa",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "VII",
+      "title": "VI. System of Ranking Delivery Units and Individuals",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "XII. Services (Citizens Charter)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "XII. Services (Citizens Charter)",
+          "url": "https://drive.google.com/file/d/12G_mYAMQBV6LOP9DfditfUHpC6q0K6ru/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "VII. Agency Operations Manual (VII.A., empty); IX. Updated Calendar of Activities (empty); X. Signed Memoranda of Agreement/Understanding; XI. Organizational Structure; XIII. Agency / Office Issuances",
+      "pending": false,
+      "documents": [
+        {
+          "label": "X. Signed Memoranda of Agreement/Understanding of recently concluded, on-going, and future activities, projects or programs",
+          "url": "https://drive.google.com/file/d/10An_XTmy-0HyJHKqm78fCIJdTVcxzMai/view?usp=share_link",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "XI. Organizational Structure",
+          "url": "https://drive.google.com/file/d/1_DyMLAriLiiFygX9kU_slh27KCr8-nfH/view?usp=sharing",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "XIII. Agency / Office Issuances",
+          "url": "https://most.bangsamoro.gov.ph/issuances/",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ]
+    }
+  ]
+}

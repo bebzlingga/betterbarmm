@@ -1,0 +1,1729 @@
+{
+ "acronym": "MAFAR",
+ "page": "https://mafar.bangsamoro.gov.ph/transparency/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Home page nav 'Transparency' / 'Transparency Seal' → /transparency/, as last found. The page says '11 requirements · 5 PDFs · 12 links · Last updated 18 Nov 2024' and numbers items I–XII with no VIII. Items marked 'Awaiting upload' / 'No documents published yet' are recorded pending. II's BFAR and BED sub-headings say 'No documents published yet'; its only files are Annual Reports 2014–2018. V links /procurement/, whose 'Invitation to Bid' tab is a table of 147 rows (Date, Project Name, Link) of Google Drive files; 2 rows have a 'View/Download' with no link (Supply and Delivery of Agricultural Inputs (Fertilizer) for Maguindanao, Davao Occidental and Sulu under TDIF 2024 Supplemental Budget; CONSTRUCTION OF MULTI-PURPOSE BUILDING WITH SOLAR DRYER RIFAO, SOUTH UPI, MAGUINDANAO DEL SUR UNDER TDIF 2024) and 1 row gives its Drive URL as plain text (kept, linkAsText). 4 Drive files are each linked from 2 rows with different project names (kept once, other name in alsoAs; e.g. a fertilizer row and 'CONSTRUCTION OF MULTI-PURPOSE COVERED COURT AT MALANGAS, ZAMBOANGA SIBUGAY…' share one file). Dates run 2024-01-06 to 2025-05-13; one row has no date and one reads '2/25/20205' (posted null, postedAsShown keeps the text). Its 'Committee' and 'R.A 9184' tabs are text only. XII 'Services (Citizens Charter)' → /citizens-charter/, which offers the PDF listed under key XI. XII's 'Organizational Structure' goes off-site to bangsamoro.gov.ph/officials/key-officials/; 'Recruitment and Vacancies' goes to jobs.barmm.gov.ph (answers 403 to a scripted GET, not marked dead). XI (MC 2 s. 2012) lists 'Updated Calendar of Activities' and 'Signed Memoranda of Agreement/Understanding…' as text with no links; XII 'Agency/Office Issuances' has no link. Office VI (QMS) and X (Management Accountability Report) are both key X.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "I. Mission, Vision, Mandates and Directory of Officials",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Mission, Vision, Mandate",
+     "url": "https://mafar.bangsamoro.gov.ph/vision-mission-mandate/",
+     "fy": null,
+     "asOf": null,
+     "kind": "mandate",
+     "dead": false
+    },
+    {
+     "label": "Directory of Officials",
+     "url": "https://mafar.bangsamoro.gov.ph/directory-of-officials/",
+     "fy": null,
+     "asOf": null,
+     "kind": "officials",
+     "dead": false
+    },
+    {
+     "label": "Organizational Structure",
+     "url": "https://mafar.bangsamoro.gov.ph/organizational-structure/",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "II",
+   "title": "II. Annual Financial Report — Budget and Financial Accountability Reports (BFAR): none; Budget Execution Documents (BED): none; Annual Reports",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual Report 2014 (PDF)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/07/Annual-Report-2014.pdf",
+     "fy": 2014,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Annual Report 2015 (PDF)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/07/Annual-Report-2015.pdf",
+     "fy": 2015,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Annual Report 2016 (PDF)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/07/Annual-Report-2016.pdf",
+     "fy": 2016,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Annual Report 2017 (PDF)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/07/2017-Annual-Report.pdf",
+     "fy": 2017,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Annual Report 2018 (PDF)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/07/Annual-Report-2018.pdf",
+     "fy": 2018,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "III",
+   "title": "III. Approved Budgets and Corresponding Targets (Awaiting upload — No documents published yet)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "IV",
+   "title": "IV. Major Program/Projects Categorized in Accordance with the Five Key Results (Awaiting upload — No documents published yet)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "V. Annual Procurement Plan, Contracts awarded and the name of contractors/suppliers/consultants (→ /procurement/: Invitation to Bid)",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Supply and Delivery of Cassava Stalks, and Fertilizer for Cassava Production under the GAAB 2025 Fund",
+     "url": "https://drive.google.com/file/d/15-Hwtt3UOMBzepJi6FQM5R_AH5EvO3oW/view",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-05-13",
+     "postedAsShown": "5/13/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Foliar (Biofertilizer) for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/19QbnL7_8AGSrAF6yWHGxqyRtMMnGQ6C4/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-04-02",
+     "postedAsShown": "4/2/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Farm Machinery for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1KT8NAAiFcwfMbwK8HNy66HYppaWX3Ve2/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-04-02",
+     "postedAsShown": "4/2/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE (15M X 20M) WITH SOLAR DRYER (20M X 30M) – TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1LI5iEFD_4rjjImNEgDy57qGzdwRcDp1Y/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-04-02",
+     "postedAsShown": "4/2/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for Lanao Del Sur, Maguindanao Del Norte, and Maguindanao Del Sur under the TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1OQ2Wazgs5HXbJYVS4-p8RzYMSi5DIiwY/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-04-01",
+     "postedAsShown": "4/1/2025",
+     "heading": "Procurement › Invitation to Bid",
+     "alsoAs": [
+      "CONSTRUCTION OF MULTI-PURPOSE COVERED COURT AT MALANGAS, ZAMBOANGA SIBUGAY UNDER TDIF 2024"
+     ]
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE BUILDING WITH SOLAR DYER SUPPLEMENTAL BUDGET TDIF 2024 ( Brgy. Kidama Matanog, Maguindanao del Norte)",
+     "url": "https://drive.google.com/file/d/1gfO2oKDRPaUCjsR7hryqGkXTPgQhZp1F/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-24",
+     "postedAsShown": "3/24/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Payao and Fishing Boat for Hauling for Maguindanao under TDIF 2024 Programs and Projects",
+     "url": "https://drive.google.com/file/d/1LBrcqFoSr5S_26tFIWUc3EMAKkAXnBR1/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-24",
+     "postedAsShown": "3/24/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT TDIF 2024 SUPPLEMENTAL BUDGET 2nd Posting",
+     "url": "https://drive.google.com/file/d/1GICwZZimSbiQ0_0wuZmzMQWvJveSVpDQ/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-24",
+     "postedAsShown": "3/24/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supplemental Bid Bulletin No. 016-03-2025",
+     "url": "https://drive.google.com/file/d/1rQPP8Vk9-GAEE4KT0T6nS7KIcEsmEycS/view",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-21",
+     "postedAsShown": "3/21/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Construction of Farm to Market Tire Path in Maguindanao del Norte under the TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Zm3tU0x2y8pMfimHx53uhQKGbvybkx45/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-14",
+     "postedAsShown": "3/14/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fish Net (BB Net, CC net, and Polynet for Island) under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1pPckltQvKB53ikDO3gM327P5F0a-7Z0k/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-11",
+     "postedAsShown": "3/11/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Goat Raising for Maguindanao Del Norte under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/11v3PG__6uXB0KdHaZBIWD8jpyTliP_FG/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-10",
+     "postedAsShown": "3/10/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Basnigan/Kulibo for Sulu under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/17gd0Kg6FWgyWH71Bmxld7_yksozKaEzz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-10",
+     "postedAsShown": "3/10/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fish Net (BB Net, CC net, and Polynet for Island) under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1OkKC1F5KOA5t5yovlV2zvEw9VY3cpxbl/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-10",
+     "postedAsShown": "3/10/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF FARM TO MARKET TIRE PATH IN MAGUINDANAO DEL NORTE UNDER THE TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1C0J9v9tV5iQXNcwZDKf6qtqe9Tkxh8sa/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-10",
+     "postedAsShown": "3/10/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for Maguindanao, Davao Occidental and Sulu under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1NpSiyaPzUx6I_X4w2fll_IoMH4wo2AfI/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-07",
+     "postedAsShown": "3/7/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fisheries Inputs for Maguindanao Del Norte, Lanao Del Sur and Special Geographic Area (SGA) under TDIF 2024 Supplemental Budget (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1iq6rPXg2lj5YgGo3syVfj3oDQwdmNy5h/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-04",
+     "postedAsShown": "3/4/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply, delivery and installation of Ice Block Maker in Mainland under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1igoM3t2JXTeksqZPb7eu0KUfvpJFd1A5/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-04",
+     "postedAsShown": "3/4/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF POULTRY HOUSE AT BRGY.KENEBEKA, DATU ODIN SINSUAT, MAGUINDANAO DEL NORTE UNDER THE TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1mfinLEQJAjQ3OnDD_mQ3Lf2biXySJDva/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-03-04",
+     "postedAsShown": "3/4/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Bio-Safety Cabinet under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/165fOp9yD8PGGzqemgd2ClEzErR-Tv94K/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": null,
+     "postedAsShown": "",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for Basilan under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1_mVfgemWqVnrwH_KRf1yl-Xp1rmQ9CHH/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Livestock) for Maguindanao under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1IUobbR9OLOUqulU0KGxwLhlpVerCUZ1b/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of 3-Wheeled Vehicle for Lanao Del Sur under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Q7dHryZP1eRoPSCG6hqa1n0No78Rz9sQ/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid",
+     "alsoAs": [
+      "Supply and Delivery of 3-Wheeled Vehicle for Lanao Del Sur under TDIF 2024 Supplemental Budget"
+     ]
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1CUVeMpBwA0dwQznrsfFYxlEV3XuApqOS/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for Maguindanao, Davao Occidental and Sulu under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Zdm0WiTJkWYsaMELn2hN2-gUGJUCWyb_/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of 4WD Tractor (35-40Hp) with farm implements and Engine (16Hp) for Island in Lanao del Sur and Basilan under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Nuk6R91gphGpKqIDXHuBvGYiCDsZAATe/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Compact Mini Rice Mill, Digital 2 in 1 Corn Mill Combine Rice Mill with KVA, Dropside Truck and Solar Lights for Farmers for Maguindanao Del Sur, Lanao Del Sur and Tawi-Tawi under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1SGFro7VuV0KmyeDKGfZgGMtIaGKrcucl/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1AsJPgxqAXZVOoAvO_34ERzERuEqx3zHV/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for Basilan under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/17QOaZx0PL1bl_m4HezAHUwH9X0fcANWD/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-27",
+     "postedAsShown": "02/27/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Bio-Safety Cabinet under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1n2_Q7bqhj2awd4gNq9ikK72gp4c2H5I0/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-26",
+     "postedAsShown": "02/26/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Livestock) for Maguindanao under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1TOfYiXrgmQpRK5oaO3cKTbt06PzS8RBk/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-26",
+     "postedAsShown": "02/26/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of 3-Wheeled Vehicle for Lanao Del Sur under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1aI-0AuWk1xcvmEMK9yp8_25zQTO0sYRj/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-26",
+     "postedAsShown": "02/26/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Goat Raising for Maguindanao Del Sur, Maguindanao Del Norte and Sulu under TDIF 2024 Supplemental Budget (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1_Z9sRNJvbc5Iu-fZ6jWTd3_U0k_du4fN/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-26",
+     "postedAsShown": "02/26/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT– GAAB 2024 (Rebid)",
+     "url": "https://drive.google.com/file/d/1ojCscVr78wL9Xayzl5KKV34MuWNKJ9ZC/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": null,
+     "postedAsShown": "2/25/20205",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Municipal Payao/FAD for Maguindanao Del Norte under TDIF 2024 (Two Failed Bid)",
+     "url": "https://drive.google.com/file/d/1Znv1HC2AGSs_xul7nzRO8z94gvPmqtSk/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-25",
+     "postedAsShown": "02/25/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Motorized Bangka for Maguindanao Del Norte under TDIF 2024 (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1w0gzYdWAUSo4SajAMrSRocp3B_Is0UjA/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-25",
+     "postedAsShown": "02/25/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply, Delivery, and Installation of Solar Lights for Farmers for Maguindanao under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1TTIhcefA7OAzeOiidAZZF45TFTirhRRG/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-18",
+     "postedAsShown": "2/18/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Refrigerated Van, Agricultural Delivery Truck and Palay Transporter with Rotovator for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1FN_5yUky5pOmDpfWAlDb1awRIGFYyEyR/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-18",
+     "postedAsShown": "2/18/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1NUbCZ5vWME_DIwK0t1cmHzmyFEbU2ICn/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-18",
+     "postedAsShown": "2/18/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply, Delivery, and Installation of Solar Lights for Farmers for Maguindanao under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Gaf3Z6Nocc0DYeb0e69o-WYli_aD2dKr/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-13",
+     "postedAsShown": "2/13/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE BUILDING WITH SOLAR DRYER FOR NORTH COTABATO and MAGUINDANAO DEL NORTE UNDER TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1mT5KGQJrTYp8jrURwxwQSgXUtxIeU5mx/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-13",
+     "postedAsShown": "2/13/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Fertilizer) for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1gr7JnvwWoV8rfSxMGjsU0ESYU9ij24Ww/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-13",
+     "postedAsShown": "2/13/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of 4WD Tractor (72 Hp) with farm implements for BARMM under TDIF 2024 Supplemental Budget (2nd Posting)",
+     "url": "https://drive.google.com/file/d/12xt11Qsi6aQUNCEUoqH4dj3bumfhkjxs/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-13",
+     "postedAsShown": "2/13/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Construction of MULTI-PURPOSE DRYING PAVEMENT – TDIF 2024 Supplemental Budget (Transitional Development Impact Fund of 2024 Infrastructure Project)",
+     "url": "https://drive.google.com/file/d/18I-bwld-6NYoZFWGYWcHcoKhT4dh-tb6/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-11",
+     "postedAsShown": "2/11/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Complete fertilizers for Mangosteen under GAAB 2024 (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1pRJKxSiGnZQoKCk37YfD9VRWEBWFaaWT/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-07",
+     "postedAsShown": "02/07/2025",
+     "heading": "Procurement › Invitation to Bid",
+     "alsoAs": [
+      "Supply and Delivery of Complete fertilizers for Mangosteen under GAAB 2024 (Two-Failed Bid)"
+     ]
+    },
+    {
+     "label": "Supply and Delivery of Inbred Palay Seeds, Certified Seeds (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1DUD4V2HLC5RPGJOyPGy7mbNFUDhzdo1h/view",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-07",
+     "postedAsShown": "02/07/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Foliar Organically Produced, Complete Fertilizer (liquid) and Urea Fertilizer Liquid for Basilan and Maguindanao under TDIF 2024 Programs and Projects (5th Batch) 2nd Posting",
+     "url": "https://drive.google.com/file/d/1bj0M9LPiEvVqPgX7QMJeyNfgs9iwDNac/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-02",
+     "postedAsShown": "2/2/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT TDIF 2024 SUPPLEMENTAL BUDGET (TRANSITIONAL DEVELOPMENT IMPACT FUND OF 2024 – INFRASTRUCTURE PROJECT)",
+     "url": "https://drive.google.com/file/d/1UHpWvxnT1NmiOrNjnwyDdRCygp462kT4/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2025-02-02",
+     "postedAsShown": "2/2/2025",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Construction of Multi-Purpose Building With Solar Dryer– TDIF 2024 Supplemental Fund (Transitional Development Impact Fund - Infrastructure Project)",
+     "url": "https://drive.google.com/file/d/1ZUu3bMtYo2EUh9s8dfnE47ZN4bII1kqP/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-27",
+     "postedAsShown": "1/27/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Construction of Warehouse with Solar Dryer – TDIF 2024 (Location: Brgy. Malalis, Sultan Dumalondong, Lanao del Sur)",
+     "url": "https://drive.google.com/file/d/1zjKw_UuoFY9SEWfywldRlUUxGw9Xdt35/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-27",
+     "postedAsShown": "1/27/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE WITH SOLAR DRYER TDIF 2024 (TRANSITIONAL DEVELOPMENT IMPACT FUND OF 2024 – INFRASTRUCTURE PROJECT)",
+     "url": "https://drive.google.com/file/d/1jYN3y1IHlBQ1vrD5tkGrjKpvHfhqdp9z/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-19",
+     "postedAsShown": "1/19/2024",
+     "heading": "Procurement › Invitation to Bid",
+     "linkAsText": true
+    },
+    {
+     "label": "Supply and Delivery of Farm Machinery for BARMM under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1jlJZww26GQgthTP8dRDqD4TceoXMn9qo/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-18",
+     "postedAsShown": "1/18/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT TDIF 2024 SUPPLEMENTAL BUDGET (TRANSITIONAL DEVELOPMENT IMPACT FUND OF 2024 SUPPLEMENTAL BUDGET – INFRASTRUCTURE PROJECT)",
+     "url": "https://drive.google.com/file/d/1KSKQKPu1MkXd3sRT3RRgzOEVdS9UjDZs/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-18",
+     "postedAsShown": "1/18/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF AGRI-DISPLAY CENTER AT PROVINCE OF MAGUINDANAO DEL SUR UNDER TDIF 2024 SUPPLEMENTAL BUDGET",
+     "url": "https://drive.google.com/file/d/1lv4SUxKxBqbehiiC9pWIkje6j10PNp3h/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-12",
+     "postedAsShown": "1/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE BUILDING WITH SOLAR DRYER AT PROVINCE OF LANAO DEL SUR",
+     "url": "https://drive.google.com/file/d/1qOrLFPclJuozpFMMBs6dD-ltXEfSYei_/view",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-12",
+     "postedAsShown": "1/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fisheries Inputs for Maguindanao Del Norte, Lanao Del Sur, Cotabato City and Special Geographic Area (SGA) under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1kHiUDIURu-5Eu4T8xbg-rA2QZ4S2MDPI/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-12",
+     "postedAsShown": "1/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Corn Mill (intended for Fish Feeds) in Maguindanao Del Sur under TDIF 2024 Programs and Projects",
+     "url": "https://drive.google.com/file/d/12a9QFkenkZiOknB5bcftRn2GlNId0k-0/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-12",
+     "postedAsShown": "1/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE WITH SOLAR DRYER AT BRGY. MALALIS, SULTAN DUMALONDONG, LANAO DEL SUR UNDER TDIF 2024",
+     "url": "https://drive.google.com/file/d/1LH0EAFGkVLdy6sgLLvARdzIp7sOVVe7T/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-12",
+     "postedAsShown": "1/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Bed-Type Fabricated Coral Nursery Unit (CNU) for Restoration of Devasted Coral Reefs Project under NFP 2019 fund.",
+     "url": "https://drive.google.com/file/d/1FEFgBVA5DptWmlKvjJPPfm_dpyWUw3We/view",
+     "fy": 2019,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-06",
+     "postedAsShown": "1/06/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement and Fabrication Including Deployment of Artificial Reefs in MDN and LDS under GAAB 2024 Fund.",
+     "url": "https://drive.google.com/file/d/13IWa-t1MHlnx2_Fq6nB81JcWIi8YHj7J/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-06",
+     "postedAsShown": "1/06/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement and Fabrication of Bed-Type Fabricated Coral Nursery Unit (CNU) at MDN and LDS under GAAB 2024 Fund.",
+     "url": "https://drive.google.com/file/d/1pxlLcYrylrFIThOX4ikWBecFz4tKb_I_/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-01-06",
+     "postedAsShown": "1/06/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs (Seedlings) for Maguindanao Del Norte under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1h7vLdn3a0YQAEivSHb4f_fNbxTKTMVZz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Solar Lights for Farmers for Cotabato City, Maguindanao Del Norte, Maguindanao Del Sur and Basilan under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1VV3Hl8VuCKP2ehvu7Dhe4KNcPDiy35hj/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fish Nets: Poly Net, BB Net and CC Net for Region, Cotabato City, Maguindanao Del Sur, Maguindanao Del Norte, SGA and Lanao Del Sur under Supplemental fund 2024.",
+     "url": "https://drive.google.com/file/d/1vZouszm1I13JUEn2GDWfZwxe6etzRJhu/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Seaweed Farm Inputs- Floating Monoline for Tawi-Tawi, Sulu and Basilan under Supplemental fund 2024.",
+     "url": "https://drive.google.com/file/d/1oLVdeHhjYuFlUkuNWV_sTvDE3m2LEYMF/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "REHABILITATION OF COMMUNITY FISH LANDING CENTER UNDER GAAB 2024",
+     "url": "https://drive.google.com/file/d/1LbWl4sP2I4k_EQW1wHOTrnHx_7wZ21p7/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Boat Engine with Complete Accessories under Supplemental fund 2024.",
+     "url": "https://drive.google.com/file/d/1U3qtXSMDelOowrzHSknD6txk1cFzWfMw/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Portable Waterpump for Fishpond Affected by El Nino under Supplemental fund 2024.",
+     "url": "https://drive.google.com/file/d/1erNuWBe5y4qSe7oULvRJZnFmKbzIhGpo/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Seaweed Seedlings for Tawi- Tawi, Sulu and Basilan under Supplemental fund 2024.",
+     "url": "https://drive.google.com/file/d/181u93Mn7kbL4Qvf8nPkIC7TMk-iEVZuH/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Municipal Payao/FAD for Maguindanao Del Norte under TDIF 2024 (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1AL3wrefLdN3eP9ovI9CFNK6adD-VYpZV/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF AGRI-FISHERY MULTI-PURPOSE BUILDING IN BRGY. TAMONTAKA, COTABATO CITY, BARMM",
+     "url": "https://drive.google.com/file/d/1yTN9AYTE7lLs9k9YwNaIV1xAiYFaCLqN/view",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE BUILDING",
+     "url": "https://drive.google.com/file/d/1RjTBCRh7Z8KE5BN0buL3YrVDoNyriysU/view",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Cattles, Goats and Native/Free- Range Chickens, intended for Farm Raising under TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1Uh2ebklspU5u_NNM77LRZk9qxviRftUs/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-30",
+     "postedAsShown": "12/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Hog Wire for Cotabato City, Maguindanao Del Norte, Maguindanao Del Sur, Lanao Del Sur, Basilan, Sulu and Tawi-Tawi intended for TDIF 2024 Supplemental Budget",
+     "url": "https://drive.google.com/file/d/1D82R4aJ2JP5v4P43KOJiiOsbAdpTc5Bb/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-28",
+     "postedAsShown": "12/28/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT TDIF 2024-TRANSITIONAL DEVELOPMENT IMPACT FUND OF 2024 – INFRASTRUCTURE PROJECT (TWO-FAILED BID)",
+     "url": "https://drive.google.com/file/d/1jBN8a7_2LlkpVon6BHL3TWdoWHfdLWUz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-19",
+     "postedAsShown": "12/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Goat for Food Security Convergence Program under the GAAB 2024 Fund (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1VhI4dH6DXZYQcVm7sgRIl8cZ6_vfbTAL/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-19",
+     "postedAsShown": "12/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of Hybrid White Corn Seeds under the GAAB 2024",
+     "url": "https://drive.google.com/file/d/1iBhKLfYHkw19G96saALPQD8hJJBnZlRa/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-18",
+     "postedAsShown": "12/18/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Motorized Bangka for Maguindanao Del Norte under TDIF 2024 (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1nFzMz95-Y1bk4KX-KdkI2KhhORoZ_qaP/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-17",
+     "postedAsShown": "12/17/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of Hybrid White Corn Seeds under the GAAB 2024",
+     "url": "https://drive.google.com/file/d/1Z1DPyhs9km9QRsbRus89KCn_eB_-Jeyk/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-16",
+     "postedAsShown": "12/16/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply, Delivery, and Installation of 10 Tons ice Block Making and Cold Storage Facility Components for Kalamansig, Sultan Kudarat under TDIF 2023 Programs and Projects",
+     "url": "https://drive.google.com/file/d/1o-h7XSCHAynivHDlgkoCFqJ5ZDsJ17Fi/view?usp=drivesdk",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF AGRI-DISPLAY SHOP TDIF 2024",
+     "url": "https://drive.google.com/file/d/1nwXFFeAyidGFV9y1BD2uky2SJqOKS58U/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF AGRI MINI TRADING IN DATU SAUDI AMPATUAN, MAGUINDANAO DEL SUR UNDER TDIF 2024",
+     "url": "https://drive.google.com/file/d/1ntvcW4VQre--8A0wsGabl4KnpCWQKhU9/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE WITH SOLAR DRYER UNDER THE TDIF 2024",
+     "url": "https://drive.google.com/file/d/1nlpwnqgLHKN8kR-kRMUkQ1r3di4CgByq/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT",
+     "url": "https://drive.google.com/file/d/1nYRMW7Nx9_aQlMzJzPdpnO34cj3slOt4/view?usp=drivesdk",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Delivery Truck for Sulu under the TDIF 2024",
+     "url": "https://drive.google.com/file/d/1nVJ5I7jY4CiNq_-8GjMy9v9PJ4JnDy3X/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-11",
+     "postedAsShown": "12/11/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Seeds, and Fertilizers for Corn farmers in BARMM under the GAAB 2024 Supplemental Fund",
+     "url": "https://drive.google.com/file/d/1ndolQTPzXNy-DOXjSrE5X-EaZiKM3yE7/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-10",
+     "postedAsShown": "12/10/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fungicide as Crop Pest",
+     "url": "https://drive.google.com/file/d/1nN_dw_xU6lww0pLw2O5qOnlkKkEhsfdo/view?usp=drivesdk",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Various Fertilizers for Rice farmers in",
+     "url": "https://drive.google.com/file/d/1nMPjMZ0_CHgrsMLr0yys6dDs1E0vufwH/view?usp=drivesdk",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of 4WD Tractor (90HP) under GAAB 2024",
+     "url": "https://drive.google.com/file/d/1nLmUgLuY38gd65rppL8UmINF9d8HiJKS/view?usp=drivesdk",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "under the GAAB 2023 Fund (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1v-Zgq25LSo-gDNboxlhCoHbdKAG262lN/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "“Procurement of 4WD Tractor (90HP) under GAAB 2024”",
+     "url": "https://drive.google.com/file/d/1yaTznTn_Tg6byS77LL0xFSWJ_VhvWqu5/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fungicide as Crop Pest Management support for farmers against Pestalotiopsis Leaf Fall Disease of Rubber outbreak in Basilan Province under the GAAB 2023 Fund (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1DTST1HZdM19RJ3vIPPI1ObgxGQRkOVPn/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-07",
+     "postedAsShown": "12/07/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE WITH SOLAR DYER TDIF 2024",
+     "url": "https://drive.google.com/file/d/1J1DHPM-pN5_4WKffNUR1QssXDVuy7nuu/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-06",
+     "postedAsShown": "12/06/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of Hybrid White Corn Seeds under the GAAB 2024",
+     "url": "https://drive.google.com/file/d/1_bzR7lpn1vncesXeJZjH3dQkWKSsgq-q/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-06",
+     "postedAsShown": "12/06/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF WAREHOUSE WITH SOLAR DYER -TDIF 2024",
+     "url": "https://drive.google.com/file/d/1jkCWIusyqenMfiro8ULH6F-65V1wUKhi/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-04",
+     "postedAsShown": "12/04/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Establishment of Off Shore Norwegian Fish Cage under TDIF 2024 Programs and Projects (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1O18blIRFspndtx3aJ-Z-wTAp-IPqlRTd/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-03",
+     "postedAsShown": "12/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Freshwater Fish Cage for Mainland Intended for TDIF 2024 Program and Project (4th Batch) (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1En-dLNKkGsSOw-ogz9mvkN2Ay2AAZ19r/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-03",
+     "postedAsShown": "12/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE BUILDING WITH SOLAR DRYER IN BRGY. MATILAC, PAHAMUDDIN, SGA, BARMM UNDER TDIF 2024",
+     "url": "https://drive.google.com/file/d/1ne2zLC1rIttkPX-cRXawr-UbIYE0V75R/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-02",
+     "postedAsShown": "12/02/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Seeds, and Fertilizers for Corn Farmers in BARMM under the GAAB 2024 Supplemental Fund",
+     "url": "https://drive.google.com/file/d/1fvo_yxxcx6x8OEcswwoapjDbPJWf0zen/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-12-02",
+     "postedAsShown": "12/02/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Rice Seeds for Farmers in BARMM under the GAAB 2024 Supplemental Fund",
+     "url": "https://drive.google.com/file/d/15uvLlD0rMIVIm5tTQPatf12OyHgxEgVM/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-29",
+     "postedAsShown": "11/29/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Various Fertilizers for Rice Farmers in BARMM under the GAAB 2024 Supplemental Fund",
+     "url": "https://drive.google.com/file/d/1FxCgbEOGgVEKbvgYVIJkFWKzWHAsSv5R/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-29",
+     "postedAsShown": "11/29/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Construction of Multi-Purpose Drying Pavement in Maguindanao–GAAB 2024 (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1Agj9pagHmlDHPZqDCuTMgP5H7PChGkCP/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-26",
+     "postedAsShown": "11/26/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Patrol Boat under TDIF 2024 Programs and Projects (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1NUMetE66Wo9pkxVsMe3GRG77F7JCbE4t/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-26",
+     "postedAsShown": "11/26/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Complete fertilizers, and Rubber Seedlings under GAAB 2024",
+     "url": "https://drive.google.com/file/d/1x2_TXy2rfwC9coon_4y8BLFLfljYjpam/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-25",
+     "postedAsShown": "11/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of 4WD Tractor (90HP) under GAAB 2024",
+     "url": "https://drive.google.com/file/d/1SE-atT_jeFFM6wyhc-X26p27FCUTZB5-/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-25",
+     "postedAsShown": "11/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Goat for Food Security Convergence Program under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1KJe6t6A954ghy_iZG44ld7_Fsfo26odk/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-25",
+     "postedAsShown": "11/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Municipal Payao/FAD and Fish Net (BB Net, CC Net and Polynet for Mainland) in Maguindanao Del Norte, Basilan, Sulu and Tawi-Tawi under TDIF 2024",
+     "url": "https://drive.google.com/file/d/18K4-5q2KsNsNxi5Gzrhkw6_s452q4KqE/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-23",
+     "postedAsShown": "11/23/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Lighting Facilities for Agri- Fishery Post Harvest for Cotabato City and Maguindanao Del Sur under TDIF 2024 Programs and Projects",
+     "url": "https://drive.google.com/file/d/1lLhTbWalwCAsD6_oE_SNjuu-44PynlcP/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-22",
+     "postedAsShown": "11/22/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of Tractor (70 Hp) for Corn Program under the GAAB 2024",
+     "url": "https://drive.google.com/file/d/1xn3JeRqZFQXIbzO-Sf8XIpb4osqNQZtb/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-22",
+     "postedAsShown": "11/22/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery Inputs and Equipment for Fish Pen (Fishpond), Establishment of Offshore Norwegian Fish Cage, and Freshwater Fish Cage for Maguindanao Del Sur, Lanao Del Sur and Sulu under TDIF 2024 Programs and Projects (2ND Posting)",
+     "url": "https://drive.google.com/file/d/1QGtWopPBmH9Qx2FACLkhwZP4EQl4fcUY/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-19",
+     "postedAsShown": "11/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery Inputs and Equipment for Fish Pen (Fishpond), Establishment of Offshore Norwegian Fish Cage, and Freshwater Fish Cage for Maguindanao Del Sur, Lanao Del Sur and Sulu under TDIF 2024 Programs and Projects (2ND Posting)",
+     "url": "https://drive.google.com/file/d/17RHTN0up2mZC73rAO52PLERyCXaJxsSI/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-19",
+     "postedAsShown": "11/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Motorized Bangka for Maguindanao Del Norte under TDIF 2024 (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1AsMnY6gKZ4EMp_0mQjZEYaqRHisSWKeY/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-19",
+     "postedAsShown": "11/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Ring Net Fishing Vessel Boat and Municipal Payao/FAD in Kalamansig Sultan Kudarat under TDIF 2024 (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1-QJx0BlfZl51BBLiAuHMNVTIpKWlkusy/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-19",
+     "postedAsShown": "11/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of 60 HP Tractor under the GAAB 2023 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1_XQxvYlppeCXu4UsrV4IVzZNb7qOmj3f/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-19",
+     "postedAsShown": "11/19/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Procurement of Corn Sheller under the GAAB 2023 Fund",
+     "url": "https://drive.google.com/file/d/1ghk4qBmmuuIc4ghp4vIWYi4Bjth5Fsof/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-17",
+     "postedAsShown": "11/17/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fish Pen (Fishpond), Establishment of Off shore Norwegian Fish Cage and Freshwater Fish Cage for Maguindanao Del Sur, Lanao Del Sur and Sulu under TDIF 2024 Programs and Projects (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1YEBAH-sLI7DPR_QYK25PdB1BF4iy10ba/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-15",
+     "postedAsShown": "11/15/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Motorized Bangka for Maguindanao Del Norte under TDIF 2024 (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1oYJx2EZvVOj9vAdT7Fet1GgKQZwLqQ5K/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-15",
+     "postedAsShown": "11/15/2024",
+     "heading": "Procurement › Invitation to Bid",
+     "alsoAs": [
+      "Supply and Delivery of Ring Net Fishing Vessel Boat and Municipal Payao/FAD in Kalamansig Sultan Kudarat under TDIF 2024 (2nd Posting)"
+     ]
+    },
+    {
+     "label": "Supply and Delivery of Municipal Payao/FAD, and FishNet for BARMM under TDIF 2024",
+     "url": "https://drive.google.com/file/d/1yn7ivyEF-eOmefej7-rDVrH9yfN5lCZu/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-13",
+     "postedAsShown": "11/13/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Tractor (4x4) in Support to the National Organic Agriculture under GAA 2023 Funds (Two-Failed Bid)",
+     "url": "https://drive.google.com/file/d/1KIKTsMg9mPcYJWr92TzmdAFpD3vD0EJ7/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-12",
+     "postedAsShown": "11/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Foliar Organically Produced, Complete Fertilizer (liquid) and Urea Fertilizer Liquid for Basilan and Maguindanao under TDIF 2024 Programs and Projects (5th Batch)",
+     "url": "https://drive.google.com/file/d/1FqpEBHPrLVKTroaLBRdVCFL98kb1K9G9/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-11-09",
+     "postedAsShown": "11/09/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Inputs for BINHi Program, and QRF under the GAAB 2024 Fund",
+     "url": "https://drive.google.com/file/d/1F6ciFN7DxENzyKuG2QprqdHiDMJpyNlR/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-30",
+     "postedAsShown": "10/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF ICEPLANT IN BRGY. BUWASON, KALAMANSIG, SULTAN KUDARAT",
+     "url": "https://drive.google.com/file/d/1UPeZ9VuNQ0agU6Lgva0t1GCcw2FON6Om/view",
+     "fy": null,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-30",
+     "postedAsShown": "10/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF MULTI-PURPOSE DRYING PAVEMENT UNDER GAA 2023 CONTINUING APPROPRIATION FUND (NATIONALLY-FUNDED INFRASTRUCTURE PROJECT)",
+     "url": "https://drive.google.com/file/d/14OqVE42mJuoSgiaMvsFrDS-MAWWRR5On/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-30",
+     "postedAsShown": "10/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "CONSTRUCTION OF AGRI-FOOD PRODUCT DISPLAY – GAA 2023 CONTINUING APPROPRIATION (NATIONALLY- FUNDED INFRASTRUCTURE PROJECT)",
+     "url": "https://drive.google.com/file/d/1xlJPsROgkHjgiGV2dhfpQ66RR4Ani5Jh/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-29",
+     "postedAsShown": "10/29/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fungicide as Crop Pest Management support for farmers against Pestalotiopsis Leaf Fall Disease of Rubber outbreak in Basilan Province under the GAAB 2023 Fund",
+     "url": "https://drive.google.com/file/d/1y8rf4YlLi62SV0ZBM-Nrg98b60Ph8yjm/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-05",
+     "postedAsShown": "10/05/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Inputs for Organic Agriculture Program under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1OwpGkMNhQg9L00gj9aQXWuMnZ3ft8p4k/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-05",
+     "postedAsShown": "10/05/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Rice Seeds under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1mIT5yzaFzBUvjcNr0-3hjJXcWFoYkUxl/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-03",
+     "postedAsShown": "10/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Machineries, Motorized Bangka, Solar Lights, and Mobile Rice Mill with Trailer under TDIF 2024",
+     "url": "https://drive.google.com/file/d/1B5oo_XzGd2BADWmkqPf9SbLqfTRqRHuw/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-03",
+     "postedAsShown": "10/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Mungbean Seeds under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1XSUPasQ1EOPdKNT2_DRgEZHMuxySxOjz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-03",
+     "postedAsShown": "10/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Fungicide as Crop Pest Management support for farmers against Pestalotiopsis Leaf Fall Disease of Rubber outbreak in Basilan Province under the GAAB 2023 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1NySrwuD5XHuQHJ1gUV5cvpfSYCN2L0Ua/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-10-03",
+     "postedAsShown": "10/03/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Inputs for Food Security Convergence Program, and High Value Crops Development Program under the GAAB 2024 Fund",
+     "url": "https://drive.google.com/file/d/1w6Ln0837LihvFgVrhfUvx7aYefz4Nmhz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-30",
+     "postedAsShown": "9/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Agricultural Machineries, Motorized Bangka, Solar Lights, and Mobile Rice Mill with Trailer under TDIF 2024",
+     "url": "https://drive.google.com/file/d/1uCkAvMm0sC76eV21AaAKw5ZnfU4gp3i8/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-30",
+     "postedAsShown": "9/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery Inputs and Equipment for Fish Pen (Fishpond), Establishment of Offshore Norwegian Fish Cage, and Freshwater Fish Cage for Maguindanao Del Sur, Lanao Del Sur and Sulu under TDIF 2024 Programs and Projects",
+     "url": "https://drive.google.com/file/d/1Po6wfNCbqxS8IA921N62zC_YhVzljX6w/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-30",
+     "postedAsShown": "9/30/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Various Inputs in support to the Implementation of Convergence Program under the GAAB 2024 Fund (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1hYMis2n8vYOMa_MiWfSO-5VYhyzVM3cS/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-25",
+     "postedAsShown": "9/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Lanzones Seedlings, Durian Seedlings and Mangosteen Seedlings for Maguindanao Del Norte, Maguindanao Del Sur, Lanao Del Sur, Sulu and Davao Region under TDIF 2024 (3rd Batch) (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1l6NZnbIDd8KvsqIH6230Hf4GSoa8-qx-/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-25",
+     "postedAsShown": "9/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Post-Harvest Supplies for Aqua-fisheries for Maguindanao Del Norte under TDIF 2024",
+     "url": "https://drive.google.com/file/d/1J7b-AWU5M4-rgqESCU9gliS6FosFxe_b/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-25",
+     "postedAsShown": "9/25/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Urea Liquid Fertilizer intended for Corn Farmers in BARMM under the GAAB 2023 Fund",
+     "url": "https://drive.google.com/file/d/1d3MsnDIdmGcOTlTpnutWJ7tmlcHnLEKW/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-20",
+     "postedAsShown": "9/20/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Seeds, Fertilizers, and Cuttings for Agriculture Services under the GAAB 2024 Fund",
+     "url": "https://drive.google.com/file/d/1K-NcZSu2fqXM0W3MU14xS5gmQcNbLknj/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-20",
+     "postedAsShown": "9/20/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Ring Net Fishing Vessel Boat and Municipal Payao/FAD in Kalamansig Sultan Kudarat under TDIF 2024 (2nd Batch)",
+     "url": "https://drive.google.com/file/d/1tq0IX5Hm6hp-04a5wYrkrrk3vDuBQW1s/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-13",
+     "postedAsShown": "9/13/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of Basnigan/Kulibo and Patrol Boat for Sulu and Tawi-Tawi under TDIF 2024 Programs and Projects (3rd batch)",
+     "url": "https://drive.google.com/file/d/17m_rNdDZLuJM0c5hSDyZ6Daa4NKpFY0z/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-13",
+     "postedAsShown": "9/13/2024",
+     "heading": "Procurement › Invitation to Bid"
+    },
+    {
+     "label": "Supply and Delivery of 4WD Tractor (35-40HP) with farm implements, 4WD Tractor (100HP) with farm implements, Palay Rotovator and Tractor with Implements for Lanao Del Sur, Maguindanao Del Norte and Maguindanao Del Sur under TDIF 2024 Programs and Projects (2nd Posting)",
+     "url": "https://drive.google.com/file/d/1a6GRByDr_XnNwXDSJOKtgJfdn_jF-dNq/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false,
+     "posted": "2024-09-12",
+     "postedAsShown": "9/12/2024",
+     "heading": "Procurement › Invitation to Bid"
+    }
+   ]
+  },
+  {
+   "key": "VII",
+   "title": "VII. System of Ranking Delivery Units and Individuals (Awaiting upload — No documents published yet)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "IX",
+   "title": "IX. Freedom of Information (FOI) Program Compliance (Awaiting upload — No documents published yet)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "X",
+   "title": "VI. QMS Certification by an International Certifying Body (ICB); X. Management Accountability Report (Awaiting upload — No documents published yet)",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "XI",
+   "title": "XII. Compliance to Administrative Order No. 62 Series of 2012 — Services (Citizens Charter)",
+   "pending": false,
+   "documents": [
+    {
+     "label": "CITIZEN’S CHARTER 2024 (2nd Edition) — Citizen’s Charter — official PDF",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/06/CITIZENS-CHARTER-FINAL-rev01.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false,
+     "via": "https://mafar.bangsamoro.gov.ph/citizens-charter/"
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "title": "XI. Compliance to Memo Circular No. 2 Series of 2012 (Updated Calendar of Activities; Signed Memoranda of Agreement/Understanding — no links); XII. Compliance to Administrative Order No. 62 Series of 2012 (other items)",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Organizational Structure",
+     "url": "https://bangsamoro.gov.ph/officials/key-officials/",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false,
+     "heading": "XII"
+    },
+    {
+     "label": "Recruitment and Vacancies",
+     "url": "https://jobs.barmm.gov.ph/office-posted-jobs/MAFAR",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false,
+     "heading": "XII"
+    }
+   ]
+  }
+ ]
+}

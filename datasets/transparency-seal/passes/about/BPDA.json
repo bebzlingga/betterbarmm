@@ -1,0 +1,24 @@
+{
+ "acronym": "BPDA",
+ "page": "https://bpda.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 1 page(s), found three ways (the links in its home page’s HTML, 0 candidates; its sitemap, 0; its home page as a browser shows it, 6), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://bpda.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bpda.bangsamoro.gov.ph/about-us/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "acronym": "BWC",
+ "page": "https://bwc.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 5 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://bwc.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Officials — Key Officials",
+     "url": "https://bwc.bangsamoro.gov.ph/key-officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Legal Basis, Mandate & Core Values",
+     "url": "https://bwc.bangsamoro.gov.ph/legal-basis-2/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission and Vision",
+     "url": "https://bwc.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Functions",
+     "url": "https://bwc.bangsamoro.gov.ph/functions/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bwc.bangsamoro.gov.ph/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

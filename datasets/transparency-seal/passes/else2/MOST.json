@@ -1,0 +1,169 @@
+{
+ "acronym": "MOST",
+ "page": "https://most.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked main menu (Programs and Services, Nationally Funded Programs, Procurement, Issuances, About Us), footer, wp-sitemap.xml (51 pages) and site search. Report pages are all under Procurement. Footer “transparency” redirects to the Transparency Seal page (not re-listed). Drive folders listed via embeddedfolderview.",
+ "sections": [
+  {
+   "key": "V",
+   "title": "Procurement › Annual Procurement Plan › APP 2023",
+   "url": "https://most.bangsamoro.gov.ph/app-2023/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "APP 2023",
+     "url": "https://drive.google.com/file/d/1tPsI95Zeu2SdUE1BFf-6DlDB-e5Jve8t/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Annual Procurement Plan › APP 2024",
+   "url": "https://most.bangsamoro.gov.ph/app-2024/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "APP 2024",
+     "url": "https://drive.google.com/file/d/1NZrt4ObANPnnX18WsXJx-KJuq26lckSz/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP 2024 – (BSHS)",
+     "url": "https://drive.google.com/file/d/1nGMWj4WefYPbuUEQcHQdCj5_gCuSDmHs/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP 2024 – (SPECIAL PROJECTS 1)",
+     "url": "https://drive.google.com/file/d/18ewIWr_Xb_u48q5A0pBA2Zvo2EWCxdXs/view",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Annual Procurement Plan › APP 2025",
+   "url": "https://most.bangsamoro.gov.ph/app-2025/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Recalibrated APP 2025 – Last Quarter",
+     "url": "https://drive.google.com/file/d/1axCgf3uaexcujygZLoBCrbSIftKxijkl/view",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "APP 2025 (second APP 2025 page, /app-2025-2/; in sitemap, not in menu)",
+   "url": "https://most.bangsamoro.gov.ph/app-2025-2/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "APP 2025 (Drive folder) – 2025 APP.pdf",
+     "url": "https://drive.google.com/file/d/1c4VmIg3iZVDESM33_0ZWwcpIwQGsMcJ3/view",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP 2025 (Drive folder) – Recalibrated APP February 2025.pdf",
+     "url": "https://drive.google.com/file/d/19TEnO5dp8UbxPSkUllzeRUeAj4E7wMIt/view",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Recalibrated APP as of June 2025",
+     "url": "https://drive.google.com/file/d/1YfmGZT8vLk4_HKe9dV8uNydWFJpfyV8d/view",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "app",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Annual Procurement Plan › APP 2026",
+   "url": "https://most.bangsamoro.gov.ph/app-2026/",
+   "pending": false,
+   "note": "Says “APP 2026 Access the link here:” with no link.",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Procurement Monitoring Report",
+   "url": "https://most.bangsamoro.gov.ph/procurement-monitoring-report/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Procurement Monitoring Report for 2023",
+     "url": "https://drive.google.com/file/d/1Vp_9MzQxdUThsvz2K_3GxjvtBgKlQYcy/view",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "procurement",
+     "dead": false
+    },
+    {
+     "label": "Procurement Monitoring Report 1st semester of 2025",
+     "url": "https://drive.google.com/file/d/1JGhdkMAK-GNtwVBjQ0vzfTEb3cIzsMqn/view",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "procurement",
+     "dead": false
+    },
+    {
+     "label": "Procurement Monitoring Report 1st semester of 2026 (Drive folder) – PMR 30June2026 - CENSORED.pdf",
+     "url": "https://drive.google.com/file/d/1MqIiiJW2_ArH1SHuEN8sendz2Ksif4jU/view",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "procurement",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Invitation to Bid",
+   "url": "https://most.bangsamoro.gov.ph/invitation-to-bid/",
+   "pending": false,
+   "note": "Procurement notices, not listed: 23 postings “For procurement as of …” (May 2022–Nov 2025, incl. one Notice of Clarification and Amendment, Jul 2025), each linking Philippine Bidding Documents via bit.ly, Drive files or Drive folders.",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Request for Quotation",
+   "url": "https://most.bangsamoro.gov.ph/request-for-quotation/",
+   "pending": false,
+   "note": "Empty page.",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "Procurement › Bids and Awards Committee",
+   "url": "https://most.bangsamoro.gov.ph/bids-and-awards-committee/",
+   "pending": false,
+   "note": "Empty page.",
+   "documents": []
+  }
+ ]
+}

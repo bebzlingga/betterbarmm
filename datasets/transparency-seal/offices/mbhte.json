@@ -1,0 +1,298 @@
+{
+ "office": {
+  "acronym": "MBHTE",
+  "slug": "ministry-of-basic-higher-and-technical-education",
+  "name": "Ministry of Basic, Higher and Technical Education",
+  "site": "https://mbhte.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mbhte.bangsamoro.gov.ph/transparency/transparency-seal",
+ "notes": [
+  "Items open as accordions (Alpine.js); all panels were in the DOM. Only item II (Annual Report) has documents: 15 read-only .xlsx BFAR workbooks, all as of the 2nd quarter of 2026, grouped by appropriation year 2020-2026. Every other item shows the generic empty-state line \"Documents for this disclosure item will be posted here.\". Document 21 (labelled BFARS-2021-TDIF) actually serves the FY 2022 TDIF file, byte-identical to document 22, so the FY 2021 TDIF BFAR is not really published. Item VIII links to the Citizen's Charter page, which says \"No citizen's charter published yet. Please check back soon\".",
+  "Home page nav (Transparency menu) links 'Transparency Seal' to /transparency/transparency-seal, as last found. The page numbers its own items I–VIII; every item except II says 'Documents for this disclosure item will be posted here.' (recorded as pending). II 'Annual Report' holds 15 xlsx BFAR workbooks grouped by year 2020–2026, all as of Q2/June 30, 2026; all answer 200. Document 21 ('BFARS-2021-TDIF-for-2nd-Quarter-FY2026') is byte-identical to document 22 ('BFARS-2022-TDIF…'): its sheets are 'FAR No. 3-A 2022' etc., so the 2021 TDIF slot serves the 2022 file. VIII 'Citizen's Charter' links to /transparency/citizens-charter, which says 'No citizen's charter published yet. Please check back soon'. Office items V (beneficiaries) and VI (status of implementation) are both put under key VI; office VII (APP) is key V; office VIII (charter) is key XI.",
+  "The site is not WordPress (no wp-sitemap, no ?s= search); checked the main menu (About, Issuances, News & Media, Resources › Publications / Downloadable Forms / Manuals and Guidelines, Transparency › Transparency Seal / Citizen's Charter / PHILGEPS Posting, Contact), the footer, sitemap.xml and the sub-sector pages. Not listed: Resources › Downloadable Forms ('No downloadable forms published yet'); Manuals and Guidelines (MBHTE Branding Guidelines 2021 only); on Publications, the MBHTE Gazette Volume 1 and Kwento ng Tagumpay Volumes 2–3 (success stories, not reports). The BEMIS link in the menu goes to a separate data portal (bemis-mbhte.bangsamoro.gov.ph). Higher-education Archive/Guidelines hold only HEMIS data-submission memoranda (on hemis-mbhte.morobyte.com). The Transparency Seal page was read separately.",
+  "Menus read: Transparency (Transparency Seal, Citizen's Charter, PHILGEPS Posting), Resources (Publications, Downloadable Forms, Manuals and Guidelines), Issuances; sitemap.xml (no WordPress search; /search returns 404). No BFAR, financial, accomplishment-report, APP or procurement page outside the seal page. The /transparency landing page says \"Content for this section is being prepared\". Resources › Downloadable Forms is empty (\"No downloadable forms published yet\"); Manuals and Guidelines holds only the 2021 MBHTE Branding Guidelines. TESD 'Forms & Resources' (including its Reports and Statistics filters) says \"No Technical Education resources in this group yet\". Higher Education Guidelines/Archive pages link 2 HEMIS memos on a separate host (hemis-mbhte.morobyte.com), not reports.",
+  "Item I from its own website: 5 page(s), found three ways (the links in its home page’s HTML, 8 candidates; its sitemap, 10; its home page as a browser shows it, 8), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. The Ministry's mandates and functions, names of its officials with their position and designation, and contact information"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. Annual Report"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual Report — 2026: MBHTE BFARs 2026 Appropriations as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/24",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2025: MBHTE SF 2025 AS OF JUNE 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/27",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2025: MBHTE-BFARs 2025EXTD Appropriations June 30 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/28",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2024: MBHTE BFARs FY 2024 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/26",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2024: MBHTE-BFARs-SDF-FY-2024-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/33",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2024: SF 2024 2nd qtr FY 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/34",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2023: BFARS-2023-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/23",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2023: MBHTE-BFARs-SDF-FY-2023-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/32",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2022: BFARS-2022-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/22",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2022: MBHTE BFARs FY 2022 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/25",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2022: MBHTE-BFARs-SDF-FY-2022-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/31",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2021: BFARS-2021-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/21",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "note": "serves BFARS-2022-TDIF-for-2nd-Quarter-FY2026.xlsx, byte-identical to document 22",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2021: MBHTE-BFARs-SDF-FY-2021-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/30",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2020: BFARS-2020-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/20",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Annual Report — 2020: MBHTE-BFARs-SDF-FY-2020-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/29",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. Approved Budget and Targets"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. Major Programs and Projects Classified According to Key Result Areas"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "VII. Annual Procurement Plan, contracts/suppliers/consultants"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "VI",
+   "title": "Programs, projects, beneficiaries and their status",
+   "heading": [
+    "V. Program/projects beneficiaries as identified in the applicable special provisions; VI. Status of implementation of said program/project evaluation and/or assessment reports"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "XI",
+   "title": "Anti-Red Tape Act compliance",
+   "heading": [
+    "VIII. Citizen's Charter",
+    "VIII. Citizen's Charter (→ /transparency/citizens-charter: 'No citizen's charter published yet')"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Transparency › Citizen's Charter",
+    "Transparency › PHILGEPS Posting",
+    "Committee on Anti-Red Tape (CART) Directory (in the sitemap under /transparency/, not in the menu)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Bangsamoro Education Reform and Development Plan (BERDP) 2035 (BERDP 2035.pdf, 20.4 MB)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/6",
+     "kind": "other",
+     "page": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+     "item": "IV",
+     "seen": 2
+    },
+    {
+     "label": "MBHTE Gazette Volume 1 (date issued 2025)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/8",
+     "kind": "other",
+     "page": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Kwento ng Tagumpay Volume 3 English (date issued 2024)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/18",
+     "kind": "other",
+     "page": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Kuwento ng Tagumpay Volume 2 English (date issued 2023)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/16",
+     "kind": "other",
+     "page": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Kuwento ng Tagumpay Volume 2 Filipino (date issued 2023)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/17",
+     "kind": "other",
+     "page": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/mandate-and-functions/",
+     "kind": "mandate",
+     "page": "https://mbhte.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Vision and Mission",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/vision-mission-core-values/",
+     "kind": "mandate",
+     "page": "https://mbhte.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/organizational-structure/",
+     "kind": "structure",
+     "page": "https://mbhte.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Directory",
+     "url": "https://mbhte.bangsamoro.gov.ph/contact/directory/",
+     "kind": "officials",
+     "page": "https://mbhte.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Office of the Minister",
+     "url": "https://mbhte.bangsamoro.gov.ph/contact/office-of-the-minister/",
+     "kind": "officials",
+     "page": "https://mbhte.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

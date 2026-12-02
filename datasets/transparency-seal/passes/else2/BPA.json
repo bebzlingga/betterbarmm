@@ -1,0 +1,8 @@
+{
+  "acronym": "BPA",
+  "page": "https://bpa.bangsamoro.gov.ph/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Site is in maintenance mode: every page (home, /transparency/, /procurement/, /bidding-and-procurement/, searches) returns the WordPress \"Site is undergoing maintenance\" screen, so nothing can be read as a visitor. wp-sitemap.xml still lists 13 pages, among them Transparency, Bidding and Procurement and Procurement; the public /wp-json/wp/v2/pages index shows those three pages with empty content (0 characters, no links). Not worked around further.",
+  "sections": []
+}

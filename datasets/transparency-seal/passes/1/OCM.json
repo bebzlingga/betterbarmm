@@ -1,0 +1,206 @@
+{
+  "acronym": "OCM",
+  "page": "https://bangsamoro.gov.ph/transparency-seal-2-2/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Seal page reached from the main menu (Transparency > Transparency Seal) at /transparency-seal-2-2/. Content stops at FY 2021 (all files uploaded 2022/03). Item II also carries the BFARs of three other offices, labelled on the page as OFFICE OF THE WA'LI OF BANGSAMORO, BANGSAMORO INFORMATION AND COMMUNICATIONS OFFICE (file name says BICTO) and COOPERATIVE AND SOCIAL ENTERPRISE AUTHORITY; kept under II with the owner in the label. Placeholder links that only point back to the homepage (https://bangsamoro.gov.ph/) are not listed as documents: III 'Corresponding Target' for 2021, 2020 and 2019; every 'to be updated' line; XI 'Updated Calendar of Activities' and 'Signed Memoranda of Agreement/Understanding…'; XII 'Services (Citizens Charter)' and 'Agency/Office Issuances'. BED F.Y. 2019 heading has no link. The page skips number VIII. 'Recruitment and Vacancies' links to jobs.bangsamoro.gov.ph, which redirects to jobs.barmm.gov.ph. All listed links answered HTTP 200.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. Mission, Vision, Mandates and Directory of Officials",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Mission, Vision, Mandate",
+          "url": "https://bangsamoro.gov.ph/about-us/vision-mission/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "Key Officials and Directory",
+          "url": "https://bangsamoro.gov.ph/officials/key-officials/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false,
+          "alsoAs": [
+            "XII. Compliance to Administrative Order No. 62 Series of 2012 — Organizational Structure"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "II. Annual Financial Report — Budget and Financial Accountability Reports (BFAR); Budget Execution Documents (BED)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2020-Continuing-Appropriations-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2021-APPROPIATIONS-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2020-continuing-Appropriations-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Bangsamoro Information and Communications Office (file named BICTO; not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BICTO-F.Y2021-APPROPRIATIONS-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 5",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2020-Continuing-Appro-FARs.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2020: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.-2020-APPROPRIATIONS-BFARs.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFAR F.Y. 2019: FAR No. 1, FAR No. 1-A",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y-2019-APPROPRIATIONS-BFARs.pdf",
+          "fy": 2019,
+          "asOf": null,
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "Budget Execution Documents (BED) F.Y. 2021: BED No. 1, BED No. 1-A, BED No. 2, BED No. 3",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BEDs-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Budget Execution Documents (BED) F.Y. 2020: BED No. 1, BED No. 3",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BEDs-2020.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "III",
+      "title": "III. Approved Budgets and Corresponding Targets",
+      "pending": false,
+      "documents": [
+        {
+          "label": "2021 Approved Budget",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY2021-APPROPRIATIONS_ii.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "2020 Approved Budget",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY-2020-Appropriations.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "2019 Approved Budget",
+          "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/FY-2019-ARMM.pdf",
+          "fy": 2019,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "IV",
+      "title": "IV. Major Program/Projects Categorized in Accordance with the Five Key Results",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "V",
+      "title": "V. Annual Procurement Plan, Contracts awarded and the name of contractors/suppliers/consultants",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "VII",
+      "title": "VII. System of Ranking Delivery Units and Individuals",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "IX",
+      "title": "IX. Freedom of Information (FOI) Program Compliance",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "X",
+      "title": "VI. QMS Certification by an International Certifying Body (ICB); X. Management Accountability Report",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "XI. Compliance to Memo Circular No. 2 Series of 2012; XII. Compliance to Administrative Order No. 62 Series of 2012",
+      "pending": false,
+      "documents": [
+        {
+          "label": "XII. Recruitment and Vacancies",
+          "url": "https://jobs.bangsamoro.gov.ph/?__BARMM-WEBSITE",
+          "fy": null,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ]
+    }
+  ]
+}

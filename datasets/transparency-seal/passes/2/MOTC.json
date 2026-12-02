@@ -1,0 +1,87 @@
+{
+  "acronym": "MOTC",
+  "page": "https://motc.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Reached from the home page (seal banner and footer 'TRANSPARENCY' link), both /transparency-seal/; not in the main menu. The page has only two items: I (mandate/officials) and II (BFARs in two Divi tabs, '2026 BFARS' and '2025 BFARS', both opened). Nothing for items III–XII. BFAR links are Google Drive direct-download links (uc?export=download). Own-site links 200.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. Agency’s Mandate, Vision, Mission and List of Officials",
+      "pending": false,
+      "documents": [
+        {
+          "label": "A. Mandate, Mission, Vision",
+          "url": "https://motc.bangsamoro.gov.ph/about-us/mandate-vision-mission/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "B. List of Officials",
+          "url": "https://motc.bangsamoro.gov.ph/key-officials/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "II. ANNUAL FINANCIAL REPORT — Budget and Financial Accountability Reports (BFARS)",
+      "pending": false,
+      "documents": [
+        {
+          "label": "2026 BFARS — BFARs FY 2026 (Regular and Contingent Funds) as of March 31, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=1elNO5S6yQPBZAjEs01UUkc8wy2iq7Oks",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "2026 BFARS — BFARs FY 2026 (Regular and Contingent Funds) as of June 30, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=1ZDLgmhx0uivM1oI2Cyh-v_-DGV8aziJs",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "2026 BFARS — BFARs FY 2026 Supplemental Funds (BAA No. 91) as of June 30, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=1xVYk4pj6vF7GATzdS74ryh-rV_rKsdoq",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "2025 BFARS — BFARs FY 2025 Extended (Regular and Contingent Funds) as of March 31, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=10AZfLScbkkIysYm7UZyKT_3tSVOSfYh1",
+          "fy": 2025,
+          "asOf": "2026-03-31",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "2025 BFARS — BFARs FY 2025 Extended (Regular and Contingent Funds) as of June 30, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=1rUgIxi9ZdOKcPK6ftfBCeI3NrBxxqATh",
+          "fy": 2025,
+          "asOf": "2026-06-30",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "2025 BFARS — BFARs FY 2025 Supplemental Funds (BAA No. 75) as of June 30, 2026",
+          "url": "https://drive.google.com/uc?export=download&id=12e_4zQ2oUJu8qpM2ZmAODsjbTKcYqWk4",
+          "fy": 2025,
+          "asOf": "2026-06-30",
+          "kind": "bfar",
+          "dead": false
+        }
+      ]
+    }
+  ]
+}

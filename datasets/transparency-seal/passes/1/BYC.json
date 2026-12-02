@@ -1,0 +1,83 @@
+{
+  "acronym": "BYC",
+  "page": "https://byc.bangsamoro.gov.ph/transparency/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Seal page is the main-menu 'Transparency' item (TRANSPARENCY SEAL, five accordions). 'APPROVED BUDGETS AND CORRESPONDING TARGETS' and 'AGENCY OPERATIONAL MANUAL' each show a 'View' item with no link. Item II heading is 'FINANCIAL AND PHYSICAL ACCOUNTABILITY REPORTS' but holds only annual accomplishment reports (no BFAR/FAR). The F.Y 2024 and F.Y 2025 links are files named CY 2024/CY 2025. All links answered HTTP 200.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "MANDATE, VISION, MISSION; ORGANIZATION SRUCTURE",
+      "pending": false,
+      "documents": [
+        {
+          "label": "MANDATE, VISION, MISSION — View",
+          "url": "https://byc.bangsamoro.gov.ph/about-us/",
+          "fy": null,
+          "asOf": null,
+          "kind": "mandate",
+          "dead": false
+        },
+        {
+          "label": "ORGANIZATION SRUCTURE — View",
+          "url": "https://byc.bangsamoro.gov.ph/organizational-structure/",
+          "fy": null,
+          "asOf": null,
+          "kind": "officials",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "FINANCIAL AND PHYSICAL ACCOUNTABILITY REPORTS",
+      "pending": false,
+      "documents": [
+        {
+          "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2022",
+          "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/ANNUAL-ACCOMPLISHMENT-REPORT-F.Y-2022-3.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2023",
+          "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/2023-BYC-ANNUAL-ACCOMPLISHMENT-REPORT-_-F.Y-2023-3.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2024",
+          "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/BYC-ANNUAL-ACCOMPLISHMENT-REPORT-FOR-CY-2024-2.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "ANNUAL ACCOMPLISHMENT REPORT F.Y 2025",
+          "url": "https://byc.bangsamoro.gov.ph/byc-media/uploads/2026/08/ANNUAL-ACCOMPLISHMENT-REPORT-CY-2025-1.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "III",
+      "title": "APPROVED BUDGETS AND CORRESPONDING TARGETS",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "AGENCY OPERATIONAL MANUAL",
+      "pending": false,
+      "documents": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "WALI",
+  "page": "https://wali.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "The whole public site shows the 'Office of the Wali of Bangsamoro Official Website is under construction' page (UnderConstructionPage WordPress plugin); every address, including /transparency-seal/, /?s=report and the sitemaps, returns that same page, so there are no menus, report pages or documents to list. The WordPress REST page index still names 24 pages (e.g. resource, issuances, office-order, memorandum, magazines, mandates, program-and-activities), none of them a reports/transparency/procurement page; they are not viewable by the public and were not opened.",
+  "sections": []
+}

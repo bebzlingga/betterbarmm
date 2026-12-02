@@ -1,0 +1,8 @@
+{
+  "acronym": "MOLE",
+  "page": "https://mole.bangsamoro.gov.ph/transparency-seal-2/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "The page loads (HTTP 200) but is empty: its content area holds only a share button, in the served HTML and after rendering in headless Chrome (no tabs, scripts or embeds that build content). The older https://mole.bangsamoro.gov.ph/transparency-seal/ (also reached from /transparency) is empty in the same way, and the sidebar \"Transparency Seal\" banner links to \"#\". The site’s REST API refuses anonymous requests, so no hidden content could be checked. No seal documents are published; the site has separate pages such as /reports/, /vision-mission-and-mandate/, /officials/ and /invitation-to-bid/ that are not linked from the seal page and are not listed here.",
+  "sections": []
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "BYC",
+  "page": "https://byc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "WordPress site. Checked the menu (Home, News and Updates, BYC-ReAP, Resources, Contact Us, Transparency, About Us, Directory, Organizational Structure), footer, page-sitemap.xml (15 pages) and searches ?s=BFAR and annual procurement plan (nothing found), financial report, accomplishment, citizen (news only). The \"Transparency\" menu page (/transparency/) is the Transparency Seal page itself (heading TRANSPARENCY SEAL, with its annual accomplishment reports 2022–2025), so not re-listed. The only other document page, Resources (/downloadable-files/), holds \"Research, Plans, and Publications\" (BAA 10 and 13, BAPYPS 2024–2028, Youth Assessment Study 2024, Afkar 2024, BYTPA 2020–2022, BYDP 2025–2030) and about 50 Commission Proper resolutions (2021–2025): no BFAR, accomplishment, budget, procurement or charter documents, so no section. No procurement page.",
+  "sections": []
+}

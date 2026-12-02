@@ -1,0 +1,249 @@
+{
+ "office": {
+  "acronym": "CSEA",
+  "slug": "cooperatives-and-social-enterprise-authority",
+  "name": "Cooperatives and Social Enterprise Authority",
+  "site": "https://csea.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://csea.bangsamoro.gov.ph/seal-of-transparency/",
+ "notes": [
+  "The page is a skeleton: 13 collapsible headings (I–XIII) with no links at all, no iframes and no Drive embeds, in the raw HTML or after rendering. Item II lists FY 2025 FAR No. 1/1-Continuing/2A/3/4/5/6/14/18 by quarter (and fund: Regular Agency Fund, Trust Receipts, PHILMECH, PCSO, PCA) as plain text only; items III–XIII each hold only a placeholder ('content 3.' … 'content 13.'). The WordPress page search finds no other seal page on the site.",
+  "Reached from the home page's main menu item 'Seal of Transparency'. The page (headed 'CSEA Compliance with Sec. 102 (Transparency Seal) of R.A. No. 10633 (FY 2022 General Appropriations Act)') is a shell with NO document links at all (checked in rendered DOM and raw HTML). Items I and II list their sub-items as plain unlinked text: I.A Mandates/Vision/Mission/Powers and Functions; I.B List of Officials (Board of Directors, Office of the Administrator, Deputy Administrators, Regional Officials); II.A BFAR FY 2025 with FAR No. 1 (Q1–Q4), FAR No. 1 Continuing (Q1–Q4), FAR No. 3 (2025, PHILMECH Fund), FAR No. 4 (Q1–Q4 Regular Agency Fund and Trust Receipts; PHILMECH, PCSO, PCA Q1–Q4), FAR No. 5 (Q1–Q3 Regular and Trust, Q4 Regular), FAR No. 6 (Q1–Q4; PHILMECH, PCSO, PCA Q1–Q4), FAR No. 14 (Q1–Q4), FAR No. 14 Continuing (Q1–Q4), FAR No. 18 Continuing-Regular and Current (Q1–Q4), FAR No. 2A (Q1–Q4, PCA Admin Cost, PCA Regular) — none of these is a link. Items III–XIII contain only template placeholder text ('content 3.' … 'content 13.'). Several headings are copied from the national Cooperative Development Authority's seal page ('CDA CITIZEN'S CHARTER HANDBOOK', 'COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD'). Items VI (PMR) and V (APP) both map to key V; item IX (review and compliance procedure of statements and financial disclosures) and XII (SALN) both map to key VIII.",
+  "Menus checked: HOME, UPDATES, ABOUT US (CSEA Key Officials, Citizens Charter, Organizational Chart), PHOTOS AND VIDEOS, RESOURCES (Facebook, YouTube, FAQs, Privacy Policy, Downloadable Forms, Cooperative Masterlist, Annual Report), ONLINE SERVICES, CONTACT US, Seal of Transparency; also the 30 pages in wp-sitemap and site searches for BFAR, financial report, accomplishment, annual procurement plan, annual report, citizen charter, FOI, audit report, transparency (only the seal page, these pages and news posts come back). RESOURCES › Annual Report lists Annual Report 2019–2024, each with View and Download buttons to the same PDF, and all 6 PDFs answer 404 (dead). ABOUT US › Citizens Charter shows the charter ('List of Frontline Services') as one image (citizens-charter.webp, 200); a second image widget on the page points to citizens-charter.png, which is 404. Not listed: Downloadable Forms (2 application forms), /quarterly/ and analytics pages (cooperative statistics charts), /resources/ (placeholder Lorem ipsum), and a news post 'Invitation to Participate: CSEA Pre-Bidding for Vehicle Procurement' (a single notice, no page that lists procurement notices). The Seal of Transparency page was read separately.",
+  "Checked the main menu (Home, Updates, About Us dropdown, Photos and Videos, Resources, Online Services, Contact Us, Seal of Transparency), wp-sitemap.xml (30 pages), and WordPress searches for BFAR, financial report, accomplishment, annual procurement plan, procurement and report. Two report pages found. All 6 Annual Report PDFs on the Annual Report page return HTTP 404 (both their View and Download buttons point to the same dead file). The Citizen's Charter page shows the charter as an image only (the .webp answers; a second .png copy of it on the page is 404). The Resources page holds only placeholder 'Lorem ipsum' text; Forms has 2 application forms (not reports); 'Quarterly' links to cooperative statistics charts, not reports. There is no procurement page; the only procurement item is a news post (Invitation to Participate: CSEA Pre-Bidding for Vehicle Procurement).",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 12 candidates; its sitemap, 0; its home page as a browser shows it, 12), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. AGENCY'S MANDATE AND FUNCTIONS; NAMES OF ITS OFFICIALS WITH THEIR POSITION AND DESIGNATION, AND CONTACT INFORMATION (A. Mandates, Vision, Mission, Powers and Functions; B. List of Officials: Board of Directors, Office of the Administrator, Deputy Administrators, Regional Officials — headings only, no links)",
+    "I. AGENCY'S MANDATE AND FUNCTIONS; NAMES OF ITS OFFICIALS WITH THEIR POSITION AND DESIGNATION, AND CONTACT INFORMATION"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. ANNUAL FINANCIAL REPORTS — A. Financial Accountability Report (BFAR), a. FY 2025: FAR No. 1, 1-Continuing, 3, 4, 5, 6, 14, 14-Continuing, 18, 2A by quarter — names listed as text, no links",
+    "II. ANNUAL FINANCIAL REPORTS — A. Financial Accountability Report (BFAR), a. FY 2025"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. DBM APPROVED BUDGET AND CORRESPONDING TARGETS (placeholder 'content 3.')",
+    "III. DBM APPROVED BUDGET AND CORRESPONDING TARGETS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. MAJOR PROJECTS, PROGRAMS AND ACTIVITIES, BENEFICIARIES, AND STATUS OF IMPLEMENTATION (placeholder 'content 4.')"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "V. ANNUAL PROCUREMENT PLAN; VI. PROCUREMENT MONITORING REPORT (PMR) (placeholders 'content 5.', 'content 6.')",
+    "V. ANNUAL PROCUREMENT PLAN; VI. PROCUREMENT MONITORING REPORT (PMR)"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VI",
+   "title": "Programs, projects, beneficiaries and their status",
+   "heading": [
+    "IV. MAJOR PROJECTS, PROGRAMS AND ACTIVITIES, BENEFICIARIES, AND STATUS OF IMPLEMENTATION"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "VIII. SYSTEM OF RANKING DELIVERY UNITS (placeholder 'content 8.')",
+    "VIII. SYSTEM OF RANKING DELIVERY UNITS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VIII",
+   "title": "Review of statements of assets and financial disclosures",
+   "heading": [
+    "IX. THE AGENCY REVIEW AND COMPLIANCE PROCEDURE OF STATEMENTS AND FINANCIAL DISCLOSURES; XII. STATEMENT OF ASSETS, LIABILITIES AND NETWORTH (placeholders 'content 9.', 'content 12.')",
+    "IX. THE AGENCY REVIEW AND COMPLIANCE PROCEDURE OF STATEMENTS AND FINANCIAL DISCLOSURES; XII. STATEMENT OF ASSETS, LIABILITIES AND NETWORTH"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "IX",
+   "title": "Freedom of Information",
+   "heading": [
+    "X. FREEDOM OF INFORMATION (FOI) (placeholder 'content 10.')",
+    "X. FREEDOM OF INFORMATION (FOI)"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "VII. QMS ISO CERTIFICATION BY AN INTERNATIONAL CERTIFYING BODY (ICB) (placeholder 'content 7.')",
+    "VII. QMS ISO CERTIFICATION BY AN INTERNATIONAL CERTIFYING BODY (ICB)"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "XI",
+   "title": "Anti-Red Tape Act compliance",
+   "heading": [
+    "XI. CDA CITIZEN'S CHARTER HANDBOOK (placeholder 'content 11.')",
+    "XI. CDA CITIZEN'S CHARTER HANDBOOK"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "XIII. COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD (placeholder 'content 13.')",
+    "XIII. COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "RESOURCES › Annual Report (Annual Reports)",
+    "ABOUT US › Citizens Charter (Citizen's Charter — List of Frontline Services)",
+    "About Us › Annual Report (Annual Reports)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual Report 2019",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2019.pdf",
+     "fy": 2019,
+     "asOf": "2019-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Annual Report 2020",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2020.pdf",
+     "fy": 2020,
+     "asOf": "2020-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Annual Report 2021",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2021.pdf",
+     "fy": 2021,
+     "asOf": "2021-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Annual Report 2022",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2022.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Annual Report 2023",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2023.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Annual Report 2024",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2024.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "report",
+     "page": "https://csea.bangsamoro.gov.ph/annual-report/",
+     "item": "II",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Citizen's Charter — List of Frontline Services (image)",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/2025/03/citizens-charter.webp",
+     "kind": "charter",
+     "page": "https://csea.bangsamoro.gov.ph/citizens-charter-2/",
+     "item": "XI",
+     "seen": 2
+    },
+    {
+     "label": "Citizen's Charter (second image copy on the page)",
+     "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/2025/03/citizens-charter.png",
+     "kind": "charter",
+     "page": "https://csea.bangsamoro.gov.ph/citizens-charter-2/",
+     "item": "XI",
+     "seen": 1,
+     "dead": true
+    },
+    {
+     "label": "Officials — CSEA Key Officials",
+     "url": "https://csea.bangsamoro.gov.ph/csea-key-officials/",
+     "kind": "officials",
+     "page": "https://csea.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Chart",
+     "url": "https://csea.bangsamoro.gov.ph/organizational-chart/",
+     "kind": "structure",
+     "page": "https://csea.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

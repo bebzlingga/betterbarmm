@@ -51,6 +51,12 @@ const n = (x: number) => x.toLocaleString('en-PH')
 const plural = (x: number, one: string, many = `${one}s`) => `${n(x)} ${x === 1 ? one : many}`
 
 export function brain() {
+	const seal = read<{ checked: string; sections: { documents: unknown[] }[]; spending: unknown[]; expenses: unknown[] }>('transparency-seal/mfbm.json')
+	const sealOffices = read<{ offices: unknown[] }>('transparency-seal/offices.json')
+	// Every office's seal page and the reports it keeps elsewhere on its site, read twice and merged; MFBM's seal page is in mfbm.json.
+	const sealSum = read<{ offices: { documents: number }[] }>('transparency-seal/summary.json').offices
+	const sealDocs = seal.sections.reduce((k, x) => k + x.documents.length, 0) + sealSum.reduce((k, o) => k + o.documents, 0)
+	const sealWith = sealSum.filter((o) => o.documents).length
 	const acts = read<{ acts: unknown[] }>('bills/bangsamoro_registry/baa/official_index.json').acts.length
 	// Bill 323 and Proposed Resolution 829 are each listed twice in Parliament's indexes; count numbers, not rows.
 	const numbers = (rows: { number: unknown }[]) => new Set(rows.map((row) => String(row.number))).size
@@ -129,6 +135,7 @@ export function brain() {
 		{ id: 'd-sittings', label: 'Sittings & attendance', kind: 'dataset', count: journals + calendar, unit: 'sittings', note: `${journals} published plenary journals, with who was absent or on leave at each roll call, and the First Parliament’s calendar of ${calendar} sittings for its first regular session.` },
 		{ id: 'd-code', label: 'Local Governance Code', kind: 'dataset', count: code, unit: 'rules', note: 'The 2023 Bangsamoro Local Governance Code section by section, and its 2025 implementing rules article by article.' },
 		{ id: 'd-appropriations', label: 'Appropriations acts', kind: 'dataset', count: appropriations, unit: 'budget years', note: 'Each year’s General Appropriations Act from FY 2020, transcribed line by line; each itemised project is placed under the province or district heading the Act prints it beneath.' },
+		{ id: 'd-seal', label: 'Transparency Seal reports', kind: 'dataset', count: sealDocs, unit: 'documents', date: seal.checked, note: `Every document ${sealWith} of the region’s ${sealOffices.offices.length} offices post under their Transparency Seal or elsewhere on their websites, each office’s site read twice and the readings compared; MFBM’s also read for its figures: its ${seal.spending.length} quarterly statements of what it was given, committed and paid, its spending by kind for ${seal.expenses.length} years, and the Treasury’s collections and fund transfers.` },
 		{ id: 'd-election', label: '2026 election results', kind: 'dataset', count: seats, unit: 'seats', date: dated(election), note: 'The proclaimed result: party totals, the party-list count, all 32 district races and the reserved seats.' },
 		{ id: 'd-lgus', label: 'Provinces, towns & barangays', kind: 'dataset', count: barangays, unit: 'barangays', note: `${lguProvinces.length} provinces and areas, ${towns} towns and cities, each on its standard place code.` },
 		{ id: 'd-officials', label: 'Elected local officials', kind: 'dataset', count: towns, unit: 'towns', note: 'Governors, mayors, councils and punong barangays, from the COMELEC canvass and the DILG directory.' },
@@ -211,7 +218,8 @@ export function brain() {
 		['s-news', ['d-incidents']],
 		['s-bcpch', ['d-crafts', 'd-places']],
 		['s-mtit', ['d-places', 'd-field']],
-		['s-mfbm', ['d-appropriations']],
+		['s-mfbm', ['d-appropriations', 'd-seal']],
+		['s-ministries', ['d-seal']],
 		['s-milg', ['d-offices', 'd-field', 'd-officials']],
 		['s-pna', ['d-incidents']],
 		['s-dxms', ['d-incidents']],
@@ -235,6 +243,7 @@ export function brain() {
 		['d-sittings', ['w-legislation']],
 		['d-code', ['w-legislation', 'w-lgu']],
 		['d-appropriations', ['w-budget', 'w-services', 'w-health']],
+		['d-seal', ['w-budget']],
 		['d-charters', ['w-services', 'w-directory', 'w-health']],
 		['d-lgu-charters', ['w-services', 'w-directory']],
 		['d-election', ['w-election']],

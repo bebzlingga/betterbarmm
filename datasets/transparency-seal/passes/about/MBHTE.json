@@ -1,0 +1,65 @@
+{
+ "acronym": "MBHTE",
+ "page": "https://mbhte.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 5 page(s), found three ways (the links in its home page’s HTML, 8 candidates; its sitemap, 10; its home page as a browser shows it, 8), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mbhte.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — Mandate",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/mandate-and-functions/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Vision and Mission",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/vision-mission-core-values/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://mbhte.bangsamoro.gov.ph/about-mbhte/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Directory",
+     "url": "https://mbhte.bangsamoro.gov.ph/contact/directory/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Officials — Office of the Minister",
+     "url": "https://mbhte.bangsamoro.gov.ph/contact/office-of-the-minister/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

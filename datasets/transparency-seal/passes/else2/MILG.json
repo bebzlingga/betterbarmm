@@ -1,0 +1,116 @@
+{
+ "acronym": "MILG",
+ "page": "https://www.milgbarmm.com/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Next.js site; no sitemap or robots.txt (404) and no site search. Menus read from the site's own navigation API: Issuances (Joint Circulars, Memorandum Circulars, Bid Opportunities, Legal Opinion, Advisories), Resources (Accomplishments, Resources & Downloads, Downloadable Forms, BFAR), News & Events. The Transparency Seal link (header/footer badge → /transparency-seal) shows \"The page you are looking for is under construction\" (HTTP 404); /facts-and-figures, /leagues and /local-officials are the same. Not listed: Resources › Downloadable Forms (SEAL nomination form, PDS and guide, work experience sheet). The footer's Citizen's Charter 'Download now' link is dead (404: \"This document is currently unavailable\").",
+ "sections": [
+  {
+   "key": "II",
+   "title": "Resources › Accomplishments",
+   "url": "https://www.milgbarmm.com/resources/accomplishments",
+   "pending": false,
+   "documents": [
+    {
+     "label": "FY 2025 MILG Accomplishment Report (published Aug 25, 2026)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FFY%25202025%2520MILG%2520Accomplishment%2520Rreport_HQ0Fcv_3p1dzi.pdf",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "FY 2019-2023 Accomplishment Report (published Aug 19, 2026)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2F2019-2023%2520Accomplishment%2520Report_k17MBG_pFJiw8.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "FY 2023 Annual Accomplishment Report (published Aug 05, 2025)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FAccomplishments%2FFY%25202023%2520MILG%2520Annual%2520Accomplishment%2520Report-compressed_Lr00Os.pdf",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "FY 2024 Annual Accomplishment Report (published Aug 05, 2025)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FAccomplishments%2FFY%25202024%2520MILG%2520Annual%2520Accomplishment%2520Report%2520Compressed_5PPOHR.pdf",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "Each title opens a third-party viewer (paginis.vercel.app) wrapping the milgbarmm.com/api/document URL given here."
+  },
+  {
+   "key": "II",
+   "title": "Resources › BFAR",
+   "url": "https://www.milgbarmm.com/resources/bfar",
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFAR 3RD QUARTER FY 2026 (published Nov 25, 2026)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFAR 3RD QUARTER EXTENDED FY 2025 (published Nov 25, 2026)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025 (published Nov 25, 2026)",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    }
+   ],
+   "note": "\"3 Bfar\". The two FY 2025 bundles say \"3RD QUARTER\" without the year of the quarter (scans, no text layer), so asOf is left empty."
+  },
+  {
+   "key": "other",
+   "title": "Resources › Resources & Downloads",
+   "url": "https://www.milgbarmm.com/resources/resources-downloads",
+   "pending": false,
+   "documents": [],
+   "note": "\"No documents found\"."
+  },
+  {
+   "key": "V",
+   "title": "Issuances › Bid Opportunities",
+   "url": "https://www.milgbarmm.com/issuances/bid-opportunities",
+   "pending": false,
+   "documents": [],
+   "note": "Procurement notices only, not listed: 47 bid opportunities (ITBs, supplemental bid bulletins, postponements), posted Oct 2025 – Oct 2026 (site API total 47, 15 per page). No APP or PMR."
+  },
+  {
+   "key": "XI",
+   "title": "Footer › Citizen's Charter (\"Download now\", on every page)",
+   "url": "https://www.milgbarmm.com/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter 2019",
+     "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-app-content.s3.amazonaws.com%2FCitizen_s_Charter_2019_3d6eeeb8a8.pdf%3Fupdated_at%3D2023-01-02T04%3A31%3A25.628Z",
+     "fy": 2019,
+     "asOf": null,
+     "kind": "charter",
+     "dead": true,
+     "status": "404"
+    }
+   ]
+  }
+ ]
+}

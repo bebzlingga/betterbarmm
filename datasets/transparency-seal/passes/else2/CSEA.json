@@ -1,0 +1,89 @@
+{
+  "acronym": "CSEA",
+  "page": "https://csea.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Checked the main menu (Home, Updates, About Us dropdown, Photos and Videos, Resources, Online Services, Contact Us, Seal of Transparency), wp-sitemap.xml (30 pages), and WordPress searches for BFAR, financial report, accomplishment, annual procurement plan, procurement and report. Two report pages found. All 6 Annual Report PDFs on the Annual Report page return HTTP 404 (both their View and Download buttons point to the same dead file). The Citizen's Charter page shows the charter as an image only (the .webp answers; a second .png copy of it on the page is 404). The Resources page holds only placeholder 'Lorem ipsum' text; Forms has 2 application forms (not reports); 'Quarterly' links to cooperative statistics charts, not reports. There is no procurement page; the only procurement item is a news post (Invitation to Participate: CSEA Pre-Bidding for Vehicle Procurement).",
+  "sections": [
+    {
+      "key": "II",
+      "title": "About Us › Annual Report (Annual Reports)",
+      "url": "https://csea.bangsamoro.gov.ph/annual-report/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Annual Report 2019",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2019.pdf",
+          "fy": 2019,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        },
+        {
+          "label": "Annual Report 2020",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2020.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        },
+        {
+          "label": "Annual Report 2021",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        },
+        {
+          "label": "Annual Report 2022",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2022.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        },
+        {
+          "label": "Annual Report 2023",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2023.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        },
+        {
+          "label": "Annual Report 2024",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/annual-report-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": true
+        }
+      ]
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter (List of Frontline Services)",
+      "url": "https://csea.bangsamoro.gov.ph/citizens-charter-2/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Citizen's Charter — List of Frontline Services (image)",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/2025/03/citizens-charter.webp",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false
+        },
+        {
+          "label": "Citizen's Charter (second image copy on the page)",
+          "url": "https://csea.bangsamoro.gov.ph/wp-content/uploads/2025/03/citizens-charter.png",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": true
+        }
+      ]
+    }
+  ]
+}

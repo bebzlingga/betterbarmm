@@ -1,0 +1,149 @@
+{
+ "acronym": "MAFAR",
+ "page": "https://mafar.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Menus read: Transparency (Transparency Seal, Citizen's Charter 2024, Procurement), Issuances, Knowledge Corner (Publications, IEC Materials, MAFAR Annual Reports, Project Papers); sitemap.xml; site search (?s= returns no results for any term). No BFAR/FAR or financial-report page outside the seal page. Not listed: Knowledge Corner › Project Papers (/special-orders/: 4 Drive files, draft safeguard papers for the MAFAR R2D project — also shown as 'Issuances' on the home page); IEC Materials (no files); the RSBSA form and MAFARamadhan 2024 application form linked on every page. Drive links were not status-checked.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Transparency › CITIZEN’S CHARTER 2024 (2nd Edition)",
+   "url": "https://mafar.bangsamoro.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "CITIZEN'S CHARTER 2024 (2nd Edition) — Open PDF",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/06/CITIZENS-CHARTER-FINAL-rev01.pdf",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ],
+   "note": "The page also links the same PDF at #page=6 and #page=8 (Services, Requirements, Processing times, Fees)."
+  },
+  {
+   "key": "II",
+   "title": "Knowledge Corner › MAFAR Annual Reports",
+   "url": "https://mafar.bangsamoro.gov.ph/mafar-annual-reports/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "2023 MAFAR Accomplishment Report",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2026/annual-reports/MAFAR-Accomplishment-Report-2023.pdf?v=",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "2021 Accomplishment Report",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2026/annual-reports/MAFAR-Accomplishment-Report-2021.pdf?v=",
+     "fy": 2021,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2018 (flipbook; PDF wp-content/uploads/2024/07/Annual-Report-2018.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1039?back=%2Fmafar-annual-reports%2F",
+     "fy": 2018,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "Same list at /knowledge-corner/mafar-annual-reports/."
+  },
+  {
+   "key": "II",
+   "title": "Home › Recent Publications (home-page section)",
+   "url": "https://mafar.bangsamoro.gov.ph/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Fisheries Annual Report FY 2014 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1012?back=%2F",
+     "fy": 2014,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2015 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1027?back=%2F",
+     "fy": 2015,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2016 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1031?back=%2F",
+     "fy": 2016,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2017 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1035?back=%2F",
+     "fy": 2017,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "These four FY 2014–2017 reports appear only on the home page, not on the MAFAR Annual Reports page."
+  },
+  {
+   "key": "other",
+   "title": "Knowledge Corner › Publications",
+   "url": "https://mafar.bangsamoro.gov.ph/publications/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MAFAR BARMM Updates — 1st Semester 2025 (January–June)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2025/publications/MAFAR-BARMM-Updates-2025-1st-Semester.pdf",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "MAFAR BARMM Updates — 2nd Semester 2025 (July–December)",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2025/publications/MAFAR-BARMM-Updates-2025-2nd-Semester.pdf",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "Volume 2 - No.1 | January 2021 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1249?back=%2Fpublications%2F",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "Volume 2 - No. 4 | April 2021 (flipbook)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1255?back=%2Fpublications%2F",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    }
+   ],
+   "note": "Newsletters (\"Official publication… MAFAR BARMM Updates\"), not seal reports. Same list at /knowledge-corner/publications/."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement",
+   "url": "https://mafar.bangsamoro.gov.ph/procurement/",
+   "pending": false,
+   "documents": [],
+   "note": "Procurement notices only, not listed: \"Invitation to Bid\" table, 144 rows (140 distinct Google Drive files), dated 25 Feb 2020 – 13 May 2025. No APP, PMR or award list."
+  }
+ ]
+}

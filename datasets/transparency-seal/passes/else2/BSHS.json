@@ -1,0 +1,8 @@
+{
+  "acronym": "BSHS",
+  "page": "https://bshs.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Single-page app (Base44) for the school: menu Home, About (Vision and Mission, Core Values, History), Admissions, Academics, Contact Us, Resources (= /library: STARBOOKS and EBSCO learning resources), School Portal; sitemap.xml lists only those plus login/register, apply, exam-results, report-card (student report cards) and my-applications. No Transparency Seal, reports, financial, budget, procurement, citizen's charter or downloads page exists; the home page's Quick Links (Enrollment Guide, Scholarship Info, School Calendar, Faculty Directory, Research Portal) go nowhere ('#'), and the footer's Privacy Policy link shows 'Page Not Found'. Guessed addresses such as /transparency-seal or /procurement only return the app shell (HTTP 200 for any path), not real pages.",
+  "sections": []
+}

@@ -1,0 +1,184 @@
+{
+ "office": {
+  "acronym": "MOH",
+  "slug": "ministry-of-health",
+  "name": "Ministry of Health",
+  "site": "https://moh.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://moh.bangsamoro.gov.ph/transparency-seal/",
+ "notes": [
+  "The page lists every Transparency Seal item with year buttons (2024/2025/2026), but 35 of the buttons are placeholders linking to \"#\". Only BAR No. 1 has real files (3 Google Drive PDFs: CY 2024 annual, CY 2025 annual with extended fund, as of 2nd quarter 2026). Item VI says the ranking system is \"to be posted by October 30, 2026\" and still links to \"#\".",
+  "Home page nav 'Transparency Seal' → /transparency-seal/, as last found. Almost every 'View →' / year button on the page is a placeholder link to '#' (I: Mandate, Vision, Mission, List of Officials; II: FAR No. 1 SAAODB, Summary Report on Disbursements, FAR No. 5, Financial Plan, Annual Report for 2024/2025/2026; III: Budget 2026, Targets/MFOs/GAA Targets 2026; IV: Projects and Programs, Beneficiaries, Status of Implementation 2026; V: APP 2026; VI: ranking; VII: QMS certificate). Only the three BAR No. 1 buttons lead anywhere: Google Drive PDFs named 'BAR1- CY 2024 ANNUAL.pdf', 'BAR1- - CY 2025 ANNUAL w Extended Fund.pdf' and 'BAR1 - AS OF 2ND QUARTER 2026.pdf' (asOf taken from those file names). Office IV 'Projects, Programs and Activities' (programs, beneficiaries, status) is put under key VI; office VI ranking is key VII; office VII QMS is key X.",
+  "Checked the main menu (About MOH, News and Events, Resources, Opportunities › Procurement Activities / Job Openings, Transparency Seal), the footer, wp-sitemap.xml (pages and 3D flip books) and the site search. The home page's FOI icon links /foi, which is 404. Pages in the sitemap only: /downloads/ and /health-statistic/ are empty; /bid-bulletin/ shows 2 project titles with no file ('CONSTRUCTION OF (2) TW-STOREY NIP BUILDING (PHASE1)', 'CONSTRCTION OF IT AND KMITS SERVER ROOMUNDER 2024 QRF'). Resources also offers two plans as flip books, not listed as reports: 7 Priority Areas with Islamic Perspective and the BARMM Maternal Health Strategy Roadmap and Acceleration Plan 2026–2030 (with its presentation). The site search turns up a second, older page titled 'Transparency Seal' at /501-2/ (listed below). The current Transparency Seal page /transparency-seal/ was read separately.",
+  "Menus read: About, News, Resources, Opportunities (Procurement Activities, Job Openings), Transparency Seal; wp-sitemap (pages and 3d-flip-book); site search ?s=BFAR / financial report / accomplishment / annual procurement plan. No BFAR, financial, accomplishment-report or APP page outside the seal page. The home page's FOI icon links to /foi, which is 404 (dead). Sitemap-only pages: /downloads/ (heading only, empty), /bid-bulletin/ (two project titles, no files), /health-statistic/ (empty). Site search also finds /501-2/, an older unlinked 'Transparency Seal' page whose item list (GAA 2021–2024, BED 2 physical plans, APPs 2019–2024, contracts awarded CY 2024) is plain text with no document links except a Vision/Mission page link.",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 3 candidates; its sitemap, 0; its home page as a browser shows it, 3), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. Agency's Mandate, Vision, Mission and List of Officials (Mandate, Vision, Mission, List of Officials — all link to \"#\")",
+    "I. AGENCY'S MANDATE, VISION, MISSION AND LIST OF OFFICIALS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. Annual Financial Reports — A. For NGA/SUCs (FAR No. 1: SAAODB, Summary Report on Disbursements, BAR No. 1, FAR No. 5, Financial Plan / Detailed Statement of Current Year's Obligations, Disbursements and Unpaid Obligations); B. For GOCC/WD (Annual Report). Only BAR No. 1 has files; every other year button links to \"#\".",
+    "II. ANNUAL FINANCIAL REPORTS — A. FOR NGA/SUCS; B. FOR GOCC/WD"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2024 (BAR1- CY 2024 ANNUAL.pdf)",
+     "url": "https://drive.google.com/file/d/1jgug17fzrP8O51YeKTKhSUu0ARi6NBR5/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2025 (BAR1- - CY 2025 ANNUAL w Extended Fund.pdf)",
+     "url": "https://drive.google.com/file/d/13Wt_RpNWh2D4vRci0Wphd9-fyA4hmjXV/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2026 (BAR1 - AS OF 2ND QUARTER 2026.pdf)",
+     "url": "https://drive.google.com/file/d/1yiWaAyge9dCZMCOSImIRtc3w1QInQRsD/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. DBM Approved Budget and Targets — 2026 (Budget 2026; Targets / MFOs / GAA Targets 2026 — both link to \"#\")",
+    "III. DBM APPROVED BUDGET AND TARGETS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. Projects, Programs and Activities — Projects and Programs 2026 (links to \"#\")"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "V. Annual Procurement Plan — Annual Procurement Plan 2026 (links to \"#\")",
+    "V. ANNUAL PROCUREMENT PLAN"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VI",
+   "title": "Programs, projects, beneficiaries and their status",
+   "heading": [
+    "IV. Projects, Programs and Activities — Beneficiaries 2026; Status of Implementation 2026 (both link to \"#\")",
+    "IV. PROJECTS, PROGRAMS AND ACTIVITIES (Projects and Programs; Beneficiaries; Status of Implementation)"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "VI. System of Ranking Delivery Units and Individuals",
+    "VI. SYSTEM OF RANKING DELIVERY UNITS AND INDIVIDUALS (to be posted by October 30, 2026)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "VII. Quality Management System — View QMS Certificate (links to \"#\")",
+    "VII. QUALITY MANAGEMENT SYSTEM"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Resources › Citizen's Charter",
+    "Opportunities › Procurement Activities",
+    "Transparency Seal (older page, found by the site search, not in the menu)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter – Ministry of Health (CITIZENS-CHARTER_MOH_V1.pdf)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/10/CITIZENS-CHARTER_MOH_V1.pdf",
+     "kind": "charter",
+     "page": "https://moh.bangsamoro.gov.ph/citizens-charter/",
+     "item": "XI",
+     "seen": 2
+    },
+    {
+     "label": "7 Priority Areas with Islamic Perspective (Read Here → flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2025/10/7-PRIORITY-AREAS-MOH-WITH-ISLAMIC-PERSPECTIVE-1_compressed.pdf",
+     "kind": "ppa",
+     "page": "https://moh.bangsamoro.gov.ph/resources/",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "BARMM Maternal Health Strategy Roadmap and Acceleration Plan to End Preventable Maternal Mortalities 2026–2030 (flipbook)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/08/UNFPA-Roadmap-and-Acceleration-Plan-BARMM-MNCHN_Final-Version-2-20260626-1.pdf",
+     "kind": "other",
+     "page": "https://moh.bangsamoro.gov.ph/resources/",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "BARMM Maternal Health Strategy Roadmap and Acceleration Plan 2026–2030 — presentation (second flipbook on the same page)",
+     "url": "https://moh.bangsamoro.gov.ph/wp-content/uploads/2026/08/Presentation_UNFPA-BARMM-MNCHN-Roadmap-and-Acceleration-Plan_Final-V2-20260626-1-1.pdf",
+     "kind": "other",
+     "page": "https://moh.bangsamoro.gov.ph/resources/",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Mandate, vision and mission — Mission and Vision",
+     "url": "https://moh.bangsamoro.gov.ph/mission-and-vision/",
+     "kind": "mandate",
+     "page": "https://moh.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Chart",
+     "url": "https://moh.bangsamoro.gov.ph/organizational-chart/",
+     "kind": "structure",
+     "page": "https://moh.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

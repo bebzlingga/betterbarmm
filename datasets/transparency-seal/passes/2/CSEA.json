@@ -1,0 +1,20 @@
+{
+  "acronym": "CSEA",
+  "page": "https://csea.bangsamoro.gov.ph/seal-of-transparency/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Reached from the home page's main menu item 'Seal of Transparency'. The page (headed 'CSEA Compliance with Sec. 102 (Transparency Seal) of R.A. No. 10633 (FY 2022 General Appropriations Act)') is a shell with NO document links at all (checked in rendered DOM and raw HTML). Items I and II list their sub-items as plain unlinked text: I.A Mandates/Vision/Mission/Powers and Functions; I.B List of Officials (Board of Directors, Office of the Administrator, Deputy Administrators, Regional Officials); II.A BFAR FY 2025 with FAR No. 1 (Q1–Q4), FAR No. 1 Continuing (Q1–Q4), FAR No. 3 (2025, PHILMECH Fund), FAR No. 4 (Q1–Q4 Regular Agency Fund and Trust Receipts; PHILMECH, PCSO, PCA Q1–Q4), FAR No. 5 (Q1–Q3 Regular and Trust, Q4 Regular), FAR No. 6 (Q1–Q4; PHILMECH, PCSO, PCA Q1–Q4), FAR No. 14 (Q1–Q4), FAR No. 14 Continuing (Q1–Q4), FAR No. 18 Continuing-Regular and Current (Q1–Q4), FAR No. 2A (Q1–Q4, PCA Admin Cost, PCA Regular) — none of these is a link. Items III–XIII contain only template placeholder text ('content 3.' … 'content 13.'). Several headings are copied from the national Cooperative Development Authority's seal page ('CDA CITIZEN'S CHARTER HANDBOOK', 'COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD'). Items VI (PMR) and V (APP) both map to key V; item IX (review and compliance procedure of statements and financial disclosures) and XII (SALN) both map to key VIII.",
+  "sections": [
+    { "key": "I", "title": "I. AGENCY'S MANDATE AND FUNCTIONS; NAMES OF ITS OFFICIALS WITH THEIR POSITION AND DESIGNATION, AND CONTACT INFORMATION", "pending": false, "documents": [] },
+    { "key": "II", "title": "II. ANNUAL FINANCIAL REPORTS — A. Financial Accountability Report (BFAR), a. FY 2025", "pending": false, "documents": [] },
+    { "key": "III", "title": "III. DBM APPROVED BUDGET AND CORRESPONDING TARGETS", "pending": false, "documents": [] },
+    { "key": "VI", "title": "IV. MAJOR PROJECTS, PROGRAMS AND ACTIVITIES, BENEFICIARIES, AND STATUS OF IMPLEMENTATION", "pending": false, "documents": [] },
+    { "key": "V", "title": "V. ANNUAL PROCUREMENT PLAN; VI. PROCUREMENT MONITORING REPORT (PMR)", "pending": false, "documents": [] },
+    { "key": "X", "title": "VII. QMS ISO CERTIFICATION BY AN INTERNATIONAL CERTIFYING BODY (ICB)", "pending": false, "documents": [] },
+    { "key": "VII", "title": "VIII. SYSTEM OF RANKING DELIVERY UNITS", "pending": false, "documents": [] },
+    { "key": "VIII", "title": "IX. THE AGENCY REVIEW AND COMPLIANCE PROCEDURE OF STATEMENTS AND FINANCIAL DISCLOSURES; XII. STATEMENT OF ASSETS, LIABILITIES AND NETWORTH", "pending": false, "documents": [] },
+    { "key": "IX", "title": "X. FREEDOM OF INFORMATION (FOI)", "pending": false, "documents": [] },
+    { "key": "XI", "title": "XI. CDA CITIZEN'S CHARTER HANDBOOK", "pending": false, "documents": [] },
+    { "key": "other", "title": "XIII. COOPERATIVE DEVELOPMENT AUTHORITY - SCORE CARD", "pending": false, "documents": [] }
+  ]
+}

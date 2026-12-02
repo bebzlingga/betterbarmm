@@ -151,8 +151,12 @@ export default function RevenuePage() {
 					<p className='mt-10 border-t border-[var(--rule)] pt-5 text-[0.875rem] leading-7 text-[var(--ink-3)]'>
 						<strong className='font-semibold text-[var(--ink)]'>What is not here.</strong> Section 1 of the FY{' '}
 						{latest.year} Act says its money also comes from the region’s own taxes, fees and charges, and from earlier
-						years’ appropriations left unspent. It does not say how much of each, and the region does not publish its own
-						collections, so the gap between the last two columns above cannot be split any further.
+						years’ appropriations left unspent. It does not say how much of each. The region’s own collections appear only in
+						the Treasury’s quarterly summaries, and of those only the fourth quarter of 2024’s still opens (
+						<a href='/transparency/mfbm' className='rule-link'>
+							MFBM’s Transparency Seal
+						</a>
+						), so the gap between the last two columns above cannot be split year by year.
 					</p>
 				</div>
 			</section>

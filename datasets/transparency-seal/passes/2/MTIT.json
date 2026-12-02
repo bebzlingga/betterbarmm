@@ -1,0 +1,8 @@
+{
+  "acronym": "MTIT",
+  "page": "https://mtit.bangsamoro.gov.ph/good-governance-program/transparency-seal",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No working seal page. The home page's header badge (img 'transparency seal logo', title 'Transparency Seal') links to /good-governance-program/transparency-seal, which is HTTP 404 ('SORRY, THE PAGE YOU ARE LOOKING FOR CANNOT BE FOUND'). /transparency-seal/, /transparency/, /transparency-seal-2/ are all 404 as well. The WordPress sitemap (/wp-sitemap.xml, 58 URLs; the page list holds about-us, minister, bureaus, privacy/terms, demo and sample pages) has no transparency, seal, FOI, budget or procurement page, and the site search for 'transparency' returns only a knowledge-base Q&A about fair trade. The main menu (Home, Office Bureaus, Officials, Attached Agency, Events, Job Opportunities, About Us) has no Transparency item. The adjacent FOI badge links to foi.gov.ph requests for the national Department of Trade and Industry.",
+  "sections": []
+}

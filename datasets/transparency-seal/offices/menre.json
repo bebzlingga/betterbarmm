@@ -1,0 +1,359 @@
+{
+ "office": {
+  "acronym": "MENRE",
+  "slug": "ministry-of-environment-natural-resources-and-energy",
+  "name": "Ministry of Environment, Natural Resources and Energy",
+  "site": "https://menre.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://menre.bangsamoro.gov.ph/?page_id=122",
+ "notes": [
+  "The page (and site header) carries injected spam links to unrelated sites (escort/chat sites such as showcu.com, sanalsohbet.site, ankaraaltin.com, sincanburada.com); they are ignored and only the office’s own documents are listed. Documents are DearFlip flipbooks; the URLs given are the PDFs each flipbook loads (read from the page source). Section I’s two links (agencys-mandate-vision-mission and menre-officials) return HTTP 404. Section X \"Annual Procurement Plan\" repeats section V: its \"FY. 2020\" and \"FY.2024\" entries are the same PDFs as V’s FY-2020/FY-2024, and its \"FY.2022\" entry opens 2021.pdf, the same file as V’s FY-2021 (so no 2022 APP is actually posted). Section V also holds two notices of water permit application and two Intergovernmental Energy Board circular items that are not procurement documents. Sections IV and VI are empty headings; VII and IX say \"to be updated\". FOI links only to the national foi.gov.ph portal.",
+  "Reached from the home page menu Good Governance › Transparency Seal and the home-page seal banner, both /?page_id=122. Near the top of the page sit spam links to unrelated sites (skype show, whatsapp show, ankara escort, escort eryaman); ignored, only the office's own documents listed. Documents are dFlip flipbook viewers (no <a> link); the PDF URL is each flipbook's 'source'. Office numbering: VI = Accomplishment Report (empty), VII = Ranking, VIII = FOI, IX = MARC, X = a second Annual Procurement Plan box, merged here under V. Under V the APPs are http:// links and under X the same files are https://; merged with alsoAs. The X entry 'Annual Procurement Plan FY.2022' points to the same file (2024/07/2021.pdf) as V's 'for FY-2021', so it is kept as one entry with fy 2021. Item I's two links (/agencys-mandate-vision-mission, /menre-officials/) return 404. Item IV is text only (6 banner programs under the KRA 'Integrity of the environment and climate change adaptation and mitigation'), no documents. 'Physical and Financial Accomplishment Report FY 2025' file name says 'as of Dec2025' (label does not).",
+  "Site has no WordPress sitemap (404); pages found through the menu (About, Good Governance, Bulletin, Issuances, Online Services) and site search. Issuances (Administrative Order, Memorandum Circular, Memorandum Order, Special Order), Advisories (\"Coming Soon\") and Notices (one public-scoping notice PDF) are not reports and are not listed. A second, draft \"Transparency Seal\" page (?page_id=11541, dated 2026-06-23) holds only placeholder lorem-ipsum text; the live seal page is ?page_id=122. The home page timed out under headless Chrome (networkidle); pages were read from raw HTML and re-rendered with a load wait.",
+  "No sitemap (wp-sitemap/sitemap_index/sitemap.xml all 404); checked the main menu (Good Governance, Bulletin, Issuances, IEC Materials), home-page links and site search (BFAR, financial report, accomplishment report, annual procurement plan, transparency, citizen’s charter, budget, FOI, audit). Good Governance › Freedom of Information Manual links to foi.gov.ph. Not listed: Issuances (memoranda/orders), Bulletin › Notices (one EIA public-scoping notice), Publications (Al-Khalifa newsletter flipbook), home-page PDFs (2022 GHG Inventory for the BGC; RSOBER 2023), BSOBEA pages. Search also surfaces two unlinked draft seal pages, not listed: ?page_id=11541 “Transparency Seal” (lorem-ipsum headings I–VI, no documents) and ?page_id=11622 “MENRE Transparency Seal Compliance” (2022–2026 BFARS tabs whose Download buttons point to facebook.com and to MFBM’s own “26-FAR-As-of-June-30-2026.pdf” — template placeholders). Footer spam links ignored.",
+  "Item I from its own website: 3 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. AGENCY'S MANDATE, VISION, MISSION AND LIST OF OFFICIAL"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "A. The agency’s mandates, Vision, Mission and functions",
+     "url": "https://menre.bangsamoro.gov.ph/agencys-mandate-vision-mission",
+     "kind": "mandate",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "B. List of Officials",
+     "url": "https://menre.bangsamoro.gov.ph/menre-officials/",
+     "kind": "officials",
+     "seen": 2,
+     "dead": true
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. ANNUAL FINANCIAL REPORT"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MENRE-BARMM Financial Performance FY-2024",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2025/04/MENRE-BARMM-Financial-Performance-FY-2024-FINAL.pdf",
+     "fy": 2024,
+     "kind": "report",
+     "seen": 2
+    },
+    {
+     "label": "DAPAT-MENRE-2024",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2025/04/DAPAT-MENRE-2024-2.pdf",
+     "fy": 2024,
+     "kind": "report",
+     "seen": 2
+    },
+    {
+     "label": "Physical and Financial Accomplishment Report FY 2025",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/2025-DAPAT-Physical-Accomp-FINAL-with-SDF-as-of-Dec2025.pdf",
+     "fy": 2025,
+     "kind": "report",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. GENERAL APPROPRIATIONS ACT OF THE BANGSAMORO"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "GAAB F.Y 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/2023-GAAB.pdf",
+     "fy": 2023,
+     "kind": "gaab",
+     "seen": 2
+    },
+    {
+     "label": "GAAB F.Y 2024",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/2024-GAAB-MENRE.pdf",
+     "fy": 2024,
+     "kind": "gaab",
+     "seen": 2
+    },
+    {
+     "label": "GAAB F.Y 2025",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/2025-GAAB-MENRE.pdf",
+     "fy": 2025,
+     "kind": "gaab",
+     "seen": 2
+    },
+    {
+     "label": "GAAB F.Y 2026",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/2026-GAAB.pdf",
+     "fy": 2026,
+     "kind": "gaab",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. MAJOR PROGRAM/PROJECTS CATEGORIZED IN ACCORDANCE WITH THE FIVE KEY RESULTS AREAS UNDER E.O. NO. 43, S. 2011"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "V. ANNUAL PROCUREMENT PLAN, CONTRACTS AWARDED AND THE NAME OF CONTRACTORS/SUPPLIERS/CONSULTANTS; X. ANNUAL PROCUREMENT PLAN"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2020",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/2020.pdf",
+     "fy": 2020,
+     "kind": "app",
+     "alsoAs": [
+      "X. MENRE-BARMM Annual Procurement Plan FY. 2020"
+     ],
+     "seen": 2
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2021",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/2021.pdf",
+     "fy": 2021,
+     "kind": "app",
+     "alsoAs": [
+      "X. MENRE-BARMM Annual Procurement Plan FY.2022"
+     ],
+     "seen": 2
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2024",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/APP-2024-.pdf",
+     "fy": 2024,
+     "kind": "app",
+     "alsoAs": [
+      "X. MERNE-BARMM Annual Procurement Plan FY.2024"
+     ],
+     "seen": 2
+    },
+    {
+     "label": "Notice of Water Permit Application WPA NO. ARMM-LDS-2022-09-098",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/01/NWPA-098.pdf",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to the Public Consultation on the Intergovernmental Energy Board Circular",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/Invitation-to-the-PubCon-IEB-Joint-Circular.pdf",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Intergovernmental Energy Board (IEB) Circular on the Joint Award of Petroleum Service Contracts and Coal Operating Contracts in the BARMM",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/07/26June23_DOE-MENRE-Joint-Circular-for-Petroleum-and-Coal.pdf",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Notice of Water Permit Application WPA NO. ARMM-LDS-2022-09-055",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/01/NWPA-055.pdf",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "X. MENRE-BARMM Annual Procurement Plan FY. 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2025/04/APP-2023.pdf",
+     "fy": 2023,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "X. MENRE-BARMM Annual Procurement Plan FY. 2025",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2025/04/2025-APP-PDF.pdf",
+     "fy": 2025,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "X. Annual Procurement Plan 2026",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/06/File-2026-APP.pdf",
+     "fy": 2026,
+     "kind": "app",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "VI",
+   "title": "Programs, projects, beneficiaries and their status",
+   "heading": [
+    "VI. ACCOMPLISHMENT REPORT"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "VII. SYSTEM OF RANKING DELIVERY UNITS AND INDIVIDUALS"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "IX",
+   "title": "Freedom of Information",
+   "heading": [
+    "VIII. FREEDOM OF INFORMATION PROGRAM COMPLIANCE"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "FREEDOM OF INFORMATION (national eFOI portal)",
+     "url": "https://www.foi.gov.ph/",
+     "kind": "foi",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "IX. MANAGEMENT ACCOUNTABILITY REPORT CARD"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Good Governance › Accomplishment Reports",
+    "MENRE-BARMM Annual Procurement Plan for FY-2020 (page found by site search)",
+    "Bulletin › BAC Announcements"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2020",
+     "url": "https://drive.google.com/file/d/1ZblYGqHaMbwAK7fIV_89sXM4FDO7pT7v/view",
+     "fy": 2020,
+     "kind": "app",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2021",
+     "url": "https://drive.google.com/file/d/10XrBR-4i5q2TbrL3chxKw4rdWOKbJpEh/view",
+     "fy": 2021,
+     "kind": "app",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MENRE Physical Accomplishment Report as of September 30, 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/11/updated_AR_2023_asofseptember2023_3rdquarter-1.pptx",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "report",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MENRE Financial Accomplishment Report as of June 16, 2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2023/08/2023-BG-STATUS-AS-OF-JUNE-16-2023.pptx",
+     "fy": 2023,
+     "asOf": "2023-06-16",
+     "kind": "report",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2022-2023",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2024/06/DAPAT-MENRE-2024.pptx",
+     "fy": 2023,
+     "kind": "report",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MENRE-BARMM Directives, Accomplishment and Performance Assessment Tracking (DAPAT) 2024",
+     "url": "https://onedrive.live.com/edit?id=7459059321925228!85733&resid=7459059321925228!85733&ithint=file%2cpptx&authkey=!AK0bPe1NqrPiUyo&wdo=2&cid=7459059321925228",
+     "fy": 2024,
+     "kind": "report",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 1
+    },
+    {
+     "label": "MENRE-BARMM Annual Procurement Plan for FY-2024",
+     "url": "https://drive.google.com/file/d/1EvsmrgTZJZlvpeWDnMoVfgmywJZyBg7j/view",
+     "fy": 2024,
+     "kind": "app",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=5474",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Al-Khalifa, The Official Newsletter of MENRE (inaugural issue)",
+     "url": "https://menre.bangsamoro.gov.ph/wp-content/uploads/2026/10/AL-KHALIFA-MENREs-Inaugural-Newsletter.pdf",
+     "kind": "other",
+     "page": "https://menre.bangsamoro.gov.ph/?page_id=11717",
+     "item": "other",
+     "seen": 1
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate, Mission and Vision",
+     "url": "https://menre.bangsamoro.gov.ph/?page_id=770",
+     "kind": "mandate",
+     "page": "https://menre.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://menre.bangsamoro.gov.ph/?page_id=137",
+     "kind": "structure",
+     "page": "https://menre.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Directory",
+     "url": "https://menre.bangsamoro.gov.ph/?page_id=332",
+     "kind": "officials",
+     "page": "https://menre.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

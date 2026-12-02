@@ -1,0 +1,320 @@
+{
+  "acronym": "BSC",
+  "page": "https://bsc.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Home page nav and seal image both link to /transparency-seal/. The page holds only \"Budget and Financial Accountability Reports\" (all Google Drive files, all public), grouped as Current Year Appropriations F.Y. 2026, Supplemental Appropriations F.Y. 2026, Extended and Supplemental Appropriations F.Y. 2025, and Regular Appropriations F.Y. 2021–2024 (FAR No. 3-A only). No other seal items (mandate, budget, APP, PBB, SALN, FOI, charter…) are on the page. FAR No. 4 months (July–September) carry no year in their labels; asOf set only for the F.Y. 2026 current-year ones. FAR No. 2/2-A and FAR No. 3-A have no matching kind and are \"other\".",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Budget and Financial Accountability Reports",
+      "pending": false,
+      "documents": [
+        {
+          "label": "FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1QrNWdJmrcBVoza86V5i2sPie7Xw3n2vg/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-A – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances by Object of Expenditures — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1hVp8YMuXG0D9s1ti4eagj7i0h068en_v/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-B – List of Allotments — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1HDZNyG5CllTZr72Sqf-YGoB565kAcRdT/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2 – Statement of Approved Budget, Utilizations, Disbursements and Balances — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1h3zTbk9P13FzPV-KCdR_qyy-k8GYKDLT/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2-A – Statement of Approved Budget, Utilizations, Disbursements and Balances by Object of Expenditures — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1CQ0jWRblHPW_1K_F3HsmJGqVqGvWTmpR/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – July — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1lSBBGIKv5GGuxB6ADTLoMSDgtR4Ay2oh/view?usp=sharing",
+          "fy": 2026,
+          "asOf": "2026-07-31",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – August — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1Ag2z3icwMraugmFGeojRdemItoJNy3FX/view?usp=sharing",
+          "fy": 2026,
+          "asOf": "2026-08-31",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – September — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1cWPcdAy5ywntblIwuYMsKRywutIXUs2Y/view?usp=sharing",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 5 – Quarterly Report of Revenue and Other Receipts — Current Year Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1tnCcCpKBL1F0cD-4PrSCY4WgX0_upCf2/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far5",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances — Supplemental Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1lxqyD_uCamdT2cOwv0PAHoPgLRNz4HdB/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-A – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances by Object of Expenditures — Supplemental Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1ZFLm6KkSf7Rkhq-8XczpLIJn-taC6tCx/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-B – List of Allotments — Supplemental Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1_GXO10-c9_tUGZf8G8HPTViTPZ4vfG6t/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2 – Statement of Approved Budget, Utilizations, Disbursements and Balances — Supplemental Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/16E2Zsvzjfcyss7hpN2bkC9WSFWpSbzrL/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2-A – Statement of Approved Budget, Utilizations, Disbursements and Balances by Object of Expenditures — Supplemental Appropriations F.Y. 2026",
+          "url": "https://drive.google.com/file/d/1qJmXRS8H6SjfGjTl3oP0DZEO1ipXPEWy/view?usp=sharing",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1YIb98WnloVNDs3rOY8TdoweHITZQDVl1/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-A – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances by Object of Expenditures — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1aS6IJvSYTr9O9MZ-Qlfu8TqIvLpwnwlr/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-B – List of Allotments — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1cP0eeFecP0DGETfq8-eAhs-7NFglspc8/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2 – Statement of Approved Budget, Utilizations, Disbursements and Balances — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1kbdcowEo4KiekeVGbmCek8AgUG6YtCwR/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2-A – Statement of Approved Budget, Utilizations, Disbursements and Balances by Object of Expenditures — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1OlphGlfn3X008FxpAE8ttkX4coiaafS4/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1psmdiacaOEJ9bMhxqnjJsBR_4rWp64bl/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – July — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1Xus8XCUG3UVUajjhvYwz4zH5wbdsk-lu/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – August — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/19m9cEUD-hA0Uwp5ai06rXLdD-KujVCRI/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – September — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1MKYj4biE39QF3SWOm8IZ7Lk8fdvH8AhV/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 5 – Quarterly Report of Revenue and Other Receipts — Extended Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1ZOEnkricAuKhLcfF0YggtVolhpZ36ktm/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far5",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1hqrv5966Jy5CnOGfKeH0k_9aEaqjGGO2/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-A – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances by Object of Expenditures — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1SsEa4nO5Iu_ZVQgmBdtIFyLJGyjyziSe/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1a",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1-B – List of Allotments — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1OkjvlqPari6XzkTEc_S8J4MAUSqSiOKg/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far1b",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2 – Statement of Approved Budget, Utilizations, Disbursements and Balances — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1IxuTw1QZzNLiboD-cCiisDm5EHvFOfP3/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 2-A – Statement of Approved Budget, Utilizations, Disbursements and Balances by Object of Expenditures — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1XbSG5IA1ePtkY9dyXUZZJ7wrXyUt64g3/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1d0lc3x0xdPVJQjJ1YZUd4wOTXd5caHjF/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – July — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1p9k85lFx-8nGw1iOIA8rb78RaVSxD3Cp/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – August — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1Js5qH5VKQMPkQzGeJNabEYSTTmm6ahIJ/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 4 – Monthly Report of Disbursements – September — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1svXMaCd-PpVyqZvxQmtmp3wZP3nrlemn/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 5 – Quarterly Report of Revenue and Other Receipts — Supplemental Appropriations F.Y. 2025",
+          "url": "https://drive.google.com/file/d/1oCMzCJVaLYF2D6MWBMXeyINdWvdim4GP/view?usp=sharing",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "far5",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Regular Appropriations F.Y. 2024",
+          "url": "https://drive.google.com/file/d/10DSjV3Ks3qcfAGcn27yESzxGHVFQB20x/view?usp=sharing",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Regular Appropriations F.Y. 2023",
+          "url": "https://drive.google.com/file/d/1iostRkHCQUAuMpq-Qd4XqE6AL78Fe73k/view?usp=sharing",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Regular Appropriations F.Y. 2022",
+          "url": "https://drive.google.com/file/d/162PdHaJWwRlTeP7OYva6VbUYRYXP5KtR/view?usp=sharing",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 3-A – Summary of Prior Year's Unpaid Obligations, Disbursements and Balances — Regular Appropriations F.Y. 2021",
+          "url": "https://drive.google.com/file/d/1frvjlNmhxDh_NmXoNaBzG18_9k-nTis3/view?usp=sharing",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ]
+    }
+  ]
+}

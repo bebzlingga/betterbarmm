@@ -1,0 +1,98 @@
+{
+ "office": {
+  "acronym": "MOLE",
+  "slug": "ministry-of-labor-and-employment",
+  "name": "Ministry of Labor and Employment",
+  "site": "https://mole.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mole.bangsamoro.gov.ph/transparency-seal-2/",
+ "notes": [
+  "The page loads (HTTP 200) but is empty: its content area holds only a share button, in the served HTML and after rendering in headless Chrome (no tabs, scripts or embeds that build content). The older https://mole.bangsamoro.gov.ph/transparency-seal/ (also reached from /transparency) is empty in the same way, and the sidebar \"Transparency Seal\" banner links to \"#\". The site’s REST API refuses anonymous requests, so no hidden content could be checked. No seal documents are published; the site has separate pages such as /reports/, /vision-mission-and-mandate/, /officials/ and /invitation-to-bid/ that are not linked from the seal page and are not listed here.",
+  "Main menu Transparency › Transparency Seal points to /transparency-seal-2/ (published and last modified 2023-09-02). The page has no content at all: only a share button; same in raw HTML and rendered with JavaScript. An older /transparency-seal/ (2023-08-18) also answers 200 and is equally empty. The sidebar seal image links to '#'. No documents.",
+  "Menu Transparency has Transparency Seal, Reports, Publications and BAC Page; only the Procurement page (main menu) has documents. Downloadable Forms, Wage Orders, Pay Rules, IRR, Guidelines and Advisories are forms and issuances, not reports. Site search for BFAR, financial report, accomplishment report, annual procurement plan and citizen charter found nothing relevant. No citizen's charter or APP anywhere on the site.",
+  "Checked main menu (About Us, Issuances, Programs, News, Resources), footer, sitemap_index.xml (72 pages, 100 download packages) and site search (BFAR, financial report, accomplishment report, procurement monitoring, annual procurement plan, citizen’s charter). Transparency Seal (/transparency-seal-2/) not re-listed; an older /transparency-seal/ page is empty. GAD and Newsletter pages are empty. Download-package pages (/download/…) are WP Download Manager pages whose button fetches the file.",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 3 candidates; its sitemap, 6; its home page as a browser shows it, 3), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Procurement (menu; page /invitation-to-bid-2/)",
+    "Transparency › Reports (/reports-2/)",
+    "Publications (/publications-2/)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2026)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2026-2/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "procurement",
+     "page": "https://mole.bangsamoro.gov.ph/invitation-to-bid-2/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2026)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2026/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "procurement",
+     "page": "https://mole.bangsamoro.gov.ph/invitation-to-bid-2/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MOLE-BARMM-PROCURMENT MONITORING REPORT (2ND SEM 2025)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurment-monitoring-report-2nd-sem-2025/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "procurement",
+     "page": "https://mole.bangsamoro.gov.ph/invitation-to-bid-2/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MOLE-BARMM Procurement Monitoring Report (2nd Sem 2024)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-2nd-sem-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "procurement",
+     "page": "https://mole.bangsamoro.gov.ph/invitation-to-bid-2/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2025)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2025/",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "procurement",
+     "page": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2025/",
+     "item": "V",
+     "seen": 1
+    },
+    {
+     "label": "Mandate, vision and mission — Vision, Mission and Mandate",
+     "url": "https://mole.bangsamoro.gov.ph/vision-mission-and-mandate/",
+     "kind": "mandate",
+     "page": "https://mole.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Officials",
+     "url": "https://mole.bangsamoro.gov.ph/officials/",
+     "kind": "officials",
+     "page": "https://mole.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "BDI",
+  "page": "https://bdi.bangsamoro.gov.ph/maintenance",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Site down for maintenance: every path (home, /transparency-seal/, /transparency/, /transparency-seal-2/, /sitemap.xml, /?s=…) redirects to /maintenance (title 'Maintenance Mode'), which reads only \"We'll be back soon! Our website is currently undergoing scheduled maintenance to improve your experience. We'll be back online shortly.\" with no links. No navigation or seal page could be seen.",
+  "sections": []
+}

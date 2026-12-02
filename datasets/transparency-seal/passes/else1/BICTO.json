@@ -1,0 +1,54 @@
+{
+  "acronym": "BICTO",
+  "page": "https://bicto.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Menus and the site's own Sitemap page (/pages/sitemap.html, 'Last updated: July 7, 2026') checked: About Us (Mandate, Powers and Functions; Mission and Vision; Organizational Structure; Executive Director's Corner; Citizen's Charter), Programs & Services, News & Events, Resources (ICT Policies, Publications, Data & Statistics, Procurement, Forms, GAD Corner), Transparency Seal. Resources › Publications lists 2 issues of 'TECHronicle', described as 'BICTO's quarterly accomplishment report': 2nd Quarter 2025 (PDF on cdnc.heyzine.com, 200) and 1st Quarter 2025 (heyzine flipbook, 200). Resources › Procurement, Data & Statistics, ICT Policies and Forms each read 'This page is still being updated'. About Us › Citizen's Charter reads 'To Be Updated — The BICTO Citizen's Charter is currently being prepared.' GAD Corner has no documents (its 'GAD Budget' link goes to the seal page). The Transparency Seal page was read separately.",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Resources › Publications (TECHronicle — Quarterly Accomplishment Report)",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/publications.html",
+      "pending": false,
+      "documents": [
+        {
+          "label": "TECHronicle — 2nd Quarter 2025 (quarterly accomplishment report, PDF)",
+          "url": "https://cdnc.heyzine.com/files/uploaded/349446d06f0e16a07be0c8e9affcca460c5e4f6f.pdf",
+          "fy": 2025,
+          "asOf": "2025-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "TECHronicle — 1st Quarter 2025 (quarterly accomplishment report, flipbook)",
+          "url": "https://heyzine.com/flip-book/2dd28db917.html#page/1",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "V",
+      "title": "Resources › Procurement",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/procurement.html",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/citizens-charter.html",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Resources › Data & Statistics",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/data-statistics.html",
+      "pending": true,
+      "documents": []
+    }
+  ]
+}

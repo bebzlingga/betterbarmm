@@ -1,0 +1,33 @@
+{
+  "acronym": "BHRC",
+  "page": "https://bhrc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Checked main menu, footer, wp-sitemap (25 pages) and site search (report, financial, procurement, accomplishment). Transparency Seal page was read separately. Publications holds DearFlip flipbooks in two groups: 'BHRC Guidelines' (5: Rules of Procedure, Witness Protection Program, Children Ombud, GAD Ombud, Financial and Legal Assistance) and 'BHRC Reports' (5). Of the reports only the Annual Accomplishment Report 2024 is an office report; the other 4 are thematic publications not listed here (Awang: Human Rights Landscape of the Bangsamoro Beyond the Bangsamoro; Democracy in the Bangsamoro: Special Monitoring Report on Electoral Processes in the BARMM; Towards Inclusive Development: Gender and Human Rights in the Bangsamoro; Rahma: Humanity Behind Bars). Services and 'This page is under construction' pages are empty. No procurement, BFAR or downloads page.",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Publications › BHRC Reports",
+      "url": "https://bhrc.bangsamoro.gov.ph/publications/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "BHRC Reports — BHRC Annual Accomplishment Report 2024 (flipbook; \"Executive Summary (About the Report)\")",
+          "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/BHRC-ANNUAL-ACCOMPLISHMENT-REPORT-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter",
+      "url": "https://bhrc.bangsamoro.gov.ph/citizens-charter/",
+      "pending": false,
+      "note": "Page carries only its title 'CITIZEN'S CHARTER'; no document, flipbook or link (checked rendered page and raw HTML).",
+      "documents": []
+    }
+  ]
+}

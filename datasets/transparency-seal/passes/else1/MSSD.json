@@ -1,0 +1,668 @@
+{
+ "acronym": "MSSD",
+ "page": "https://mssd.barmm.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked the main menu (Transparency › Citizen's Charter / Procurement (9 pages) / Financial Reports › Annual Financial Statements and Budget and Financial Accountability Reports (BFARS) / Transparency Seal; Resources › Athar, ILMO, BDMS, GAD Corner), the home page, Yoast sitemaps (pages, WPDM packages and categories) and the site search. Documents are WP Download Manager packages, listed by their package page (/download/<slug>/). Dates in the procurement counts are the packages' own dates. Not listed: Resources › Athar (a governance-framework publication shown as a heyzine flip book); Resources › GAD Corner (/12122-2/) is empty; /finance/ (sitemap only) is empty. WPDM category archives (/download-category/…) add nothing beyond the pages below except a 'SAMPLE MSSD FINANCIAL REPORT' (categories annual-financial-statements, fy-2023) and a 'test' package, which no page links. The Transparency Seal page /transparency-seal/ (also served at /transparency/) was read separately.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Transparency › Citizen's Charter",
+   "url": "https://mssd.barmm.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MSSD Citizen's Charter (posted as 9 page images, no PDF)",
+     "url": "https://mssd.barmm.gov.ph/citizens-charter/",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Annual Procurement Plan",
+   "url": "https://mssd.barmm.gov.ph/annual-procurement-plan/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026 rev.3 -10.1.26 (2026 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-rev-3-10-1-26/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026 rev.2 -5.18.26 (2026 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-rev-2-5-18-26/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026-4.14.26 (2026 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-4-14-26/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Annual-Procurement-Plan-Non-CSE-FY-2025-2nd-Semester (2026 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/annual-procurement-plan-non-cse-fy-2025-2nd-semester/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Annual-Procurement-Plan-Non-CSE-FY-2026-Final-01.12.26 (2026 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/annual-procurement-plan-non-cse-fy-2026-final-01-12-26/",
+     "fy": 2026,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP_04 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app_04/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP_05 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app_05/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-3 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-3/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "SUPPLEMENTAL-APP-NON-CSE_MSSD-BARMM-FY-2025_FIRST-SEMESTER (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse_mssd-barmm-fy-2025_first-semester/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "02.-SUPPLEMENTAL-APP-NON-CSE-NO.-02_MSSD-BARMM-FY-2025 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/02-supplemental-app-non-cse-no-02_mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "01. SUPPLEMENTAL APP NON-CSE NO. 01_MSSD BARMM FY 2025 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/01-supplemental-app-non-cse-no-01_mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "01.-APP-NON-CSE_MSSD-BARMM-FY-2025-RA-11469 (2025 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/01-app-non-cse_mssd-barmm-fy-2025-ra-11469/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "SUPPLEMENTAL APP NON-CSE NO. 08_MSSD-BARMM FY 2024 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-08_mssd-barmm-fy-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-07-FY-2024 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-07-fy-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-06-FY-2024 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-06-fy-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-05-FY-2024 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-05-fy-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-04-FY-2024 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-04-fy-2024/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-03 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-03/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-02 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-02/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-1 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-1/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP-NON-CSE_MSSD-BARMM-FY-2024-RA-11469 (2024 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse_mssd-barmm-fy-2024-ra-11469/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "08.-SUPPLEMENTAL-APP-NON-CSE-NO.-05_MSSD-BARMM-FY-2023 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/08-supplemental-app-non-cse-no-05_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "07.-SUPPLEMENTAL-APP-NON-CSE-NO.-04_MSSD-BARMM-FY-2023 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/07-supplemental-app-non-cse-no-04_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "INDICATIVE-APP_2023-MSSD-BARMM (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/indicative-app_2023-mssd-barmm/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "06. SUPPLEMENTAL-APP-NON-CSE-NO.-03_MSSD-BARMM-FY-2023 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-03_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "05. SUPPLEMENTAL-APP-NON-CSE-NO.-02_MSSD-BARMM-FY-2023 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-02_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "04.-SUPPLMENTAL-APP-NON-CSE-NO.-01_MSSD-BARMM-FY-2023 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/04-supplmental-app-non-cse-no-01_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "03.-REVISED-APP-NON-CSE_MSSD-BARMM-FY-2023-RA-11469 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/03-revised-app-non-cse_mssd-barmm-fy-2023-ra-11469/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "NEW-APP-NON-CSE_MSSD-BARMM-FY-2023-RA-11469 (2023 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/new-app-non-cse_mssd-barmm-fy-2023-ra-11469/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP-NON-CSE-SECOND-SEMESTER-2022_MSSD_BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-second-semester-2022_mssd_barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "07.-SUPPLEMENTAL-APP-NON-CSE-NO.-07-FY-2022_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/07-supplemental-app-non-cse-no-07-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "06.-SUPPLEMENTAL-APP-NON-CSE-NO.-06-FY-2022_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/06-supplemental-app-non-cse-no-06-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "101722-SUPPLEMENTAL-APP-NO.-5_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/101722-supplemental-app-no-5_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "04.-SUPPLEMENTAL-NO.-04-APP-NON-CSE-FY-2022_MSSD-BARMM-with-COA (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/04-supplemental-no-04-app-non-cse-fy-2022_mssd-barmm-with-coa/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "03.-SUPPLEMENTAL-NO.-03-APP-NON-CSE-FY-2022_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/03-supplemental-no-03-app-non-cse-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-No.-02_APP-FY-2022_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-no-02_app-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "Supplemental-No.-01_APP-FY-2022_MSSD-BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-no-01_app-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP-NON-CSE-2022_MSSD_BARMM (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-2022_mssd_barmm/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "MSSD_APP-NON-CSE-2022_REVISED (2022 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/mssd_app-non-cse-2022_revised/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP-NON-CSE-2021_MSS_BARMM (2021 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-2021_mss_barmm/",
+     "fy": 2021,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    },
+    {
+     "label": "APP-NON-CSE_MSSD-BARMM-2021_2ND-SEM (2021 Annual Procurement Plan)",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse_mssd-barmm-2021_2nd-sem/",
+     "fy": 2021,
+     "asOf": null,
+     "kind": "app",
+     "dead": false
+    }
+   ],
+   "note": "41 APPs and supplemental APPs under year headings 2021–2026, dated 11 Aug 2022 – 1 Oct 2026. 'Annual-Procurement-Plan-Non-CSE-FY-2025-2nd-Semester' sits under the 2026 heading (fy taken from its name)."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Request for Quotation",
+   "url": "https://mssd.barmm.gov.ph/request-for-quotation/",
+   "pending": false,
+   "documents": [],
+   "note": "37 requests for quotation, dated 8 Nov 2022 – 27 May 2025; by heading: 2025 Request for Quotation: 2; 2023 Request for Quotation: 31; 2022 Request for Quotation: 4."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Notices of Bids",
+   "url": "https://mssd.barmm.gov.ph/notices-of-bids/",
+   "pending": false,
+   "documents": [],
+   "note": "13 notices of bids, dated 11 Aug 2022 – 19 Sep 2023; by heading: 2023 Notice of Bids: 1; 2022 Notice of Bids: 12."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Invitation to Bid",
+   "url": "https://mssd.barmm.gov.ph/invitation-to-bid/",
+   "pending": false,
+   "documents": [],
+   "note": "67 invitations to bid, dated 11 Aug 2022 – 15 Dec 2025; by heading: 2025 Invitation to Bid: 13; 2024 Invitation to Bid: 2; 2023 Invitation to Bid: 12; 2022 Invitation to Bid: 22; 2021 Invitation to Bid: 13; 2020 Invitation to Bid: 5."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Bidding Documents",
+   "url": "https://mssd.barmm.gov.ph/bidding-documents/",
+   "pending": false,
+   "documents": [],
+   "note": "148 bidding documents, dated 11 Aug 2022 – 20 Nov 2026; by heading: 2026 Bidding Documents: 33; 2025 Bidding Documents: 34; 2024 Bidding Documents: 44; 2023 Bidding Documents: 16; 2021 Bidding Documents: 17; 2020 Bidding Documents: 4."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Bidding Checklist",
+   "url": "https://mssd.barmm.gov.ph/bidding-checklist/",
+   "pending": false,
+   "documents": [],
+   "note": "2 checklists, dated 11 Aug 2022 – 20 Oct 2022; by heading: 2025 Notice of Bids: 2. Both are blank checklists (technical/financial components; bidding documents requirements), dated 2022, under a heading '2025 Notice of Bids'."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Negotiated Procurement under Sagip Saka",
+   "url": "https://mssd.barmm.gov.ph/negotiated-procurement-under-sagip-saka/",
+   "pending": false,
+   "documents": [],
+   "note": "24 documents, dated 2 Jun 2026 – 29 Jul 2026; by heading: 2026 Negotiated Procurement under Sagip Saka Documents: 16; 2026 Awarding and Contract Implementation Documents: 8."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Negotiated Procurement Under Two-failed Biddings",
+   "url": "https://mssd.barmm.gov.ph/negotiated-procurement-under-two-failed-biddings/",
+   "pending": false,
+   "documents": [],
+   "note": "14 documents, dated 11 Aug 2021 – 31 Oct 2024; by heading: 2024 Documents: 1; 2023 Documents: 2; 2022 Documents: 1; 2021 Documents: 6; 2020 Documents: 4."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Supplemental Bid Bulletin",
+   "url": "https://mssd.barmm.gov.ph/supplemental-bid-bulletin/",
+   "pending": false,
+   "documents": [],
+   "note": "75 bulletins, dated 11 Aug 2022 – 8 Jul 2026; by heading: 2026 Supplemental Bid Bulletin: 9; 2025 Supplemental Bid Bulletin: 20; 2024 Supplemental Bid Bulletin: 12; 2023 Supplemental Bid Bulletin: 9; 2022 Supplemental Bid Bulletin: 16; 2021 Supplemental Bid Bulletin: 9."
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement › Notice of Award",
+   "url": "https://mssd.barmm.gov.ph/notice-of-award/",
+   "pending": false,
+   "documents": [],
+   "note": "14 notices of award, dated 20 Oct 2022 – 20 Oct 2022; by heading: 2022 Notice of Award: 14."
+  },
+  {
+   "key": "II",
+   "title": "Transparency › Financial Reports › Annual Financial Statements",
+   "url": "https://mssd.barmm.gov.ph/annual-financial-reports/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MSSD 2025 Annual Financial Reports (Fiscal Year 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-2025-annual-financial-report/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "fs",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "II",
+   "title": "Transparency › Financial Reports › Budget and Financial Accountability Reports (BFARS)",
+   "url": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "2026 General Appropriations Act – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-1st-quarter/",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 General Appropriations Act CA – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2026 General Appropriations Act – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-2nd-quarter/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 General Appropriations Act CA – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 GAAB BFARS (1st Quarter) (Fiscal Year 2025 BFARS › First Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 GAAB BFARS (2nd Quarter) (Fiscal Year 2025 BFARS › Second Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 GAAB BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-3rd-quarter/",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 Supplemental Funds BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Supplementary Report for Contingent Fund (ERP) (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-erp-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "Supplementary Report for Contingent Fund (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2025 GAAB BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (1st Quarter) (Fiscal Year 2024 BFARS › First Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-1st-quarter/",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (2nd Quarter) (Fiscal Year 2024 BFARS › Second Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-2nd-quarter/",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (3rd Quarter) (Fiscal Year 2024 BFARS › Third Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": "2024-09-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (4th Quarter) (Fiscal Year 2024 BFARS › Fourth Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    }
+   ],
+   "note": "Tabs Fiscal Year 2026 … 2020, each with quarter sub-tabs. Filled: FY 2026 Q1–Q2 (GAA 2026 plus 2025 continuing and supplemental funds), FY 2025 Q1–Q4, FY 2024 Q1–Q4. Empty: FY 2026 Q3–Q4 and every quarter of FY 2020–2023. asOf is the quarter tab's end, except the two 'Supplementary Report for Contingent Fund (ao Dec 2024)' (31 Dec 2024, as their names say); fy is the year in each file's name."
+  },
+  {
+   "key": "II",
+   "title": "Home › Accomplishment Reports",
+   "url": "https://mssd.barmm.gov.ph/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "2025 MSSD Annual Accomplishment Report",
+     "url": "https://mssd.barmm.gov.ph/download/2025-mssd-annual-accomplishment-report/",
+     "fy": 2025,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "2024-MSSD-Annual-Accomplishment-Report",
+     "url": "https://mssd.barmm.gov.ph/download/2024-mssd-annual-accomplishment-report/",
+     "fy": 2024,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "2023-MSSD-Annual-Accomplishment-Report",
+     "url": "https://mssd.barmm.gov.ph/download/2023-mssd-annual-accomplishment-report-pdf/",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "2022-MSSD-Annual-Accomplishment-Report",
+     "url": "https://mssd.barmm.gov.ph/download/2022-mssd-annual-accomplishment-report-pdf/",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "A block on the home page; the same 4 packages are in the WPDM category 'annual-accomplishment-reports'."
+  },
+  {
+   "key": "II",
+   "title": "Monthly & Quarterly Reports (in the sitemap, not in the menu)",
+   "url": "https://mssd.barmm.gov.ph/monthly-quarterly-reports/",
+   "pending": false,
+   "documents": [],
+   "note": "The page has a title and nothing else."
+  },
+  {
+   "key": "II",
+   "title": "Financial Reports (in the sitemap, not in the menu)",
+   "url": "https://mssd.barmm.gov.ph/financial-reports/",
+   "pending": false,
+   "documents": [],
+   "note": "Titled 'Financial Reports', but its 2 packages are requests for quotation (food for birth registration in Cotabato City, 27 May 2025; storage boxes, 7 May 2025), not reports."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "office": {
+  "acronym": "BICTO",
+  "slug": "bangsamoro-information-and-communications-technology-office",
+  "name": "Bangsamoro Information and Communications Technology Office",
+  "site": "https://bicto.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bicto.bangsamoro.gov.ph/pages/transparency-seal",
+ "notes": [
+  "Static page (no JS-built content). 'Financial Documents' is a year accordion — FY 2026 ('Current Year'), FY 2025 and FY 2024 (both tagged 'To be uploaded') — each with the same 8 categories, and all 24 slots read 'No document uploaded yet.' No document links anywhere on the page. Mandate, mission/vision, citizen's charter and procurement exist as separate site pages (in the nav) but the seal page does not list them.",
+  "Reached from the home page's 'TRANSPARENCY SEAL' main-menu item and the seal badge (/pages/transparency-seal.html; the browser ends on /pages/transparency-seal). The page has no documents at all: under 'FINANCIAL DOCUMENTS' it shows FY 2026 (CURRENT YEAR), FY 2025 (TO BE UPLOADED) and FY 2024 (TO BE UPLOADED), each with the same 8 cards — Annual Procurement Plan (APP), Budget Execution Documents (BED), Budget Accountability Reports (BAR), Statement of Allotments, Obligations & Balances (SAOB), Quarterly Physical Report of Operations, Gender & Development (GAD) Budget, Statement of Assets, Liabilities & Net Worth (SALN), COA Annual Audit Report — and every card reads 'No document uploaded yet.' (static HTML, no script loads documents). The page's heading still reads 'DBM Compliance with Sec. 91 (Transparency Seal) R.A. No. 10633 (General Appropriations Act FY 2014)'. It has no mandate/officials, PBB, FOI, citizen's charter or AAPSI items (mandate, citizen's charter and similar pages exist elsewhere in the site's ABOUT US menu but are not on the seal page).",
+  "Menus and the site's own Sitemap page (/pages/sitemap.html, 'Last updated: July 7, 2026') checked: About Us (Mandate, Powers and Functions; Mission and Vision; Organizational Structure; Executive Director's Corner; Citizen's Charter), Programs & Services, News & Events, Resources (ICT Policies, Publications, Data & Statistics, Procurement, Forms, GAD Corner), Transparency Seal. Resources › Publications lists 2 issues of 'TECHronicle', described as 'BICTO's quarterly accomplishment report': 2nd Quarter 2025 (PDF on cdnc.heyzine.com, 200) and 1st Quarter 2025 (heyzine flipbook, 200). Resources › Procurement, Data & Statistics, ICT Policies and Forms each read 'This page is still being updated'. About Us › Citizen's Charter reads 'To Be Updated — The BICTO Citizen's Charter is currently being prepared.' GAD Corner has no documents (its 'GAD Budget' link goes to the seal page). The Transparency Seal page was read separately.",
+  "Static site (pages/*.html redirect to extensionless addresses). Checked the main menu (About Us, Programs & Services, ICT Policies, Resources: Publications / Data & Statistics / Procurement / Forms / GAD Corner, Careers, Contact Us, Transparency Seal), sitemap.xml and the site's own Sitemap page. Only Publications carries documents: 2 TECHronicle quarterly accomplishment reports, both hosted on heyzine.com (the 2nd-quarter PDF answers 200; the 1st-quarter one is a heyzine flipbook page, answers 200). Procurement, Data & Statistics, Forms and ICT Policies each say 'This page is still being updated'; the Citizen's Charter page says 'To Be Updated'; the GAD Corner's GAD Documents (GAD Plan and Budget, GAD Accomplishment Report, Estado ni Juana Report for FY 2026; GPB and GAD AR for FY 2025) all say 'To be uploaded'. The Transparency Seal page (not relisted) shows FY 2024–2026 headings all 'No document uploaded yet.'",
+  "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 11 candidates; its sitemap, 4; its home page as a browser shows it, 11), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "Financial Documents — Budget Accountability Reports (BAR) (Quarterly Reports); Statement of Allotments, Obligations & Balances (SAOB) (Monthly Reports); Quarterly Physical Report of Operations (Performance & Delivery); COA Annual Audit Report, FY 2024–2026: 'No document uploaded yet.'",
+    "FINANCIAL DOCUMENTS — Budget Accountability Reports (BAR); Statement of Allotments, Obligations & Balances (SAOB); Quarterly Physical Report of Operations; COA Annual Audit Report (FY 2026, FY 2025, FY 2024)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "Financial Documents — Budget Execution Documents (BED) (Physical & Financial Plans), FY 2024–2026: 'No document uploaded yet.'",
+    "FINANCIAL DOCUMENTS — Budget Execution Documents (BED): Physical & Financial Plans (FY 2026, FY 2025, FY 2024)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "Financial Documents — Annual Procurement Plan (APP) (Per RA 9184 & GPPB Guidelines), FY 2024–2026: 'No document uploaded yet.'",
+    "FINANCIAL DOCUMENTS — Annual Procurement Plan (APP): Per RA 9184 & GPPB Guidelines (FY 2026, FY 2025, FY 2024)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "VIII",
+   "title": "Review of statements of assets and financial disclosures",
+   "heading": [
+    "Financial Documents — Statement of Assets, Liabilities & Net Worth (SALN) (Per RA 6713), FY 2024–2026: 'No document uploaded yet.'",
+    "FINANCIAL DOCUMENTS — Statement of Assets, Liabilities & Net Worth (SALN): Per RA 6713 (FY 2026, FY 2025, FY 2024)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "Financial Documents — Gender & Development (GAD) Budget (Per PCW Circular), FY 2024–2026: 'No document uploaded yet.'",
+    "FINANCIAL DOCUMENTS — Gender & Development (GAD) Budget: Per PCW Circular (FY 2026, FY 2025, FY 2024)"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Resources › Publications (TECHronicle — Quarterly Accomplishment Report)",
+    "Resources › Procurement",
+    "About Us › Citizen's Charter"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "TECHronicle — 2nd Quarter 2025 (quarterly accomplishment report, PDF)",
+     "url": "https://cdnc.heyzine.com/files/uploaded/349446d06f0e16a07be0c8e9affcca460c5e4f6f.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "report",
+     "page": "https://bicto.bangsamoro.gov.ph/pages/publications.html",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "TECHronicle — 1st Quarter 2025 (quarterly accomplishment report, flipbook)",
+     "url": "https://heyzine.com/flip-book/2dd28db917.html#page/1",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "report",
+     "page": "https://bicto.bangsamoro.gov.ph/pages/publications.html",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate, Powers and Functions",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/mandate-powers-functions/",
+     "kind": "mandate",
+     "page": "https://bicto.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Mission and Vision",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/mission-vision/",
+     "kind": "mandate",
+     "page": "https://bicto.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/organizational-structure/",
+     "kind": "structure",
+     "page": "https://bicto.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Executive Director's Corner",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/executive-directors-corner/",
+     "kind": "officials",
+     "page": "https://bicto.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

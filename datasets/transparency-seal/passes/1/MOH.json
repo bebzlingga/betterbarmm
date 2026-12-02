@@ -1,0 +1,83 @@
+{
+ "acronym": "MOH",
+ "page": "https://moh.bangsamoro.gov.ph/transparency-seal/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "The page lists every Transparency Seal item with year buttons (2024/2025/2026), but 35 of the buttons are placeholders linking to \"#\". Only BAR No. 1 has real files (3 Google Drive PDFs: CY 2024 annual, CY 2025 annual with extended fund, as of 2nd quarter 2026). Item VI says the ranking system is \"to be posted by October 30, 2026\" and still links to \"#\".",
+ "sections": [
+  {
+   "key": "I",
+   "title": "I. Agency's Mandate, Vision, Mission and List of Officials (Mandate, Vision, Mission, List of Officials — all link to \"#\")",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "II",
+   "title": "II. Annual Financial Reports — A. For NGA/SUCs (FAR No. 1: SAAODB, Summary Report on Disbursements, BAR No. 1, FAR No. 5, Financial Plan / Detailed Statement of Current Year's Obligations, Disbursements and Unpaid Obligations); B. For GOCC/WD (Annual Report). Only BAR No. 1 has files; every other year button links to \"#\".",
+   "pending": false,
+   "documents": [
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2024 (BAR1- CY 2024 ANNUAL.pdf)",
+     "url": "https://drive.google.com/file/d/1jgug17fzrP8O51YeKTKhSUu0ARi6NBR5/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2025 (BAR1- - CY 2025 ANNUAL w Extended Fund.pdf)",
+     "url": "https://drive.google.com/file/d/13Wt_RpNWh2D4vRci0Wphd9-fyA4hmjXV/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "BAR No. 1: Quarterly Physical Report of Operations / Physical Plan — 2026 (BAR1 - AS OF 2ND QUARTER 2026.pdf)",
+     "url": "https://drive.google.com/file/d/1yiWaAyge9dCZMCOSImIRtc3w1QInQRsD/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "III",
+   "title": "III. DBM Approved Budget and Targets — 2026 (Budget 2026; Targets / MFOs / GAA Targets 2026 — both link to \"#\")",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "IV",
+   "title": "IV. Projects, Programs and Activities — Projects and Programs 2026 (links to \"#\")",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "VI",
+   "title": "IV. Projects, Programs and Activities — Beneficiaries 2026; Status of Implementation 2026 (both link to \"#\")",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "V. Annual Procurement Plan — Annual Procurement Plan 2026 (links to \"#\")",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "VII",
+   "title": "VI. System of Ranking Delivery Units and Individuals",
+   "pending": true,
+   "documents": [],
+   "pendingText": "System of Ranking Delivery Units and Individuals to be posted by October 30, 2026."
+  },
+  {
+   "key": "X",
+   "title": "VII. Quality Management System — View QMS Certificate (links to \"#\")",
+   "pending": false,
+   "documents": []
+  }
+ ]
+}

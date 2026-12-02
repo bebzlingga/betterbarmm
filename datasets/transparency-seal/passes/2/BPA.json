@@ -1,0 +1,8 @@
+{
+  "acronym": "BPA",
+  "page": "https://bpa.bangsamoro.gov.ph/transparency/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Site is in maintenance mode: every page, including the home page and /transparency/, shows only 'Maintenance mode is on — Site will be available soon. Thank you for your patience!' with a login box (HTTP 200), so no navigation could be followed. The site's WordPress sitemap (/wp-sitemap.xml, still public) lists a page /transparency/ (lastmod 2026-06-26) alongside /bidding-and-procurement/, /procurement/, /mandatemissionvision/, /key-officials/ and /organizational-structure/, so a Transparency page probably exists behind the maintenance screen, but it cannot be seen; its content was not read (the maintenance screen was not bypassed). /transparency-seal/ (and /transparency-seal) 301-redirects straight to an image, wp-content/uploads/2026/06/transparency-seal.png — that is the 'picture of the seal' recorded last time. /transparency-seal-2/ is 404.",
+  "sections": []
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "PARLIAMENT",
+  "page": "https://parliament.bangsamoro.gov.ph/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Not read. One plain HTTP request with a desktop browser User-Agent (http://parliament.bangsamoro.gov.ph/, redirected to https) got HTTP 403 with a 'Checking your browser...' challenge page. Per instructions, no attempt was made to get past the check.",
+  "sections": []
+}

@@ -1,0 +1,74 @@
+{
+ "acronym": "MPOS",
+ "page": "https://mpos.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 6 page(s), found three ways (the links in its home page’s HTML, 8 candidates; its sitemap, 8; its home page as a browser shows it, 8), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mpos.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — Mandate",
+     "url": "https://mpos.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Powers and Functions",
+     "url": "https://mpos.bangsamoro.gov.ph/powers-and-functions/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — About the Office",
+     "url": "https://mpos.bangsamoro.gov.ph/about-the-office/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission · Officials — About the Minister",
+     "url": "https://mpos.bangsamoro.gov.ph/about-the-minister/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Vision and Mission",
+     "url": "https://mpos.bangsamoro.gov.ph/vision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission",
+     "url": "https://mpos.bangsamoro.gov.ph/mission/",
+     "kind": "mandate",
+     "passes": [
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "acronym": "OCM",
+ "page": "https://bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "The Office of the Chief Minister's site, shared with the Bangsamoro Information Office (BIO): news, BARMM Ngayon, Radyo Bangsamoro, feature stories and the 'Resources › Newsletter' page (6 issues of the Merdeka newsletter, Dec 2022–Dec 2023, not reports, not listed) are BIO's; the report pages below are OCM's. Checked: the main menu (Officials, About Us, News, Issuances, Transparency › Procurement / Transparency Seal, Resources › Downloadable Forms / Speeches / Newsletter), the footer, page-sitemap.xml (All in One SEO) and the site search (?s=BFAR, financial report, accomplishment report, annual procurement plan, citizen's charter, transparency, annual report: only news stories, the seal page and the charter page come up). Not listed: Resources › Downloadable Forms (blank PDS, IPCR/OPCR 2025 and Standardized Documentary Checklist forms, plus an SDC transmittal Drive folder); Issuances in the menu goes to officialgazette.bangsamoro.gov.ph, and the site's own /issuances/ says 'THIS PAGE WILL BE UPDATED SOON'. Pages in the sitemap only, empty: /document-library/, /document-search/, /transparency/procurement/, /transparency/procurement/bac-minutes-of-bid-conference/, /special-programs-2/ and /gender-and-development/ ('To be updated'). The old address /transparency-seal/ loops (301 to /transparency/, which 301s back). /citizens-charter-2023/ (sitemap only) embeds the same charter PDF as the menu's charter page. The Transparency Seal page /transparency-seal-2-2/ was read separately and is not repeated here.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "About Us › Citizen's Charter (OCM Citizen's Charter)",
+   "url": "https://bangsamoro.gov.ph/citizens-charter-2023-2/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "OCM Citizen's Charter — 1st Edition 2023",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2023/08/OCM-Citizens-Charter-1st-Edition-2023.docx.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement (OCM – Bids and Awards Committee)",
+   "url": "https://bangsamoro.gov.ph/bac/",
+   "pending": false,
+   "documents": [],
+   "note": "Procurement notices in six tabs, each a FileBird document library; counts are the libraries' own 'Showing … of N files' totals, all pages read: Invitation to Bid: 106 files (uploaded Sep 2024–Oct 2026); Request for Quotation: 0 ('No attachments found'); Bid Bulletin: 85 supplemental bid bulletins (uploaded Sep 2024–Oct 2026); Invitation to a Negotiation Meeting: 26 notices (16 Sep 2024 – 31 May 2026); Announcement and Advisories: 6 notices (19 Sep 2024 – 7 Jan 2025); Notice of Award: 0. No APP, PMR or contracts on the page. The notices cover OCM's attached offices too (MRP-PMO, SDF, OOBC, Darul Ifta)."
+  },
+  {
+   "key": "V",
+   "title": "Bids and Awards Commitee (older procurement page, in the sitemap only)",
+   "url": "https://bangsamoro.gov.ph/bids-and-awards-commitee/",
+   "pending": false,
+   "documents": [],
+   "note": "An older BAC page with 17 tabs, among them 'ANNUAL PROCUREMENT PLANS AND MONITORING REPORTS', 'APPROVE CONTRACTS', 'NOTICE OF AWARD' and 'INVITATION TO BID', but every tab shows only raw shortcode text ([mdocs folder=…], [doc_library]): the document plugin behind it is gone, so no document can be opened."
+  },
+  {
+   "key": "other",
+   "title": "OCM Gender and Development Corner — OCM GAD Implementation at a glance (GAD Plan and Budget, Accomplishment Reports)",
+   "url": "https://bangsamoro.gov.ph/ocm-gender-and-development-corner/",
+   "pending": false,
+   "documents": [],
+   "note": "In the sitemap only. The 'OCM GAD Implementation at a glance' tabs (GAD Plan and Budget (GPB), Accomplishment Reports, OCM Gender Statistics, HGDG, IEC Materials, GAD Evaluation and Monitoring System) are empty. The page's only files are 5 memorandum orders creating/reconstituting the OCM GAD Focal Point System (2021–2025), not listed."
+  }
+ ]
+}

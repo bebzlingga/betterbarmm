@@ -1,0 +1,17 @@
+{
+  "acronym": "BPDA",
+  "page": "https://bpda.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "New page-builder site (Inertia); no sitemap.xml/wp-sitemap (404) and no site search. Checked the full main menu (About Us, Publications, Transparency, Online Platforms, GAD Corner, Contact Us), the footer and home-page quick links (all 'Quick Links' — Transparency, Downloads, etc. — point to '#'). Transparency › Annual Reports is the seal page (read separately); Transparency › Mandate is text only. The parent pages /transparency and /publications answer 'Page not found'; /transparency-seal and /downloads are 404. Publications › Magazine is a set of 8 Gazette issues (magazines, not reports; Gazette No. 8 page says 'This document is no longer available'). Only report-like page: GAD Corner, whose GPB slots are empty.",
+  "sections": [
+    {
+      "key": "other",
+      "title": "GAD Corner › GAD Plan and Budget (GPB) — FY 2026 (current year) and FY 2025 (archive)",
+      "url": "https://bpda.bangsamoro.gov.ph/gad-corner",
+      "pending": true,
+      "note": "Both document cards ('GAD Plan and Budget (GPB)', FY 2026 and FY 2025) carry no file and show the status 'To be uploaded'. The rest of the page is template text ('Replace the sample entries below with your office's own…').",
+      "documents": []
+    }
+  ]
+}

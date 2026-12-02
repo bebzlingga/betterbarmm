@@ -1,0 +1,25 @@
+{
+  "acronym": "DAB",
+  "page": "https://dab.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "WordPress/Elementor site with no Transparency Seal page: the home page shows the Transparency Seal logo but it links nowhere (the FOI logo beside it goes to foi.gov.ph). Checked the main menu (About DAB, DAB in Brief, Strategic Goals, FAQ, Organizational Structure, Training, Course Program, Review and Assessment, Bulletin, Contact Us), wp-sitemap.xml (36 pages) and WordPress searches for BFAR, financial report, accomplishment, annual procurement plan, transparency and report (these return only news posts, or nothing). No financial, accomplishment, budget, charter or APP document anywhere. The only document page is Procurement (/procurement/, not in the menu, found in the sitemap): 2 bidding documents. The menu's Bulletin page lists 2 Supplemental/Bid Bulletins for the same 2 procurements, but their links only point back to /bulletin/ (no file). Research says 'Since its already 2021 we are trying to update this page.'; a home-page banner links to a 'Page In Progress' page.",
+  "sections": [
+    {
+      "key": "V",
+      "title": "Procurement",
+      "url": "https://dab.bangsamoro.gov.ph/procurement/",
+      "pending": false,
+      "documents": [],
+      "note": "Procurement → 2 bidding documents (Supply and Delivery of Motor Vehicles: 1 van and 1 motorcycle; Procurement of Capital Outlay (Machineries and Equipment)), both GAAB 2023, uploaded February 2024, both PDFs answer 200."
+    },
+    {
+      "key": "V",
+      "title": "Bulletin",
+      "url": "https://dab.bangsamoro.gov.ph/bulletin/",
+      "pending": false,
+      "documents": [],
+      "note": "Bulletin → 2 Supplemental/Bid Bulletins (Procurement of Capital Outlay (Machineries and Equipment); Supply and Delivery of Motor Vehicles One Unit Van and One Unit Motorcycle), titles only, no files attached."
+    }
+  ]
+}

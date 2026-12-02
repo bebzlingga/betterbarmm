@@ -1,0 +1,102 @@
+{
+  "acronym": "OSC",
+  "page": "https://osc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Static site with no Transparency Seal page, no sitemap and no search. Menus checked: About Us (About OSC, Our Team & Structure, Partners & Agencies, Logo, Director's Corner), Activities, Articles, Media, Accomplishments (2024, 2023, 2022, 2021), Downloads. Accomplishments is the only report area: the 2024, 2023 and 2022 pages each show that year's Accomplishment Report as a run of JPEG page images, not a PDF (2024: 15 images, page 12 missing from the sequence; 2023: 27; 2022: 10, a CamScanner scan); every image answers 200. Each document's 'url' is its cover image, 'pages' lists all page images and 'onPage' the year page it sits on. The 2021 page has activity write-ups with photos only, no report, so it is not listed. Downloads holds only settler-organization certification forms/checklist (plus sectoral-election forms hidden in an HTML comment); there is no procurement, financial-report or citizen's-charter page.",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Accomplishments › 2024 / 2023 / 2022 (Year 20xx Accomplishments)",
+      "url": "https://osc.bangsamoro.gov.ph/accomplishment24.html",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Accomplishment Report, January 01, 2024 – December 31, 2024 — shown as 15 page images",
+          "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-01.jpg",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false,
+          "pages": [
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-01.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-02.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-03.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-04.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-05.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-06.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-07.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-08.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-09.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-10.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-11.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-13.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-14.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-15.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-16.jpg"
+          ],
+          "onPage": "https://osc.bangsamoro.gov.ph/accomplishment24.html"
+        },
+        {
+          "label": "Accomplishment Report, from January 01, 2023 – December 31, 2023 — shown as 27 page images",
+          "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-01.jpg",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false,
+          "pages": [
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-01.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-02.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-03.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-04.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-05.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-06.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-07.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-08.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-09.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-10.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-11.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-12.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-13.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-14.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-15.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-16.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-17.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-18.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-19.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-20.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-21.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-22.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-23.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-24.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-25.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-26.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-27.jpg"
+          ],
+          "onPage": "https://osc.bangsamoro.gov.ph/accomplishment23.html"
+        },
+        {
+          "label": "Accomplishment Report 2022 (prepared by the Planning and Management Division; scanned) — shown as 10 page images",
+          "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-0.jpg",
+          "fy": 2022,
+          "asOf": "2022-12-31",
+          "kind": "report",
+          "dead": false,
+          "pages": [
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-0.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-1.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-2.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-3.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-4.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-5.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-6.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-7.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-8.jpg",
+            "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-9.jpg"
+          ],
+          "onPage": "https://osc.bangsamoro.gov.ph/accomplishment22.html"
+        }
+      ]
+    }
+  ]
+}

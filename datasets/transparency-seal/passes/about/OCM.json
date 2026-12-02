@@ -1,0 +1,52 @@
+{
+ "acronym": "OCM",
+ "page": "https://bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Officials — Bangsamoro Key Officials",
+     "url": "https://bangsamoro.gov.ph/officials/key-officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bangsamoro.gov.ph/about-us/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Legal Basis & Mandate",
+     "url": "https://bangsamoro.gov.ph/about-us/legal-basis-mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Vision & Mission",
+     "url": "https://bangsamoro.gov.ph/about-us/vision-mission/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

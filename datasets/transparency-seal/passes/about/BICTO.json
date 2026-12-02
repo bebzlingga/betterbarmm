@@ -1,0 +1,56 @@
+{
+ "acronym": "BICTO",
+ "page": "https://bicto.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 11 candidates; its sitemap, 4; its home page as a browser shows it, 11), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://bicto.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — Mandate, Powers and Functions",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/mandate-powers-functions/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission and Vision",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/mission-vision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Executive Director's Corner",
+     "url": "https://bicto.bangsamoro.gov.ph/pages/executive-directors-corner/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

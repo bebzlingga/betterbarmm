@@ -1,0 +1,56 @@
+{
+ "acronym": "MSSD",
+ "page": "https://mssd.barmm.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 4 candidates; its sitemap, 14; its home page as a browser shows it, 4), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mssd.barmm.gov.ph/",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — About Us",
+     "url": "https://mssd.barmm.gov.ph/about-mssd/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mandate & Objectives",
+     "url": "https://mssd.barmm.gov.ph/objectives-mandates/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Directory of Officials",
+     "url": "https://mssd.barmm.gov.ph/directory-of-officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://mssd.barmm.gov.ph/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

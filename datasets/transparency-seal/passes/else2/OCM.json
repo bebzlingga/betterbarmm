@@ -1,0 +1,49 @@
+{
+ "acronym": "OCM",
+ "page": "https://bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Menus read: About Us, Transparency (Transparency Seal, Procurement), Resources (Downloadable Forms, Newsletter); sitemap page-sitemap.xml; site search ?s=BFAR / financial report / accomplishment / annual procurement plan (results are BIO news posts only). No BFAR, FAR, accomplishment-report or APP page exists outside the seal page. Not listed: Resources › Downloadable Forms (PDS, blank IPCR/OPCR 2025 templates, SDC forms, an embedded Drive folder holding only 'SDC Transmittal.docx'); Resources › Newsletter (6 'Merdeka' newsletter issues 2022–2023); CM-ACTS page (one explainer video). Empty pages found in the sitemap: /document-library/ and /document-search/ (unrendered [doc_library] shortcode), /transparency/procurement/, /transparency/procurement/bac-minutes-of-bid-conference/, /gender-and-development/, /gazette/, /special-programs-2/. /citizens-charter-2023/ is an orphan duplicate of the charter page (same PDF). The old /transparency-seal/ address fails with a redirect loop. The site is shared with the Bangsamoro Information Office: news, BARMM Ngayon, Radyo Bangsamoro and the newsletter are BIO's; the pages listed here (charter, BAC, GAD corner) are OCM's own.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "About Us › Citizen’s Charter",
+   "url": "https://bangsamoro.gov.ph/citizens-charter-2023-2/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "OCM Citizen's Charter, 1st Edition 2023 (embedded PDF)",
+     "url": "https://bangsamoro.gov.ph/wp-content/uploads/2023/08/OCM-Citizens-Charter-1st-Edition-2023.docx.pdf",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement (OCM- Bids and Awards Committee)",
+   "url": "https://bangsamoro.gov.ph/bac/",
+   "pending": false,
+   "documents": [],
+   "note": "Procurement notices only, not listed: 46 files in tabs — Invitation to Bid 10 (uploaded Sep–Nov 2024), Bid Bulletin 20 (Sep 2024–Aug 2025), Invitation to a Negotiated Meeting 10 (Sep 2024–May 2026), Notices and Advisories 6 (Sep 2024–Jan 2025); Request for Quotation tab empty; Notice of Awards tab says \"No attachments found\". No APP or PMR on this page."
+  },
+  {
+   "key": "V",
+   "title": "Bids and Awards Commitee (older BAC page, not in menu; found by site search and sitemap)",
+   "url": "https://bangsamoro.gov.ph/bids-and-awards-commitee/",
+   "pending": false,
+   "documents": [],
+   "note": "Tabs include \"ANNUAL PROCUREMENT PLANS AND MONITORING REPORTS\", \"APPROVE CONTRACTS\", \"NOTICE OF AWARD\" etc., but every tab is empty; the page shows an unrendered \"[doc_library]\" shortcode."
+  },
+  {
+   "key": "other",
+   "title": "OCM Gender and Development Corner (not in menu; sitemap) — tabs \"GAD Plan and Budget (GPB)\", \"Accomplishment Reports\", \"OCM Gender Statistics\"",
+   "url": "https://bangsamoro.gov.ph/ocm-gender-and-development-corner/",
+   "pending": false,
+   "documents": [],
+   "note": "GPB and Accomplishment Reports tabs are empty headings. The only files on the page are 5 OCM memorandum orders on the GAD Focal Point System (issuances, not reports)."
+  }
+ ]
+}

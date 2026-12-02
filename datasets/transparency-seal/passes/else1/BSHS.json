@@ -1,0 +1,8 @@
+{
+  "acronym": "BSHS",
+  "page": "https://bshs.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Single-page app (Bangsamoro Science High School). Menu checked: Home, About, Admissions, Academics, Apply Now, Contact Us, Resources (/library), Privacy Policy, Terms; the app's route list in its JavaScript bundle has only school pages (about, announcements, apply, exam results, library, portal and staff/admin screens) and no transparency, report, procurement, charter or FOI route. No sitemap (/sitemap.xml returns the app shell). No report pages.",
+  "sections": []
+}

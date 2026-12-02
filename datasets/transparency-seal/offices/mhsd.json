@@ -1,0 +1,718 @@
+{
+ "office": {
+  "acronym": "MHSD",
+  "slug": "ministry-of-human-settlements-and-development",
+  "name": "Ministry of Human Settlements and Development",
+  "site": "https://mhsd.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mhsd.bangsamoro.gov.ph/elementor-2140/",
+ "notes": [
+  "The seal page is https://mhsd.bangsamoro.gov.ph/elementor-2140/ (the home page and sidebar link it as \"Transparency Seal\"); https://mhsd.bangsamoro.gov.ph/transparency-seal/ is only a WordPress attachment page for the seal image, with no documents. Contents sit in accordions. Under 2022 BFARS the line \"AS OF THE QUARTER ENDING JUNE 30, 2022 View/Download\" has no link (that report is not downloadable). The \"2021 FAR 3A\" heading holds one file whose own label reads \"FAR 3A as of the Quarter Ending December 31, 2023\", so its year is unclear. The 2025 Q1 BFAR is a Google Sheets link, not a Drive file. Major programs/projects, System of ranking delivery units and Management accountability report card headings show only the placeholder word \"Content\". Under Compliance to Memo Circular 2 s. 2012, \"Signed Memoranda of Agreement/Understanding…\" is plain text without a link. FOI links only to the national foi.gov.ph portal. The site footer carries unrelated spam links (Turkish gigolo/film/credit sites), ignored. Google Drive links were not opened (only own-site links were status-checked).",
+  "The home page's Transparency Seal banner and its 'Most Viewed Posts' list both point to /elementor-2140/ (page title 'Transparency Seal'); the main menu has no seal link. /transparency-seal/ is only the WordPress attachment page for the seal image (no documents). Sections are Elementor accordions, all opened. 2022 BFARs 'As of the quarter ending June 30, 2022' shows 'View/Download' as plain text with no link (not listed). '2021 FAR 3A' heading holds one file labelled 'as of the Quarter Ending December 31, 2023'. The 2025 Q1 BFAR is a Google Sheets link, not a Drive PDF. Sections Major Programs, System of Ranking and Management Accountability Report Card show only the placeholder word 'Content'. 'Signed Memoranda of Agreement/Understanding…' under Compliance to MC 2 s. 2012 is text with no link. The Citizen's Charter page (2 levels) carries the handbook PDF, listed under XI. FAR 3A is given kind far3 (no far3a kind). The site footer (on every page, including this one) carries unrelated spam links (jigolo/film/kredi sites); ignored. Drive links not status-checked; own-site links all 200.",
+  "Menu: About, Transparency Seal (/elementor-2140/, read separately), Procurement Schedules & Updates, Citizen's Charter, GAD Corner, Publication (three MHSDelivers magazines, 2021–2022: news magazines, not reports), Issuances (off-site Google Sites bulletin, sites.google.com/bangsamoro.gov.ph/online-bulletin-mhsd-barmm — not on the office's own site). The download category ?dlm_download_category=philgeps is empty. Site search ?s=BFAR / financial report / annual procurement plan found only news and the seal page.",
+  "Checked the main menu (About Us, Issuances, Procurement Schedules & Updates, Publication, GAD Corner), the footer, wp-sitemap.xml (52 pages) and site search for BFAR, financial report, accomplishment, annual procurement plan, procurement, report (search returns only news posts). No Reports/Transparency/BFAR page other than the Transparency Seal page (/elementor-2140/, not re-listed). Issuances menu goes off-site to a Google Site (sites.google.com/bangsamoro.gov.ph/online-bulletin-mhsd-barmm), not read. Publication menu = MHSDelivers magazine pages (not reports). GAD Corner also names a 2020 Endorsed GAD Plan and Budget and 2021/2020/2019 Endorsed GAD Accomplishment Reports as plain text with no links. CLUP Status of BARMM LGUs (/clup-map/) is a map of LGU plans, not MHSD reports. Footer carries spam links to unrelated sites (ignored).",
+  "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 5 candidates; its sitemap, 0; its home page as a browser shows it, 5), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "THE AGENCY'S MANDATES AND FUNCTIONS, NAMES OF ITS OFFICIALS WITH THEIR POSITION AND DESIGNATION, AND CONTACT"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MANDATE AND FUNCTIONS",
+     "url": "https://mhsd.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "VISION",
+     "url": "https://mhsd.bangsamoro.gov.ph/vision/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "MISSION",
+     "url": "https://mhsd.bangsamoro.gov.ph/mission/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "KEY OFFICIALS",
+     "url": "https://mhsd.bangsamoro.gov.ph/officials/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "ANNUAL FINANCIAL REPORT — Budget and Financial Accountability Reports (BFARs); FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A); Financial Accountability Reports (FAR); Budget Accountability Reports (BAR No. 1); Financial Statements (FS)",
+    "ANNUAL FINANCIAL REPORT — BFARs; FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A); Financial Accountability Reports (FAR); Budget Accountability Reports (BAR No. 1); Financial Statements (FS)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "2026 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/1VVE2N5xqEWwCTbVvIVtfpNOjAPR3X6mX/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2026 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1gnN7Y00wOhGDyQR0mz5LWWJttTWG-P6q/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2026 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2026",
+     "url": "https://drive.google.com/file/d/1d2NAz7F7Ng80ONVULmy5dxpCpCuZr5dC/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2025 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2025",
+     "url": "https://drive.google.com/file/d/1hzt4xVTtHfCZzfwCtHbEcSNS7IhIM3F7/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2025 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2025",
+     "url": "https://drive.google.com/file/d/1SydcmXoBK-sKHNiZh_xSzbzdb6t6EyVt/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2025 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2025",
+     "url": "https://drive.google.com/file/d/159F_42Dcq2hSvpjlKGbw7NSyUwOZ3rsT/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2025 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2025",
+     "url": "https://docs.google.com/spreadsheets/d/1TBmf_bdgz_mKd--d7za9SfZwvxURINnG/edit?usp=sharing&ouid=111418599620273117102&rtpof=true&sd=true",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2024 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2024",
+     "url": "https://drive.google.com/file/d/1eAO9mnOsaGrxOGm2fIynAAKHPmtuJPOZ/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2024 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2024",
+     "url": "https://drive.google.com/file/d/13wsp9D81BXVTojud_eP7RTbPT5-gzOQm/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2024 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2024",
+     "url": "https://drive.google.com/file/d/1tsx6lQnArwdmKIpO7HFspQkX_tCoMF2C/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2024 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2024",
+     "url": "https://drive.google.com/file/d/1JzhVELcbB_NpvCjHYiKra1e-Wq-bDZgE/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2023 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2023",
+     "url": "https://drive.google.com/file/d/1joaw0C2rA37tG-kjc1QREVxi0JtuIu5g/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2023 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2023",
+     "url": "https://drive.google.com/file/d/12d82rEhUj6DCcSwlTFByMN8OHy5YZofr/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2023 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2023",
+     "url": "https://drive.google.com/file/d/1-coZciIUlSZWMyuHgVCgJnkav-fRmh7f/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2023 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2023",
+     "url": "https://drive.google.com/file/d/1DjPxcvajJKMYn_tc0Mtwdx5l6j2LpOps/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2022 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2022",
+     "url": "https://drive.google.com/file/d/1EdEUPwys4PeQLSd8PH7_Bo1aQRWYcigy/view?usp=sharing",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2022 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2022",
+     "url": "https://drive.google.com/file/d/1hfQEmZTXXSgVbOBO6H7RAX6EgAp1S2xz/view?usp=sharing",
+     "fy": 2022,
+     "asOf": "2022-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2022 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2022",
+     "url": "https://drive.google.com/file/d/1pbIp560askNLvWVXw6qQc4RLdl0DbYyh/view?usp=sharing",
+     "fy": 2022,
+     "asOf": "2022-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2021 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2021",
+     "url": "https://drive.google.com/file/d/1Qjg9bW5j3mL0h6psRpV89d1d_tmTZp3n/view?usp=sharing",
+     "fy": 2021,
+     "asOf": "2021-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2021 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2021",
+     "url": "https://drive.google.com/file/d/1Vh-wGJ-4iKiYd6rht-OpJ9-eLy5AQeBC/view?usp=sharing",
+     "fy": 2021,
+     "asOf": "2021-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2021 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2021",
+     "url": "https://drive.google.com/file/d/1fGvcUgZBilc5TG6KFbj2QLuf8lalxtRy/view?usp=sharing",
+     "fy": 2021,
+     "asOf": "2021-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2021 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2021",
+     "url": "https://drive.google.com/file/d/1bHFLcl_rIp6Ny_o4Slk_xl2y6WrVe0Sn/view?usp=sharing",
+     "fy": 2021,
+     "asOf": "2021-03-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2020 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2020",
+     "url": "https://drive.google.com/file/d/1FZseDz5no000epp0HWIV9kmolpUdgjzr/view?usp=sharing",
+     "fy": 2020,
+     "asOf": "2020-12-31",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "2021 FAR 3A — FAR 3A as of the Quarter Ending December 31, 2023",
+     "url": "https://drive.google.com/file/d/1-d-muh2tOHNthOr7dnjtHpGD02niVeFa/view?usp=sharing",
+     "asOf": "2023-12-31",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2025 AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/1VIDkKf-RCPki7j0PzTQdtCkWcBnmaOl3/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2024 AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/1yjCsgJTvX30nYR1BSMcwoN0IlLDylHvA/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2023 AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/1MWEWnezhc0JdinMbTZEouoVCWLx1eBp4/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2022 AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/12MNjrzMTY2qTlQHbOHKdbYCYhZIiJLJA/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – BAA 2020 AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+     "url": "https://drive.google.com/file/d/1xnXAm4uiLykWiFV7m9Q4wjtFltu9l29p/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2025 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1kF7GJJxt1hNagcuP6hHiUnizoSVfUMTA/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2024 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1vN9S9zAv2Lv_acLAbkm8-Xhq6d1JnsbS/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2023 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1ENrk_RD-cFDQUUmxRgxydnhpkVXIw3Uu/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2022 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/139JlGGA4aGysD_O-rvjA5M8kPY5WCTFm/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – GAAB 2021 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1VZU3cBSdymRFMoz624OlCHTUkuME_IPg/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FY 2026 Summary of Prior Year’s Unpaid Obligations (FAR 3A) — MHSD FY 2026 – FAR 3A – BAA 2020 AS OF THE QUARTER ENDING JUNE 30, 2026",
+     "url": "https://drive.google.com/file/d/1KFGvO7uYj-gfX9aJvRe-DPF0gd85oODD/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "Financial Accountability Reports (FAR) 2023 — FAR 4 MONTHLY REPORT OF DISBURSEMENTS As of the quarter ending December 31, 2023",
+     "url": "https://drive.google.com/file/d/1Qt4AUYzc_nJMcr9JvE5lc-27OC7RZQm3/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "far4",
+     "seen": 2
+    },
+    {
+     "label": "Financial Accountability Reports (FAR) 2023 — FAR 1 STATEMENT OF APPROPRIATIONS, ALLOTMENTS, OBLIGATIONS, DISBURSEMENTS AND BALANCES As of the quarter ending December 31, 2023",
+     "url": "https://drive.google.com/file/d/1sa2tCKBaRTw-8zYSjyvUERSbhTnYbD8F/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "far1",
+     "seen": 2
+    },
+    {
+     "label": "Financial Accountability Reports (FAR) 2023 — FAR 1-B LIST OF ALLOTMENTS AND SUB-ALLOTMENTS As of the quarter ending December 31, 2023",
+     "url": "https://drive.google.com/file/d/1jwSZxQzip4eH_WhLQM6BbBwNPA5LgoqI/view?usp=sharing",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "far1b",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of September 30, 2026",
+     "url": "https://drive.google.com/file/d/1SSe_DOZzQ8Ldy3hHvO4t3jUzNxQ5H6Lv/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of June 30, 2026",
+     "url": "https://drive.google.com/file/d/1WhzbKnL-UpHRdVFk58mFea3bGLP8SIDW/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of March 31, 2026",
+     "url": "https://drive.google.com/file/d/1ky9r4VRnjZwBenwSiyOrqgIHIerfJQHu/view?usp=sharing",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of December 31, 2025",
+     "url": "https://drive.google.com/file/d/1M0QROibBo6qQdWl15eyAVasDgKNHmauD/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of September 30, 2025",
+     "url": "https://drive.google.com/file/d/19N3zuxsMu1fOfQnx27jgKPpg14WKnwVc/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of June 30, 2025",
+     "url": "https://drive.google.com/file/d/1cUUIENReLsQYlDBFfTvHdKfpHKQNZ_kz/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of March 31, 2025",
+     "url": "https://drive.google.com/file/d/15ldMmhEPJ-Sl6TQbhC5eKKq72-IbNmfI/view?usp=sharing",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of December 31, 2024",
+     "url": "https://drive.google.com/file/d/1RUzbDxkMHP60V8-bTpGvydmVBgZ0fDd5/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of September 30, 2024",
+     "url": "https://drive.google.com/file/d/1aHKog3kUc-7lxPZViO6iO9N_fPySdQTq/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-09-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of June 30, 2024",
+     "url": "https://drive.google.com/file/d/1bQw_kwvtxd4NaTvT7o5paagWj7EhZLV4/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 – Quarterly Physical Report of Operation — As of March 31, 2024",
+     "url": "https://drive.google.com/file/d/1OZJ7cEICC22-TRS-XEdQbUoWKph_UQIw/view?usp=sharing",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "Financial Statements (FS) — 2025",
+     "url": "https://drive.google.com/file/d/1Zfbmage2FSruZrzq1h4Lcz8qUHWWdgvL/view?usp=sharing",
+     "fy": 2025,
+     "kind": "fs",
+     "seen": 2
+    },
+    {
+     "label": "Financial Statements (FS) — 2024",
+     "url": "https://drive.google.com/file/d/17SyEzhqCPIffceJ7BpVDC8X0-8i8zbT8/view?usp=sharing",
+     "fy": 2024,
+     "kind": "fs",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "Approved budgets and corresponding targets (MFBM Approved Budget; GAAB Performance Targets)",
+    "Approved budgets and corresponding targets (inside the ANNUAL FINANCIAL REPORT accordion)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MFBM Approved Budget — 2026",
+     "url": "https://drive.google.com/file/d/1Mwp3B4t6_59FD3z36wrlfAj3_S_j3ody/view?usp=sharing",
+     "fy": 2026,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2025",
+     "url": "https://drive.google.com/file/d/16_DeyhMIwFa4J6Iskca1fJG2Hjq9N06n/view?usp=sharing",
+     "fy": 2025,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2024",
+     "url": "https://drive.google.com/file/d/1dQr5ksyYaUTqZ3cHuORg1nXjTTb3GSEX/view?usp=sharing",
+     "fy": 2024,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2023",
+     "url": "https://drive.google.com/file/d/1Fi_caFy49c1egImyrP5kgIUONBdQw7tR/view?usp=sharing",
+     "fy": 2023,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2022",
+     "url": "https://drive.google.com/file/d/1uw_AbbBHNah_ufyCT9MeTj_PjXqoVyMz/view?usp=sharing",
+     "fy": 2022,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2021",
+     "url": "https://drive.google.com/file/d/1yWx-UPFbUC_tItlH_jY1GBmVETmWQ-EF/view?usp=sharing",
+     "fy": 2021,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "MFBM Approved Budget — 2020",
+     "url": "https://drive.google.com/file/d/1j0mtoq4BbtO68CgCnALHEn-95XdIOh6F/view?usp=sharing",
+     "fy": 2020,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "GAAB Performance Targets — 2026",
+     "url": "https://drive.google.com/file/d/1daFh218twkV98Js2AsvvvmHlcifSDGHh/view?usp=sharing",
+     "fy": 2026,
+     "kind": "targets",
+     "seen": 2
+    },
+    {
+     "label": "GAAB Performance Targets — 2025",
+     "url": "https://drive.google.com/file/d/12svizmqTGKzsXQkueIpcmuMYBPVgfGSr/view?usp=sharing",
+     "fy": 2025,
+     "kind": "targets",
+     "seen": 2
+    },
+    {
+     "label": "GAAB Performance Targets — 2024",
+     "url": "https://drive.google.com/file/d/1Tim_PCX8FBY1SIooCV0poFW81XJhRsqd/view?usp=sharing",
+     "fy": 2024,
+     "kind": "targets",
+     "seen": 2
+    },
+    {
+     "label": "GAAB Performance Targets — 2023",
+     "url": "https://drive.google.com/file/d/1gbDM_OFqxGxZyhMs3drj_W7IaStQo_XD/view?usp=sharing",
+     "fy": 2023,
+     "kind": "targets",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "MAJOR PROGRAM/PROJECTS CATEGORIZED IN ACCORDANCE WITH THE FIVE KEY RESULTS AREAS UNDER E.O. NO.43, S. 2011"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "ANNUAL PROCUREMENT PLAN, CONTRACTS AWARDED AND THE NAME OF CONTRACTORS/SUPPLIERS/CONSULTANTS"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual Procurement Plan 2025",
+     "url": "https://drive.google.com/file/d/1i8pvx4LQnVBvRKMSKZzRLuEeMFr34GQy/view?usp=sharing",
+     "fy": 2025,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual Procurement Plan 2024",
+     "url": "https://drive.google.com/file/d/1LmEBx299sa88eBCPvTplwFHtqsWqaCFD/view?usp=sharing",
+     "fy": 2024,
+     "kind": "app",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "SYSTEM OF RANKING DELIVERY UNITS AND INDIVIDUALS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "IX",
+   "title": "Freedom of Information",
+   "heading": [
+    "FREEDOM OF INFORMATION PROGRAM COMPLIANCE"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "FOI (national eFOI portal)",
+     "url": "https://www.foi.gov.ph/",
+     "kind": "foi",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "MANAGEMENT ACCOUNTABILITY REPORT CARD"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "XI",
+   "title": "Anti-Red Tape Act compliance",
+   "heading": [
+    "COMPLIANCE TO ADMINISTRATIVE ORDER NO. 62 — Services (Citizen’s Charter)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Services (Citizen’s Charter) — Citizens Charter Handbook, edition 1 (v. 01-17-2025), the PDF in the flipbook on https://mhsd.bangsamoro.gov.ph/citizens-charter/",
+     "url": "https://mhsd.bangsamoro.gov.ph/wp-content/uploads/2025/03/Citizens-Charter-Handbook-edition-1-v.-01-17-2025.pdf",
+     "kind": "charter",
+     "seen": 2
+    },
+    {
+     "label": "Services (Citizen’s Charter)",
+     "url": "https://mhsd.bangsamoro.gov.ph/citizens-charter/",
+     "kind": "charter",
+     "seen": 1
+    }
+   ]
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "COMPLIANCE TO MEMO CIRCULAR 2 SERIES OF 2012 (Updated Calendar of Activities; Signed MOAs/MOUs, unlinked); COMPLIANCE TO ADMINISTRATIVE ORDER NO. 62 (Organizational Chart; Agency/Office Issuances; Recruitment and vacancies)",
+    "COMPLIANCE TO MEMO CIRCULAR 2 SERIES OF 2012; COMPLIANCE TO ADMINISTRATIVE ORDER NO. 62 (other items)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Updated Calendar of Activities (Google Calendar)",
+     "url": "https://calendar.google.com/calendar/u/0/embed?src=c_e263ae0073934905e52290d8af7bc6695921993dad3f159dd5c8253d14483573@group.calendar.google.com&ctz=Asia/Manila",
+     "kind": "other",
+     "seen": 1
+    },
+    {
+     "label": "Organizational Chart",
+     "url": "https://drive.google.com/file/d/1rrHVAGAwHMnRKwqPIzSSF32c869iJZsr/view?usp=sharing",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Agency/Office Issuances (Google Sites, 2025)",
+     "url": "https://sites.google.com/bangsamoro.gov.ph/online-bulletin-mhsd-barmm/office-isssuances/2025",
+     "kind": "other",
+     "seen": 2,
+     "dead": true
+    },
+    {
+     "label": "Recruitment and vacancies",
+     "url": "https://jobs.bangsamoro.gov.ph/office/MHSD",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "COMPLIANCE TO MEMO CIRCULAR 2 SERIES OF 2012 — Updated Calendar of Activities",
+     "url": "https://calendar.google.com/calendar/u/0/embed?src=c_e263ae0073934905e52290d8af7bc6695921993dad3f159dd5c8253d14483573@group.calendar.google.com&ctz=Asia/Manila&fbclid=IwAR0ZgxasFSVoTKY4U7NGOUKllGNmVY-BsCK3POsHm6QUMv-L2P9LEMJN8fo",
+     "kind": "other",
+     "seen": 1
+    }
+   ]
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "MHSD Citizen’s Charter (menu)",
+    "GAD Corner › Accomplishment Reports (Annual Gender and Development (GAD) Accomplishment Report)",
+    "GAD Corner"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "ANNUAL GENDER AND DEVELOPMENT (GAD) ACCOMPLISHMENT REPORT FY 2022",
+     "url": "https://drive.google.com/file/d/1Gev8KjBO-xpHs6ta_WVSTc0cdx-jNsA2/view",
+     "fy": 2022,
+     "kind": "report",
+     "page": "https://mhsd.bangsamoro.gov.ph/annual-gender-and-development-gad-accomplishment-report/",
+     "item": "other",
+     "seen": 2
+    },
+    {
+     "label": "LOCATION AND STATUS OF MHSD PROJECTS ACROSS THE BARMM (embedded Google My Maps)",
+     "url": "https://www.google.com/maps/d/embed?mid=1zOlWwnrDWovOL1UWhvgfGByouWPVnSg",
+     "kind": "ppa",
+     "page": "https://mhsd.bangsamoro.gov.ph/mhsd-projects-working-document/",
+     "item": "VI",
+     "seen": 1
+    }
+   ]
+  }
+ ]
+}

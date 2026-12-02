@@ -1,0 +1,8 @@
+{
+  "acronym": "BBOI",
+  "page": "https://bboi.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page. The site is still under construction: every path (home, /transparency-seal/, /transparency/, /transparency-seal-2/, /sitemap.xml, /?s=transparency) returns HTTP 200 with the same holding page 'Bangsamoro Board of Investments Official Website is under construction — Thank you for being patient. We are doing some work on the site and will be back shortly. © 2025 – Maintained by the BBOI's ICT Team'; its only links are Facebook, Twitter, Instagram, email, phone and the WordPress login.",
+  "sections": []
+}

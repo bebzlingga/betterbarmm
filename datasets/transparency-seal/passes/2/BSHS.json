@@ -1,0 +1,8 @@
+{
+  "acronym": "BSHS",
+  "page": "https://bshs.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page. bshs.bangsamoro.gov.ph (Bangsamoro Science High School, under MOST-BARMM) is up: a single-page app whose menu is Home, About, Admissions, Academics, Contact Us, Resources (/library: STARBOOKS and EBSCO) and School Portal; nothing on it mentions transparency, a seal or FOI. The app answers every path with HTTP 200, but /transparency-seal/, /transparency/ and /transparency-seal-2/ render its own '404 Page Not Found — The page \"transparency-seal/\" could not be found in this application'. /sitemap.xml and /wp-sitemap.xml return the same app shell, not a sitemap.",
+  "sections": []
+}

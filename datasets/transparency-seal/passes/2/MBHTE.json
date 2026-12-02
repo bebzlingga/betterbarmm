@@ -1,0 +1,187 @@
+{
+ "acronym": "MBHTE",
+ "page": "https://mbhte.bangsamoro.gov.ph/transparency/transparency-seal",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Home page nav (Transparency menu) links 'Transparency Seal' to /transparency/transparency-seal, as last found. The page numbers its own items I–VIII; every item except II says 'Documents for this disclosure item will be posted here.' (recorded as pending). II 'Annual Report' holds 15 xlsx BFAR workbooks grouped by year 2020–2026, all as of Q2/June 30, 2026; all answer 200. Document 21 ('BFARS-2021-TDIF-for-2nd-Quarter-FY2026') is byte-identical to document 22 ('BFARS-2022-TDIF…'): its sheets are 'FAR No. 3-A 2022' etc., so the 2021 TDIF slot serves the 2022 file. VIII 'Citizen's Charter' links to /transparency/citizens-charter, which says 'No citizen's charter published yet. Please check back soon'. Office items V (beneficiaries) and VI (status of implementation) are both put under key VI; office VII (APP) is key V; office VIII (charter) is key XI.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "I. The Ministry's mandates and functions, names of its officials with their position and designation, and contact information",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "II",
+   "title": "II. Annual Report",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MBHTE BFARs 2026 Appropriations as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/24",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE SF 2025 AS OF JUNE 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/27",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs 2025EXTD Appropriations June 30 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/28",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE BFARs FY 2024 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/26",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs-SDF-FY-2024-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/33",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "SF 2024 2nd qtr FY 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/34",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "BFARS-2023-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/23",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs-SDF-FY-2023-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/32",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "BFARS-2022-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/22",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE BFARs FY 2022 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/25",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs-SDF-FY-2022-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/31",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "BFARS-2021-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/21",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs-SDF-FY-2021-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/30",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "BFARS-2020-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/20",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    },
+    {
+     "label": "MBHTE-BFARs-SDF-FY-2020-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/29",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "fileType": "xlsx"
+    }
+   ]
+  },
+  {
+   "key": "III",
+   "title": "III. Approved Budget and Targets",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "IV",
+   "title": "IV. Major Programs and Projects Classified According to Key Result Areas",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "VI",
+   "title": "V. Program/projects beneficiaries as identified in the applicable special provisions; VI. Status of implementation of said program/project evaluation and/or assessment reports",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "VII. Annual Procurement Plan, contracts/suppliers/consultants",
+   "pending": true,
+   "documents": []
+  },
+  {
+   "key": "XI",
+   "title": "VIII. Citizen's Charter (→ /transparency/citizens-charter: 'No citizen's charter published yet')",
+   "pending": true,
+   "documents": []
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "acronym": "MOLE",
+ "page": "https://mole.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked main menu (About Us, Issuances, Programs, News, Resources), footer, sitemap_index.xml (72 pages, 100 download packages) and site search (BFAR, financial report, accomplishment report, procurement monitoring, annual procurement plan, citizen’s charter). Transparency Seal (/transparency-seal-2/) not re-listed; an older /transparency-seal/ page is empty. GAD and Newsletter pages are empty. Download-package pages (/download/…) are WP Download Manager pages whose button fetches the file.",
+ "sections": [
+  {
+   "key": "II",
+   "title": "Resources › Reports",
+   "url": "https://mole.bangsamoro.gov.ph/reports-2/",
+   "pending": false,
+   "note": "Download list says “No downloads found!”. An older /reports/ page (sitemap) is also empty.",
+   "documents": []
+  },
+  {
+   "key": "other",
+   "title": "Resources › Publications",
+   "url": "https://mole.bangsamoro.gov.ph/publications-2/",
+   "pending": false,
+   "note": "“No downloads found!”. Older /publications/ page also empty.",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "About Us › BAC Page",
+   "url": "https://mole.bangsamoro.gov.ph/bac-page/",
+   "pending": false,
+   "note": "Empty page.",
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "About Us › Procurement",
+   "url": "https://mole.bangsamoro.gov.ph/invitation-to-bid-2/",
+   "pending": false,
+   "note": "Procurement notices, not listed: 15 packages (Invitation to Bid 7, Supplemental Bid Bulletin 5, bidding documents PBD26-08/PBD26-09/start-up kits 3, Apr 2025–2026). Older /invitation-to-bid/ page is empty.",
+   "documents": [
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2026)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2026-2/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "procurement",
+     "dead": false
+    },
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2026)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2026/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "procurement",
+     "dead": false
+    },
+    {
+     "label": "MOLE-BARMM-PROCURMENT MONITORING REPORT (2ND SEM 2025)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurment-monitoring-report-2nd-sem-2025/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "procurement",
+     "dead": false
+    },
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (2ND SEM 2024)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-2nd-sem-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "procurement",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "MOLE-BARMM Procurement Monitoring Report (1st Sem 2025) — download page found by site search, not on the Procurement page",
+   "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2025/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "MOLE-BARMM PROCUREMENT MONITORING REPORT (1ST SEM 2025)",
+     "url": "https://mole.bangsamoro.gov.ph/download/mole-barmm-procurement-monitoring-report-1st-sem-2025/",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "procurement",
+     "dead": false
+    }
+   ]
+  }
+ ]
+}

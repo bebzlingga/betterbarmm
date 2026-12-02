@@ -43,6 +43,9 @@ import proposedIndex from '../../../datasets/bills/bangsamoro_registry/resolutio
 import firstBillIndex from '../../../datasets/bills/bangsamoro_registry/bills/first_parliament_index.json'
 import firstProposedIndex from '../../../datasets/bills/bangsamoro_registry/resolutions/proposed_first_parliament_index.json'
 import trends from '../../../datasets/budget/trends.json'
+import sealOffices from '../../../datasets/transparency-seal/offices.json'
+import mfbmSeal from '../../../datasets/transparency-seal/mfbm.json'
+import sealSummary from '../../../datasets/transparency-seal/summary.json'
 import { joinRenames, type Line } from '@betterbarmm/budget-data/trends'
 import blgcFile from '../../../datasets/bills/blgc.json'
 import blgcIrrFile from '../../../datasets/bills/blgc-irr.json'
@@ -442,6 +445,61 @@ function officeYears(): Entry[] {
 				text: `${line.name} ${acronyms(line.name)} total across all years every year combined altogether over the years how much budget appropriation`.toLowerCase(),
 			}
 		})
+}
+
+/** The Transparency Seal: which offices keep a page, and what MFBM's reports say. */
+function seal(): Entry[] {
+	type Spend = { fy: number; asOf: string; kind: string; appropriations: number; obligations: number; disbursements: number; source: string }
+	const offices = (sealOffices as { offices: { name: string; acronym: string | null; status: string }[] }).offices
+	const m = mfbmSeal as unknown as {
+		sections: { documents: unknown[] }[]
+		spending: Spend[]
+		expenses: { year: number; subsidy: number; groups: Record<string, number> }[]
+		treasury: { collections: { period: string; total: number; rows: { source: string; amount: number }[] } | null; transfers: { period: string; total: number } | null }
+	}
+	const href = `${SITE.budget}/transparency`
+	const has = offices.filter((o) => o.status === 'read' || o.status === 'posted')
+	const out: Entry[] = [
+		{
+			space: 'budget', kind: 'Transparency Seal', title: 'Which offices keep a Transparency Seal page',
+			note: `${has.length} of the region's ${offices.length} offices keep a Transparency Seal page on their own website: ${has.map((o) => o.acronym ?? o.name).join(', ')}. The rest have none, a broken link or no working website: ${offices.filter((o) => !has.includes(o)).map((o) => o.acronym ?? o.name).join(', ')}.`,
+			href, text: 'transparency seal page offices compliance financial reports nbc 542 which offices publish post'.toLowerCase(),
+		},
+	]
+	const current = m.spending.filter((r) => r.kind === 'current')
+	for (const fy of [...new Set(current.map((r) => r.fy))]) {
+		const r = current.filter((x) => x.fy === fy).at(-1)!
+		out.push({
+			space: 'budget', kind: 'Transparency Seal', title: `MFBM's FY ${fy} budget: committed and paid out to ${r.asOf}`,
+			note: `Of the ${peso(r.appropriations)} the Ministry of Finance, and Budget and Management had for FY ${fy}, ${peso(r.obligations)} (${((r.obligations / r.appropriations) * 100).toFixed(1)}%) was committed and ${peso(r.disbursements)} (${((r.disbursements / r.appropriations) * 100).toFixed(1)}%) paid out by ${r.asOf}, per its FAR No. 1.`,
+			href: `${href}/mfbm`, text: `mfbm ministry of finance budget and management fy ${fy} utilization obligations disbursements committed paid spent bfar far transparency seal`,
+		})
+	}
+	const e = m.expenses.at(-1)
+	if (e)
+		out.push({
+			space: 'budget', kind: 'Transparency Seal', title: `What MFBM spent its money on in ${e.year}`,
+			note: `From its ${e.year} trial balance: ${Object.entries(e.groups).map(([k, v]) => `${k} ${peso(v)}`).join(', ')}. It received ${peso(e.subsidy)} from the regional government.`,
+			href: `${href}/mfbm`, text: `mfbm ministry of finance expenses spent salaries training travel representation consultancy ${e.year} financial statements`,
+		})
+	// Every other office's seal page and its reports elsewhere, read twice and merged (scripts/merge_passes.py writes the summary).
+	for (const o of (sealSummary as { offices: { slug: string; acronym: string; name: string | null; documents: number; posted: number; elsewhere: number; dead: number }[] }).offices) {
+		if (!o.documents || o.slug === 'mfbm') continue
+		const name = o.name ?? o.acronym
+		out.push({
+			space: 'budget', kind: 'Transparency Seal', title: `${name}'s Transparency Seal documents`,
+			note: `${o.documents} documents: ${o.posted} of the 12 Transparency Seal items posted on its seal page${o.elsewhere ? `, and ${o.elsewhere} reports elsewhere on its website` : ''}${o.dead ? `; ${o.dead} of its links lead nowhere` : ''}.`,
+			href: `${href}/${o.slug}`, text: `${name} ${o.acronym} transparency seal bfar financial accountability reports procurement plan citizen charter accomplishment report documents`.toLowerCase(),
+		})
+	}
+	const c = m.treasury.collections
+	if (c)
+		out.push({
+			space: 'budget', kind: 'Transparency Seal', title: `What the Bangsamoro Treasury collected, ${c.period}`,
+			note: `${peso(c.total)} in all: ${c.rows.filter((r) => r.amount).map((r) => `${r.source} ${peso(r.amount)}`).join(', ')}.`,
+			href: `${href}/mfbm`, text: 'bangsamoro treasury office collections revenue block grant regional taxes contractor tax fees collected income',
+		})
+	return out
 }
 
 function budgetYears(): Entry[] {
@@ -1296,6 +1354,7 @@ export function corpus(): Entry[] {
 			...irr(),
 			...budgetYears(),
 			...officeYears(),
+			...seal(),
 			...budget(),
 			...election(),
 			...sittings(),

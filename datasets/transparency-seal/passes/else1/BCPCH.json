@@ -1,0 +1,17 @@
+{
+  "acronym": "BCPCH",
+  "page": "https://bcpch.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No Transparency Seal page. Checked main menu (incl. Resources submenu), footer, Yoast sitemap (77 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, transparency, charter: only news posts or nothing). Resources › Digital Gazette lists Commission resolutions 2021–2026 (not reports); Digital Publications are cultural magazines; Forms and Brochures are application forms and brochures. bch.bangsamoro.gov.ph shows an empty 'Index of /'. Only procurement page found.",
+  "sections": [
+    {
+      "key": "V",
+      "title": "Resources › Procurement — Bid Opportunities",
+      "url": "https://bcpch.bangsamoro.gov.ph/procurement/",
+      "pending": false,
+      "note": "Procurement › Bid Opportunities: 1 notice — Request for Expression of Interest for Consulting Services for the Compilation and Annotation of Primary Sources Relative to Bangsamoro History in Archival Holdings, with its Bidding Documents (PDF) and Terms of Reference (DOCX), both uploaded October 2023 and both answering 200. No APP, PMR or award notices.",
+      "documents": []
+    }
+  ]
+}

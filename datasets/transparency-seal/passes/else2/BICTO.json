@@ -1,0 +1,75 @@
+{
+  "acronym": "BICTO",
+  "page": "https://bicto.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Static site (pages/*.html redirect to extensionless addresses). Checked the main menu (About Us, Programs & Services, ICT Policies, Resources: Publications / Data & Statistics / Procurement / Forms / GAD Corner, Careers, Contact Us, Transparency Seal), sitemap.xml and the site's own Sitemap page. Only Publications carries documents: 2 TECHronicle quarterly accomplishment reports, both hosted on heyzine.com (the 2nd-quarter PDF answers 200; the 1st-quarter one is a heyzine flipbook page, answers 200). Procurement, Data & Statistics, Forms and ICT Policies each say 'This page is still being updated'; the Citizen's Charter page says 'To Be Updated'; the GAD Corner's GAD Documents (GAD Plan and Budget, GAD Accomplishment Report, Estado ni Juana Report for FY 2026; GPB and GAD AR for FY 2025) all say 'To be uploaded'. The Transparency Seal page (not relisted) shows FY 2024–2026 headings all 'No document uploaded yet.'",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Resources › Publications (TECHronicle — Quarterly Accomplishment Report)",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/publications",
+      "pending": false,
+      "documents": [
+        {
+          "label": "TECHronicle 2nd Quarter 2025 (View PDF)",
+          "url": "https://cdnc.heyzine.com/files/uploaded/349446d06f0e16a07be0c8e9affcca460c5e4f6f.pdf",
+          "fy": 2025,
+          "asOf": "2025-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "TECHronicle 1st Quarter 2025 (View Flipbook)",
+          "url": "https://heyzine.com/flip-book/2dd28db917.html#page/1",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "V",
+      "title": "Resources › Procurement",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/procurement",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter (Charter Content: To Be Updated)",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/citizens-charter",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Resources › GAD Corner › GAD Documents (GAD Plan and Budget, GAD Accomplishment Report, Estado ni Juana Report)",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/gad-corner",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Resources › Data & Statistics",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/data-statistics",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "Resources › Forms",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/forms",
+      "pending": true,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "ICT Policies",
+      "url": "https://bicto.bangsamoro.gov.ph/pages/ict-policies",
+      "pending": true,
+      "documents": []
+    }
+  ]
+}

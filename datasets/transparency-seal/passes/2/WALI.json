@@ -1,0 +1,8 @@
+{
+  "acronym": "WALI",
+  "page": "https://wali.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No seal page on the Wali's own site. wali.bangsamoro.gov.ph is still under construction: every path (home, /transparency-seal/, /transparency/, /transparency-seal-2/, /sitemap.xml, /?s=transparency) returns HTTP 200 with the same holding page 'Office of the Wali of Bangsamoro Official Website is under construction — Thank you for being patient. We are doing some work on the site and will be back shortly.', whose only links are its Facebook page and the WordPress login. Elsewhere: OCM's seal page (https://bangsamoro.gov.ph/transparency-seal-2-2/, item II, BFAR F.Y. 2021) carries 2 files for 'OFFICE OF THE WA'LI OF BANGSAMORO' — 2021 Current Appropriations, FAR No. 1, 1-A, 1-B, 3, 4, 5 (https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2021-APPROPIATIONS-BFARs.pdf) and 2020 Continuing Appropriations, FAR No. 1, 1-A, 1-B (https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2020-continuing-Appropriations-BFARs.pdf); both answer 206. They are recorded in OCM.json, not here.",
+  "sections": []
+}

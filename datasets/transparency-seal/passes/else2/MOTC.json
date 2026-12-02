@@ -1,0 +1,17 @@
+{
+ "acronym": "MOTC",
+ "page": "https://motc.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked main menu (About Us, Sectoral Offices, News, Publication, Contact Us), footer, wp-sitemap.xml (39 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, transparency, citizen’s charter, budget, report — only news posts and the seal page). Menu “Publication” (/issuances/) is an empty page; Regional Special Orders and Memorandum pages hold no documents. No report page apart from the Transparency Seal page (not re-listed). A news post “Invitation to Bid!” (/9958-2/) links one Google Doc.",
+ "sections": [
+  {
+   "key": "V",
+   "title": "Bids and Awards (home-page tile)",
+   "url": "https://motc.bangsamoro.gov.ph/bids-and-awards/",
+   "pending": false,
+   "note": "Procurement notices, not listed: 42 PDFs — Invitation to Bid 37, Request for Quotation 4, Notice of Amendment 1 (RFQs 2022–2023; ITBs posted Sep 2024–Feb 2026; one ITB entry links back to the page itself).",
+   "documents": []
+  }
+ ]
+}

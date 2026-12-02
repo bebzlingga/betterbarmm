@@ -1,0 +1,30 @@
+{
+  "acronym": "BAGO",
+  "page": "https://bago.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Menus checked: OFFICIALS, NEWS, ABOUT US, PRIME-HRM, TRANSPARENCY (Procurement, Transparency Seal), LEGAL OPINIONS, CONTACT US and the footer. The site is not WordPress: /sitemap.xml, /wp-sitemap.xml and /robots.txt are 404 and ?s= returns the home page. TRANSPARENCY › Procurement (/content/Procument/) has 4 categories (Invitation to Bid, Request for Quotation, Annual Procurement Plan, Procurement Monitoring Report); each reads 'No available year … No procurement documents found'. ABOUT US › Citizen's Charter is a heading only ('BAGO Citizen's Charter'), no file, image or embed in its HTML. ABOUT US › Resources (/transparency/file/) is an empty file table (Title, File Type, Date Uploaded, Download). LEGAL OPINIONS (/transparency/legalopinions/) says 'To be updated' (not a report page, not listed). PRIME-HRM pages each link one HR policy PDF (/media/prime/BAGO_MSP.pdf, BAGO_SPMS_Policy.pdf, BAGO_LD_Policy.pdf, BAGO_PRAISE_Policy_Redacted.pdf); these are HR policies, not reports, so not listed. The Transparency Seal page (/transparency/) was read separately.",
+  "sections": [
+    {
+      "key": "V",
+      "title": "TRANSPARENCY › Procurement (Invitation to Bid; Request for Quotation; Annual Procurement Plan; Procurement Monitoring Report)",
+      "url": "https://bago.bangsamoro.gov.ph/content/Procument/",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "XI",
+      "title": "ABOUT US › Citizen's Charter",
+      "url": "https://bago.bangsamoro.gov.ph/content/citizencharter/",
+      "pending": false,
+      "documents": []
+    },
+    {
+      "key": "other",
+      "title": "ABOUT US › Resources (file table)",
+      "url": "https://bago.bangsamoro.gov.ph/transparency/file/",
+      "pending": false,
+      "documents": []
+    }
+  ]
+}

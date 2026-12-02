@@ -1,0 +1,52 @@
+{
+ "acronym": "MHSD",
+ "page": "https://mhsd.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 5 candidates; its sitemap, 0; its home page as a browser shows it, 5), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mhsd.bangsamoro.gov.ph/",
+   "documents": [
+    {
+     "label": "Mandate, vision and mission — Vision",
+     "url": "https://mhsd.bangsamoro.gov.ph/vision/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission",
+     "url": "https://mhsd.bangsamoro.gov.ph/mission/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mandates",
+     "url": "https://mhsd.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    },
+    {
+     "label": "Officials — Key Officials",
+     "url": "https://mhsd.bangsamoro.gov.ph/officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home"
+     ]
+    }
+   ]
+  }
+ ]
+}

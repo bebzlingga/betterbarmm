@@ -1,0 +1,83 @@
+{
+ "acronym": "MHSD",
+ "page": "https://mhsd.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked the main menu (About Us, Issuances, Procurement Schedules & Updates, Publication, GAD Corner), the footer, wp-sitemap.xml (52 pages) and site search for BFAR, financial report, accomplishment, annual procurement plan, procurement, report (search returns only news posts). No Reports/Transparency/BFAR page other than the Transparency Seal page (/elementor-2140/, not re-listed). Issuances menu goes off-site to a Google Site (sites.google.com/bangsamoro.gov.ph/online-bulletin-mhsd-barmm), not read. Publication menu = MHSDelivers magazine pages (not reports). GAD Corner also names a 2020 Endorsed GAD Plan and Budget and 2021/2020/2019 Endorsed GAD Accomplishment Reports as plain text with no links. CLUP Status of BARMM LGUs (/clup-map/) is a map of LGU plans, not MHSD reports. Footer carries spam links to unrelated sites (ignored).",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "About Us › MHSD Citizen’s Charter",
+   "url": "https://mhsd.bangsamoro.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen’s Charter",
+     "url": "https://mhsd.bangsamoro.gov.ph/wp-content/uploads/2025/03/Citizens-Charter-Handbook-edition-1-v.-01-17-2025.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false,
+     "note": "embedded PDF viewer with “Download PDF File”; file Citizens-Charter-Handbook-edition-1-v.-01-17-2025.pdf"
+    }
+   ]
+  },
+  {
+   "key": "II",
+   "title": "GAD Corner › Accomplishment Reports (Annual Gender and Development (GAD) Accomplishment Report)",
+   "url": "https://mhsd.bangsamoro.gov.ph/annual-gender-and-development-gad-accomplishment-report/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "ANNUAL GENDER AND DEVELOPMENT (GAD) ACCOMPLISHMENT REPORT FY 2022",
+     "url": "https://drive.google.com/file/d/1Gev8KjBO-xpHs6ta_WVSTc0cdx-jNsA2/view",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "II",
+   "title": "GAD Corner (MHSD GAD Plan and Budget & Accomplishment Reports)",
+   "url": "https://mhsd.bangsamoro.gov.ph/gad-corner/",
+   "pending": false,
+   "note": "Also lists, without links: 2020 Endorsed GAD Plan and Budget; 2021, 2020 and 2019 Endorsed GAD Accomplishment Reports.",
+   "documents": [
+    {
+     "label": "FY 2022 Annual Gender and Development (GAD) Accomplishment Report",
+     "url": "https://drive.google.com/file/d/1Gev8KjBO-xpHs6ta_WVSTc0cdx-jNsA2/view",
+     "fy": 2022,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Procurement Schedules & Updates (2026 Procurement Schedules & Updates)",
+   "url": "https://mhsd.bangsamoro.gov.ph/2021-procurement-schedules-updates/",
+   "pending": false,
+   "note": "Procurement notices, not listed: 338 Google Drive files — PhilGEPS Bid Notices 325 (by notice reference / project ID), Bid Supplement 7, Updated Bill of Quantities 3, Notice of Postponement 3; projects 2020–2026, plus a schedule of pre-bid conferences and bid openings.",
+   "documents": []
+  },
+  {
+   "key": "VI",
+   "title": "Location and Status of MHSD Projects across the BARMM (home-page link)",
+   "url": "https://mhsd.bangsamoro.gov.ph/mhsd-projects-working-document/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "LOCATION AND STATUS OF MHSD PROJECTS ACROSS THE BARMM (embedded Google My Maps)",
+     "url": "https://www.google.com/maps/d/embed?mid=1zOlWwnrDWovOL1UWhvgfGByouWPVnSg",
+     "fy": null,
+     "asOf": null,
+     "kind": "ppa",
+     "dead": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "acronym": "PARLIAMENT",
+  "page": "https://parliament.bangsamoro.gov.ph/transparency-seal/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Not read. Every URL on parliament.bangsamoro.gov.ph (home page, /transparency-seal/, /sitemap.xml, even /robots.txt) answers HTTP 403 with a 'Checking your browser…' interstitial. Plain HTTP with a desktop browser User-Agent gets only that interstitial; headless Chrome waited ~25 s and was left on 'Confirm you are human — We need to check you're not a robot before you can enter this site. [I am human]'. That is a human-verification check, so per the brief it was not clicked or bypassed. Neither the home page navigation nor the seal page could therefore be seen; no sections or documents recorded. Needs a person in a normal browser.",
+  "sections": []
+}

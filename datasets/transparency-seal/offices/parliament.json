@@ -1,0 +1,271 @@
+{
+ "office": {
+  "acronym": "Parliament",
+  "slug": "bangsamoro-parliament",
+  "name": "Bangsamoro Parliament",
+  "site": "https://parliament.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": false,
+ "page": "https://parliament.bangsamoro.gov.ph/transparency-seal/",
+ "notes": [
+  "Read from the page as it stood on 1 December 2026. Later that day the whole site put up a \"Checking your browser\" human check, which this was not allowed past, so the documents could not be opened again.",
+  "The page lists FAR No. 4 for FY 2020, but its link opens FAR No. 3 for FY 2020, so no FY 2020 FAR No. 4 is posted. Several \"(Quarterly Physical Report of Operation)\" links under FY 2021, 2020 and 2019 open the FY 2022 BAR No. 1. FY 2023’s annual reports say \"Updating…\"."
+ ],
+ "sections": [
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BAR No. 1 (Quarterly physical report of operation), FY 2022",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/BAR-1-2022.pdf",
+     "fy": 2022,
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 (Quarterly physical report of operation), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/BAR-1-2021.pdf",
+     "fy": 2021,
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2021.pdf",
+     "fy": 2021,
+     "kind": "far1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 2 (Statement of approved budget, utilizations, disbursements and balances), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-2-2021.pdf",
+     "fy": 2021,
+     "kind": "far2",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 3 (Aging of due and demandable obligations), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-3-2021.pdf",
+     "fy": 2021,
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 4 (Monthly report of disbursements), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-4-2021.pdf",
+     "fy": 2021,
+     "kind": "far4",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 5 (Quarterly report of revenue and other receipts), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-5-2021.pdf",
+     "fy": 2021,
+     "kind": "far5",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 (Quarterly physical report of operation), FY 2020",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/BAR-1-2020.pdf",
+     "fy": 2020,
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2020",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2020.pdf",
+     "fy": 2020,
+     "kind": "far1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 2 (Statement of approved budget, utilizations, disbursements and balances), FY 2020",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-2-2020.pdf",
+     "fy": 2020,
+     "kind": "far2",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 3 (Aging of due and demandable obligations), FY 2020",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-3-2020.pdf",
+     "fy": 2020,
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 5 (Quarterly report of revenue and other receipts), FY 2020",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-5-2020.pdf",
+     "fy": 2020,
+     "kind": "far5",
+     "seen": 2
+    },
+    {
+     "label": "BAR No. 1 (Quarterly physical report of operation), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/BAR-1-2019.pdf",
+     "fy": 2019,
+     "kind": "bar1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2019.pdf",
+     "fy": 2019,
+     "kind": "far1",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 2 (Statement of approved budget, utilizations, disbursements and balances), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-2-2019.pdf",
+     "fy": 2019,
+     "kind": "far2",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 3 (Aging of due and demandable obligations), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-3-2019.pdf",
+     "fy": 2019,
+     "kind": "far3",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 4 (Monthly report of disbursements), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-4-2019.pdf",
+     "fy": 2019,
+     "kind": "far4",
+     "seen": 2
+    },
+    {
+     "label": "FAR No. 5 (Quarterly report of revenue and other receipts), FY 2019",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-5-2019.pdf",
+     "fy": 2019,
+     "kind": "far5",
+     "seen": 2
+    },
+    {
+     "label": "III. Annual Reports — a Google Drive file the page gives no name",
+     "url": "https://drive.google.com/file/d/1AzF-L4jL1xmWg-FraafiPy-Ti3CETL1h/view?usp=sharing",
+     "kind": "other",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Approved budget, FY 2023",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Approved-Budget-2023.pdf",
+     "fy": 2023,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "Corresponding targets, FY 2023",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Corresponding-Targets-2023.pdf",
+     "fy": 2023,
+     "kind": "targets",
+     "seen": 2
+    },
+    {
+     "label": "Approved budget, FY 2022",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Approved-Budget-2022.pdf",
+     "fy": 2022,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "Corresponding targets, FY 2022",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Corresponding-Targets-2022.pdf",
+     "fy": 2022,
+     "kind": "targets",
+     "seen": 2
+    },
+    {
+     "label": "Approved budget, FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Approved-Budget-2021.pdf",
+     "fy": 2021,
+     "kind": "budget",
+     "seen": 2
+    },
+    {
+     "label": "Corresponding targets, FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/Corresponding-Targets-2021.pdf",
+     "fy": 2021,
+     "kind": "targets",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual procurement plan, FY 2026",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2026/01/APP-2026-BANGSAMORO-TRANSITION-AUTHORITY-BARMM.pdf",
+     "fy": 2026,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan, FY 2025",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2026/08/APP-2025-BANGSAMORO-TRANSITION-AUTHORITY-BARMM.pdf",
+     "fy": 2025,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan, FY 2024",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2026/08/APP-2024-BANGSAMORO-TRANSITION-AUTHORITY-BARMM.pdf",
+     "fy": 2024,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan (CSE), FY 2023",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/APP-CSE-2023.pdf",
+     "fy": 2023,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan (non-CSE), FY 2023",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/APP-NON-CSE-2023.pdf",
+     "fy": 2023,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan (CSE), FY 2022",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/APP-CSE-2022.pdf",
+     "fy": 2022,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan (non-CSE), FY 2022",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/APP-NON-CSE-2022.pdf",
+     "fy": 2022,
+     "kind": "app",
+     "seen": 2
+    },
+    {
+     "label": "Annual procurement plan (CSE and non-CSE), FY 2021",
+     "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/APP-CSE-AND-NON-CSE-2021.pdf",
+     "fy": 2021,
+     "kind": "app",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

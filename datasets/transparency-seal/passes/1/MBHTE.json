@@ -1,0 +1,190 @@
+{
+ "acronym": "MBHTE",
+ "page": "https://mbhte.bangsamoro.gov.ph/transparency/transparency-seal",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Items open as accordions (Alpine.js); all panels were in the DOM. Only item II (Annual Report) has documents: 15 read-only .xlsx BFAR workbooks, all as of the 2nd quarter of 2026, grouped by appropriation year 2020-2026. Every other item shows the generic empty-state line \"Documents for this disclosure item will be posted here.\". Document 21 (labelled BFARS-2021-TDIF) actually serves the FY 2022 TDIF file, byte-identical to document 22, so the FY 2021 TDIF BFAR is not really published. Item VIII links to the Citizen's Charter page, which says \"No citizen's charter published yet. Please check back soon\".",
+ "sections": [
+  {
+   "key": "I",
+   "title": "I. The Ministry's mandates and functions, names of its officials with their position and designation, and contact information",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "II",
+   "title": "II. Annual Report",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Annual Report — 2026: MBHTE BFARs 2026 Appropriations as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/24",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2025: MBHTE SF 2025 AS OF JUNE 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/27",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2025: MBHTE-BFARs 2025EXTD Appropriations June 30 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/28",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2024: MBHTE BFARs FY 2024 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/26",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2024: MBHTE-BFARs-SDF-FY-2024-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/33",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2024: SF 2024 2nd qtr FY 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/34",
+     "fy": 2024,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2023: BFARS-2023-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/23",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2023: MBHTE-BFARs-SDF-FY-2023-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/32",
+     "fy": 2023,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2022: BFARS-2022-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/22",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2022: MBHTE BFARs FY 2022 Appropriation as of June 30, 2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/25",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2022: MBHTE-BFARs-SDF-FY-2022-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/31",
+     "fy": 2022,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2021: BFARS-2021-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/21",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx",
+     "wrongFile": "serves BFARS-2022-TDIF-for-2nd-Quarter-FY2026.xlsx, byte-identical to document 22"
+    },
+    {
+     "label": "Annual Report — 2021: MBHTE-BFARs-SDF-FY-2021-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/30",
+     "fy": 2021,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2020: BFARS-2020-TDIF-for-2nd-Quarter-FY2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/20",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    },
+    {
+     "label": "Annual Report — 2020: MBHTE-BFARs-SDF-FY-2020-as-of-Q2-of-2026",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/29",
+     "fy": 2020,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false,
+     "format": "xlsx"
+    }
+   ]
+  },
+  {
+   "key": "III",
+   "title": "III. Approved Budget and Targets",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "IV",
+   "title": "IV. Major Programs and Projects Classified According to Key Result Areas",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "V",
+   "title": "VII. Annual Procurement Plan, contracts/suppliers/consultants",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "VI",
+   "title": "V. Program/projects beneficiaries as identified in the applicable special provisions; VI. Status of implementation of said program/project evaluation and/or assessment reports",
+   "pending": false,
+   "documents": []
+  },
+  {
+   "key": "XI",
+   "title": "VIII. Citizen's Charter",
+   "pending": true,
+   "documents": [],
+   "link": "https://mbhte.bangsamoro.gov.ph/transparency/citizens-charter",
+   "pendingText": "No citizen's charter published yet. Please check back soon for newly released documents."
+  }
+ ]
+}

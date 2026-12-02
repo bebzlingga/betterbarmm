@@ -1,0 +1,37 @@
+{
+  "acronym": "BAGO",
+  "page": "https://bago.bangsamoro.gov.ph/transparency/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Reached from the home page's TRANSPARENCY dropdown > Transparency Seal (/transparency/). The page shows only items I–III; items IV, VI, VII, IX, X, XI ('to be updated') and XII (Organizational Structure, Citizen's Charter) exist in the HTML but are commented out, so visitors do not see them. Item III is an empty heading. The nav's separate 'Resources' page (/transparency/file/) is an empty file table, and 'LEGAL OPINIONS' (/transparency/legalopinions/) says 'To be updated'; neither is part of the seal page.",
+  "sections": [
+    {
+      "key": "I",
+      "title": "I. MISSION, VISION, MANDATES AND DIRECTORY OFFCICIALS",
+      "pending": false,
+      "documents": [
+        { "label": "Mission, Vision & Mandate", "url": "https://bago.bangsamoro.gov.ph/content/vision&mission/", "fy": null, "asOf": null, "kind": "mandate", "dead": false },
+        { "label": "Officials", "url": "https://bago.bangsamoro.gov.ph/content/attorney-general/", "fy": null, "asOf": null, "kind": "officials", "dead": false }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "II. ANNUAL FINANCIAL REPORT — Budget and Financial Accountability Reports (BFARs); Financial Statements",
+      "pending": false,
+      "documents": [
+        { "label": "BFARs as of September 30, 2026", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_as_of_SEPTEMBER_Redacted.pdf", "fy": 2026, "asOf": "2026-09-30", "kind": "bfar", "dead": false },
+        { "label": "BFARs for the Quarter Ending June 30, 2026", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARs_2nd_Quarter_FY.2026_Redacted.pdf", "fy": 2026, "asOf": "2026-06-30", "kind": "bfar", "dead": false },
+        { "label": "BFARs for FY 2025", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFAR_2025.pdf", "fy": 2025, "asOf": null, "kind": "bfar", "dead": false },
+        { "label": "BFARs for 2024 Extended Funds", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_EXTENDED_FUNDS_2024_cHaw4mY.pdf", "fy": 2024, "asOf": null, "kind": "bfar", "dead": false },
+        { "label": "Financial Statements F.Y. 2025 — AUDITED FINANCIAL STATEMENTS", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/Audited_Financial_Statement_for_FY_2025.pdf", "fy": 2025, "asOf": null, "kind": "fs", "dead": false },
+        { "label": "Financial Statements F.Y. 2024 — AUDITED FINANCIAL STATEMENTS", "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/2024_AUDITED_FINANCIAL_STATEMENTS.pdf", "fy": 2024, "asOf": null, "kind": "fs", "dead": false }
+      ]
+    },
+    {
+      "key": "III",
+      "title": "III. APPROVED BUDGETS AND CORRESPONDING TARGETS",
+      "pending": false,
+      "documents": []
+    }
+  ]
+}

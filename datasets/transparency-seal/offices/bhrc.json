@@ -1,0 +1,174 @@
+{
+ "office": {
+  "acronym": "BHRC",
+  "slug": "bangsamoro-human-rights-commission",
+  "name": "Bangsamoro Human Rights Commission",
+  "site": "https://bhrc.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bhrc.bangsamoro.gov.ph/transparency-seal/",
+ "notes": [
+  "Items i–vi in plain Elementor sections (no tabs). The only document is the FY 2026 APP (a DearFlip flipbook whose PDF answers 200). Item ii lists FY 2024, 2023, 2022 and 2021 with nothing after them; items iii, v and the FY 2021–2025 APPs say '(To be Upload)'. The Organizational Chart page answers 200 but shows only 'Sorry! No photo gallery found'.",
+  "Home page nav \"TRANSPARENCY SEAL\" links to /transparency-seal/. Six accordion items (i–vi). ii lists FY 2024, 2023, 2022, 2021 with empty \":\" lines and no links. iii says \"(To be Upload)\" for FY 2021–2024 (Approved Budget and GAAB Budget for FY 2024). iv says \"N/A\"; v lists Quality Management Systems and Annual Reports, both \"(To be Upload)\" — iv and v are filed together under VI. vi APP: FY 2026 is an embedded DearFlip flipbook (no link; source PDF APP2026_signed.pdf), FY 2021–2025 \"(To be Upload)\". No SALN, PBB, FOI, charter or AAPSI items on the page.",
+  "Checked main menu, footer, wp-sitemap (25 pages) and site search (report, financial, procurement, accomplishment). Transparency Seal page was read separately. Publications holds DearFlip flipbooks in two groups: 'BHRC Guidelines' (5: Rules of Procedure, Witness Protection Program, Children Ombud, GAD Ombud, Financial and Legal Assistance) and 'BHRC Reports' (5). Of the reports only the Annual Accomplishment Report 2024 is an office report; the other 4 are thematic publications not listed here (Awang: Human Rights Landscape of the Bangsamoro Beyond the Bangsamoro; Democracy in the Bangsamoro: Special Monitoring Report on Electoral Processes in the BARMM; Towards Inclusive Development: Gender and Human Rights in the Bangsamoro; Rahma: Humanity Behind Bars). Services and 'This page is under construction' pages are empty. No procurement, BFAR or downloads page.",
+  "WordPress site. Checked the main menu (About Us and its sub-items, Releases, Publications, Transparency Seal, Provinces, Services, Contact), the footer, wp-sitemap.xml (25 pages) and searches ?s=BFAR (nothing found), financial report, accomplishment, annual procurement plan, procurement, report (news posts only). Services page is empty; its Filing a Complaint link points to https://localhost/bhrcreferralsystem/…, and Requesting Assistance / Issuance of Clearance go to \"this-page-is-under-construction\". Releases and Feature Story are press statements/news. No procurement, BFAR or FOI page outside the Transparency Seal page (not re-listed here).",
+  "Item I from its own website: 5 page(s), found three ways (the links in its home page’s HTML, 10 candidates; its sitemap, 0; its home page as a browser shows it, 10), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "i - Agency mandates and functions, names of its officials with their position and designation and contact information"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Logo",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-logo/",
+     "kind": "other",
+     "seen": 2
+    },
+    {
+     "label": "Mandates",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-mandates/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "Vision and Mission",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-vision-and-mision/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "Organizational Chart",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-organizational-chart/",
+     "kind": "officials",
+     "note": "page answers 200 but shows 'Sorry! No photo gallery found'",
+     "seen": 2
+    },
+    {
+     "label": "Directories",
+     "url": "https://bhrc.bangsamoro.gov.ph/contact-us/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "ii - Anual Financial Reports"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "iii - Agency Approved Budget and Corresponding Targets"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "vi - Annual Procurement Plan"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "FY 2026 — Annual Procurement Plan (Download PDF File)",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/02/APP2026_signed.pdf",
+     "fy": 2026,
+     "kind": "app",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "VI",
+   "title": "Programs, projects, beneficiaries and their status",
+   "heading": [
+    "iv - Projects, Programs and Activities, Beneficiaries and status of implementation as identified in Special provisions; v - Status of Implementation and program/project evaluation and/or assessment reports"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Publications › BHRC Reports",
+    "About Us › Citizen's Charter",
+    "Publications › BHRC Reports"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BHRC Reports — BHRC Annual Accomplishment Report 2024 (flipbook; \"Executive Summary (About the Report)\")",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/BHRC-ANNUAL-ACCOMPLISHMENT-REPORT-2024.pdf",
+     "fy": 2024,
+     "kind": "report",
+     "page": "https://bhrc.bangsamoro.gov.ph/publications/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Awang: Human Rights Landscape of the Bangsamoro Beyond the Bangsamoro",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2024/11/A4-Awang-Human-Rights-Landscape-of-the-Bangsamoro-Beyond-the-Bangsamoro-Document-A4.pdf",
+     "kind": "other",
+     "page": "https://bhrc.bangsamoro.gov.ph/publications/",
+     "item": "II",
+     "seen": 1
+    },
+    {
+     "label": "Democracy in the Bangsamoro: Special Monitoring Report on Electoral Processes in the BARMM",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/DEMOCRACY-IN-THE-BANGSAMORO_-SPECIAL-MONITORING-REPORT-ON-ELECTORAL-PROCESSES-IN-THE-BARMM.pdf",
+     "kind": "other",
+     "page": "https://bhrc.bangsamoro.gov.ph/publications/",
+     "item": "II",
+     "seen": 1
+    },
+    {
+     "label": "Towards Inclusive Development: Gender and Human Rights in the Bangsamoro",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/TOWARDS-INCLUSIVE-DEVELOPMENT_-GENDER-AND-HUMAN-RIGHTS-IN-THE-BANGSAMORO.pdf",
+     "kind": "other",
+     "page": "https://bhrc.bangsamoro.gov.ph/publications/",
+     "item": "II",
+     "seen": 1
+    },
+    {
+     "label": "Rahma: Humanity Behind Bars",
+     "url": "https://bhrc.bangsamoro.gov.ph/wp-content/uploads/2026/05/RAHMA_HUMANITY-BEHIND-BARS.pdf",
+     "kind": "other",
+     "page": "https://bhrc.bangsamoro.gov.ph/publications/",
+     "item": "II",
+     "seen": 1
+    },
+    {
+     "label": "Mandate, vision and mission — ABOUT US",
+     "url": "https://bhrc.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "page": "https://bhrc.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — BHRC COMMISSION PROPER",
+     "url": "https://bhrc.bangsamoro.gov.ph/bhrc-commissionrer-en-banc/",
+     "kind": "officials",
+     "page": "https://bhrc.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

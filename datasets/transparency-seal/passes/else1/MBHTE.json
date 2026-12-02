@@ -1,0 +1,58 @@
+{
+ "acronym": "MBHTE",
+ "page": "https://mbhte.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "The site is not WordPress (no wp-sitemap, no ?s= search); checked the main menu (About, Issuances, News & Media, Resources › Publications / Downloadable Forms / Manuals and Guidelines, Transparency › Transparency Seal / Citizen's Charter / PHILGEPS Posting, Contact), the footer, sitemap.xml and the sub-sector pages. Not listed: Resources › Downloadable Forms ('No downloadable forms published yet'); Manuals and Guidelines (MBHTE Branding Guidelines 2021 only); on Publications, the MBHTE Gazette Volume 1 and Kwento ng Tagumpay Volumes 2–3 (success stories, not reports). The BEMIS link in the menu goes to a separate data portal (bemis-mbhte.bangsamoro.gov.ph). Higher-education Archive/Guidelines hold only HEMIS data-submission memoranda (on hemis-mbhte.morobyte.com). The Transparency Seal page was read separately.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Transparency › Citizen's Charter",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/citizens-charter",
+   "pending": true,
+   "documents": [],
+   "note": "Says 'No citizen's charter published yet — Please check back soon for newly released documents.'"
+  },
+  {
+   "key": "V",
+   "title": "Transparency › PHILGEPS Posting",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/philgeps-posting",
+   "pending": true,
+   "documents": [],
+   "note": "Says 'No philgeps posting published yet — Please check back soon for newly released documents.'"
+  },
+  {
+   "key": "XI",
+   "title": "Committee on Anti-Red Tape (CART) Directory (in the sitemap under /transparency/, not in the menu)",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/cart-directory",
+   "pending": true,
+   "documents": [],
+   "note": "Says 'No committee on anti-red tape (cart) directory published yet — Please check back soon.'"
+  },
+  {
+   "key": "IV",
+   "title": "Resources › Publications",
+   "url": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Bangsamoro Education Reform and Development Plan (BERDP) 2035 (BERDP 2035.pdf, 20.4 MB)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/6",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    }
+   ],
+   "note": "The page's other 4 entries are the MBHTE Gazette Volume 1 and Kwento ng Tagumpay Volumes 2 (English, Filipino) and 3 (English), not reports."
+  },
+  {
+   "key": "II",
+   "title": "Sub-sectors › Technical Education › Resources — Reports",
+   "url": "https://mbhte.bangsamoro.gov.ph/sub-sectors/technical-education/tech-ed-resources?group=report",
+   "pending": false,
+   "documents": [],
+   "note": "A 'Reports' filter on the Technical Education resources page; it says 'No Technical Education resources in this group yet' (as do all its other groups)."
+  }
+ ]
+}

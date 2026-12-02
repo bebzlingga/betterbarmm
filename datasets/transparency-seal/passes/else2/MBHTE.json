@@ -1,0 +1,82 @@
+{
+ "acronym": "MBHTE",
+ "page": "https://mbhte.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Menus read: Transparency (Transparency Seal, Citizen's Charter, PHILGEPS Posting), Resources (Publications, Downloadable Forms, Manuals and Guidelines), Issuances; sitemap.xml (no WordPress search; /search returns 404). No BFAR, financial, accomplishment-report, APP or procurement page outside the seal page. The /transparency landing page says \"Content for this section is being prepared\". Resources › Downloadable Forms is empty (\"No downloadable forms published yet\"); Manuals and Guidelines holds only the 2021 MBHTE Branding Guidelines. TESD 'Forms & Resources' (including its Reports and Statistics filters) says \"No Technical Education resources in this group yet\". Higher Education Guidelines/Archive pages link 2 HEMIS memos on a separate host (hemis-mbhte.morobyte.com), not reports.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Transparency › Citizen's Charter",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/citizens-charter",
+   "pending": true,
+   "documents": [],
+   "note": "\"No citizen's charter published yet. Please check back soon for newly released documents.\""
+  },
+  {
+   "key": "V",
+   "title": "Transparency › PHILGEPS Posting",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/philgeps-posting",
+   "pending": true,
+   "documents": [],
+   "note": "\"No philgeps posting published yet. Please check back soon for newly released documents.\""
+  },
+  {
+   "key": "XI",
+   "title": "Transparency › Committee on Anti-Red Tape (CART) Directory (not in menu; sitemap)",
+   "url": "https://mbhte.bangsamoro.gov.ph/transparency/cart-directory",
+   "pending": true,
+   "documents": [],
+   "note": "\"No committee on anti-red tape (cart) directory published yet. Please check back soon.\""
+  },
+  {
+   "key": "other",
+   "title": "Resources › Publications",
+   "url": "https://mbhte.bangsamoro.gov.ph/resources/publications",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Bangsamoro Education Reform and Development Plan (BERDP) 2035 (date issued 2025)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/6",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "MBHTE Gazette Volume 1 (date issued 2025)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/8",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "Kwento ng Tagumpay Volume 3 English (date issued 2024)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/18",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "Kuwento ng Tagumpay Volume 2 English (date issued 2023)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/16",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    },
+    {
+     "label": "Kuwento ng Tagumpay Volume 2 Filipino (date issued 2023)",
+     "url": "https://mbhte.bangsamoro.gov.ph/media/documents/17",
+     "fy": null,
+     "asOf": null,
+     "kind": "other",
+     "dead": false
+    }
+   ],
+   "note": "Publications, not seal reports: a sector plan, a gazette of issuances and success-story books. Document 8 (\"MBHTE Gazette Volume 1\") downloads as \"MBHTE PUBLICATION.pdf\"."
+  }
+ ]
+}

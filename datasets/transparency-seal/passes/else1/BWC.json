@@ -1,0 +1,336 @@
+{
+  "acronym": "BWC",
+  "page": "https://bwc.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Checked main menu, footer, wp-sitemap (123 pages) and site search (BFAR, financial report, accomplishment, annual procurement plan, procurement). The current seal page /transparency-seal-3/ was read separately. Two other seal pages exist off-menu: /transparency-seal-2/ (older 'Compliance to the Seal of Transparency' with FY 2020–2022 FAR/BAR Drive links, listed below; its '2022 … (View)(Download)' rows and 'C. Annual Report', III, IV, V, IX are unlinked text) and /5075-2/ ('Transparency Seal', intro text only, no links). /transparency-seal/ (titled GADLINES), /downloads/, /resources/, /issuances/ and the menu's /bids-and-awards/ are empty pages. Not listed as not reports: Downloadables (GPB guidelines, GAD templates, brochures, forms), Manual of Operations (flipbook PDF), Endorsed GAD Plan and Budget pages (tables of other offices' GPB endorsement status, no files), GADzette, RAPWPS, issuances. Every own-site PDF below answered 200; Drive files were not opened.",
+  "sections": [
+    {
+      "key": "II",
+      "title": "Transparency Seal (older page, not in menu; found via sitemap and site search) — II. Annual Financial Reports; VIII. Services",
+      "url": "https://bwc.bangsamoro.gov.ph/transparency-seal-2/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Transparency Seal (older page) — A.1. FAR No. 1: SAODB (Statement of Allotment, Obligations, Disbursement and Balances) — FY 2020 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1nNJ63-9NMBwCw7Wi0I5GSTSsoXDYAoOE/view",
+          "fy": 2020,
+          "asOf": "2020-09-30",
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.1. FAR No. 1: SAODB (Statement of Allotment, Obligations, Disbursement and Balances) — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/137KaNQWzmVYblveo3gBizrJMJeEhAJXi/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.1. FAR No. 1: SAODB (Statement of Allotment, Obligations, Disbursement and Balances) — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/14tcjjLi8cUl9zis0vS0cbgHL-fq1VmuC/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "far1",
+          "dead": false,
+          "alsoAs": [
+            "Transparency Seal (older page) — A.1. FAR No. 1: SAODB — FY 2022 1st Quarter (same Drive file as FY 2021 1st Quarter)"
+          ]
+        },
+        {
+          "label": "Transparency Seal (older page) — A.1. FAR No. 1: SAODB (Statement of Allotment, Obligations, Disbursement and Balances) — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1fuQvvfFo68bPUOmNHFGngfAVuQKmKbu4/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.1. FAR No. 1: SAODB (Statement of Allotment, Obligations, Disbursement and Balances) — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/16aiKeAhCsTyCgjoKjnytM8qYf-xIPhvB/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "far1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.1 — FAR No. 2 — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1x_EgSkEY9n64U31vupRQledFfSsoy09G/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2020 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1OfXNQsg1cpMddx0CHxfBQc2WQ25KPYHm/view",
+          "fy": 2020,
+          "asOf": "2020-06-30",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2020 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1JEM1_nMgmaplN6qsGhh1KLewz8NxcHun/view",
+          "fy": 2020,
+          "asOf": "2020-09-30",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/1nyEepV7rKaEp6-igxN7waYTb2Nzk1oIe/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1_z9FOWOOVDrlQknAgnI0JIVyl0CHJssr/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/12eAANhDvk-nWh-6OPjwgw-Ub8pbqkW08/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1WMdoELy83thdvNT4N2dzrS8NZelANCEr/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.2 BAR No. 1: Quarterly Physical Report of Operations — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1_U-bOiwLkcknVlKCHfAkyoC2QmYON-53/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "bar1",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.3 FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1LeVOJcbVwKdkvSC9Jq02y3D1xW8WxYSP/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.3 FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1j6_zIv23MliqlZOpyT342J1ydplMPXWF/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.3 FAR No. 3: Aging of Due and Demandable Obligations — FY 2021 3rd Quarter",
+          "url": "https://drive.google.com/file/d/1hgk7nLzG0MqWVUWfGcpKWqLz90iBRkjh/view",
+          "fy": 2021,
+          "asOf": "2021-09-30",
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.3 FAR No. 3: Aging of Due and Demandable Obligations — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1rV7rynGYkufp1zteM9r8bDaQMuIYW9GC/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far3",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.4 FAR No. 4: Monthly Report of Disbursement — FY 2020 4th Quarter",
+          "url": "https://drive.google.com/file/d/1KPxxriSiT7Q5CuHNMEzVHBI-wI4nRlE4/view",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.4 FAR No. 4: Monthly Report of Disbursement — FY 2021 1st Quarter",
+          "url": "https://drive.google.com/file/d/1Y49J4MaLH6siqwhg8o0tlDulXru2eBF6/view",
+          "fy": 2021,
+          "asOf": "2021-03-31",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.4 FAR No. 4: Monthly Report of Disbursement — FY 2021 2nd Quarter",
+          "url": "https://drive.google.com/file/d/1-7N1SBP_6-yp8xpUbQdz0b7y3ZeZC86S/view",
+          "fy": 2021,
+          "asOf": "2021-06-30",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.4 FAR No. 4: Monthly Report of Disbursement — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/1AOa0fFMY-OdfJGNGbgCe7tOt3yIqZ2Xs/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far4",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — A.5 FAR No. 5: Quarterly Report on Revenue and Other Receipts/Income — FY 2022 1st Quarter",
+          "url": "https://drive.google.com/file/d/16Pb9kmNdB94AM8q8sitspmgUZFzKJiJy/view",
+          "fy": 2022,
+          "asOf": "2022-03-31",
+          "kind": "far5",
+          "dead": false
+        },
+        {
+          "label": "Transparency Seal (older page) — VIII. Services (Citizens Charter) — View",
+          "url": "https://drive.google.com/open?id=1Hw6-B16eXMzP0Umr_Ykxxx06g15Na-Z5",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "About Us › BWC Accomplishment & Milestones",
+      "url": "https://bwc.bangsamoro.gov.ph/bwc-accomplishment-reports/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "BWC Accomplishment & Milestones — 2025 Accomplishment & Milestones",
+          "url": "https://drive.google.com/file/d/1IRsJSXosX687IIksJdBJya-6Tusrguzu/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2024 Accomplishment & Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-2024-Milestones-.pptx_compressed.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2023 Accomplishment & Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-2023-Milestones.pptx.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2022 Accomplishment & Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-2022-Milestones.pptx.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2021 Accomplishment & Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-Milestones-2021.pptx.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2020 Accomplishment and Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-2020-Milestones.pptx.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BWC Accomplishment & Milestones — 2019 Accomplishment and Milestones (sub-page flipbook, Download PDF File)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2025/05/BWC-2019-Milestones.pptx.pdf",
+          "fy": 2019,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "XI",
+      "title": "About Us › Citizen's Charter",
+      "url": "https://bwc.bangsamoro.gov.ph/citizens-charter/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Citizen's Charter (flipbook)",
+          "url": "https://bwc.bangsamoro.gov.ph/wp-content/uploads/2026/09/BWC-CITIZENS-CHARTER.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Publications › BARMM GAD Budget Report (region-wide GAD budget report compiled by BWC; one sub-page per FY)",
+      "url": "https://bwc.bangsamoro.gov.ph/barmm-gad-budget-report/",
+      "pending": false,
+      "note": "The FY 2021 sub-page (/barmm-gad-report-fy-2021/) links the same Drive file as FY 2025 (1Ga5PKfD…), so no separate FY 2021 file is published.",
+      "documents": [
+        {
+          "label": "BARMM GAD Budget Report FY 2025 — Download",
+          "url": "https://drive.google.com/file/d/1Ga5PKfDH6mkowqXOUdJzBWTeHDu0Tx_Q/view",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "report",
+          "dead": false,
+          "alsoAs": [
+            "BARMM GAD Budget Report FY 2021 — Download (the FY 2021 sub-page links this same FY 2025 Drive file)"
+          ]
+        },
+        {
+          "label": "BARMM GAD Budget Report FY 2024 — Download",
+          "url": "https://drive.google.com/file/d/17bA3uDhUF8sHco56u-SI4KlJuNHPVgUp/view",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BARMM GAD Budget Report FY 2023 — Download",
+          "url": "https://drive.google.com/file/d/1srTBdld4lDfsEGIVXRFEvwuYhVLeqclZ/view",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BARMM GAD Budget Report FY 2022 — Download",
+          "url": "https://drive.google.com/file/d/1woe0Jb9XxyBWhQ4qbAPuq_Kvi5Y-skG9/view",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "V",
+      "title": "Bids and Awards Committee — Invitation to Bid (/bids-and-awards-2/; the menu item Opportunities › Bids and Awards points to an empty /bids-and-awards/)",
+      "url": "https://bwc.bangsamoro.gov.ph/bids-and-awards-2/",
+      "pending": false,
+      "note": "Invitation to Bid: 1 notice — Procurement of One (1) Unit Mid-Size Sport Utility Vehicle (SUV), PDF dated May 13, 2026 (answers 200). No APP, PMR or award notices.",
+      "documents": []
+    }
+  ]
+}

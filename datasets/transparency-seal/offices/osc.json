@@ -1,0 +1,76 @@
+{
+ "office": {
+  "acronym": "OSC",
+  "slug": "office-for-settler-communities",
+  "name": "Office for Settler Communities",
+  "site": "https://osc.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://osc.bangsamoro.gov.ph/",
+ "notes": [
+  "No seal page. osc.bangsamoro.gov.ph is up: a small static HTML site (Bootstrap template) whose menu is About Us (About OSC, Our Team & Structure, Partners & Agencies, OSC Official Logo, Director's Corner), Activities, Articles, Media, Accomplishments (2021–2024 pages) and Downloads (3 settler-organization certification forms). Nothing on the home page mentions transparency, a seal or FOI. /transparency-seal/, /transparency/, /transparency-seal-2/, /transparency-seal, /sitemap.xml and /wp-sitemap.xml all return 404; the site has no search (?s= just returns the home page).",
+  "Small static site (no sitemap, no search). Menus checked: About Us (About OSC, Our Team & Structure, Partners & Agencies, OSC Official Logo, Director's Corner), Activities, Articles, Media, Accomplishments (2021, 2022, 2023, 2024), Downloads. The Accomplishments pages publish the yearly accomplishment reports as page images, not files: 2022 (10 scanned pages, 2022-0.jpg … 2022-9.jpg), 2023 (27 slides, 'Accomplishment Report from January 01, 2023 – December 31, 2023'), 2024 (15 slides, 'Accomplishment Report January 01, 2024 – December 31, 2024'; slide 12 is missing from the sequence). Each report below links its first page; all 52 images answer 200. 2021 is a photo gallery of activities with captions (34 photos), not a report, so it has no document. Downloads holds 3 certification forms for settler organizations (not reports; not listed). No procurement, citizen's charter or financial pages.",
+  "Static site with no Transparency Seal page, no sitemap and no search. Menus checked: About Us (About OSC, Our Team & Structure, Partners & Agencies, Logo, Director's Corner), Activities, Articles, Media, Accomplishments (2024, 2023, 2022, 2021), Downloads. Accomplishments is the only report area: the 2024, 2023 and 2022 pages each show that year's Accomplishment Report as a run of JPEG page images, not a PDF (2024: 15 images, page 12 missing from the sequence; 2023: 27; 2022: 10, a CamScanner scan); every image answers 200. Each document's 'url' is its cover image, 'pages' lists all page images and 'onPage' the year page it sits on. The 2021 page has activity write-ups with photos only, no report, so it is not listed. Downloads holds only settler-organization certification forms/checklist (plus sectoral-election forms hidden in an HTML comment); there is no procurement, financial-report or citizen's-charter page.",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 4 candidates; its sitemap, 0; its home page as a browser shows it, 4), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Accomplishments › 2021 (Year 2021 Accomplishments)",
+    "Accomplishments › 2022 (Year 2022 Accomplishments)",
+    "Accomplishments › 2023 (Year 2023 Accomplishments)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Year 2022 Accomplishments — accomplishment report, 10 scanned page images (first page linked)",
+     "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2022-0.jpg",
+     "fy": 2022,
+     "kind": "report",
+     "page": "https://osc.bangsamoro.gov.ph/accomplishment22.html",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report from January 01, 2023 – December 31, 2023 — 27 page images (first page linked)",
+     "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2023/2023%20Accomplishment%20report-01.jpg",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "report",
+     "page": "https://osc.bangsamoro.gov.ph/accomplishment23.html",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report January 01, 2024 – December 31, 2024 — 15 page images, page 12 missing (first page linked)",
+     "url": "https://osc.bangsamoro.gov.ph/assets/img/accomplishments/2024/2024%20Accomplisment%20report-01.jpg",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "report",
+     "page": "https://osc.bangsamoro.gov.ph/accomplishment24.html",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — About OSC",
+     "url": "https://osc.bangsamoro.gov.ph/aboutOSC.html",
+     "kind": "mandate",
+     "page": "https://osc.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Officials — Our Team & Structure",
+     "url": "https://osc.bangsamoro.gov.ph/OurTeamandStructure.html",
+     "kind": "officials",
+     "page": "https://osc.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

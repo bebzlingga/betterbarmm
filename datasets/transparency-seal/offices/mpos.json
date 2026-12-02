@@ -1,0 +1,741 @@
+{
+ "office": {
+  "acronym": "MPOS",
+  "slug": "ministry-of-public-order-and-safety",
+  "name": "Ministry of Public Order and Safety",
+  "site": "https://mpos.bangsamoro.gov.ph"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mpos.bangsamoro.gov.ph/transparency-seal-2/",
+ "notes": [
+  "The seal page is a WPBakery accordion of items I–XII with no item VIII. Its only document links are the Mandates and Vision & Mission pages; item II lists FY 2021 and FY 2020 FAR No. 1, FAR No. 4, FAR No. 5, BAR No. 1, Summary Report on Disbursement and Financial Plan as plain text with no links, and items III–VII and X–XII say 'Content to be posted soon'; IX (FOI) is an empty heading. The documents under II and V come from the per-year BFAR pages and the Reports pages linked from the site menu. Each PDF on those pages also has a ZIP 'Download' copy; only the PDF is listed, except AFAR 2024, which has only a ZIP. In the 2022 BFAR page each of the 4 reports is posted twice under two file names ('as of 12-31-2022' and 'as of December 31, 2022'); both are listed. All 99 PDF/ZIP files on these pages answered HTTP 200.",
+  "Home page seal image (and the sidebar seal) link to /transparency-seal-2/ (WordPress page last modified 2022-03-06); the main menu has no Transparency Seal entry. The seal page itself links NO documents: I links only the Mandate and Vision pages (\"Directory of Officials\" is plain text); II lists F.Y. 2021 and F.Y. 2020 \"FAR No. 1, FAR No. 4, FAR No. 5, BAR No. 1, Summary Report on Disbursement, Financial Plan\" as plain text with no links; III, IV, V, VI (QMS), VII, X, XI, XII say \"Content to be posted soon\"; IX FOI is an empty heading; there is no VIII (SALN). The page does NOT link onward to per-year sub-pages. Those exist only in the site's main menu under REPORTS (BFARs 2020–2026, Annual Financial Report, Physical Accomplishment Report, Annual Procurement Plan); they are listed separately in \"offSeal\" (not under any seal item). All offSeal links answered HTTP 200; most PDFs also have a separate ZIP download, listed as its own entry. fy on offSeal entries whose label spans years (e.g. \"SDF 2020 & 2021\") is the year of the page they sit on. Mapping: VI QMS and X Management Accountability Report both under X; \"XI. Compliance to Memo Circular No. 2 Series of 2012\" as other; \"XII. Compliance to Administrative Order No. 62 Series of 2012\" as XI (uncertain — no content to go on).",
+  "Menu REPORTS › BFARs has one page per year 2020–2026 (plus a stray single-BFAR page found by site search); REPORTS › Accomplishment Report holds the Annual Financial Report, Physical Accomplishment Report and Transition Report pages; BIDS AND AWARDS holds the APP and seven notice pages (counted, not listed). Every BFAR/APP/contract row offers the PDF plus a ZIP copy of it; only the PDFs are listed. Also checked: /mdocuments-library-2/ (shows a raw \"[mdocs]\" shortcode, nothing listed), /to-be-updated-soon/ (blank), GAD Activities pages (press releases only). Search ?s=BFAR / financial report / accomplishment / annual procurement plan found nothing beyond these pages; no citizen's charter page on the site.",
+  "Checked the main menu (ABOUT MPOS, PROGRAMS, NEWS & UPDATE, BIDS AND AWARDS, REPORTS, GAD CORNERS), footer, sitemap_index.xml (65 pages) and site search (BFAR, financial report, accomplishment report, procurement, citizen’s charter). Transparency Seal (/transparency-seal-2/) not re-listed. Most report rows give a PDF plus a ZIP of the same report (ZIP kept in “zip”). Orphan pages /mdocuments-library-2/ and /to-be-updated-soon/ are empty; GAD Corners › GAD Activities has no documents; /bids-and-awards-commitee/ (sitemap) has headings only.",
+  "Item I from its own website: 6 page(s), found three ways (the links in its home page’s HTML, 8 candidates; its sitemap, 8; its home page as a browser shows it, 8), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. Ministry's mandate, vision, mission and Directory of Officials"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Mandates",
+     "url": "https://mpos.bangsamoro.gov.ph/mandate/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "Vision & Mission",
+     "url": "https://mpos.bangsamoro.gov.ph/vision/",
+     "kind": "mandate",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. Annual Financial Report"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. Approved Budgets and Corresponding Targets"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "IV",
+   "title": "Major programs and projects",
+   "heading": [
+    "IV. Major Program/Projects Categorized in Accordance with the Five Key Results"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "V. Annual Procurement Plan, Contracts awarded and the name of contractors/suppliers/consultants"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "VII",
+   "title": "System of ranking delivery units",
+   "heading": [
+    "VII. System of Ranking Delivery Units and Individuals"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "IX",
+   "title": "Freedom of Information",
+   "heading": [
+    "IX. Freedom of Information (FOI) Program Compliance"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "X",
+   "title": "Management accountability report card",
+   "heading": [
+    "VI. QMS Certification by an International Certifying Body (ICB); X. Management Accountability Report"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "XI",
+   "title": "Anti-Red Tape Act compliance",
+   "heading": [
+    "XII. Compliance to Administrative Order No. 62 Series of 2012"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "other",
+   "title": "Other items on its page",
+   "heading": [
+    "XI. Compliance to Memo Circular No. 2 Series of 2012; XII. Compliance to Administrative Order No. 62 Series of 2012",
+    "XI. Compliance to Memo Circular No. 2 Series of 2012"
+   ],
+   "pending": true,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Reports › BFARs › Budget and Financial Accountability Reports 2020",
+    "Reports › BFARs › Budget and Financial Accountability Reports 2021",
+    "Reports › BFARs › Budget and Financial Accountability Reports 2022"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFAR FY 2026 2nd Quarter – Extended 2025 Supplemental Appropriations",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Extended-2025-Supplemental-Appropriations.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2026/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFAR FY 2026 2nd Quarter – Extended 2025 Appropriations",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Extended-2025-Appropriations.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2026/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFAR FY 2026 2nd Quarter – Supplemental Appropriation 2026",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Supplemental-Appropriation-2026.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2026/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFAR FY 2026 2nd Quarter – Appropriations 2026",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Appropriations-2026.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2026/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 1st Quarter – Supplemental Appropriations 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Supplemental-Appropriations-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 1st Quarter – Extended Appropriation 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Extended-Appropriation-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FARs FY 2025 1st Quarter – Special Development Fund Appropriation 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Special-Development-Fund-Appropriation-2025-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 Appropriations – 1st Quarter",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-Appropriations-1st-Quarter-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 2nd Quarter – Supplemental Appropriations 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Qaurter-Supplemental-Appropriations-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 2nd Quarter – 2025 Appropriations",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-2025-Appropriations-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 2nd Quarter- Extended Appropriations 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-Extended-Appropriations-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FAR FY 2025 1st and 2nd Quarter",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/FAR-FY-2025-1st-and-2nd-Quarter-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 3rd Quarter – Supplemental Appropriations 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Supplemental-Appropriations-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 3rd Quarter – Supplemental Approprications 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Supplemental-Approprications-2025-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2025 3rd Quarter Extended Appropriations 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Extended-Appropriations-2024-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFAR Special Development Fund SDF2021 as of 2025 3rd-Quarte",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/MPOS_BFAR-Special-Development-Fund-SDF2021-as-of-2025-3rd-Quarter-1.pdf",
+     "fy": 2021,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "FARs FY 2025 3rd Quarter",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/FARs-FY-2025-3rd-Quarter-1.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2025/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2024 Appropriations FY 2024 4th Quarter Extended Appropriations 2022 23",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2024-Appropriations-FY-2024-4th-Quarter-Extended-Appropriations-2022-23-1.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2024/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFAR Special Development Fund FY 2024 – 4th Quarter",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/MPOS_BFAR-Special-Development-Fund-FY-2024-4th-Quarter-1.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2024/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs FY 2024 Extended Special Develpment Fund FY 2020-2023",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2024-Extended-Special-Develpment-Fund-FY-2020-2023-1.pdf",
+     "fy": 2024,
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2024/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARS FY 2023 Appropriations FY 2022 Extended Appropriations as of December 2023",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/BFARS-FY-2023-Appropriations-FY-2022-Extended-Appropriations-as-of-December-2023.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2023/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs Regular Fund FY 2023 (Third Quarter)",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-Third-Quarter.pdf",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2023/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARs Regular Fund FY 2023 (First Quarter)",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-First-Quarter.pdf",
+     "fy": 2023,
+     "asOf": "2023-03-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/budget-and-financial-accountability-reports-2023/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2020 Extended Regular Fund as of 12-31-2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2020-Extended-Regular-Fund-as-of-12-31-2022.pdf",
+     "fy": 2020,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2020 Extended Regular Fund as of December 31, 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2020-Extended-Regular-Fund-as-of-December-31-2022.pdf",
+     "fy": 2020,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2021 Extended Regular Fund as of 12-31-2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2021-Extended-Regular-Fund-as-of-12-31-2022.pdf",
+     "fy": 2021,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2021 Extended Regular Fund as of December 31, 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2021-Extended-Regular-Fund-as-of-December-31-2022.pdf",
+     "fy": 2021,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs Revised 2022 Regular fund as of 12-31-2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-Revised-2022-Regular-fund-as-of-12-31-2022.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs Revised 2022 Regular fund as of December 31, 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-Revised-2022-Regular-fund-as-of-December-31-2022.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_Revised Supplementary Report for Contingency fund as of 12-31-2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_Revised-Supplementary-Report-for-Contingency-fund-as-of-12-31-2022.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_Revised Supplementary Report for Contingency fund as of December 31, 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_Revised-Supplementary-Report-for-Contingency-fund-as-of-December-31-2022.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2022-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARS for Extended SDF 2020 & 2021",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/05/BAFRS-for-Exteded-SDF-2020-2021.pdf",
+     "fy": 2020,
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2021-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "BFARS for External SDF FY 2020 & 2021 as of December 2023",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/05/BFARS-for-External-SDF-FY-2020-2021-as-of-December-2023.pdf",
+     "fy": 2020,
+     "asOf": "2023-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2021-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2021 Regular Fund as of December 31, 2021",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2021-Regular-Fund-as-of-December-31-2021.pdf",
+     "fy": 2021,
+     "asOf": "2021-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2021-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS_BFARs 2020 Regular Fund as of December 31, 2020",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/MPOS_BFARs-2020-Regular-Fund-as-of-December-31-2020.pdf",
+     "fy": 2020,
+     "asOf": "2020-12-31",
+     "kind": "bfar",
+     "page": "https://mpos.bangsamoro.gov.ph/2020-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "AFAR 2024 — Annual Financial Audit Report MPOS 2024 (ZIP only)",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/05/RUOC-0425-042-MPOS-Records-Section.zip",
+     "fy": 2024,
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-financial-report-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "AFAR 2022 — Annual Financial Audit Report MPOS 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/06/Annual-Audit-Report-2022.pdf",
+     "fy": 2022,
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-financial-report-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "AFAR 2021 — Annual Financial Audit Report MPOS 2021",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/2021-Annual-Financial-Audit-Report-MPOS-as-of-December-31-2021.pdf",
+     "fy": 2021,
+     "asOf": "2021-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-financial-report-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "AFAR 2020 — Annual Financial Audit Report MPOS 2020",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/05/2020-Annual-Financial-Audit-Report-MPOS-as-of-December-31-2020.pdf",
+     "fy": 2020,
+     "asOf": "2020-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-financial-report-2/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2026 — 1st Quarter Accomplishment Report 2026",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/07/2026-MPOS-FIRST-QUARTER-REPORT.pdf",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/09/Accomplishment-Report-2025.pdf",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "3rd Quarter Accomplishment Report 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/Accomplishment-Report-2025-3rd-Quarter.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2nd Quarter Accomplishment Report 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/Accomplishment-Report-2025-2nd-Quarter.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "1st Quarter Accomplishment Report 2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/Accomplishment-Report-2025-1st-Quarter.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/Accomplishment-Report-2024.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2nd Quarter Accomplishment Report 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/10/2nd-Quarter-Accomplishment-Report-2024.pdf",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "1st Quarter Accomplishment Report 2024",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/06/1st-Quarter-Accomplishment-Report-2024.pdf",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2023",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2025/06/Accomplishment-Report-2023-1.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/MPOS-2022-Report_2023-12-02_Pages.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2021",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/04/Final-Accomplishment-Report-2021-08132022.pdf",
+     "fy": 2021,
+     "asOf": "2021-12-31",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Accomplishment Report 2019-2020",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/Accomplishment-Report-2019-2020-.pdf",
+     "fy": 2020,
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/physical-accomplishment-report/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "MPOS INDICATIVE APP 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/04/MPOS-INDICATIVE-APP-2022.pdf",
+     "fy": 2022,
+     "kind": "app",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-procurement-plan/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MPOS APP 2022",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/04/MPOS-APP-2022.pdf",
+     "fy": 2022,
+     "kind": "app",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-procurement-plan/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MPOS APP 2022 INFRA",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2023/04/MPOS-APP-2022-INFRA.pdf",
+     "fy": 2022,
+     "kind": "app",
+     "page": "https://mpos.bangsamoro.gov.ph/annual-procurement-plan/",
+     "item": "V",
+     "seen": 2
+    },
+    {
+     "label": "MPOS Transition Report 2019-2025",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/07/MPOS-TRANSITION-REPORT-PDF-FINAL.pdf",
+     "kind": "report",
+     "page": "https://mpos.bangsamoro.gov.ph/mpos-transition-report-2019-2025/",
+     "item": "other",
+     "seen": 2
+    },
+    {
+     "label": "FTNGO-MOA-MPOS-MMI-SDF2024-CSEE",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/MOA-MPOS-MMI-SDF2024-CSEE.pdf",
+     "kind": "other",
+     "page": "https://mpos.bangsamoro.gov.ph/fund-transfer-ngo-3/",
+     "item": "VI",
+     "seen": 2
+    },
+    {
+     "label": "FTNGO-MOA-MPOS-MMI-SDF2023-CPDP",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/MOA-MPOS-MMI-SF2023-CPDP.pdf",
+     "kind": "other",
+     "page": "https://mpos.bangsamoro.gov.ph/fund-transfer-ngo-3/",
+     "item": "VI",
+     "seen": 2
+    },
+    {
+     "label": "FTNGO-MOA-MPOS-KGI-SDF2023-STP",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/MOA-MPOS-KGI-SDF-2023-STP.pdf",
+     "kind": "other",
+     "page": "https://mpos.bangsamoro.gov.ph/fund-transfer-ngo-3/",
+     "item": "VI",
+     "seen": 2
+    },
+    {
+     "label": "FTNGO-MOA-MPOS-LRWOI-TDIF2023-PDP",
+     "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/05/MOA-MPOS-LRWOI-TDIF2023-PDP.pdf",
+     "fy": 2023,
+     "kind": "other",
+     "page": "https://mpos.bangsamoro.gov.ph/fund-transfer-ngo-tdif/",
+     "item": "VI",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Powers and Functions",
+     "url": "https://mpos.bangsamoro.gov.ph/powers-and-functions/",
+     "kind": "mandate",
+     "page": "https://mpos.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — About the Office",
+     "url": "https://mpos.bangsamoro.gov.ph/about-the-office/",
+     "kind": "mandate",
+     "page": "https://mpos.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission · Officials — About the Minister",
+     "url": "https://mpos.bangsamoro.gov.ph/about-the-minister/",
+     "kind": "mandate",
+     "page": "https://mpos.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — Mission",
+     "url": "https://mpos.bangsamoro.gov.ph/mission/",
+     "kind": "mandate",
+     "page": "https://mpos.bangsamoro.gov.ph",
+     "item": "I",
+     "seen": 1
+    }
+   ]
+  }
+ ]
+}

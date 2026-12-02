@@ -1,0 +1,17 @@
+{
+ "office": {
+  "acronym": "DAB",
+  "slug": "development-academy-of-the-bangsamoro",
+  "name": "Development Academy of the Bangsamoro",
+  "site": "https://dab.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://dab.bangsamoro.gov.ph/",
+ "notes": [
+  "No seal page. dab.bangsamoro.gov.ph is up (200). Its home page shows a Transparency Seal image (wp-content/uploads/2023/10/transparency-seal_0.jpg) in a 3-column row, but the image is not a link; next to it is an FOI badge linking to www.foi.gov.ph. The menu (About DAB: DAB in Brief, Strategic Goals, FAQ, Organizational Structure; Training; Bulletin; Contact Us) has no Transparency item. /transparency-seal/, /transparency/, /transparency-seal-2/ are 404. The WordPress sitemap (/wp-sitemap.xml, 43 URLs) has no transparency/seal/FOI/budget page; the only related page is /procurement/. Site search for 'transparency' and 'seal' returns only news posts.",
+  "Menus checked: ABOUT DAB (DAB in Brief, Strategic Goals, FAQ, Organizational Structure), TRAINING (Training Activities, Training Records), REVIEW AND ASSESSMENT, COURSE PROGRAM, BULLETIN, CONTACT US; also every page in /wp-sitemap.xml (42 pages plus posts) scanned for document links, and site searches for BFAR, financial report, accomplishment, annual procurement plan, annual report, citizen charter, FOI, audit report, transparency (news posts only). No report page. The only procurement page is /procurement/ (not in the menu; found in the sitemap): 2 bid documents, both 'GAAB 2023' uploads of Feb 2024 — 'Supply and Delivery of Motor Vehicles: One (1) unit Van and One (1) unit Motorcycle' and 'Procurement of Capital Outlay (Machineries and Equipment)' — both PDFs answer 200; a separate page /supply-and-delivery-of-motor-vehicles-…/ has the same title but empty content. REVIEW AND ASSESSMENT (/technical-assistant/) lists Program Review/Assessment Records CEE-2025-001 to CEE-2026-007 (training-program accreditation records, not reports; not listed). /research/ says 'Since its already 2021 we are trying to update this page.' The site was slow (one headless load of /procurement/ timed out at 90 s; curl read it).",
+  "WordPress/Elementor site with no Transparency Seal page: the home page shows the Transparency Seal logo but it links nowhere (the FOI logo beside it goes to foi.gov.ph). Checked the main menu (About DAB, DAB in Brief, Strategic Goals, FAQ, Organizational Structure, Training, Course Program, Review and Assessment, Bulletin, Contact Us), wp-sitemap.xml (36 pages) and WordPress searches for BFAR, financial report, accomplishment, annual procurement plan, transparency and report (these return only news posts, or nothing). No financial, accomplishment, budget, charter or APP document anywhere. The only document page is Procurement (/procurement/, not in the menu, found in the sitemap): 2 bidding documents. The menu's Bulletin page lists 2 Supplemental/Bid Bulletins for the same 2 procurements, but their links only point back to /bulletin/ (no file). Research says 'Since its already 2021 we are trying to update this page.'; a home-page banner links to a 'Page In Progress' page."
+ ],
+ "sections": []
+}

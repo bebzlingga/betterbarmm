@@ -1,0 +1,8 @@
+{
+  "acronym": "BDI",
+  "page": "https://bdi.bangsamoro.gov.ph/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Site down for maintenance on 2026-12-01: the home page, sitemap.xml, wp-sitemap.xml and sitemap_index.xml all redirect to /maintenance ('Maintenance Mode'). Nothing could be read.",
+  "sections": []
+}

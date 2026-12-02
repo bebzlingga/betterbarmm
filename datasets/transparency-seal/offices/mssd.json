@@ -1,0 +1,3631 @@
+{
+ "office": {
+  "acronym": "MSSD",
+  "slug": "ministry-of-social-services-and-development",
+  "name": "Ministry of Social Services and Development",
+  "site": "https://mssd.barmm.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://mssd.barmm.gov.ph/transparency-seal/",
+ "notes": [
+  "https://mssd.barmm.gov.ph/transparency/ redirects to /transparency-seal/. The seal page has 4 parts: I (vision/mission, mandate, structure, officials — links to profile pages; \"A. Vision and Mission\" has no link), II annual accomplishment reports, III procurement (9 sub-pages of WP Download Manager tables by year, all followed including pagination: 411 documents), IV Citizen's Charter (a page of 9 PNG page images, no PDF). \"C. 2022 MSSD ANNUAL ACCOMPLISHMENT REPORT\" links to the 2024 report's URL, so no 2022 report is actually published. The F. Bidding Checklist page heads its table \"2025 Notice of Bids\". Empty year tables (\"No Packages Found\"): RFQ 2024, Notices of Bids 2024-2025. All download pages answered HTTP 200. No financial reports (BFAR/FAR), budget, PPAs, PBB, SALN, FOI or QMS items on the page.",
+  "Home page nav 'Transparency' → 'Transparency Seal' → /transparency-seal/; the footer seal icon links /transparency/, which serves the same content. I.A 'VISION AND MISSION' is plain text with no link. II.C '2022 MSSD ANNUAL ACCOMPLISHMENT REPORT' links to the 2024 report's page (kept as alsoAs on the 2024 entry); no 2022 report is linked. III links to nine sub-pages (A–I), each a WP Download Manager list by year, some paginated (?cp_N=); documents are listed by their package page (/download/<slug>/). All package pages answer 200, but 9 of them show 'Document preview failed' with no download button, and their ?wpdmdl= link answers 'You don't have permission to download this file' (flagged noDownload, not dead). Year headings with nothing under them: RFQ 2024; Notices of Bids 2024, 2025; Bidding Documents 2022; Negotiated 2025; Notice of Award 2023, 2024, '2025 2025'. F. Bidding Checklist's 2 files (dated 2022) sit under a heading '2025 Notice of Bids'; fy left null. IV links /citizens-charter/, where the charter is posted as ~13 page images (no PDF). Office III (procurement) is key V; office IV (charter) is key XI. No sections for budgets, PPAs, PBB, SALN, FOI, QMS or AAPSI.",
+  "Checked the main menu (Transparency › Citizen's Charter / Procurement (9 pages) / Financial Reports › Annual Financial Statements and Budget and Financial Accountability Reports (BFARS) / Transparency Seal; Resources › Athar, ILMO, BDMS, GAD Corner), the home page, Yoast sitemaps (pages, WPDM packages and categories) and the site search. Documents are WP Download Manager packages, listed by their package page (/download/<slug>/). Dates in the procurement counts are the packages' own dates. Not listed: Resources › Athar (a governance-framework publication shown as a heyzine flip book); Resources › GAD Corner (/12122-2/) is empty; /finance/ (sitemap only) is empty. WPDM category archives (/download-category/…) add nothing beyond the pages below except a 'SAMPLE MSSD FINANCIAL REPORT' (categories annual-financial-statements, fy-2023) and a 'test' package, which no page links. The Transparency Seal page /transparency-seal/ (also served at /transparency/) was read separately.",
+  "Menus read: Transparency (Citizen's Charter, Procurement ›9 pages + APP, Financial Reports › Annual Financial Statements and BFARS, Transparency Seal); sitemaps (page, wpdmpro, wpdmcategory); site search. Document links are WordPress Download Manager package pages (/download/<slug>/), each checked. Not listed: /financial-reports/ (sitemap-only page titled 'Financial Reports' that actually holds 2 Requests for Quotation, May 2025); /finance/ and /monthly-quarterly-reports/ (sitemap-only, empty); download categories fy-2023/annual-financial-statements also hold a 'SAMPLE MSSD FINANCIAL REPORT' package not shown on any menu page; /nationally-funded-programs/, /athar/ and the GAD Corner have no report files. /transparency/ redirects to the seal page. Procurement notice counts are in the procurement section's note.",
+  "MSSD’s Budget and Financial Accountability Reports page, on its site but not linked from its Transparency Seal page. Read twice, rendered in a browser and from the raw HTML; both list the same 19 packages.",
+  "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 4 candidates; its sitemap, 14; its home page as a browser shows it, 4), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "I. The Ministry's Vision and Mission, Mandate and Objectives, and Directory of Officials",
+    "I. THE MINISTRY'S VISION AND MISSION, MANDATE AND OBJECTIVES, AND DIRECTORY OF OFFICIALS"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "B. Mandate and Objectives (web page)",
+     "url": "https://mssd.barmm.gov.ph/objectives-mandates/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "C. Organizational Structure (web page)",
+     "url": "https://mssd.barmm.gov.ph/organizational-structure/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "D. Directory of Officials (web page)",
+     "url": "https://mssd.barmm.gov.ph/directory-of-officials/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "II. Annual Accomplishment Report",
+    "II. ANNUAL ACCOMPLISHMENT REPORT"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "A. 2024 MSSD Annual Accomplishment Report (2024-MSSD-Annual-Accomplishment-Report.pdf)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-mssd-annual-accomplishment-report/",
+     "fy": 2024,
+     "kind": "report",
+     "alsoAs": [
+      "C. 2022 MSSD Annual Accomplishment Report"
+     ],
+     "seen": 2
+    },
+    {
+     "label": "B. 2023 MSSD Annual Accomplishment Report (2023-MSSD-Annual-Accomplishment-Report.pdf)",
+     "url": "https://mssd.barmm.gov.ph/download/2023-mssd-annual-accomplishment-report-pdf/",
+     "fy": 2023,
+     "kind": "report",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "V",
+   "title": "Annual procurement plan",
+   "heading": [
+    "III. Procurement Plans, Bids, and Awards",
+    "III. PROCUREMENT PLANS, BIDS, AND AWARDS"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026 rev.3 -10.1.26",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-rev-3-10-1-26/",
+     "fy": 2026,
+     "kind": "app",
+     "posted": "2026-10-01",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026 rev.2 -5.18.26",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-rev-2-5-18-26/",
+     "fy": 2026,
+     "kind": "app",
+     "posted": "2026-05-18",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-Non-CSE-FY-2026-4.14.26",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-non-cse-fy-2026-4-14-26/",
+     "fy": 2026,
+     "kind": "app",
+     "posted": "2026-04-14",
+     "seen": 2
+    },
+    {
+     "label": "Annual-Procurement-Plan-Non-CSE-FY-2025-2nd-Semester",
+     "url": "https://mssd.barmm.gov.ph/download/annual-procurement-plan-non-cse-fy-2025-2nd-semester/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2026-01-30",
+     "seen": 2
+    },
+    {
+     "label": "Annual-Procurement-Plan-Non-CSE-FY-2026-Final-01.12.26",
+     "url": "https://mssd.barmm.gov.ph/download/annual-procurement-plan-non-cse-fy-2026-final-01-12-26/",
+     "fy": 2026,
+     "kind": "app",
+     "posted": "2026-01-12",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP_04",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app_04/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-12-05",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP_05",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app_05/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-12-05",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-Annual-Procurement-Plan-3",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-annual-procurement-plan-3/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-10-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-APP-NON-CSE_MSSD-BARMM-FY-2025_FIRST-SEMESTER",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse_mssd-barmm-fy-2025_first-semester/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-09-15",
+     "seen": 2
+    },
+    {
+     "label": "02.-SUPPLEMENTAL-APP-NON-CSE-NO.-02_MSSD-BARMM-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/02-supplemental-app-non-cse-no-02_mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-03-16",
+     "seen": 2
+    },
+    {
+     "label": "01. SUPPLEMENTAL APP NON-CSE NO. 01_MSSD BARMM FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/01-supplemental-app-non-cse-no-01_mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-02-03",
+     "seen": 2
+    },
+    {
+     "label": "01.-APP-NON-CSE_MSSD-BARMM-FY-2025-RA-11469",
+     "url": "https://mssd.barmm.gov.ph/download/01-app-non-cse_mssd-barmm-fy-2025-ra-11469/",
+     "fy": 2025,
+     "kind": "app",
+     "posted": "2025-01-31",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL APP NON-CSE NO. 08_MSSD-BARMM FY 2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-08_mssd-barmm-fy-2024/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-11-08",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-07-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-07-fy-2024/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-10-28",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-06-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-06-fy-2024/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-08-01",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-05-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-05-fy-2024/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-07-12",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-04-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-04-fy-2024/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-06-05",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-03",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-03/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-05-27",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-02",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-02/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-04-15",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-APP-NON-CSE-No.-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-1/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-01-30",
+     "seen": 2
+    },
+    {
+     "label": "APP-NON-CSE_MSSD-BARMM-FY-2024-RA-11469",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse_mssd-barmm-fy-2024-ra-11469/",
+     "fy": 2024,
+     "kind": "app",
+     "posted": "2024-01-29",
+     "seen": 2
+    },
+    {
+     "label": "08.-SUPPLEMENTAL-APP-NON-CSE-NO.-05_MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/08-supplemental-app-non-cse-no-05_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-09-26",
+     "seen": 2
+    },
+    {
+     "label": "07.-SUPPLEMENTAL-APP-NON-CSE-NO.-04_MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/07-supplemental-app-non-cse-no-04_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-09-11",
+     "seen": 2
+    },
+    {
+     "label": "INDICATIVE-APP_2023-MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/indicative-app_2023-mssd-barmm/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-08-11",
+     "seen": 2
+    },
+    {
+     "label": "06. SUPPLEMENTAL-APP-NON-CSE-NO.-03_MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-03_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-07-31",
+     "seen": 2
+    },
+    {
+     "label": "05. SUPPLEMENTAL-APP-NON-CSE-NO.-02_MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-app-non-cse-no-02_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-07-31",
+     "seen": 2
+    },
+    {
+     "label": "04.-SUPPLMENTAL-APP-NON-CSE-NO.-01_MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/04-supplmental-app-non-cse-no-01_mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-03-06",
+     "seen": 2
+    },
+    {
+     "label": "03.-REVISED-APP-NON-CSE_MSSD-BARMM-FY-2023-RA-11469",
+     "url": "https://mssd.barmm.gov.ph/download/03-revised-app-non-cse_mssd-barmm-fy-2023-ra-11469/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-03-03",
+     "seen": 2
+    },
+    {
+     "label": "NEW-APP-NON-CSE_MSSD-BARMM-FY-2023-RA-11469",
+     "url": "https://mssd.barmm.gov.ph/download/new-app-non-cse_mssd-barmm-fy-2023-ra-11469/",
+     "fy": 2023,
+     "kind": "app",
+     "posted": "2023-01-31",
+     "seen": 2
+    },
+    {
+     "label": "APP-NON-CSE-SECOND-SEMESTER-2022_MSSD_BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-second-semester-2022_mssd_barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2023-01-31",
+     "seen": 2
+    },
+    {
+     "label": "07.-SUPPLEMENTAL-APP-NON-CSE-NO.-07-FY-2022_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/07-supplemental-app-non-cse-no-07-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "06.-SUPPLEMENTAL-APP-NON-CSE-NO.-06-FY-2022_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/06-supplemental-app-non-cse-no-06-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "101722-SUPPLEMENTAL-APP-NO.-5_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/101722-supplemental-app-no-5_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-11-09",
+     "seen": 2
+    },
+    {
+     "label": "04.-SUPPLEMENTAL-NO.-04-APP-NON-CSE-FY-2022_MSSD-BARMM-with-COA",
+     "url": "https://mssd.barmm.gov.ph/download/04-supplemental-no-04-app-non-cse-fy-2022_mssd-barmm-with-coa/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-10-10",
+     "seen": 2
+    },
+    {
+     "label": "03.-SUPPLEMENTAL-NO.-03-APP-NON-CSE-FY-2022_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/03-supplemental-no-03-app-non-cse-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-10-10",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-No.-02_APP-FY-2022_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-no-02_app-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-No.-01_APP-FY-2022_MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-no-01_app-fy-2022_mssd-barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "APP-NON-CSE-2022_MSSD_BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-2022_mssd_barmm/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD_APP-NON-CSE-2022_REVISED",
+     "url": "https://mssd.barmm.gov.ph/download/mssd_app-non-cse-2022_revised/",
+     "fy": 2022,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "APP-NON-CSE-2021_MSS_BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse-2021_mss_barmm/",
+     "fy": 2021,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "APP-NON-CSE_MSSD-BARMM-2021_2ND-SEM",
+     "url": "https://mssd.barmm.gov.ph/download/app-non-cse_mssd-barmm-2021_2nd-sem/",
+     "fy": 2021,
+     "kind": "app",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Request for Quotaion for Procurement of food for the actual birth registration in Cotabato City",
+     "url": "https://mssd.barmm.gov.ph/download/request-for-quotaion-for-procurement-of-food-for-the-actual-birth-registration-in-cotabato-city/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-27",
+     "seen": 2
+    },
+    {
+     "label": "Request for Quotation for Procurement of storage Boxes for safekeeping of documents and other materials",
+     "url": "https://mssd.barmm.gov.ph/download/request-for-quotation-for-procurement-of-storage-boxes-for-safekeeping-of-documents-and-other-materials/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-07",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_TDIF",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_tdif/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-07-05",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_OTHER-SUPPLIES-FOR-CLEANLINESS",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_other-supplies-for-cleanliness/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-07-05",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_MEALS",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_meals/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-07-05",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_SDC-1",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_sdc-1/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-26",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_IDP-PROTECTION",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_idp-protection/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-23",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_CONSTRUCTION_TAMONTAKA",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_construction_tamontaka/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-09",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_FOOD_CARAVAN",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_food_caravan/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-09",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_IEC_CARAVAN",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_iec_caravan/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-09",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_ILIGAN",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_iligan/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-31",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_CONSTRUCTION-MATERIALS",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_construction-materials/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-31",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_DELIVERY-AND-HAULING",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_delivery-and-hauling/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-22",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_STRAT-COM",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_strat-com/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-22",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_PARKING-SIGNAGE",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_parking-signage/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-25",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_POWER_GENSET",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_power_genset/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-25",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_WATER-SUPPLY_MARAWI",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_water-supply_marawi/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-25",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_WATER-RATIONING",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_water-rationing/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-11",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_FOOD_150",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_food_150/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-27",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_HK_100",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_hk_100/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-27",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_KALINGA_MUNICIPALITIES-OF-KAPATAGANWAOLAMITANMALUSO",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_kalinga_municipalities-of-kapataganwaolamitanmaluso/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_KALINGA_MUNICIPALITIES-OF-TALIPAOPANGUTARANBONGAOMAPUN-AGUAK-MALABANG",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_kalinga_municipalities-of-talipaopangutaranbongaomapun-aguak-malabang/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_PROCUREMENT-OF-CUSTOMIZED-BAGS-FOR-THE-OUTREACH-PROGRAM-FOR-IDPs-ON-NATIONAL-CHILDRENS-MONTH-CELEBRATION",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_procurement-of-customized-bags-for-the-outreach-program-for-idps-on-national-childrens-month-celebration/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2023-11-08",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_PROCUREMENT-OF-OTHER-SUPPLIES-AND-DELIVERY-OF-OTHER-SUPPLIES-AND-MATERIALS-FOR-CY-2022",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_procurement-of-other-supplies-and-delivery-of-other-supplies-and-materials-for-cy-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-08",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_PROCUREMENT-OF-SCHOOL-SUPPLY-KITS-FOR-THE-OUTREACH-PROGRAM-FOR-IDPs-ON-NATIONAL-CHILDRENS-MONTH-CELEBRATION",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_procurement-of-school-supply-kits-for-the-outreach-program-for-idps-on-national-childrens-month-celebration/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-08",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_PROCUREMENT-OF-HYGIENE-KITS-FOR-THE-OUTREACH-PROGRAM-FOR-IDPs-ON-NATIONAL-CHILDRENS-MONTH-CELEBRATION",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_procurement-of-hygiene-kits-for-the-outreach-program-for-idps-on-national-childrens-month-celebration/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-08",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_KALINGA_MUNICIPALITIES-OF-JOLOSIASITANDUBASTURTLE-ISLANDSPARANGDOSMARANTAOMIDSAYAPPIKIT",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_kalinga_municipalities-of-jolosiasitandubasturtle-islandsparangdosmarantaomidsayappikit/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_UNLAD_TALIPAOPANGUTARANBONGAOAGUAKAMPATUANMALABANG",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_unlad_talipaopangutaranbongaoaguakampatuanmalabang/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_UNLAD_MUNICIPALITIES-OF-SITANGKAIWAOKAPATAGANKABACANLAMITANMALUSO",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_unlad_municipalities-of-sitangkaiwaokapatagankabacanlamitanmaluso/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "DIGITAL-PAYMENT_UNLAD_MUNICIPALITIES-OF-JOLOSIASITANDUBASPARANGMARANTAOMIDSAYAP",
+     "url": "https://mssd.barmm.gov.ph/download/digital-payment_unlad_municipalities-of-jolosiasitandubasparangmarantaomidsayap/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-14",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_SUPPLIES-FOR-MSSD-VEHICLE",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_supplies-for-mssd-vehicle/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-10",
+     "seen": 2
+    },
+    {
+     "label": "RFQ-FAST_DAVAO",
+     "url": "https://mssd.barmm.gov.ph/download/rfq-fast_davao/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_WINDOW-GRILLS",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_window-grills/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "RFQ-FAST_TRANSPO",
+     "url": "https://mssd.barmm.gov.ph/download/rfq-fast_transpo/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_GLASS-WALL-PARTITIONS",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_glass-wall-partitions/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_FAST_JACKET",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_fast_jacket/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "RFQ_RENTAL-OF-PHOTOCOPIERS-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/rfq_rental-of-photocopiers-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-02-05",
+     "seen": 2
+    },
+    {
+     "label": "Notice-of-Cancellation-of-Bid_SFP-2023",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-cancellation-of-bid_sfp-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-09-19",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-CANCELLATION-OF-BID_PROPOSED-CONSTRUCTION-OF-209-HOUSING-UNITS-IN-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-cancellation-of-bid_proposed-construction-of-209-housing-units-in-marawi-city/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-26",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-CHANGE-OF-VENUE_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-EMERGENCY-SUPPLIES",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-change-of-venue_supply-and-delivery-of-emergency-go-bags-and-emergency-supplies/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-23",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-CHANGE-OF-VENUE_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SUPPLEMENTARY-FEEDING-PROGRAM-CY-2022",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-change-of-venue_supply-and-delivery-of-various-food-items-for-supplementary-feeding-program-cy-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-23",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-POSTPONEMENT_Supply-and-Delivery-of-Various-Supplies-and-Materials-for-Children-and-Women-Welfare-Programs-Re-Bid",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement_supply-and-delivery-of-various-supplies-and-materials-for-children-and-women-welfare-programs-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-02",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-POSTPONEMENT_Supply-and-Delivery-of-Various-Information-and-Technology-Equipment-Re-Bid",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement_supply-and-delivery-of-various-information-and-technology-equipment-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-02",
+     "seen": 2
+    },
+    {
+     "label": "08.1-NOTICE-OF-RE-OPENING-OF-BIDS_SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS",
+     "url": "https://mssd.barmm.gov.ph/download/08-1-notice-of-re-opening-of-bids_supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-27",
+     "seen": 2
+    },
+    {
+     "label": "10.2-NOTICE-OF-POSTPONEMENT_PB-2022-010-1_PROCUREMENT-OF-SIPHONING_DESLUDGING-OF-1036-CU.M.-LOCATED-AT-TRANSITORY-SHELTERS",
+     "url": "https://mssd.barmm.gov.ph/download/10-2-notice-of-postponement_pb-2022-010-1_procurement-of-siphoning_desludging-of-1036-cu-m-located-at-transitory-shelters/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-12",
+     "seen": 2
+    },
+    {
+     "label": "09.2-NOTICE-OF-POSTPONEMENT_PB-2022-09-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-SUPPLIES-AND-MATERIALS-FOR-CYWP-AND-WWP",
+     "url": "https://mssd.barmm.gov.ph/download/09-2-notice-of-postponement_pb-2022-09-1_supply-and-delivery-of-various-supplies-and-materials-for-cywp-and-wwp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-12",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-POSTPONEMENT_SUPPLY-AND-DELIVERY-OF-HADIYA_CARE-PACKAGES-FOR-ELDERLY-BANGSAMORO",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement_supply-and-delivery-of-hadiya_care-packages-for-elderly-bangsamoro/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-POSTPONEMENT_SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-IT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement_supply-delivery-and-installation-of-various-it-equipment/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Notice-of-Postponement-for-PB-2022-005-01",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement-for-pb-2022-005-01/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Notice-of-Postponement-for-PB-2022-003-01",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-postponement-for-pb-2022-003-01/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID-UNSERVICEABLE-MOTOR-VEHICLES-2",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid-unserviceable-motor-vehicles-2/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-15",
+     "seen": 2
+    },
+    {
+     "label": "PUBLIC INVITATION TO BID ON UNSERVICEABLE MOTOR VEHICLES (Public Bidding No. MSSD RDC 2025-11-001)",
+     "url": "https://mssd.barmm.gov.ph/download/public-invitation-to-bid-on-unserviceable-motor-vehicles-public-bidding-no-mssd-rdc-2025-11-001/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-11-24",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to Bid – MSSD-PB-2025-004-2-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-UNDER-LOT-9-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid-mssd-pb-2025-004-2-supply-and-delivery-of-various-welfare-goods-under-lot-9-re-bid-2/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-12",
+     "seen": 2
+    },
+    {
+     "label": "Request for Expression of Interest – MSSD-PB-2025-008-2-CONSULTING-SERVICES_FIELD-RESEARCH-ON-MANOBO-WOMEN-IN-SGA-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/request-for-expression-of-interest-mssd-pb-2025-008-2-consulting-services_field-research-on-manobo-women-in-sga-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-12",
+     "seen": 2
+    },
+    {
+     "label": "Request for Expression of Interest – MSSD-PB-2025-008-1-CONSULTING-SERVICES_FIELD-RESEARCH-ON-MANOBO-WOMEN-IN-SGA",
+     "url": "https://mssd.barmm.gov.ph/download/request-for-expression-of-interest-mssd-pb-2025-008-1-consulting-services_field-research-on-manobo-women-in-sga/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-08-28",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to Bid_MSSD-PB-2025-007-1_SUPPLY-AND-DELIVERY-OF-ASSISTIVE-DEVICES-FOR-OP-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2025-007-1_supply-and-delivery-of-assistive-devices-for-op-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-31",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to Bid_MSSD-PB-2025-005-1_SUPPLY-AND-DELIVERY-OF-HEALTH-CARE-PACKAGES-FOR-OLDER-PERSONS-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2025-005-1_supply-and-delivery-of-health-care-packages-for-older-persons-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-31",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to Bid_MSSD-PB-2025-004-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS-FA",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2025-004-1-supply-and-delivery-of-various-welfare-goods-food-and-non-food-items-fa/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-31",
+     "seen": 2
+    },
+    {
+     "label": "Invitation to Bid_MSSD-PB-2025-006-1_SUPPLY-AND-DELIVERY-OF-ASSISTIVE-DEVICES-FOR-PWDs-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2025-006-1_supply-and-delivery-of-assistive-devices-for-pwds-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-31",
+     "seen": 2
+    },
+    {
+     "label": "03. ITB_MSSD-PB-2025-003-1_SUPPLY AND DELIVERY OF VARIOUS FOOD ITEMS FOR SOCIAL PROTECTION",
+     "url": "https://mssd.barmm.gov.ph/download/03-itb_mssd-pb-2025-003-1_supply-and-delivery-of-various-food-items-for-social-protection/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-15",
+     "seen": 2
+    },
+    {
+     "label": "02. ITB_MSSD-PB-2025-002-1_SUPPLY-AND-DELIVERY-OF-RICE-FOR-LAYAG-BAJAU-PROGRAM",
+     "url": "https://mssd.barmm.gov.ph/download/02-itb_mssd-pb-2025-002-1_supply-and-delivery-of-rice-for-layag-bajau-program/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-15",
+     "seen": 2
+    },
+    {
+     "label": "01. ITB_MSSD-SBAC-PB-2025-001-1_SFP_15th-Cycle",
+     "url": "https://mssd.barmm.gov.ph/download/01-itb_mssd-sbac-pb-2025-001-1_sfp_15th-cycle/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-14",
+     "seen": 2
+    },
+    {
+     "label": "01. ITB_MSSD PB-2025-001-1 PROCUREMENT OF SECURITY SERVICES FOR MSSD BARMM FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/01-itb_mssd-pb-2025-001-1-procurement-of-security-services-for-mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-01-31",
+     "seen": 2
+    },
+    {
+     "label": "ITB_PB-2024-002-1_Repair-and-Rehabilitation-of-99-Units-Partially-Damaged-CDCs-and-Construction-of-New-9-Units-of-CDCs",
+     "url": "https://mssd.barmm.gov.ph/download/itb_pb-2024-002-1_repair-and-rehabilitation-of-99-units-partially-damaged-cdcs-and-construction-of-new-9-units-of-cdcs/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-03-04",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2024-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2024-001-1-procurement-of-security-services-for-mssd-barmm-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-01-31",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2023-010-1_SUPPLY-DELIVERY-INSTALLATION-AND-COMMISSIONING-OF-IFMIS",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2023-010-1_supply-delivery-installation-and-commissioning-of-ifmis/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-17",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2023-009-1_SUPPLY-DELIVERY-INSTALLATION-AND-COMMMISSIONING-OF-SIMS",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2023-009-1_supply-delivery-installation-and-commmissioning-of-sims/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-17",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2023-007-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SFP-CY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2023-007-1_supply-and-delivery-of-various-food-items-for-sfp-cy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-16",
+     "seen": 2
+    },
+    {
+     "label": "ITB_PB-2023-008-01_RENOVATION-AND-REPAIR-OF-VARIOUS-OFFICE-BUILDINGS-CENTERS-AND-OFFICE-SPACE",
+     "url": "https://mssd.barmm.gov.ph/download/itb_pb-2023-008-01_renovation-and-repair-of-various-office-buildings-centers-and-office-space/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-09-25",
+     "seen": 2
+    },
+    {
+     "label": "ITB_PB-2023-006-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/itb_pb-2023-006-1_supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-09-01",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_MSSD-PB-2023-005-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2023-005-1-supply-and-delivery-of-various-welfare-goods-food-and-non-food-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-08-08",
+     "seen": 2
+    },
+    {
+     "label": "04.-ITB_MSSD-PB-2023-004-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FURNITURE-AND-FIXTURES",
+     "url": "https://mssd.barmm.gov.ph/download/04-itb_mssd-pb-2023-004-1_supply-and-delivery-of-various-furniture-and-fixtures/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-08",
+     "seen": 2
+    },
+    {
+     "label": "03.-ITB_MSSD-PB-2023-003-2_SUPPLY-AND-DELIVERY-OF-BRAND-NEW-MOTOR-VEHICLES-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/03-itb_mssd-pb-2023-003-2_supply-and-delivery-of-brand-new-motor-vehicles-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-08",
+     "seen": 2
+    },
+    {
+     "label": "03.-ITB_MSSD-PB-2023-003-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-BRAND-NEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/03-itb_mssd-pb-2023-003-1-supply-and-delivery-of-various-brand-new-motor-vehicles/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-24",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2023-002-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-OFFICE-SUPPLIES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2023-002-1-supply-and-delivery-of-various-office-supplies-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-18",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2023-001-2-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2023-001-2-procurement-of-security-services-for-mssd-barmm-fy-2023-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-01",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_MSSD-PB-2023-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2023-001-1-procurement-of-security-services-for-mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-02-17",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_PB-2022-016-2_PROPOSED-CONSTRUCTION-AND-SET-UP-OF-SOCIAL-DEVELOPMENT-CENTER-BLDG.-WITH-COVERED-COURT-AND-LATRINES",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_pb-2022-016-2_proposed-construction-and-set-up-of-social-development-center-bldg-with-covered-court-and-latrines/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_PB-2022-017-1_PROPOSED-CONSTRUCTION-OF-209-HOUSING-UNITS-WITH-SOLAR-POWERED-LIGHT-FOR-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_pb-2022-017-1_proposed-construction-of-209-housing-units-with-solar-powered-light-for-marawi-city/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "11.2-INVITATION-TO-BID_PB-2022-011-2_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SFP-CY-2022-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/11-2-invitation-to-bid_pb-2022-011-2_supply-and-delivery-of-various-food-items-for-sfp-cy-2022-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_MSSD-PB-2022-010-2-PROCUREMENT-OF-SIPHONING-OR-DESLUDGING-OF-1036-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2022-010-2-procurement-of-siphoning-or-desludging-of-1036-cubic-meters-located-at-transitory-shelters-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-07",
+     "seen": 2
+    },
+    {
+     "label": "16.-INVITATION-TO-BID_PB-2022-016-1_PROPOSED-CONSTRUCTION-AND-SET-UP-OF-SOCIAL-DEVELOPMENT-CENTER-BLDG.-WITH-COVERED-COURT-AND-LATRINES",
+     "url": "https://mssd.barmm.gov.ph/download/16-invitation-to-bid_pb-2022-016-1_proposed-construction-and-set-up-of-social-development-center-bldg-with-covered-court-and-latrines/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-14",
+     "seen": 2
+    },
+    {
+     "label": "15.-INVITATION-TO-BID_PB-2022-015-1_PROCUREMENT-OF-PRINTING-AND-PRODUCTION-SERVICES-FOR-THE-MSSD-ENHANCED-MODULAR-PACKAGE-FOR-WOMEN-FY-2022",
+     "url": "https://mssd.barmm.gov.ph/download/15-invitation-to-bid_pb-2022-015-1_procurement-of-printing-and-production-services-for-the-mssd-enhanced-modular-package-for-women-fy-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-14",
+     "seen": 2
+    },
+    {
+     "label": "14.-INVITATION-TO-BID_PB-2022-014-1_PROCUREMENT-OF-PRINTING-AND-PRODUCTION-SERVICES-FOR-THE-MSSD-ENHANCED-MODULAR-PACKAGE-FOR-WOMEN-FY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/14-invitation-to-bid_pb-2022-014-1_procurement-of-printing-and-production-services-for-the-mssd-enhanced-modular-package-for-women-fy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-11-14",
+     "seen": 2
+    },
+    {
+     "label": "13.-INVITATION-TO-BID_PB-2022-013-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-MEDICAL-ASSISTIVE-DEVICES",
+     "url": "https://mssd.barmm.gov.ph/download/13-invitation-to-bid_pb-2022-013-1-supply-and-delivery-of-various-medical-assistive-devices/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-14",
+     "seen": 2
+    },
+    {
+     "label": "12.-INVITATION-TO-BID_MSSD-PB-2022-012-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES",
+     "url": "https://mssd.barmm.gov.ph/download/12-invitation-to-bid_mssd-pb-2022-012-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-08",
+     "seen": 2
+    },
+    {
+     "label": "11.-INVITATION-TO-BID_MSSD-PB-2022-011-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SFP-CY-2022",
+     "url": "https://mssd.barmm.gov.ph/download/11-invitation-to-bid_mssd-pb-2022-011-1_supply-and-delivery-of-various-food-items-for-sfp-cy-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-08",
+     "seen": 2
+    },
+    {
+     "label": "09.2-INVITATION-TO-BID_MSSD-PB-2022-009-2-SUPPLY-AND-DELIVERY-OF-VARIOUS-SUPPLIES-AND-MATERIALS-FOR-CHILDREN-AND-WOMEN-WELFARE-PROGRAM-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/09-2-invitation-to-bid_mssd-pb-2022-009-2-supply-and-delivery-of-various-supplies-and-materials-for-children-and-women-welfare-program-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-11",
+     "seen": 2
+    },
+    {
+     "label": "INVITATION-TO-BID_MSSD-PB-2022-006-2_SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-INFORMATION-TECHNOLOGY-EQUIPMENTRE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/invitation-to-bid_mssd-pb-2022-006-2_supply-delivery-and-installation-of-various-information-technology-equipmentre-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-11",
+     "seen": 2
+    },
+    {
+     "label": "10.-INVITATION-TO-BID_MSSD-PB-2022-010-1-PROCUREMENT-OF-SIPHONING-OR-DESLUDGING-OF-1036-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-IN-MARAWI-CITY-LANAO",
+     "url": "https://mssd.barmm.gov.ph/download/10-invitation-to-bid_mssd-pb-2022-010-1-procurement-of-siphoning-or-desludging-of-1036-cubic-meters-located-at-transitory-shelters-in-marawi-city-lanao/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-31",
+     "seen": 2
+    },
+    {
+     "label": "09.-INVITATION-TO-BID_MSSD-PB-2022-009-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-SUPPLIES-AND-MATERIALS-FOR-CHILDREN-AND-WOMEN-WEL-PRO",
+     "url": "https://mssd.barmm.gov.ph/download/09-invitation-to-bid_mssd-pb-2022-009-1-supply-and-delivery-of-various-supplies-and-materials-for-children-and-women-wel-pro/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-31",
+     "seen": 2
+    },
+    {
+     "label": "08.-INVITATION-TO-BID_MSSD-PB-2022-008-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS",
+     "url": "https://mssd.barmm.gov.ph/download/08-invitation-to-bid_mssd-pb-2022-008-1-supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-31",
+     "seen": 2
+    },
+    {
+     "label": "06.-INVITATION-TO-BID_2022-001_PROPOSED-RENOVATION-OR-REPAIR-OF-MSSD-WOMENS-HALF-WAY-HOME-BUILDING",
+     "url": "https://mssd.barmm.gov.ph/download/06-invitation-to-bid_2022-001_proposed-renovation-or-repair-of-mssd-womens-half-way-home-building/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-007-1-SUPPLY-AND-DELIVERY-OF-HADIYA_CARE-PACKAGES-FOR-ELDERLY-BANGSAMORO",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-007-1-supply-and-delivery-of-hadiya_care-packages-for-elderly-bangsamoro/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-006-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-INFORMATION-TECHNOLOGY-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-006-1-supply-delivery-and-installation-of-various-information-technology-equipment/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-004-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-FURNITURE-AND-FIXTURES-FOR-MSSD-THREE-STOREY-BUILDING",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-004-1-supply-delivery-and-installation-of-various-furniture-and-fixtures-for-mssd-three-storey-building/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-003-1-SUPPLY-DELVARIOUS-FURNITURE-AND-FIXTURES-FY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-003-1-supply-delvarious-furniture-and-fixtures-fy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-010-1-PROPOSED-CONSTRUCTION-OF-TWO-STOREY-CHILD-AND-YOUTH-DEV.-CENTER",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-010-1-proposed-construction-of-two-storey-child-and-youth-dev-center/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-008-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-INFORMATION-AND-COMMUNICATIONS-TECHNOLOGY-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-008-1-supply-delivery-and-installation-of-various-information-and-communications-technology-equipment/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-009-1-SUPPLY-DELIVERY-OF-EQUIPMENTS-AND-MATERIALS-FOR-EMERGENCY-ASSISTANCE-PROGRAM",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-009-1-supply-delivery-of-equipments-and-materials-for-emergency-assistance-program/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "07.-ITB_MSSD-PB-2021-007-1-WELFARE-GOODS-CY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/07-itb_mssd-pb-2021-007-1-welfare-goods-cy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-008-2-OUTDOOR-FACILITIES-FOR-CDC",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-008-2-outdoor-facilities-for-cdc/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-006-1-OUTDOOR-FACILITIES-FOR-CDC",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-006-1-outdoor-facilities-for-cdc/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-005-1_Procurement-of-Brand-New-Stainless-Water-Tanker-Truck",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-005-1_procurement-of-brand-new-stainless-water-tanker-truck/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-004-1-SUPPLY-DELIVERY-OF-BRANDNEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-004-1-supply-delivery-of-brandnew-motor-vehicles/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-002-2_Supply-and-Delivery-of-Water-or-Water-Rationing-to-Transitory-Sites-in-Marawi-City",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-002-2_supply-and-delivery-of-water-or-water-rationing-to-transitory-sites-in-marawi-city/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2021-001-2_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2021-001-2_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "03.-INVITATION-TO-BID_6th-Edition_MSSD-PB-2021-003-1-SUPPLEMENTARY-FEEDING-PROGRAM-CY-2020",
+     "url": "https://mssd.barmm.gov.ph/download/03-invitation-to-bid_6th-edition_mssd-pb-2021-003-1-supplementary-feeding-program-cy-2020/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "02.-INVITATION-TO-BID_PB-2021-002-1_Supply-and-Delivery-of-Water-to-Transitory-Sites-in-Marawi-City",
+     "url": "https://mssd.barmm.gov.ph/download/02-invitation-to-bid_pb-2021-002-1_supply-and-delivery-of-water-to-transitory-sites-in-marawi-city/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-INVITATION-TO-BID_MSSD-PB-2021-001-1_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/01-invitation-to-bid_mssd-pb-2021-001-1_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "02.-ITB_NEGOTIATED-PROCUREMENT-BID_-VARIOUS-IT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/02-itb_negotiated-procurement-bid_-various-it-equipment/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-ITB_NEGOTIATED-PROCUREMENT_BRANDNEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/01-itb_negotiated-procurement_brandnew-motor-vehicles/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2020-008-1-OUTDOOR-FACILITIES-FOR-CDC",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2020-008-1-outdoor-facilities-for-cdc/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB-PB-2020-005-2_PROCUREMENT-OF-VARIOUS-MEDICAL-ASSISTIVE-DEVICES",
+     "url": "https://mssd.barmm.gov.ph/download/itb-pb-2020-005-2_procurement-of-various-medical-assistive-devices/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB-PB-2020-004-2_PROCUREMENT-OF-ECCD-LEARNING-MATERIALS",
+     "url": "https://mssd.barmm.gov.ph/download/itb-pb-2020-004-2_procurement-of-eccd-learning-materials/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-002-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-002-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ITB_MSSD-PB-2022-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-REGIONAL-OFFICE-2022",
+     "url": "https://mssd.barmm.gov.ph/download/itb_mssd-pb-2022-001-1-procurement-of-security-services-for-mssd-regional-office-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-026-1 CONSTRUCTION OF TWO (2) BANGSAMORO CHILD DEVELOPMENT CENTER BUILDINGS IN BONGAO, TAWI-TAWI UNDER TDIF FY 2025.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-026-1-construction-of-two-2-bangsamoro-child-development-center-buildings-in-bongao-tawi-tawi-under-tdif-fy-2025-pdf/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-11-20",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-025-1 CONSTRUCTION OF TWO (2) BANGSAMORO CHILD DEVELOPMENT CENTER BUILDINGS IN BANGUINGUI, SULU UNDER TDIF FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-025-1-construction-of-two-2-bangsamoro-child-development-center-buildings-in-banguingui-sulu-under-tdif-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-11-20",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-024-1 CONSTRUCTION OF TWO (2) BANGSAMORO CHILD DEVELOPMENT CENTER BUILDINGS IN LAMITAN CITY, BASILAN UNDER TDIF FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-024-1-construction-of-two-2-bangsamoro-child-development-center-buildings-in-lamitan-city-basilan-under-tdif-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-11-20",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF VARIOUS SEMI-EXPENDABLE INFORMATION AND COMMUNICATION TECHNOLOGY (ICT) EQUIPMENT – SFP 2025 CONTINUING FUND",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-various-semi-expendable-information-and-communication-technology-ict-equipment-sfp-2025-continuing-fund/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-11-12",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF COMMERCIAL STERILIZED MILK FOR THE IMPLEMENTATION OF SUPPLEMENTARY FEEDING PROGRAM 2026 MILK FEEDING",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-commercial-sterilized-milk-for-the-implementation-of-supplementary-feeding-program-2026-milk-feeding/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-22",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF EATING AND COOKING UTENSILS IN THE PROVINCES OF MAGUINDANAO DEL NORTE, MAGUINDANAO DEL SUR, LANAO DEL SUR A, LANAO DEL SUR B, SPECIAL GEOGRAPHIC AREA, BASILAN, TAWI-TAWI, MARAWI CITY AND COTABATO CITY UNDER SFP 2025 CONTINUING FUND",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-eating-and-cooking-utensils-in-the-provinces-of-maguindanao-del-norte-maguindanao-del-sur-lanao-del-sur-a-lanao-del-sur-b-special-geographic-area-basilan-tawi-tawi-marawi/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-023-1 Repair and Rehabilitation of MSSD Warehouse Building for Regional Office in Cotabato City",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-023-1-repair-and-rehabilitation-of-mssd-warehouse-building-for-regional-office-in-cotabato-city/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-022-1 Construction of Covered Court and Latrine for Existing SDC in Maguindanao del Sur",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-022-1-construction-of-covered-court-and-latrine-for-existing-sdc-in-maguindanao-del-sur/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-021-1 Construction of MSSD Warehouse Building with Guardhouse and Fencing in Lanao del Sur",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-021-1-construction-of-mssd-warehouse-building-with-guardhouse-and-fencing-in-lanao-del-sur/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-020-1 Construction of Perimeter Fence and Guardhouse for Existing Bangsamoro Orphanage Building in SGA",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-020-1-construction-of-perimeter-fence-and-guardhouse-for-existing-bangsamoro-orphanage-building-in-sga/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-019-1 Construction of Perimeter Fence and Guardhouse for Existing Women Center (Kanlungan) in SGA",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-019-1-construction-of-perimeter-fence-and-guardhouse-for-existing-women-center-kanlungan-in-sga/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB 2026-018-1 Construction of Perimeter Fence and Guardhouse for Existing Bahay Pag-asa Building in SGA",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-018-1-construction-of-perimeter-fence-and-guardhouse-for-existing-bahay-pag-asa-building-in-sga/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-017-1-SUPPLY, DELIVERY AND INSTALLATION OF VARIOUS MACHINERIES AND EQUIPMENT FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-017-1-supply-delivery-and-installation-of-various-machineries-and-equipment-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-10-08",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-016-1-SUPPLY AND DELIVERY OF MATERNITY KITS FOR INDIGENT PREGNANT WOMEN UNDER THE WOMENS OPPORTUNITIES TO MATERNAL BENEFITS (WOMB) PROGRAM FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-016-1-supply-and-delivery-of-maternity-kits-for-indigent-pregnant-women-under-the-womens-opportunities-to-maternal-benefits-womb-program-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-07-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-015-1-SUPPLY AND DELIVERY OF MATERNITY KITS FOR INDIGENT PREGNANT WOMEN UNDER THE WOMENS OPPORTUNITIES TO MATERNAL BENEFITS (WOMB) PROGRAM FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-015-1-supply-and-delivery-of-maternity-kits-for-indigent-pregnant-women-under-the-womens-opportunities-to-maternal-benefits-womb-program-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-07-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-014-1-SUPPLY AND DELIVERY OF COLD STORAGE FOR THE SUPPLEMENTARY FEEDING PROGRAM IMPLEMENTATION TO BARANGAY AND LOCAL GOVERNMENT UNITS IN BARMM FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-014-1-supply-and-delivery-of-cold-storage-for-the-supplementary-feeding-program-implementation-to-barangay-and-local-government-units-in-barmm-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-07-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-007-2-SUPPLY AND DELIVERY OF COLD STORAGE FOR THE SUPPLEMENTARY FEEDING PROGRAM IMPLEMENTATION TO BARANGAY AND LOCAL GOVERNMENT UNITS IN BARMM FY 2026 (RE-BID)",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-007-2-supply-and-delivery-of-cold-storage-for-the-supplementary-feeding-program-implementation-to-barangay-and-local-government-units-in-barmm-fy-2026-re-bid/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-07-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-013-1-SUPPLY AND DELIVERY OF WELFARE GOODS (FOOD AND NON-FOOD ITEMS) FY 2026 UNDER FRAMEWORK AGREEMENT",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-013-1-supply-and-delivery-of-welfare-goods-food-and-non-food-items-fy-2026-under-framework-agreement/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-012-1-SUPPLY AND DELIVERY OF VARIOUS WATER SANITATION AND HYGIENE (WASH) ITEMS FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-012-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-011-1-SUPPLY AND DELIVERY OF EMERGENCY GO BAGS AND VARIOUS EMERGENCY SUPPLIES FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-011-1-supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-30",
+     "seen": 2
+    },
+    {
+     "label": "1.-DISPOSAL_2025_MOTOR-VEHICLES_rebid",
+     "url": "https://mssd.barmm.gov.ph/download/1-disposal_2025_motor-vehicles_rebid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-15",
+     "seen": 2
+    },
+    {
+     "label": "REBID_CONSTRUCTION-OF-13-SOLAR-LEVELII-WATER-SYSTEMS_AND-40-RAINWATER-COLLECTION_LOT2-DATU-SAUDI-AMPATUAN_LOT4-BONGAO_MDS-TAWITAWI",
+     "url": "https://mssd.barmm.gov.ph/download/rebid_construction-of-13-solar-levelii-water-systems_and-40-rainwater-collection_lot2-datu-saudi-ampatuan_lot4-bongao_mds-tawitawi/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "PB-2025-021-1-CONSTRUCTION-OF-TWO-2-STOREY-SOCIAL-DEVELOPMENT-CENTER-IN-BASILAN-AND-LANAO-DEL-SUR-B-AND-CONSTRUCTION-OF-ONE-1-CHILD-DEVELOPMENT-CENTER-IN-SOUTH-UPI-MAGUINDANAO-DEL-SUR",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2025-021-1-construction-of-two-2-storey-social-development-center-in-basilan-and-lanao-del-sur-b-and-construction-of-one-1-child-development-center-in-south-upi-maguindanao-del-sur/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-S-2025-003-2-CONSTRUCTION-OF-SOLAR-POWERED-WATER-SYSTEM-L2-AND-RAINWATER-COLLECTION-TAWI-TAWI-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-s-2025-003-2-construction-of-solar-powered-water-system-l2-and-rainwater-collection-tawi-tawi-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-S-2025-004-1_CONSTRUCTION-OF-13-REALIGNED-SOLAR-POWERED-LEVEL-II-WATER-SUPPLY-SYSTEM-AND-1-STOREY-LEGACY-HOUSE-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-s-2025-004-1_construction-of-13-realigned-solar-powered-level-ii-water-supply-system-and-1-storey-legacy-house-marawi-city/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "1.-DISPOSAL_2025_MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/1-disposal_2025_motor-vehicles/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-020-1-CONSTRUCTION-OF-VARIOUS-VERTICAL-STRUCTURES-AND-SITE-DEVELOPMENT-FOR-MSSD-IN-MAGUINDANAO-DEL-SUR-SPECIAL-GEOGRAPHIC-AREA-TAWI-TAWI-LANAO-DEL-SUR-CONSTRUCTION-OF-WATERS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-020-1-construction-of-various-vertical-structures-and-site-development-for-mssd-in-maguindanao-del-sur-special-geographic-area-tawi-tawi-lanao-del-sur-construction-of-waters/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-019-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-THE-IMPLEMENTATION-OF-SUPPLEMENTARY-FEEDING-PROGRAM-AUGMENTATION-15TH-CYCLE",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-019-1-supply-and-delivery-of-various-food-items-for-the-implementation-of-supplementary-feeding-program-augmentation-15th-cycle/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-17-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-OUTDOOR-FACILITIES-UNDER-TDIF-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-17-1-supply-and-delivery-of-various-outdoor-facilities-under-tdif-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-18-1-SUPPLY-AND-DELIVERY-OF-MACHINERIES-AND-EQUIPMENT-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-18-1-supply-and-delivery-of-machineries-and-equipment-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-S-2025-003-1_CONSTRUCTION-OF-THIRTEEN-UNITS-SOLAR-POWERED-LEVEL-II-WATER-SUPPLY-SYSTEMS-WITH-FIVE-TAP-STANDS-AND-FORTY-UNITS-RAINWATER-COLLECTION-IN-MAGUINDANAO-DEL-SUR-AND-TAWI-TAWI",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-s-2025-003-1_construction-of-thirteen-units-solar-powered-level-ii-water-supply-systems-with-five-tap-stands-and-forty-units-rainwater-collection-in-maguindanao-del-sur-and-tawi-tawi/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "PUBLIC BIDDING OF UNSERVICEABLE MOTOR VEHICLES OF THE MINISTRY OF SOCIAL SERVICES AND DEVELOPMENT-BARMM (Public Bidding No. MSSD RDC 2025-11-001)",
+     "url": "https://mssd.barmm.gov.ph/download/public-bidding-of-unserviceable-motor-vehicles-of-the-ministry-of-social-services-and-development-barmm-public-bidding-no-mssd-rdc-2025-11-001/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-11-24",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-015-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES-TO-RO-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-015-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-to-ro-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-09-24",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-016-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-016-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-09-24",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-014-1_SUPPLY-AND-DELIVERY-OF-ASSISTIVE-DEVICES-FOR-PWD-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-014-1_supply-and-delivery-of-assistive-devices-for-pwd-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-013-1_SUPPLY-AND-DELIVERY-OF-ASSISTIVE-DEVICES-FOR-OLDER PERSONS-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-013-1_supply-and-delivery-of-assistive-devices-for-older-persons-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-012-1_SUPPLY-AND-DELIVERY-OF-HEALTH-CARE-PACKAGES-FOR-OLDER-PERSONS-FY-2024.",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-012-1_supply-and-delivery-of-health-care-packages-for-older-persons-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-011-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-011-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-010-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-010-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-009-1_SUPPLY-AND-DELIVERY-OF-MODULAR-TENTS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-009-1_supply-and-delivery-of-modular-tents/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-019-1-PROCUREMENT-OF-SIPHONING_DESLUDGING-OF-4330-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-IN-MARAWI-CITY-LANAO-DEL-SUR-AND-LANAO-DEL-NORTE",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-019-1-procurement-of-siphoning_desludging-of-4330-cubic-meters-located-at-transitory-shelters-in-marawi-city-lanao-del-sur-and-lanao-del-norte/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2025-08-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-037-1_SUPPLY-AND-DELIVERY-OF-BRAND-NEW-PASSENGER-VANS-EMERGENCY-SPEEDBOAT-AND-MOBILE-KITCHEN",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-037-1_supply-and-delivery-of-brand-new-passenger-vans-emergency-speedboat-and-mobile-kitchen/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-28",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-036-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FURNITURE-AND-FIXTURES-FOR-SOCIAL-DEVELOPMENT-CENTERS-SDCs",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-036-1-supply-and-delivery-of-various-furniture-and-fixtures-for-social-development-centers-sdcs/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-28",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-035-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-FURNITURE-AND-FIXTURES-FOR-PWD-HUB-IN-MDN",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-035-1-supply-delivery-and-installation-of-various-furniture-and-fixtures-for-pwd-hub-in-mdn/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-28",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-034-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-FURNITURE-AND-FIXTURES-FOR-BAYT-AL-AMAL-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-034-1-supply-delivery-and-installation-of-various-furniture-and-fixtures-for-bayt-al-amal-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-11-28",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-025-2-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-ICT-EQUIPMENT-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-025-2-supply-delivery-and-installation-of-various-ict-equipment-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-11",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-033-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-033-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-11",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-032-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-HYGIENE-AND-SANITATION-WASH-ITEMS-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-032-1-supply-and-delivery-of-various-water-hygiene-and-sanitation-wash-items-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-11-11",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-031-1-CONSTRUCTION-OF-TWO-2-UNITS-OF-2–STOREY-MSSD-FIELD-OFFICES-IN-MAGUINDANAO-DEL-SUR-TAWI-TAWI-AND-CONSTRUCTION-OF-SEVEN-7-CENTERS_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-031-1-construction-of-two-2-units-of-2-storey-mssd-field-offices-in-maguindanao-del-sur-tawi-tawi-and-construction-of-seven-7-centers_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-030-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-UNDER-QRF-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-030-1_supply-and-delivery-of-various-food-items-under-qrf-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-029-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-029-1_supply-and-delivery-of-various-food-items/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-028-1_SUPPLY-AND-DELIVERY-OF-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-028-1_supply-and-delivery-of-welfare-goods-food-and-non-food-items/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-22",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-027-1-PROCUREMENT-OF-PRINTING-SERVICES-FOR-THE-SCORE-CARDS-AND-CV-FORMS_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-027-1-procurement-of-printing-services-for-the-score-cards-and-cv-forms_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-16",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-026-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-FURNITURE-AND-FIXTURES_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-026-1-supply-delivery-and-installation-of-various-furniture-and-fixtures_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-16",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-025-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-ICT-EQUIPMENT_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-025-1-supply-delivery-and-installation-of-various-ict-equipment_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-16",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-024-2-CONSULTING-SERVICES_FIELD-RESEARCH-ON-SAMA-WOMEN-IN-SULU-AND-TAWI-TAWI-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-024-2-consulting-services_field-research-on-sama-women-in-sulu-and-tawi-tawi-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-10",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-024-1-REI-BD-CONSULTING-SERVICES_FIELD-RESEARCH-ON-SAMA-WOMEN-IN-SULU-AND-TAWI-TAWI_PART-II",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-024-1-rei-bd-consulting-services_field-research-on-sama-women-in-sulu-and-tawi-tawi_part-ii/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-09-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-023-1_SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-SEMI-EXPENDABLE-ASSETS_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-023-1_supply-delivery-and-installation-of-various-semi-expendable-assets_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-09-27",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-021-2-PROCUREMENT-OF-SIPHONING_DESLUDGING-SERVICES-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-021-2-procurement-of-siphoning_desludging-services-fy-2024_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-09-27",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-020-2-PROCUREMENT-OF-SIPHONING_DESLUDGING-SERVICES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-020-2-procurement-of-siphoning_desludging-services-fy-2023_compressed/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-09-27",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-011-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-011-1_supply-and-delivery-of-various-ict-equipment/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-11-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-009-2_SUPPLY-DELIVERY-INSTALLATION-AND-COMMMISSIONING-OF-SIMS-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-009-2_supply-delivery-installation-and-commmissioning-of-sims-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-11-20",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-010-1_SUPPLY-DELIVERY-INSTALLATION-AND-COMMISSIONING-OF-IFMIS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-010-1_supply-delivery-installation-and-commissioning-of-ifmis/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-17",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-009-1_SUPPLY-DELIVERY-INSTALLATION-AND-COMMMISSIONING-OF-SIMS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-009-1_supply-delivery-installation-and-commmissioning-of-sims/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-17",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-007-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SFP-CY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-007-1_supply-and-delivery-of-various-food-items-for-sfp-cy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-12",
+     "seen": 2
+    },
+    {
+     "label": "PB-2023-008-01_RENOVATION-AND-REPAIR-OF-VARIOUS-OFFICE-BUILDINGS-CENTERS-AND-OFFICE-SPACE",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2023-008-01_renovation-and-repair-of-various-office-buildings-centers-and-office-space/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-09-25",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-006-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-006-1_supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-08-31",
+     "seen": 2
+    },
+    {
+     "label": "05.-MSSD-PB-2023-005-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/05-mssd-pb-2023-005-1-supply-and-delivery-of-various-welfare-goods-food-and-non-food-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-07-27",
+     "seen": 2
+    },
+    {
+     "label": "04.-MSSD-PB-2023-004-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FURNITURE-AND-FIXTURES",
+     "url": "https://mssd.barmm.gov.ph/download/04-mssd-pb-2023-004-1_supply-and-delivery-of-various-furniture-and-fixtures/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-08",
+     "seen": 2
+    },
+    {
+     "label": "03.-MSSD-PB-2023-003-2_SUPPLY-AND-DELIVERY-OF-BRAND-NEW-MOTOR-VEHICLES-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/03-mssd-pb-2023-003-2_supply-and-delivery-of-brand-new-motor-vehicles-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-06-08",
+     "seen": 2
+    },
+    {
+     "label": "REVISED_PB-2023-T-001-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-FOR-MSSD-BARMM-TAWI-TAWI-PROVINCIAL-SOCIAL-WELFARE-OFFICE",
+     "url": "https://mssd.barmm.gov.ph/download/revised_pb-2023-t-001-1_supply-and-delivery-of-various-welfare-goods-for-mssd-barmm-tawi-tawi-provincial-social-welfare-office/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-03",
+     "seen": 2
+    },
+    {
+     "label": "03.-MSSD-PB-2023-003-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-BRAND-NEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/03-mssd-pb-2023-003-1-supply-and-delivery-of-various-brand-new-motor-vehicles/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-24",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-002-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-OFFICE-SUPPLIES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-002-1-supply-and-delivery-of-various-office-supplies-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-04-19",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-001-2-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-001-2-procurement-of-security-services-for-mssd-barmm-fy-2023-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-08",
+     "seen": 2
+    },
+    {
+     "label": "16.3-PB-2022-016-3_PROPOSED-CONSTRUCTION-AND-SET-UP-OF-SOCIAL-DEVELOPMENT-CENTER-BLDG.-WITH-COVERED-COURT-AND-LATRINES-3rd-posting",
+     "url": "https://mssd.barmm.gov.ph/download/16-3-pb-2022-016-3_proposed-construction-and-set-up-of-social-development-center-bldg-with-covered-court-and-latrines-3rd-posting/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-08",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2023-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2023-001-1-procurement-of-security-services-for-mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-02-05",
+     "seen": 2
+    },
+    {
+     "label": "16.-MSSD-PB-2021-012-1-SUPPLY-AND-DELIVERY-VARIOUS-MEDICAL-ASSISTIVE-DEVICES",
+     "url": "https://mssd.barmm.gov.ph/download/16-mssd-pb-2021-012-1-supply-and-delivery-various-medical-assistive-devices/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "14.-MSSD-PB-2021-011-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-THE-SUPPLEMENTARY-FEEDING-PROGRAM-CY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/14-mssd-pb-2021-011-1-supply-and-delivery-of-various-food-items-for-the-supplementary-feeding-program-cy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "15.-MSSD-PB-2021-008-2-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-INFORMATION-AND-COMMUNICATIONS-TECHNOLOGY-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/15-mssd-pb-2021-008-2-supply-delivery-and-installation-of-various-information-and-communications-technology-ict-equipment/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "ANNEX-3.-UNDER-SECTION-VII.-DRAWINGS-ON-PB-2021-010-1-PROPOSED-CONSTRUCTION-OF-TWO-2-STOREY-CHILDREN-AND-YOUTH-DEVELOPMENT-CENTER-BUILDING",
+     "url": "https://mssd.barmm.gov.ph/download/annex-3-under-section-vii-drawings-on-pb-2021-010-1-proposed-construction-of-two-2-storey-children-and-youth-development-center-building/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "13.-MSSD-PB-2021-010-1-PROPOSED-CONSTRUCTION-OF-TWO-2-STOREY-CHILDREN-AND-YOUTH-DEVELOPMENT-CENTER-BUILDING",
+     "url": "https://mssd.barmm.gov.ph/download/13-mssd-pb-2021-010-1-proposed-construction-of-two-2-storey-children-and-youth-development-center-building/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "12.-MSSD-PB-2021-009-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-EQUIPMENT-AND-MATERIALS-FOR-EMERGENCY-ASSISTANCE-PROGRAM",
+     "url": "https://mssd.barmm.gov.ph/download/12-mssd-pb-2021-009-1-supply-and-delivery-of-various-equipment-and-materials-for-emergency-assistance-program/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "10.-MSSD-PB-2021-007-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS-CY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/10-mssd-pb-2021-007-1-supply-and-delivery-of-various-welfare-goods-food-and-non-food-items-cy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "11.-MSSD-PB-2021-008-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-INFORMATION-AND-COMMUNICATIONS-TECHNOLOGY-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/11-mssd-pb-2021-008-1-supply-delivery-and-installation-of-various-information-and-communications-technology-ict-equipment/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "09.-MSSD-PB-2021-006-1-SUPPLY-AND-DELIVERY-OF-OUTDOOR-PLAYGROUND-FACILITIES-FOR-CHILD-DEVELOPMENT-CENTERS-CY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/09-mssd-pb-2021-006-1-supply-and-delivery-of-outdoor-playground-facilities-for-child-development-centers-cy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "08.-MSSD-PB-2020-008-2-SUPPLY-AND-DELIVERY-OF-OUTDOOR-PLAYGROUND-FACILITIES-FOR-CHILD-DEVELOPMENT-CENTERS-CY-2020",
+     "url": "https://mssd.barmm.gov.ph/download/08-mssd-pb-2020-008-2-supply-and-delivery-of-outdoor-playground-facilities-for-child-development-centers-cy-2020/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "07.-MSSD-PB-2021-005-1-PROCUREMENT-OF-BRAND-NEW-STAINLESS-WATER-TANKER-TRUCK",
+     "url": "https://mssd.barmm.gov.ph/download/07-mssd-pb-2021-005-1-procurement-of-brand-new-stainless-water-tanker-truck/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "06.-MSSD-PB-2021-004-1-SUPPLY-DELIVERY-OF-BRANDNEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/06-mssd-pb-2021-004-1-supply-delivery-of-brandnew-motor-vehicles/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "05.-MSSD-PB-2021-002-2-SUPPLY-AND-DELIVERY-OF-41245-CUBIC-METERS-OF-POTABLE-WATER-INTENDED-FOR-THE-TRANSITORY-SITES-IN-MARAWI-CITY-FOR-CY-2021-2ND-POSTING",
+     "url": "https://mssd.barmm.gov.ph/download/05-mssd-pb-2021-002-2-supply-and-delivery-of-41245-cubic-meters-of-potable-water-intended-for-the-transitory-sites-in-marawi-city-for-cy-2021-2nd-posting/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "04.-MSSD-PB-2021-001-2-PROCUREMENT-OF-SIPHONING-DESLUDGING-OF-2036-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-IN-MARAWI-CITY-LANAO-DEL-SUR-AND-LANAO-DEL-NORTE-2ND-POSTING",
+     "url": "https://mssd.barmm.gov.ph/download/04-mssd-pb-2021-001-2-procurement-of-siphoning-desludging-of-2036-cubic-meters-located-at-transitory-shelters-in-marawi-city-lanao-del-sur-and-lanao-del-norte-2nd-posting/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "03.-MSSD-PB-2021-003-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-THE-SUPPLEMENTARY-FEEDING-PROGRAM-CY-2020",
+     "url": "https://mssd.barmm.gov.ph/download/03-mssd-pb-2021-003-1-supply-and-delivery-of-various-food-items-for-the-supplementary-feeding-program-cy-2020/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "02.-MSSD-PB-2021-002-1-SUPPLY-AND-DELIVERY-OF-41245-CUBIC-METERS-OF-POTABLE-WATER-INTENDED-FOR-THE-TRANSITORY-SITES-IN-MARAWI-CITY-FOR-CY-2021",
+     "url": "https://mssd.barmm.gov.ph/download/02-mssd-pb-2021-002-1-supply-and-delivery-of-41245-cubic-meters-of-potable-water-intended-for-the-transitory-sites-in-marawi-city-for-cy-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-MSSD-PB-2021-001-1-PROCUREMENT-OF-SIPHONING-DESLUDGING-OF-2691-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-IN-MARAWI-CITY-LANAO-DEL-SUR-AND-LANAO-DEL-NORTE",
+     "url": "https://mssd.barmm.gov.ph/download/01-mssd-pb-2021-001-1-procurement-of-siphoning-desludging-of-2691-cubic-meters-located-at-transitory-shelters-in-marawi-city-lanao-del-sur-and-lanao-del-norte/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Bidding-Documents-Negotiated-Procurement-Bid_Procurement-of-Various-Information-Technology-IT-Equipment-Ministry-of-Social-Services-and-Development-BARMM-zmasakal",
+     "url": "https://mssd.barmm.gov.ph/download/bidding-documents-negotiated-procurement-bid_procurement-of-various-information-technology-it-equipment-ministry-of-social-services-and-development-barmm-zmasakal/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Bidding-Documents-Negotiated-Procurement-Bid_Procurement-of-Brand-New-Motor-Vehicles-Ministry-of-Social-Services-and-Development-BARMM-zmasakal",
+     "url": "https://mssd.barmm.gov.ph/download/bidding-documents-negotiated-procurement-bid_procurement-of-brand-new-motor-vehicles-ministry-of-social-services-and-development-barmm-zmasakal/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2020-005-2_PROCUREMENT-OF-VARIOUS-MEDICAL-ASSISTIVE-DEVICES",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2020-005-2_procurement-of-various-medical-assistive-devices/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2020-004-2_PROCUREMENT-OF-ECCD-LEARNING-MATERIALS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2020-004-2_procurement-of-eccd-learning-materials/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-010-1-SUPPLY AND DELIVERY OF MODULAR TENTS FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-010-1-supply-and-delivery-of-modular-tents-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-009-1-SUPPLY AND DELIVERY OF HEALTHCARE PACKAGES (HADIYA) FOR OLDER PERSONS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-009-1-supply-and-delivery-of-healthcare-packages-hadiya-for-older-persons/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-10",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-008-1-SUPPLY AND DELIVERY OF VARIOUS FOOD ITEMS FOR THE IMPLEMENTATION OF SUPPLEMENTARY FEEDING PROGRAM (AUGMENTATION) 15TH CYCLE TO MAGUINDANAO DEL NOR",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-008-1-supply-and-delivery-of-various-food-items-for-the-implementation-of-supplementary-feeding-program-augmentation-15th-cycle-to-maguindanao-del-nor/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-10",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-007-1-SUPPLY AND DELIVERY OF COLD STORAGE FOR THE SUPPLEMENTARY FEEDING PROGRAM IMPLEMENTATION TO BARANGAY AND LOCAL GOVERNMENT UNITS IN BARMM FY 2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-007-1-supply-and-delivery-of-cold-storage-for-the-supplementary-feeding-program-implementation-to-barangay-and-local-government-units-in-barmm-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-10",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-006-2-PROCUREMENT-OF-PAYMENT-TRACKING-SYSTEM-OF-MSSD-BARMM-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-006-2-procurement-of-payment-tracking-system-of-mssd-barmm-re-bid/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-05-14",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-005-2-SUPPLY-AND-DELIVERY-OF-TWO-2-BRAND-NEW-MULTI-PURPOSE-VEHICLES-WITH-PWD-ADAPTED-FEATURES-FY-2025-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-005-2-supply-and-delivery-of-two-2-brand-new-multi-purpose-vehicles-with-pwd-adapted-features-fy-2025-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-05-14",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-006-1-PROCUREMENT-OF-PAYMENT-TRACKING-SYSTEM-OF-MSSD-BARMM",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-006-1-procurement-of-payment-tracking-system-of-mssd-barmm/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-04-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-005-1-SUPPLY-AND-DELIVERY-OF-TWO-2-BRAND-NEW-MULTI-PURPOSE-VEHICLES-WITH-PWD-ADAPTED-FEATURES-FY-2025.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-005-1-supply-and-delivery-of-two-2-brand-new-multi-purpose-vehicles-with-pwd-adapted-features-fy-2025-pdf/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-03-31",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-004-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-TO-REGIONAL-OFFICE-FY-2025.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-004-1-supply-and-delivery-of-various-food-items-to-regional-office-fy-2025-pdf/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2026-03-31",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-003-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FY-2026.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-003-1-supply-and-delivery-of-various-food-items-fy-2026-pdf/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-03-31",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-020-2-Construction-of-Various-Vertical-Structures-and-Site-Development-for-MSSD-Field-Offices-Re-Bid.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-020-2-construction-of-various-vertical-structures-and-site-development-for-mssd-field-offices-re-bid-pdf/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-03-03",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-002-1-Procurement-of-Catering-Services-with-Provision-of-Venue-for-MSSD-BARMM-FY-2026-through-Framework-Agreement.pdf",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-002-1-procurement-of-catering-services-with-provision-of-venue-for-mssd-barmm-fy-2026-through-framework-agreement-pdf/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-03-03",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2026-001-1-Procurement-of-Security-Services-for-MSSD-BARMM-FY-2026",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2026-001-1-procurement-of-security-services-for-mssd-barmm-fy-2026/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-01-28",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-005-2_SUPPLY-AND-DELIVERY-OF-HEALTH-CARE-PACKAGES-FOR-OLDER-PERSONS-FY-2025-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-005-2_supply-and-delivery-of-health-care-packages-for-older-persons-fy-2025-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-21",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-008-2-CONSULTING-SERVICES_FIELD-RESEARCH-ON-MANOBO-WOMEN-IN-SGA-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-008-2-consulting-services_field-research-on-manobo-women-in-sga-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-12",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-004-2-SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS-UNDER-LOT-9-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-004-2-supply-and-delivery-of-various-welfare-goods-under-lot-9-re-bid/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-09-12",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-008-1-CONSULTING-SERVICES_FIELD-RESEARCH-ON-MANOBO-WOMEN-IN-SGA",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-008-1-consulting-services_field-research-on-manobo-women-in-sga/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-08-28",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF VARIOUS WELFARE GOODS (FOOD AND NONFOOD ITEMS)",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-various-welfare-goods-food-and-nonfood-items/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-21",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF HEALTH CARE PACKAGES FOR OLDER PERSONS FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-health-care-packages-for-older-persons-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-21",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF MEDICAL ASSISTIVE DEVICES FOR PERSONS WITH DISABILITIES (PWDs) FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-medical-assistive-devices-for-persons-with-disabilities-pwds-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-21",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF MEDICAL ASSISTIVE DEVICES FOR OLDER PERSONS FY 2025",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-medical-assistive-devices-for-older-persons-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-07-21",
+     "seen": 2
+    },
+    {
+     "label": "NOTICE-OF-CHANGE-OF-VENUE-OF-THE-SUPPLY-AND-DELIVERY-OF-VARIOUS-SEMI-EXPENDABLE-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/notice-of-change-of-venue-of-the-supply-and-delivery-of-various-semi-expendable-ict-equipment/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-06-15",
+     "seen": 2
+    },
+    {
+     "label": "2.) MSSD-SBAC-PB-2025-002_SUPPLY-AND-DELIVERY-OF-VARIOUS-SEMI-EXPENDABLES-IT-EQUIPMENTT-SLP",
+     "url": "https://mssd.barmm.gov.ph/download/2-mssd-sbac-pb-2025-002_supply-and-delivery-of-various-semi-expendables-it-equipmentt-slp/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-20",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-002-1_SUPPLY-AND-DELIVERY-OF-RICE-FOR-LAYAG-BAJAU-PROGRAM",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-002-1_supply-and-delivery-of-rice-for-layag-bajau-program-pdf/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-003-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-003-1_supply-and-delivery-of-various-food-items/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-15",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-001-1_SUPPLY AND DELIVERY OF VARIOUS FOOD ITEMS FOR THE IMPLEMENTATION OF SUPPLEMENTARY FEEDING PROGRAM 15TH CYCLE",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-001-1_supply-and-delivery-of-various-food-items-for-the-implementation-of-supplementary-feeding-program-15th-cycle/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-14",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2025-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2025-001-1-procurement-of-security-services-for-mssd-barmm-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-01-31",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-019-2-PROCUREMENT-OF-SIPHONING_DESLUDGING-OF-4330-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS-IN",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-019-2-procurement-of-siphoning_desludging-of-4330-cubic-meters-located-at-transitory-shelters-in/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-09-27",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-022-1-SUPPLY-AND-DELIVERY-OF-7560-CUBIC-METERS-OF-POTABLE-WATER-OR-WATER-RATIONING-FOR-60-DAYS-INTENDED-FOR-TRANSITORY-SITES-IN-SAGONSONGAN-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-022-1-supply-and-delivery-of-7560-cubic-meters-of-potable-water-or-water-rationing-for-60-days-intended-for-transitory-sites-in-sagonsongan-marawi-city/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-021-1-PROCUREMENT-OF-SIPHONING_DESLUDGING-OF-800-CUBIC-METERS-LOCATED-AT-PERMANENT-AND-TRANSITORY-SHELTERS-IN-MARAWI-CITY-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-020-1-procurement-of-siphoning_desludging-of-800-cubic-meters-located-at-permanent-and-transitory-shelters-in-marawi-city-fy-2023-2/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-020-1-PROCUREMENT-OF-SIPHONING_DESLUDGING-OF-800-CUBIC-METERS-LOCATED-AT-PERMANENT-AND-TRANSITORY-SHELTERS-IN-MARAWI-CITY-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-020-1-procurement-of-siphoning_desludging-of-800-cubic-meters-located-at-permanent-and-transitory-shelters-in-marawi-city-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-22",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-018-1_CONSTRUCTION-OF-ONE-STOREY-MSSD-WAREHOUSE-PERIMETER-FENCING-OF-CENTERS-REPAIR-OF-CPWD_co",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-018-1_construction-of-one-storey-mssd-warehouse-perimeter-fencing-of-centers-repair-of-cpwd_co/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-14",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-017-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-017-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-016-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-016-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-015-1_SUPPLY-AND-DELIVEY-OF-BRAND-NEW-MOTOR-VEHICLES_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-015-1_supply-and-delivey-of-brand-new-motor-vehicles_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-014-1_SUPPLY-AND-DELIVERY-OF-COLD-STORAGE-EQUIPMENT-FOR-SFP-GOODS_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-014-1_supply-and-delivery-of-cold-storage-equipment-for-sfp-goods_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-013-1_SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-PERSONS-WITH-DISABILITIES-PWDs-FY-2024_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-013-1_supply-and-delivery-of-medical-assistive-devices-for-persons-with-disabilities-pwds-fy-2024_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-012-1_SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-PERSONS-WITH-DISABILITIES-PWDs-FY-2023_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-012-1_supply-and-delivery-of-medical-assistive-devices-for-persons-with-disabilities-pwds-fy-2023_compressed/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-011-1_SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-OLDER-PERSONS-FY-2024_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-011-1_supply-and-delivery-of-medical-assistive-devices-for-older-persons-fy-2024_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-010-1_SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-OLDER-PERSONS-FY-2023_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-010-1_supply-and-delivery-of-medical-assistive-devices-for-older-persons-fy-2023_compressed/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-009-1_SUPPLY-AND-DELIVERY-OF-HEALTH-CARE-PACKAGES-FOR-OLDER-PERSONS-FY-2024_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-009-1_supply-and-delivery-of-health-care-packages-for-older-persons-fy-2024_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-008-1_SUPPLY-AND-DELIVERY-OF-HEALTH-CARE-PACKAGES-FOR-OLDER-PERSONS-FY-2023_compressed.",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-008-1_supply-and-delivery-of-health-care-packages-for-older-persons-fy-2023_compressed/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-04",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-007-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-THE-SFP-CY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-007-1_supply-and-delivery-of-various-food-items-for-the-sfp-cy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-07-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-004-2_SUPPLY-AND-DELIVERY-OF-FAMILY-FOOD-PACKS-UNDER-WOMENS-WELFARE-PROGRAM-WWP-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-004-2_supply-and-delivery-of-family-food-packs-under-womens-welfare-program-wwp-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-06-24",
+     "seen": 2
+    },
+    {
+     "label": "06.-MSSD-PB-2024-006-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-ECCD-LEARNING-MATERIALS-AND-OUTDOOR-FACILITIES_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/06-mssd-pb-2024-006-1-supply-and-delivery-of-various-eccd-learning-materials-and-outdoor-facilities_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-06-24",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-005-1_SUPPLY-AND-DELIVERY-OF-RICE-FOR-LAYAG-BAJAU-PROGRAM",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-005-1_supply-and-delivery-of-rice-for-layag-bajau-program/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-06-05",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-004-1_SUPPLY-AND-DELIVERY-OF-FAMILY-FOOD-PACKS-UNDER-WOMENS-WELFARE-PROGRAM-WWP",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-004-1_supply-and-delivery-of-family-food-packs-under-womens-welfare-program-wwp/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-05-07",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-002-2_Repair-and-Rehabilitation-of-99-Units-Partially-Damaged-CDCs-and-Construction-of-New-9-Units-of-CDCs-Re-Bid",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-002-2_repair-and-rehabilitation-of-99-units-partially-damaged-cdcs-and-construction-of-new-9-units-of-cdcs-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-04-30",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-003-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-003-1_supply-and-delivery-of-various-ict-equipment/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-04-26",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-002-1_Repair-and-Rehabilitation-of-99-Units-Partially-Damaged-CDCs-and-Construction-of-New-9-Units-of-CDCs_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-002-1_repair-and-rehabilitation-of-99-units-partially-damaged-cdcs-and-construction-of-new-9-units-of-cdcs_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-03-03",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2024-001-1-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2024-001-1-procurement-of-security-services-for-mssd-barmm-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-02-05",
+     "seen": 2
+    },
+    {
+     "label": "CHECKLIST-OF-TECHNICAL-AND-FINANCIAL-COMPONENTS-FOR-GOODS-AND-SERVICES",
+     "url": "https://mssd.barmm.gov.ph/download/checklist-of-technical-and-financial-components-for-goods-and-services/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "CHECKLIST-OF-BIDDING-DOCUMENTS-REQUIREMENTS",
+     "url": "https://mssd.barmm.gov.ph/download/checklist-of-bidding-documents-requirements/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. 2026-012-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-012-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-07-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. 2026-008-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-008-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-18",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. 2026-007-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-007-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-06-18",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO-2026-006-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-006-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-04-27",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2026-005-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-005-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-04-10",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2026-004-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-004-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-04-10",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2026-003-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-003-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-04-10",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2026-002-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-002-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-03-12",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-Bid-Bulletin-No.-2026-001-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2026-001-1-1/",
+     "fy": 2026,
+     "kind": "procurement",
+     "posted": "2026-02-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO-2025-017-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2025-017-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-05",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO-2025-019-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2025-019-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-05",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO-2025-021-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2025-021-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-05",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-004-2-2",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-004-2-2/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-005-2-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-005-2-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-008-2-2",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-008-2-2/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-009-1-2",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-009-1-2/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-012-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-012-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-013-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-013-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-014-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-014-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-015-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-015-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-016-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-016-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-010-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-010-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2-02-5-011-1-1",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2-02-5-011-1-1/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-12-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. PB-2025-007-1-1 SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-OLDER-PERSONS-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2025-007-1-1-supply-and-delivery-of-medical-assistive-devices-for-older-persons-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-08-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. PB-2025-006-1-1 SUPPLY-AND-DELIVERY-OF-MEDICAL-ASSISTIVE-DEVICES-FOR-PWDs-FY-2025",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2025-006-1-1-supply-and-delivery-of-medical-assistive-devices-for-pwds-fy-2025/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-08-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLY AND DELIVERY OF VARIOUS SEMI-EXPENDABLE INFORMATION AND COMMUNICATION TECHNOLOGY (ICT) EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/supply-and-delivery-of-various-semi-expendable-information-and-communication-technology-ict-equipment/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-06-09",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. SBAC-PB-2 02 5-002-1-1-SUPPLY AND DELIVERY OF VARIOUS SEMI EXPENDABLE INFORMATION AND COMMUNICATION TECHNOLOGY (ICT) EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-sbac-pb-2-02-5-002-1-1-supply-and-delivery-of-various-semi-expendable-information-and-communication-technology-ict-equipment/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-29",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID_PB-2025-003-1-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SOCIAL-PROTECTION",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid_pb-2025-003-1-1_supply-and-delivery-of-various-food-items-for-social-protection/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-15",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-SBAC-PB-2025-001-1-1_SFP-15th-Cycle",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-sbac-pb-2025-001-1-1_sfp-15th-cycle/",
+     "fy": 2025,
+     "kind": "procurement",
+     "posted": "2025-05-14",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-PB-2024-033-1-1-SUPPLY-AND-DELIVERY-OF-VARIOUS-WATER-SANITATION-AND-HYGIENE-WASH-ITEMS-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2024-033-1-1-supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-25",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-PB-2024-025-2-1-SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-ICT-EQUIPMENT-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2024-025-2-1-supply-delivery-and-installation-of-various-ict-equipment-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-25",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-PB-2024-030-1-1_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-UNDER-QRF-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2024-030-1-1_supply-and-delivery-of-various-food-items-under-qrf-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-PB-2024-028-1-1_SUPPLY-AND-DELIVERY-OF-WELFARE-GOODS-FOOD-AND-NON-FOOD-ITEMS",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2024-028-1-1_supply-and-delivery-of-welfare-goods-food-and-non-food-items/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-11-04",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-PB-2024-023-1-1_SUPPLY-DELIVERY-AND-INSTALLATION-OF-VARIOUS-SEMI-EXPENDABLE-ASSETS",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-pb-2024-023-1-1_supply-delivery-and-installation-of-various-semi-expendable-assets/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-14",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-017-1-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-017-1-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-08-22",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-016-1-1_SUPPLY-AND-DELIVERY-OF-EMERGENCY-GO-BAGS-AND-VARIOUS-EMERGENCY-SUPPLIES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-016-1-1_supply-and-delivery-of-emergency-go-bags-and-various-emergency-supplies-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2024-08-22",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-006-1-1_SUPPLY-AND-DELIVERY-OF-ECCD-MATERIALS-AND-OUTDOOR-FACILITIES",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-006-1-1_supply-and-delivery-of-eccd-materials-and-outdoor-facilities/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-07-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-004-2-2_SUPPLY-AND-DELIVERY-OF-FAMILY-FOOD-PACKS-UNDER-WOMENS-WELFARE-PROGRAM-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-004-2-2_supply-and-delivery-of-family-food-packs-under-womens-welfare-program-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-07-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-004-2-1_SUPPLY-AND-DELIVERY-OF-FAMILY-FOOD-PACKS-UNDER-WOMENS-WELFARE-PROGRAM-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-004-2-1_supply-and-delivery-of-family-food-packs-under-womens-welfare-program-re-bid/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-07-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-004-1-1_SUPPLY-AND-DELIVERY-OF-FAMILY-FOOD-PACKS-UNDER-WOMENS-WELFARE-PROGRAM-WWP",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-004-1-1_supply-and-delivery-of-family-food-packs-under-womens-welfare-program-wwp/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-05-20",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2024-001-1-1_PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2024",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2024-001-1-1_procurement-of-security-services-for-mssd-barmm-fy-2024/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-02-06",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-PB-2023-011-1-1_SUPPLY-AND-DELIVERY-OF-ICT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-pb-2023-011-1-1_supply-and-delivery-of-ict-equipment/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-12-05",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2023-009-2-1_SUPPLY-DELIVERY-INSTALLATION-AND-COMMMISSIONING-OF-SIMS-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2023-009-2-1_supply-delivery-installation-and-commmissioning-of-sims-re-bid/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-11-20",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-PB-2023-008-1-1_RENOVATION-AND-REPAIR-OF-VARIOUS-OFFICE-BUILDINGS-CENTERS-AND-OFFICE-SPACE",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-pb-2023-008-1-1_renovation-and-repair-of-various-office-buildings-centers-and-office-space/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-10-02",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2023-006-1-1_Supply-and-Delivery-of-Various-Water-Sanitation-and-Hygiene-WASH-Items",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2023-006-1-1_supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-09-17",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2023-005-1-1_Supply-and-Delivery-of-Various-Welfare-Goods-Food-and-Non-Food-Items",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2023-005-1-1_supply-and-delivery-of-various-welfare-goods-food-and-non-food-items/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-08-08",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2023-T-001-02_SUPPLY AND DELIVERY OF VARIOUS WELFARE GOODS TO THE MSSD-BARMM TAWI-TAWI PROVINCIAL SOCIAL WELFARE OFFICE AND THE MUNICIPALITIES OF TAWI-TAWI",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2023-t-001-02/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-16",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL BID BULLETIN NO. 2023-T-001-01_SUPPLY AND DELIVERY OF VARIOUS WELFARE GOODS TO THE MSSD-BARMM TAWI-TAWI PROVINCIAL SOCIAL WELFARE OFFICE AND THE MUNICIPALITIES OF TAWI-TAWI",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2023-t-001-01/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-16",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2023-003-02_SUPPLY-AND-DELIVERY-OF-VARIOUS-BRAND-NEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2023-003-02_supply-and-delivery-of-various-brand-new-motor-vehicles/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-09",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN_2023-002-01_SUPPLY-AND-DELIVERY-OF-VARIOUS-OFFICE-SUPPLIES-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin_2023-002-01_supply-and-delivery-of-various-office-supplies-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-05-02",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2022-017-1-004_PROPOSED-CONSTRUCTION-OF-209-HOUSING-UNITS-WITH-SOLAR-POWERED-LIGHT-FOR-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2022-017-1-004_proposed-construction-of-209-housing-units-with-solar-powered-light-for-marawi-city/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-21",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2022-017-1-003_PROPOSED-CONSTRUCTION-OF-209-HOUSING-UNITS-WITH-SOLAR-POWERED-LIGHT-FOR-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2022-017-1-003_proposed-construction-of-209-housing-units-with-solar-powered-light-for-marawi-city/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-21",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-2022-016-2-001_CONSTRUCTION-OF-SOCIAL-DEVELOPMENT-CENTER-WITH-COVERED-COURT-AND-LATRINES-RE-BID",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-2022-016-2-001_construction-of-social-development-center-with-covered-court-and-latrines-re-bid/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-14",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-2022-017-1-001_PROPOSED-CONSTRUCTION-OF-209-HOUSING-UNITS-WITH-SOLAR-POWERED-LIGHT-FOR-MARAWI-CITY",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-2022-017-1-001_proposed-construction-of-209-housing-units-with-solar-powered-light-for-marawi-city/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-12-14",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2022-015-001_Procurement-of-Printing-and-Production-Services-for-the-MSSD-Enhanced-Modular-Package-for-Women-2022",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2022-015-001_procurement-of-printing-and-production-services-for-the-mssd-enhanced-modular-package-for-women-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-29",
+     "seen": 2
+    },
+    {
+     "label": "16.-SUPPLEMENTAL-BID-BULLETIN-2022-016-001_PROPOSED-CONSTRUCTION-OF-SOCIAL-DEVELOPMENT-CENTER-BLDG.-WITH-COVERED-COURT-AND-LATRINES",
+     "url": "https://mssd.barmm.gov.ph/download/16-supplemental-bid-bulletin-2022-016-001_proposed-construction-of-social-development-center-bldg-with-covered-court-and-latrines/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-29",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2022-014-001_Procurement-of-Printing-and-Production-Services-for-the-MSSD-Enhanced-Modular-Package-for-Women-2021",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2022-014-001_procurement-of-printing-and-production-services-for-the-mssd-enhanced-modular-package-for-women-2021/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-22",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-2022-013-001_Supply-and-Delivery-of-Various-Medical-Assistive-Devices",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-2022-013-001_supply-and-delivery-of-various-medical-assistive-devices/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-11-22",
+     "seen": 2
+    },
+    {
+     "label": "10.-SUPPLEMENTAL-BID-BULLETIN-NO.-01_MSSD-PB-2022-010-1-PROCUREMENT-OF-SIPHONING-OR-DESLUDGING-OF-1036-CUBIC-METERS-LOCATED-AT-TRANSITORY-SHELTERS",
+     "url": "https://mssd.barmm.gov.ph/download/10-supplemental-bid-bulletin-no-01_mssd-pb-2022-010-1-procurement-of-siphoning-or-desludging-of-1036-cubic-meters-located-at-transitory-shelters/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-12",
+     "seen": 2
+    },
+    {
+     "label": "09.-SUPPLEMENTAL-BID-BULETTIN-01_SUPPLY-AND-DELIVERY-OF-VARIOUS-SUPPLIES-AND-MATERIALS-FOR-CHILDREN-AND-WOMEN-WELFAR-PROGRAMS",
+     "url": "https://mssd.barmm.gov.ph/download/09-supplemental-bid-bulettin-01_supply-and-delivery-of-various-supplies-and-materials-for-children-and-women-welfar-programs/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-12",
+     "seen": 2
+    },
+    {
+     "label": "08.-SUPPLEMENTAL-BID-BULETTIN-01_Supply-and-Delivery-of-Various-Welfare-Goods",
+     "url": "https://mssd.barmm.gov.ph/download/08-supplemental-bid-bulettin-01_supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-09-12",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-01_Suppy-and-Delivery-of-Hadiya_Care-Packages-for-Elderly-Bangsamoro-in-the-Bangsamoro-Region",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-01_suppy-and-delivery-of-hadiya_care-packages-for-elderly-bangsamoro-in-the-bangsamoro-region/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-01_Suppy-Delivery-and-Installation-of-Various-Information-Technology-Equipment",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-01_suppy-delivery-and-installation-of-various-information-technology-equipment/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-02_Supply-and-Delivery-of-Various-Water-Sanitation-and-Hygiene-WASH-Items",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-02_supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-01_Suppy-Delivery-and-Installation-of-Various-Furniture-and-Fixtures-for-the-3-Storey-MSSD-Office-Building",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-01_suppy-delivery-and-installation-of-various-furniture-and-fixtures-for-the-3-storey-mssd-office-building/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Supplemental-Bid-Bulletin-No.-01_Supply-and-Delivery-of-Various-Water-Sanitation-and-Hygiene-WASH-Items",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-01_supply-and-delivery-of-various-water-sanitation-and-hygiene-wash-items/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "03.-SUPPLEMENTAL-BID-BULETTIN-03_Supply-and-Delivery-of-Various-Welfare-Goods",
+     "url": "https://mssd.barmm.gov.ph/download/03-supplemental-bid-bulettin-03_supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "02.-SUPPLEMENTAL-BID-BULETTIN-02_CHANGE-OF-DATE.SUPPLY-AND-DELIVERY-OF-VARIOUS-WELFARE-GOODS",
+     "url": "https://mssd.barmm.gov.ph/download/02-supplemental-bid-bulettin-02_change-of-date-supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULLETIN-NO.-01_MSSD-PB-2021-005-1-PROCUREMENT-OF-BRANDNEW-WATER-TANK-TRUCK",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulletin-no-01_mssd-pb-2021-005-1-procurement-of-brandnew-water-tank-truck/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-SUPPLEMENTAL-BID-BULETTIN-01_Supply-and-Delivery-of-Various-Welfare-Goods",
+     "url": "https://mssd.barmm.gov.ph/download/01-supplemental-bid-bulettin-01_supply-and-delivery-of-various-welfare-goods/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-02_CHANGE-OF-VENUE.SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-SFP-2020",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-02_change-of-venue-supply-and-delivery-of-various-food-items-sfp-2020/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-01_MSSD-PB-2021-004-1-PROCUREMENT-OF-BRAND-NEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-01_mssd-pb-2021-004-1-procurement-of-brand-new-motor-vehicles/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-01_MSSD-PB-2021-002-1-Supply-and-Delivery-of-Water-to-Transitory-Sites-in-Marawi-City",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-01_mssd-pb-2021-002-1-supply-and-delivery-of-water-to-transitory-sites-in-marawi-city/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-01_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-SFP-2020",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-01_supply-and-delivery-of-various-food-items-sfp-2020/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "SUPPLEMENTAL-BID-BULETTIN-01_PROCUREMENT-OF-SIPHONING-SERVICES-IN-TRANSITORY-SITES-IN-LANAO-AREAS",
+     "url": "https://mssd.barmm.gov.ph/download/supplemental-bid-bulettin-01_procurement-of-siphoning-services-in-transitory-sites-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "PB-2024-024-3-CONSULTING-SERVICES-TWO-FAILED-BIDDINGS_FIELD-RESEARCH-ON-SAMA-WOMEN-IN-SULU-AND-TAWI-TAWI_compressed",
+     "url": "https://mssd.barmm.gov.ph/download/pb-2024-024-3-consulting-services-two-failed-biddings_field-research-on-sama-women-in-sulu-and-tawi-tawi_compressed/",
+     "fy": 2024,
+     "kind": "procurement",
+     "posted": "2024-10-31",
+     "seen": 2
+    },
+    {
+     "label": "02.-NEGOTIATED-PROCUREMENT_MSSD-PB-2023-001-4-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/02-negotiated-procurement_mssd-pb-2023-001-4-procurement-of-security-services-for-mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-31",
+     "seen": 2
+    },
+    {
+     "label": "01.-NEGOTIATED-PROCUREMENT_MSSD-PB-2023-001-3-PROCUREMENT-OF-SECURITY-SERVICES-FOR-MSSD-BARMM-FY-2023",
+     "url": "https://mssd.barmm.gov.ph/download/01-negotiated-procurement_mssd-pb-2023-001-3-procurement-of-security-services-for-mssd-barmm-fy-2023/",
+     "fy": 2023,
+     "kind": "procurement",
+     "posted": "2023-03-24",
+     "seen": 2
+    },
+    {
+     "label": "01.-NEGOTIATED-PROCUREMENT-BID_SUPPLY-AND-DELIVERY-OF-VARIOUS-FOOD-ITEMS-FOR-SFP-CY-2022",
+     "url": "https://mssd.barmm.gov.ph/download/01-negotiated-procurement-bid_supply-and-delivery-of-various-food-items-for-sfp-cy-2022/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2023-01-11",
+     "seen": 2
+    },
+    {
+     "label": "12.-MSSD-PB-2021-001-5_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/12-mssd-pb-2021-001-5_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2021-001-6_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2021-001-6_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2021-002-4_Supply-and-Delivery-of-Water-or-Water-Rationing-to-Transitory-Sites-in-Marawi-City",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2021-002-4_supply-and-delivery-of-water-or-water-rationing-to-transitory-sites-in-marawi-city/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2021-001-4_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2021-001-4_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2021-002-3_Supply-and-Delivery-of-Water-or-Water-Rationing-to-Transitory-Sites-in-Marawi-City",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2021-002-3_supply-and-delivery-of-water-or-water-rationing-to-transitory-sites-in-marawi-city/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "MSSD-PB-2021-001-3_Procurement-of-Siphoning-in-Transitory-Shelters-in-Lanao-Areas",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-pb-2021-001-3_procurement-of-siphoning-in-transitory-shelters-in-lanao-areas/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Bidding-Documents-Negotiated-Procurement-Bid_Procurement-of-Brand-New-Motor-Vehicles-Ministry-of-Social-Services-and-Development-BARMM-zmasakal",
+     "url": "https://mssd.barmm.gov.ph/download/bidding-documents-negotiated-procurement-bid_procurement-of-brand-new-motor-vehicles-ministry-of-social-services-and-development-barmm-zmasakal-2/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2021-08-11",
+     "seen": 2
+    },
+    {
+     "label": "Bidding-Documents-Negotiated-Procurement-Bid_Procurement-of-Various-Information-Technology-IT-Equipment-Ministry-of-Social-Services-and-Development-BARMM-zmasakal.",
+     "url": "https://mssd.barmm.gov.ph/download/bidding-documents-negotiated-procurement-bid_procurement-of-various-information-technology-it-equipment-ministry-of-social-services-and-development-barmm-zmasakal-2/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2021-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-ITB_NEGOTIATED-PROCUREMENT_BRANDNEW-MOTOR-VEHICLES",
+     "url": "https://mssd.barmm.gov.ph/download/01-itb_negotiated-procurement_brandnew-motor-vehicles-2/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2021-08-11",
+     "seen": 2
+    },
+    {
+     "label": "02.-ITB_NEGOTIATED-PROCUREMENT-BID_-VARIOUS-IT-EQUIPMENT",
+     "url": "https://mssd.barmm.gov.ph/download/02-itb_negotiated-procurement-bid_-various-it-equipment-2/",
+     "fy": 2020,
+     "kind": "procurement",
+     "posted": "2021-08-11",
+     "seen": 2
+    },
+    {
+     "label": "01.-NOA-PB-CONTRACT-PO-NTP_DAVAO-COMRADES-SECURITY-AGENCY",
+     "url": "https://mssd.barmm.gov.ph/download/01-noa-pb-contract-po-ntp_davao-comrades-security-agency/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF BRAND-NEW MOTOR VEHICLES UNDER LOT 2 – SUPPLY AND DELIVERY OF ONE (1) UNIT OF FORKLIFT",
+     "url": "https://mssd.barmm.gov.ph/download/noa_supply-and-delivery-of-brand-new-motor-vehicles-under-lot-2-supply-and-delivery-of-one-1-unit-of-forklift/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF BRAND-NEW MOTOR VEHICLES UNDER LOT 1 – SUPPLY AND DELIVERY OF ONE (1) UNIT OF WING VAN TRUCK",
+     "url": "https://mssd.barmm.gov.ph/download/lot-1-the-selfie-corp-wing-van/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY, DELIVERY AND INSTALLATION OF VARIOUS FURNITURE AND FIXTURES FOR THE THREE-STOREY MSSD OFFICE BUILDING",
+     "url": "https://mssd.barmm.gov.ph/download/ariaz-gen-merchandise_ff-3-storey/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY, DELIVERY AND INSTALLATION OF VARIOUS FURNITURE AND FIXTURES FY 2021",
+     "url": "https://mssd.barmm.gov.ph/download/noa_ariaz-general-merchandise_ff-2021/",
+     "fy": 2021,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 9 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO REGIONAL OFFICE",
+     "url": "https://mssd.barmm.gov.ph/download/lot-9-wash_sph-intl-corp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 8 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO COTABATO CITY",
+     "url": "https://mssd.barmm.gov.ph/download/lot-8-wash_zyka-marketing/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 7 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO SPECIAL GEOGRAPHIC AREA (SGA)",
+     "url": "https://mssd.barmm.gov.ph/download/lot-7-wash_zyka-marketing/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 6 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO TAWI-TAWI",
+     "url": "https://mssd.barmm.gov.ph/download/lot-6-wash_ariaz-general-merchandise/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 5 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO SULU",
+     "url": "https://mssd.barmm.gov.ph/download/lot-5-wash_d-paragon-aa-corp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 4 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO BASILAN",
+     "url": "https://mssd.barmm.gov.ph/download/lot-4-wash_d-paragon-aa-corp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 3 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO LANAO DEL SUR B",
+     "url": "https://mssd.barmm.gov.ph/download/lot-3-wash_zyka-marketing/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 2 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO LANAO DEL SUR A",
+     "url": "https://mssd.barmm.gov.ph/download/lot-2-wash_d-paragon-aa-corp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    },
+    {
+     "label": "NOA_SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS UNDER LOT 1 – SUPPLY AND DELIVERY OF VARIOUS WATER, SANITATION AND HYGIENE (WASH) ITEMS TO MAGUINDANAO",
+     "url": "https://mssd.barmm.gov.ph/download/lot-1-wash_d-paragon-aa-corp/",
+     "fy": 2022,
+     "kind": "procurement",
+     "posted": "2022-10-20",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "XI",
+   "title": "Anti-Red Tape Act compliance",
+   "heading": [
+    "IV. Citizen's Charter",
+    "IV. CITIZEN'S CHARTER"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MSSD Citizen's Charter (web page of 9 page images, wp-content/uploads/2025/05/1-scaled.png … 9-scaled.png)",
+     "url": "https://mssd.barmm.gov.ph/citizens-charter/",
+     "kind": "charter",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "Transparency › Citizen's Charter",
+    "Transparency › Procurement › Annual Procurement Plan",
+    "Transparency › Procurement › Request for Quotation"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "MSSD 2025 Annual Financial Reports (Fiscal Year 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/mssd-2025-annual-financial-report/",
+     "fy": 2025,
+     "kind": "fs",
+     "page": "https://mssd.barmm.gov.ph/annual-financial-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2026 General Appropriations Act – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-1st-quarter/",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 General Appropriations Act CA – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2026 General Appropriations Act – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-2nd-quarter/",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 General Appropriations Act CA – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 GAAB BFARS (1st Quarter) (Fiscal Year 2025 BFARS › First Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-1st-quarter/",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 GAAB BFARS (2nd Quarter) (Fiscal Year 2025 BFARS › Second Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-2nd-quarter/",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 GAAB BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-3rd-quarter/",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 Supplemental Funds BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": "2025-09-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Supplementary Report for Contingent Fund (ERP) (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-erp-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Supplementary Report for Contingent Fund (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-ao-dec-2024/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 GAAB BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-4th-quarter/",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": "2025-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (1st Quarter) (Fiscal Year 2024 BFARS › First Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-1st-quarter/",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (2nd Quarter) (Fiscal Year 2024 BFARS › Second Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-2nd-quarter/",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (3rd Quarter) (Fiscal Year 2024 BFARS › Third Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-3rd-quarter/",
+     "fy": 2024,
+     "asOf": "2024-09-30",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2024 GAAB-CA BFARS (4th Quarter) (Fiscal Year 2024 BFARS › Fourth Quarter 2024)",
+     "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-4th-quarter/",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "page": "https://mssd.barmm.gov.ph/budget-and-financial-accountability-reports/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2025 MSSD Annual Accomplishment Report",
+     "url": "https://mssd.barmm.gov.ph/download/2025-mssd-annual-accomplishment-report/",
+     "fy": 2025,
+     "kind": "report",
+     "page": "https://mssd.barmm.gov.ph/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "2022-MSSD-Annual-Accomplishment-Report",
+     "url": "https://mssd.barmm.gov.ph/download/2022-mssd-annual-accomplishment-report-pdf/",
+     "fy": 2022,
+     "kind": "report",
+     "page": "https://mssd.barmm.gov.ph/",
+     "item": "II",
+     "seen": 2
+    },
+    {
+     "label": "Mandate, vision and mission — About Us",
+     "url": "https://mssd.barmm.gov.ph/about-mssd/",
+     "kind": "mandate",
+     "page": "https://mssd.barmm.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}

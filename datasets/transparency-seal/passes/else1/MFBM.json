@@ -1,0 +1,1820 @@
+{
+  "acronym": "MFBM",
+  "page": "https://mfbm.bangsamoro.gov.ph/",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "Large site (219 WP Download Manager entries). Read: Releases (SDF, BUR, Shares; plus the older /releases/ page), Procurement, Publications (and its 4 sub-pages), Annual Reports, Citizen's Charter, Performance Management, the Budget, Finance and Treasury Office report pages, and a draft \"Editor-Transparency Seal\" page. The \"Issuances\" menu (BBO/BFO/BTO Issuances) points to a staging host (wordpress-1563215-6385735.cloudwaysapps.com) rather than mfbm.bangsamoro.gov.ph; the same paths on the live site hold budget circulars, memoranda, SAROs/NCAs and forms — issuances, not reports, so not listed. The /issuances-2/ page is the Shari'ah Supervisory Board's (1 SSB circular). The header \"Transparency\" link points to hrz.mfbm.bangsamoro.gov.ph, which fails TLS (curl error 60). Several Releases pages (SDF, BUR, Shares) render under headless Chrome as the bangsamoro.gov.ph portal; their lists were read from the raw HTML instead. Many of these pages carry region-wide releases (SDF, block-grant utilization, shares, BEP/GAAB, treasury reports), not MFBM's own reports; they are keyed \"other\"/\"III\" accordingly.",
+  "sections": [
+    {
+      "key": "other",
+      "title": "Releases › Special Development Fund (SDF)",
+      "url": "https://mfbm.bangsamoro.gov.ph/special-development-fund/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Summary of 2020 – 2026 Special Development Fund as of August 17, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2026-special-development-fund-as-of-august-17-2026/",
+          "fy": null,
+          "asOf": "2026-08-17",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-june-30-2026/",
+          "fy": null,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-march-31-2026/",
+          "fy": null,
+          "asOf": "2026-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of December 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-december-31-2025/",
+          "fy": null,
+          "asOf": "2025-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of September 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-september-30-2025/",
+          "fy": null,
+          "asOf": "2025-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of June 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-june-30-2025/",
+          "fy": null,
+          "asOf": "2025-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Special Development Fund as of March 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-special-development-fund-as-of-march-31-2025/",
+          "fy": null,
+          "asOf": "2025-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "FY 2024 tab — Summary of 2020-2023 Special Development Fund as of December 31, 2024 (embedded PDF)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/06/Summary-of-2020-2023-Special-Development-Fund-as-of-December-31-2024.pdf",
+          "fy": null,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "FY 2023 tab — SDF 2023 Q2 (embedded PDF)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/SDF_2023_Q2.pdf",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "FY 2022 tab — SDF 2022 Q2 (embedded PDF)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/SDF_2022_Q2.pdf",
+          "fy": 2022,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "FY 2021 tab — SDF 2021 Q2 (embedded PDF)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/SDF_2021_Q2.pdf",
+          "fy": 2021,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "FY 2020 tab — SDF 2020 Q2 (embedded PDF)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/SDF_2020_Q2.pdf",
+          "fy": 2020,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        }
+      ],
+      "note": "Region-wide SDF release/utilization summaries in tabs FY 2026–FY 2020. The FY 2023–2020 \"Q2\" files are named only SDF_<year>_Q2 (uploaded Aug 2024); their as-of date is a guess (June 30, 2023) — open them to confirm."
+    },
+    {
+      "key": "other",
+      "title": "Releases › BARMM Budget Utilization Rate",
+      "url": "https://mfbm.bangsamoro.gov.ph/barmm-budget-utilization-rate/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "SUMMARY OF 2020-2026 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2026-block-grant-utilization-as-of-june-30-2026/",
+          "fy": null,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2026 BLOCK GRANT UTILIZATION AS OF MARCH 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2026-block-grant-utilization-as-of-march-31-2026/",
+          "fy": null,
+          "asOf": "2026-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2025 BLOCK GRANT UTILIZATION AS OF DECEMBER 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-block-grant-utilization-as-of-december-31-2025/",
+          "fy": null,
+          "asOf": "2025-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2025 BLOCK GRANT UTILIZATION AS OF SEPTEMBER 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-block-grant-utilization-as-of-september-30-2025/",
+          "fy": null,
+          "asOf": "2025-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2025 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-block-grant-utilization-as-of-june-30-2025/",
+          "fy": null,
+          "asOf": "2025-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2024 BLOCK GRANT UTILIZATION AS OF MARCH 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-block-grant-utilization-as-of-march-31-2025/",
+          "fy": null,
+          "asOf": "2025-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2024 BLOCK GRANT UTILIZATION AS OF DECEMBER 31, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-block-grant-utilization-as-of-december-31-2024/",
+          "fy": null,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2024 BLOCK GRANT UTILIZATION AS OF SEPTEMBER 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-block-grant-utilization-as-of-september-30-2024/",
+          "fy": null,
+          "asOf": "2024-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-block-grant-utilization-as-of-june-30-2024/",
+          "fy": 2020,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2021 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2021-block-grant-utilization-as-of-june-30-2024/",
+          "fy": 2021,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2022 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2022-block-grant-utilization-as-of-june-30-2024/",
+          "fy": 2022,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2023 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2023-block-grant-utilization-as-of-june-30-2024/",
+          "fy": 2023,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2024 BLOCK GRANT UTILIZATION AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2024-block-grant-utilization-as-of-june-30-2024/",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020 – 2024 BLOCK GRANT UTILIZATION (BASED ON OBLIGATIONS) AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-block-grant-utilization-based-on-obligations-as-of-june-30-2024/",
+          "fy": null,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020 – 2024 BLOCK GRANT UTILIZATION (BASED ON DISBURSEMENTS) AS OF JUNE 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-block-grant-utilization-based-on-disbursements-as-of-june-30-2024/",
+          "fy": null,
+          "asOf": "2024-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "2020 BLOCK GRANT UTILIZATION AS OF MARCH 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/2020-block-grant-utilization-as-of-march-2024/",
+          "fy": 2020,
+          "asOf": "2024-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "SUMMARY OF 2020-2023 BLOCK GRANT UTILIZATION AS OF DECEMBER 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2023-block-grant-utilization-as-of-december-2023/",
+          "fy": null,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "2023 BLOCK GRANT UTILIZATION AS OF DECEMBER 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/2023-block-grant-utilization-as-of-december-2023/",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "2022 BLOCK GRANT UTILIZATION AS OF DECEMBER 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/2022-block-grant-utilization-as-of-december-2023/",
+          "fy": 2022,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "2021 BLOCK GRANT UTILIZATION AS OF DECEMBER 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/2021-block-grant-utilization-as-of-december-2023/",
+          "fy": 2021,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "2020 BLOCK GRANT UTILIZATION AS OF DECEMBER 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/2020-block-grant-utilization-as-of-december-2023/",
+          "fy": 2020,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BUR AS OF SEPTEMBER 30, 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/bur-as-of-september-30-2023/",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "BUR AS OF JUNE 30, 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/bur-as-of-june-30-2023/",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        }
+      ],
+      "note": "Region-wide block-grant utilization summaries; the list runs over two pages (?cp=2), both read."
+    },
+    {
+      "key": "other",
+      "title": "Releases › Shares to National Taxes, Fees and Charges",
+      "url": "https://mfbm.bangsamoro.gov.ph/shares-to-national-taxes-fees-and-charges/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Summary of 2020 – 2026 Shares to National Taxes, Fees and Charges as of June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2026-shares-to-national-taxes-fees-and-charges-as-of-june-30-2026/",
+          "fy": null,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2026 Shares to National Taxes, Fees and Charges as of March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2026-shares-to-national-taxes-fees-and-charges-as-of-march-31-2026/",
+          "fy": null,
+          "asOf": "2026-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2025 Shares to National Taxes, Fees and Charges as of December 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-shares-to-national-taxes-fees-and-charges-as-of-december-31-2025/",
+          "fy": null,
+          "asOf": "2025-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2025 Shares to National Taxes, Fees and Charges as of September 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-shares-to-national-taxes-fees-and-charges-as-of-september-30-2025/",
+          "fy": null,
+          "asOf": "2025-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2025 Shares to National Taxes, Fees and Charges as of June 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-shares-to-national-taxes-fees-and-charges-as-of-june-30-2025/",
+          "fy": null,
+          "asOf": "2025-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2025 Shares to National Taxes, Fees and Charges as of March 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2025-shares-to-national-taxes-fees-and-charges-as-of-march-31-2025/",
+          "fy": null,
+          "asOf": "2025-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of 2020 – 2024 Shares to National Taxes, Fees and Charges as of December 31, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/summary-of-2020-2024-shares-to-national-taxes-fees-and-charges-as-of-december-31-2024/",
+          "fy": null,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "MFBM Releases (/releases/)",
+      "url": "https://mfbm.bangsamoro.gov.ph/releases/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Special Allotment Release Order (SARO) — FY 2021",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/SARO-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Special Allotment Release Order (SARO) — FY 2020",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/SARO-2020.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Notice of Cash Allocation (NCA LISTING) — FY 2021",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/NCA-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Notice of Cash Allocation (NCA LISTING) — FY 2020",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/NCA-2020.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ],
+      "note": "Older releases page (sitemap). Headings GARO, NTA, Shares in National Wealth, Special Purpose Funds, Statement of Allotment, Obligation and Balances, Status of Allotment Releases, Status of NCA Utilization and Status of COVID-19 Releases have no documents."
+    },
+    {
+      "key": "V",
+      "title": "Procurement (menu; Releases › Procurement)",
+      "url": "https://mfbm.bangsamoro.gov.ph/procurement/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "MFBM Annual Procurement Plan (APP) for FY 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/mfbm-annual-procurement-plan-app-for-fy-2026-2/",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "MFBM Annual Procurement Plan (APP) for FY 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/mfbm-annual-procurement-plan-app-for-fy-2026/",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "FY 2025 Posting Certification and Supplemental Annual Procurement Plan",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2025-posting-certification-and-supplemental-annual-procurement-plan/",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "MFBM Annual Procurement Plan (APP) for FY 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/mfbm-annual-procurement-plan-app-for-fy-2025/",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "MFBM Annual Procurement Plan (APP) for FY 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/mfbm-annual-procurement-plan-app-for-fy-2024/",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "Posting Certification (APP)",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/posting-certification/",
+          "fy": null,
+          "asOf": null,
+          "kind": "app",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-june-30-2026/",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of December 31, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-december-31-2025/",
+          "fy": 2025,
+          "asOf": "2025-12-31",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of June 30, 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-june-30-2025/",
+          "fy": 2025,
+          "asOf": "2025-06-30",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of December 31, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-december-31-2024/",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of June 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-june-30-2024/",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of December 31, 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-december-31-2023/",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "procurement",
+          "dead": false
+        },
+        {
+          "label": "Procurement Monitoring Report as of June 30, 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/procurement-monitoring-report-as-of-june-30-2023/",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "procurement",
+          "dead": false
+        }
+      ],
+      "note": "APP and PMR listed. Notices not listed: Invitation to Bid 27 (2022–2026), Bid Supplement 25, Invitation for Negotiated Procurement 3, Notice of Postponement 6, Notice of Change 1, Notice of Cancellation 1, Request for Expression of Interest 2, Results of Bid Evaluation under MEARB 2 (also on /results-of-bid-evaluation-under-mearb-award-critera/). \"Summary of Awarded Contracts\" heading is empty. The APP for FY 2026 is posted twice (two download pages)."
+    },
+    {
+      "key": "V",
+      "title": "Procurement › Summary of Awarded Contracts › For Agency to Agency",
+      "url": "https://mfbm.bangsamoro.gov.ph/procurement/summary-of-awarded-contracts/for-agency-to-agency/",
+      "pending": false,
+      "documents": [],
+      "note": "A table (tabs 2022, 2021) of agency-to-agency contracts (title, servicing agency, amount, APR number); one row read (UP Law Center consultancy), no documents."
+    },
+    {
+      "key": "other",
+      "title": "Publications (parent page)",
+      "url": "https://mfbm.bangsamoro.gov.ph/publications/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Al-Mizaniyyah (Budget Magazine) 2022 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/03/Al-Mizaniyyah-2022.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Al-Maliyyah Al-Ammah (Technical Notes) — link opens BEP-2021.pdf",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/BEP-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "Al-Maliyyah Al-Ammah Fiscal Primer 2023 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/03/Almaliyah-Alammah-Fiscal-Primer-2023.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Al-Maliyyah Al-Ammah Fiscal Primer 2021 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/03/Almaliyah-Alammah-Fiscal-Primer-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Newsletters — link opens General-Appropriations-Act-of-the-Bangsamoro-FY2021.pdf",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/08/General-Appropriations-Act-of-the-Bangsamoro-FY2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        }
+      ],
+      "note": "Button links are mismatched: \"Technical Notes\" opens the FY 2021 BEP and \"Newsletters\" opens the FY 2021 GAAB."
+    },
+    {
+      "key": "II",
+      "title": "Publications › Accomplishment Report",
+      "url": "https://mfbm.bangsamoro.gov.ph/publications/accomplishment-report/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Tawfeeq Fiscal Year 2023 (MFBM Accomplishment Report 2023)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/02/AR-FULL_MFBM-2023.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Publications › Al-Mizaniyyah (Budget Magazine)",
+      "url": "https://mfbm.bangsamoro.gov.ph/publications/al-mizaniyyah/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Al Mizaniyyah 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/07/Al-Mizaniyyah-Budget-Magazine-FY2025.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Al Mizaniyyah 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/06/Al-Mizaniyyah-FY-2024-Budget-Magazine.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Al Mizaniyyah 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/05/Al-Mizaniyyah-Magazine-2023.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Al Mizaniyyah 2021",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/05/Al-Mizaniyyah-Magazine-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ],
+      "note": "Tabs 2025, 2024, 2023, 2022 (empty), 2021."
+    },
+    {
+      "key": "other",
+      "title": "Publications › BARMM Economic Briefer",
+      "url": "https://mfbm.bangsamoro.gov.ph/publications/barmm-economic-briefer/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Economic Brief, 2026 — BARMM Economy in Brief 2025-2027",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/06/Econ-Briefer_S1-2026.pdf",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief, 2026 — BARMM Provincial Economic Trends",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/12/BARMM-Provincial-Economic-Trends-2026.pdf",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 1, 2025 — BARMM Provincial Economic Trends",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/03/Briefer-1-2025-BARMM-Provincial-Economic-Trends.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 2, Series of 2025 — BARMM Economy in Brief 2024-2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/07/Economic-Brief-Issue-No.-2-Series-of-2025.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 3, Series of 2025 — Bridging Gaps, Building Trust: Islamic Finance Opportunities in BARMM",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/11/Economic-Brief-Issue-No.-3-Series-of-2025.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 4, Series of 2025 — BARMM 2024 Provincial Economic Performance",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/12/Economic-Brief-Issue-No.-4-Series-of-2025.pdf",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 1, 2024 — The Economics of Islamic Finance and its Regional Impact in BARMM",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/03/Economic-Briefer-Issue-1-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 2, 2024 — Towards Fiscal Autonomy",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/04/Economic-Brief-Issue-no.-2-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 3, 2024 — BARMM Economy in Brief 2023-2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/09/Economic-Brief-_Issue-No.-3-Series-of-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 4, 2024 — Unveiling the Informal Economy in BARMM",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/12/Economic-Briefer-Issue-no.-4-2024.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 1, 2023 — BARMM Economy in Brief",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/09/BARMM-Economy-in-Brief-2022-2024.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Economic Brief Issue No. 2, 2023 — How BARMM Economy Works",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/12/Economic-Brief-Issue-No.-2_orig-1.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        }
+      ],
+      "note": "Tabs 2026, 2025, 2024, 2023. In the 2026 and 2025 tabs the title buttons and Download buttons point to different files; listed by the Download links."
+    },
+    {
+      "key": "other",
+      "title": "Publications › Intergovernmental Fiscal Policy Board (IFPB)",
+      "url": "https://mfbm.bangsamoro.gov.ph/publications/intergovernmental-fiscal-policy-board-ifpb/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Intergovernmental Fiscal Policy Board (IFPB) Guidelines on ODA Loans to the BARMM (2024)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/10/Intergovernmental-Fiscal-Policy-Board-IFPB-Guidelines-on-ODA-Loans-to-the-Bangsamoro-Autonomous-Region-in-Muslim-Mindanao-BARMM.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Intergovernmental Fiscal Policy Board (IFPB) Report (2022)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/06/Intergovernmental-Fiscal-Policy-Board-IFPB-2022-Report.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "BFO › Reports",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-finance-office-bfo/reports-bfo/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "1st Progress Report of IFPB 2022 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/1st-Progress-Report-of-IFPB-2022.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "II",
+      "title": "Annual Reports (menu)",
+      "url": "https://mfbm.bangsamoro.gov.ph/annual-reports/",
+      "pending": true,
+      "documents": [],
+      "note": "\"COMING SOON — We are still working on this page.\""
+    },
+    {
+      "key": "XI",
+      "title": "Citizen’s Charter (menu)",
+      "url": "https://mfbm.bangsamoro.gov.ph/citizens-charter/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Citizen’s Charter (flipbook, printed final)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/12/Citizens-Charter-PRINTED-FINAL-OMIN-1.pdf",
+          "fy": null,
+          "asOf": null,
+          "kind": "charter",
+          "dead": false
+        }
+      ],
+      "note": "A \"COMING SOON\" block sits under the flipbook."
+    },
+    {
+      "key": "II",
+      "title": "BBCC / BBO › Performance Management",
+      "url": "https://mfbm.bangsamoro.gov.ph/performance-management/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "BFARs 2024 — 2024 BFARS – As of the Quarter Ending June 30, 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/2024-BFARS-AS-OF-THE-QUARTER-ENDING-JUNE-30-2024.pdf",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "BFARs 2023 — As of the Quarter Ending December 31, 2023 (file is a FAR No. 1 as of September 30, 2022)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2022/11/20-EF-FINAL-10-14-2022-FOR-PRINT-2-4-1.pdf",
+          "fy": 2022,
+          "asOf": "2022-09-30",
+          "kind": "far1",
+          "dead": false,
+          "alsoAs": [
+            "BFARs 2023 — As of the Quarter Ending September 31, 2023",
+            "BFARs 2022 — as of the Quarter Ending December 31, 2023",
+            "BFARs 2022 — as of the Quarter Ending September 30, 2023",
+            "FAR 3A — 2021 FAR 3A as of the Quarter Ending December 31, 2023",
+            "FAR 3A — 2020 FAR 3A as of the Quarter Ending December 31, 2023"
+          ]
+        },
+        {
+          "label": "FAR — Statement of Approved Budget, Utilization, Disbursements and Balances for Transferred Funds as of the Quarter ending June 30, 2023 (file is FAR No. 6)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/09/FAR-No.-6-2022.pdf",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "far6",
+          "dead": false,
+          "alsoAs": [
+            "FAR 4 — Monthly Report of Disbursements for the month of September 1-30, 2023",
+            "FAR 1 — Statement of Appropriations, Allotments, Obligations, Disbursements and Balances as of the Quarter Ending June 30, 2023",
+            "FAR 1-A — … by Object of Expenditures as of the Quarter Ending June 30, 2023",
+            "FAR 1-B — List of Allotments as of the Quarter Ending June 30, 2023",
+            "2020, 2021 and 2022 FAR 3A",
+            "2022 FAR 6",
+            "2022 FAR 1C",
+            "2022 FAR 1",
+            "2022 FAR 1-A",
+            "FAR 1-C — Summary of Prior Year's Unpaid Obligations … as of September 30 2023",
+            "FAR 6 — … for Transferred Funds as of September 30, 2023",
+            "FAR — Statement of Obligations, Disbursements, Liquidations and Balances for Fund Transfers … (Sept 30 and June 30, 2023)",
+            "Financial Accountability Reports as of September 2022"
+          ]
+        },
+        {
+          "label": "Financial Statements — Financial Statement as of September 2022",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2022/11/FOR-ICD-SEPTEMBER-FS.pdf",
+          "fy": 2022,
+          "asOf": "2022-09-30",
+          "kind": "fs",
+          "dead": false
+        },
+        {
+          "label": "Financial Statements — Financial Statement for 2020",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2021/07/FS-2020-PDF.pdf",
+          "fy": 2020,
+          "asOf": "2020-12-31",
+          "kind": "fs",
+          "dead": false
+        }
+      ],
+      "note": "Old, partly broken page: many differently-labelled entries share one file. The six BFAR/FAR 3A entries all open 20-EF-FINAL-10-14-2022-FOR-PRINT-2-4-1.pdf, whose first page is FAR No. 1 as of September 30, 2022; about 13 FAR entries all open FAR-No.-6-2022.pdf, whose first page is FAR No. 6 as of June 30, 2023. The three tab-title buttons (BFARs, FAR, FS) open Economic-Briefer-Issue-1-2024.pdf. \"FAR 1 and Far 1A Consolidated\" has no link. MFBM's current BFARs are on the Transparency Seal page."
+    },
+    {
+      "key": "II",
+      "title": "BBO › Budget and Financial and Accountability Reports",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-budget-office-bbo/budget-and-financial-and-accountability-reports/",
+      "pending": true,
+      "documents": [],
+      "note": "Tabs Fiscal year 2024 (\"To be provided\"), 2023 and 2022 (empty)."
+    },
+    {
+      "key": "II",
+      "title": "BBO › Consolidated Utilization Reports",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-budget-office-bbo/consolidated-utilization-reports/",
+      "pending": false,
+      "documents": [],
+      "note": "Placeholder text \"Consolidated Utilization Reports details here…\"."
+    },
+    {
+      "key": "III",
+      "title": "BBO › Budget Documents",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-budget-office-bbo/budget-documents/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "FY 2026 Bangsamoro Expenditure Program",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2026-bangsamoro-expenditure-program/",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2025 Bangsamoro Expenditure Program",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2025-bangsamoro-expenditure-program/",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2024 Bangsamoro Expenditure Program",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2024-bangsamoro-expenditure-program/",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2023 Bangsamoro Expenditure Program",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2023-bangsamoro-expenditure-program/",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2022 Bangsamoro Expenditure Program",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2022-bangsamoro-expenditure-program/",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2024 Chief Minister’s Budget Message",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2024-chief-ministers-budget-message/",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2023 Chief Minister's Budget Message",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2023-chief-ministers-budget-message/",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2026 Al-Maliyyah Al-Ammah – Technical Notes on the Proposed Bangsamoro Budget",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2026-al-maliyyah-al-ammah-technical-notes-on-the-proposed-bangsamoro-budget-2/",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2025 Al-Maliyyah Al-Ammah – Technical Notes on the Proposed Bangsamoro Budget",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2025-al-maliyyah-al-ammah-technical-notes-on-the-proposed-bangsamoro-budget/",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2023 Al-Maliyah Al-Ammah – Technical Notes on the Proposed Bangsamoro Budget",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2023-al-maliyah-al-ammah-technical-notes-on-the-proposed-bangsamoro-budget-2/",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY-2026-GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2026-gaab-2/",
+          "fy": 2026,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2025-GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/fy-2025-gaab/",
+          "fy": 2025,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2024-GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/gaab-2024/",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2023-GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/gaab-2023/",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2022-GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/gaab-2022/",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2021 GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/gaab-2021/",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY-2020 GAAB",
+          "url": "https://mfbm.bangsamoro.gov.ph/download/gaab-2020/",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY2025 tab — Bangsamoro Expenditure Program (BEP) — link opens FY-2023 General Appropriations Act of the Bangsamoro",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/04/FY-2023-GENERAL-APPROPRIATIONS-ACT-OF-THE-BANGSAMORO.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY2025 tab — Chief Minister’s Message — link opens General Appropriations Act of the Bangsamoro FY 2022",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2022/01/General-Appropriations-Act-of-the-Bangsamoro-FY-2022-.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        },
+        {
+          "label": "FY2025 tab — Al-Maaliyah Al-‘Ammah (Technical Notes on the BEP) — link opens General Appropriations Act of the Bangsamoro FY 2021",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2022/07/General-Appropriations-Act-of-the-Bangsamoro-FY-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        }
+      ],
+      "note": "Region-wide budget documents: BEP FY 2022–2026, Chief Minister's Budget Message FY 2023–2024, Technical Notes FY 2023/2025/2026, GAAB FY 2020–2026. A lower \"FY2025\"/\"FY2024\" tab block has three buttons whose files do not match their labels (listed with the file they open)."
+    },
+    {
+      "key": "III",
+      "title": "BBO › Bangsamoro Expenditure Program",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-budget-office-bbo/bangsamoro-expenditure-program/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "FY 2024 Bangsamoro Expenditure Program (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/05/FY-2024-BANGSAMORO-EXPENDITURE-PROGRAM.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2023 Bangsamoro Expenditure Program (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2022/10/FY-2023-Bangsamoro-Expenditure-Program.pdf",
+          "fy": 2023,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "FY 2022 Budget Expenditure Program (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/05/FY-2022-Budget-Expenditure-Program.pdf",
+          "fy": 2022,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        },
+        {
+          "label": "BEP 2021 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/05/BEP-2021.pdf",
+          "fy": 2021,
+          "asOf": null,
+          "kind": "budget",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "BBO › Share of the Constituent LGUs in Taxes, Fees and Charges Collected within the BARMM",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-budget-office-bbo/share-of-the-constituent-lgus-in-taxes-fees-and-charges-collected-within-the-barmm/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Share of the Constituent Local Government Units in taxes, fees and charges collected within the Bangsamoro Autonomous Region for Calendar Year 2024 (embedded)",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/03/Share-of-the-Constituent-Local-Government-Units-in-taxes-fees-and-charges-collected-within-the-Bangsamoro-Autonomous-Region-for-Calendar-Year-2024-1.pdf",
+          "fy": 2024,
+          "asOf": null,
+          "kind": "report",
+          "dead": false
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "BTO › Reports",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-treasury-office-bto/reports-bto/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Summary Reports on Fund Transfers to Ministries/Offices/Agencies | July to September 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/10/Releases-to-MOAs-1.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Reports on Local Government Support Fund | July to September 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/10/Releases-to-LGU-1.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Third Quarter of 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/10/collection-report-1.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Reports on Fund Transfers to Ministries/Offices/Agencies | April to June 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/07/MOA-Releases-2nd-Qtr.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Reports on Local Government Support Fund | April to June 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/07/LGU-releases-2nd-Qtr.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Second Quarter of 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/07/Collection-Report-2nd-Qtr.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices/Agencies | January to March 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/04/Summary-Report-of-Fund-Transfers-to-MinistriesOfficesAgencies-January-to-March-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices/Agencies | July to September 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/10/Summary-Report-of-Fund-Transfers-to-MOAs_July-to-September-2025.pdf",
+          "fy": 2025,
+          "asOf": "2025-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Reports on Local Government Support Fund | August 2024 – February 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/03/Summary-Reports-on-Local-Government-Support-Fund.pdf",
+          "fy": 2025,
+          "asOf": "2025-02-28",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Fourth Quarter of 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/03/Report-of-Collection-Q4.pdf",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | October to December 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/03/Report-of-MOA-Releases-Q4.pdf",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | First Quarter of 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/1st-Quarter-of-2024_Summary-of-Report-of-Collection.pdf",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | January to March 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/1st-Quarter-Summary-Report_2024-of-Fund-Transfers-to-Ministries-and-Offices.pdf",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Fourth Quarter of 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/4th-Quarter-of-2023_Summary-of-Report-of-Collection.pdf",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | October to December 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/4th-Quarter-Summary-Report_2023-of-Fund-Transfers-to-Ministries-and-Offices.pdf",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Third Quarter of 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/10/Third-Quarter-Summary-Report-of-Collection.pdf",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | July to September 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/10/Third-Quarter-Summary-Report-of-Fund-Transfers-to-Ministries-and-Offices.pdf",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | Second Quarter of 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/07/Second-Quarter-Summary-Report-of-Collection.pdf",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | April to June 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/07/Second-Quarter-Summary-Report-of-Fund-Transfers-to-Ministries-and-Offices.pdf",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary of Report of Collection | First Quarter of 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/05/Summary-of-Report-of-Collection_1st-Qtr-of-2023.pdf",
+          "fy": 2023,
+          "asOf": "2023-03-31",
+          "kind": "report",
+          "dead": false
+        },
+        {
+          "label": "Summary Report of Fund Transfers to Ministries/Offices | January to March 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2023/05/Summary-Report-of-Fund-Transfers-to-Ministries-and-Offices.pdf",
+          "fy": 2023,
+          "asOf": "2023-03-31",
+          "kind": "report",
+          "dead": false
+        }
+      ],
+      "note": "Treasury reports by year (2026, 2025, 2024, 2023): summary reports of collection, fund transfers to ministries/offices/agencies, Local Government Support Fund."
+    },
+    {
+      "key": "other",
+      "title": "BTO › Bangsamoro Treasury Releases-CCD (Certification of Deposits and Collections)",
+      "url": "https://mfbm.bangsamoro.gov.ph/bangsamoro-treasury-office-bto/bangsamoro-treasury-releases-ccd/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "Certification of Deposits and Collections — September 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/11/9-September-2025-Certification-of-Deposits-and-Collections_1.pdf",
+          "fy": 2025,
+          "asOf": "2025-09-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — August 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/11/8-August-2025-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2025,
+          "asOf": "2025-08-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — July 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/11/7-JULY-2025-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2025,
+          "asOf": "2025-07-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — June 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/09/6-JUNE-2025-Certification-of-Deposits-and-Collections-1.pdf",
+          "fy": 2025,
+          "asOf": "2025-06-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — May 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/09/5-May-2025-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2025,
+          "asOf": "2025-05-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — April 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/09/4-April-2025-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2025,
+          "asOf": "2025-04-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — March 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/MARCH-2025.pdf",
+          "fy": 2025,
+          "asOf": "2025-03-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — February 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/FEBRUARY-2025.pdf",
+          "fy": 2025,
+          "asOf": "2025-02-28",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — January 2025",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/JANUARY-2025.pdf",
+          "fy": 2025,
+          "asOf": "2025-01-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — December 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/December-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-12-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — November 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/November-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-11-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — October 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/October-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-10-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — September 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/September-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-09-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — August 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/August-2024.pdf",
+          "fy": 2024,
+          "asOf": "2024-08-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — July 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2025/04/July-2024.pdf",
+          "fy": 2024,
+          "asOf": "2024-07-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — June 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/6.June-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-06-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — May 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/5.May-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-05-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — April 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/4.April-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-04-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — March 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/3.March-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-03-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — February 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/2.February-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-02-28",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — January 2024",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/1.January-2024-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2024,
+          "asOf": "2024-01-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — December 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/8.Decemeber-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-12-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — November 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/7.November-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-11-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — October 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/6.October-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-10-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — September 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/5.September-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-09-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — August 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/4.August-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-08-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — July 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/3.July-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-07-31",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — June 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/2.June-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-06-30",
+          "kind": "other",
+          "dead": false
+        },
+        {
+          "label": "Certification of Deposits and Collections — May 2023",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/1.May-2023-Certification-of-Deposits-and-Collections.pdf",
+          "fy": 2023,
+          "asOf": "2023-05-31",
+          "kind": "other",
+          "dead": false
+        }
+      ],
+      "note": "Monthly, May 2023–September 2025. The sister pages Releases-NTA and Releases-NFT are empty."
+    },
+    {
+      "key": "other",
+      "title": "BBCC › Reports",
+      "url": "https://mfbm.bangsamoro.gov.ph/bbcc-matters/reports/",
+      "pending": true,
+      "documents": [],
+      "note": "\"THIS PAGE WILL BE UPDATED SOON\"; so are BBCC › Publications and Macroeconomic Assumptions and Fiscal Targets."
+    },
+    {
+      "key": "II",
+      "title": "Editor-Transparency Seal (draft copy of the seal page; not in the menu, found in the sitemap and site search)",
+      "url": "https://mfbm.bangsamoro.gov.ph/editor-transparency-seal/",
+      "pending": false,
+      "documents": [
+        {
+          "label": "2026 BFARS – AS OF THE QUARTER ENDING SEPTEMBER 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2026/11/2026-BFARS-3rd-QUARTER-ENDING-SEPTEMBER-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "bfar",
+          "dead": false
+        },
+        {
+          "label": "FAR No. 1 — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far1",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1 — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far1",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1 — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far1",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-A — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1A_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far1a",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-A — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1A_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far1a",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-A — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1A_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far1a",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-B — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1B_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far1b",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-B — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1B_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far1b",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-B — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1B_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far1b",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-C — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1C_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far1c",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-C — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1C_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far1c",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 1-C — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-1C_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far1c",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — January 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_January_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-01-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — February 28, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_February_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-02-28",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_March_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — April 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_April_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-04-30",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — May 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_May_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-05-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_June_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — July 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_July_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-07-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — August 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_August_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-08-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — September 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_September_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 4 — October 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR_4_October_2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-10-31",
+          "kind": "far4",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 5 — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-5_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far5",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 5 — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-5_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far5",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 5 — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-5_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far5",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 6 — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-6_March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "far6",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 6 — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-6_June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "far6",
+          "dead": true
+        },
+        {
+          "label": "FAR No. 6 — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/FAR-6_September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "far6",
+          "dead": true
+        },
+        {
+          "label": "BAR No. 1 — March 31, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/BAR-No-1-as-of-March-31-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-03-31",
+          "kind": "bar1",
+          "dead": true
+        },
+        {
+          "label": "BAR No. 1 — June 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/BAR-No-1-as-of-June-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-06-30",
+          "kind": "bar1",
+          "dead": true
+        },
+        {
+          "label": "BAR No. 1 — September 30, 2026",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/Transparency/FAR/2026/BAR-No-1-as-of-September-30-2026.pdf",
+          "fy": 2026,
+          "asOf": "2026-09-30",
+          "kind": "bar1",
+          "dead": true
+        },
+        {
+          "label": "FY 2020 General Appropriations Act of the Bangsamoro",
+          "url": "https://mfbm.bangsamoro.gov.ph/wp-content/uploads/2024/08/FY-2020-BAA.pdf",
+          "fy": 2020,
+          "asOf": null,
+          "kind": "gaab",
+          "dead": false
+        }
+      ],
+      "note": "This draft repeats the live /transparency-seal/ page and adds files the live page lacks; only those additions are listed (FY 2026 FAR No. 1/1-A/1-B/1-C/4/5/6 and BAR No. 1 under /wp-content/uploads/Transparency/FAR/2026/, the 2026 Q3 BFARs and the FY 2020 BAA). The FAR/BAR links on this page are relative (/wp-content/uploads/Transparency/…); listed with the site host added. All 31 FY 2026 FAR/BAR files answer 404 — they were never uploaded to that path."
+    }
+  ]
+}

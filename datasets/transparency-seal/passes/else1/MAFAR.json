@@ -1,0 +1,107 @@
+{
+ "acronym": "MAFAR",
+ "page": "https://mafar.bangsamoro.gov.ph/",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "Checked the main menu (About Us, News, Programs, Transparency › Transparency Seal / Citizen's Charter 2024 / Procurement / Vacant Position, Issuances, Knowledge Corner › Updates / Publications / IEC Materials / MAFAR Annual Reports / Project Papers, forms), the home page, sitemap.xml and the site search (it only echoes menu items). Flip-book entries (/flipbooks/<id>) open a viewer; the PDFs behind them were read from its network requests and are named in each label. Not listed: Knowledge Corner › Publications (MAFAR BARMM Updates newsletters, 1st and 2nd Semester 2025, and 2 newsletter issues of 2021); Project Papers (draft safeguard documents of the MAFAR R2D project: SEP with IPPF, ESMF and annexes, ESCP, on Google Drive); the RSBSA and MAFARamadhan 2024 forms. The Transparency Seal page /transparency/ was read separately.",
+ "sections": [
+  {
+   "key": "XI",
+   "title": "Transparency › CITIZEN'S CHARTER 2024 (2nd Edition)",
+   "url": "https://mafar.bangsamoro.gov.ph/citizens-charter/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Citizen's Charter 2024 (2nd Edition) — official PDF",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2024/06/CITIZENS-CHARTER-FINAL-rev01.pdf",
+     "fy": null,
+     "asOf": null,
+     "kind": "charter",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "title": "Transparency › Procurement",
+   "url": "https://mafar.bangsamoro.gov.ph/procurement/",
+   "pending": false,
+   "documents": [],
+   "note": "Tab 'Invitation to Bid': 147 rows ('Show all 147 rows'), posted 25 Feb 2020 – 13 May 2025, each a Google Drive file (invitations to bid, a few supplemental bid bulletins; some rows have no file). Tab 'R.A 9184' holds only the law's name. No APP, PMR or awards."
+  },
+  {
+   "key": "II",
+   "title": "Knowledge Corner › MAFAR Annual Reports",
+   "url": "https://mafar.bangsamoro.gov.ph/mafar-annual-reports/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "2023 MAFAR Accomplishment Report",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2026/annual-reports/MAFAR-Accomplishment-Report-2023.pdf?v=1794456758",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "2021 Accomplishment Report",
+     "url": "https://mafar.bangsamoro.gov.ph/wp-content/uploads/2026/annual-reports/MAFAR-Accomplishment-Report-2021.pdf?v=1794456713",
+     "fy": 2021,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2018 (flip book of Annual-Report-2018.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1039?back=%2Fmafar-annual-reports%2F",
+     "fy": 2018,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "Also served at /knowledge-corner/mafar-annual-reports/ with the same 3 entries."
+  },
+  {
+   "key": "II",
+   "title": "Home › Recent Publications",
+   "url": "https://mafar.bangsamoro.gov.ph/",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Fisheries Annual Report FY 2014 (flip book of Annual-Report-2014.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1012?back=%2F",
+     "fy": 2014,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2015 (flip book of Annual-Report-2015.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1027?back=%2F",
+     "fy": 2015,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2016 (flip book of Annual-Report-2016.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1031?back=%2F",
+     "fy": 2016,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    },
+    {
+     "label": "Fisheries Annual Report FY 2017 (flip book of 2017-Annual-Report.pdf)",
+     "url": "https://mafar.bangsamoro.gov.ph/flipbooks/1035?back=%2F",
+     "fy": 2017,
+     "asOf": null,
+     "kind": "report",
+     "dead": false
+    }
+   ],
+   "note": "'Annual reports and publications produced by the Ministry' block on the home page; these 4 are not on the Annual Reports page."
+  }
+ ]
+}

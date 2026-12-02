@@ -1,0 +1,8 @@
+{
+  "acronym": "BPA",
+  "page": "https://bpa.bangsamoro.gov.ph/",
+  "reachable": false,
+  "checked": "2026-12-01",
+  "note": "Site in maintenance mode on 2026-12-01: the home page and every page its wp-sitemap lists (/transparency/, /bidding-and-procurement/, /procurement/, and 9 others) answer 200 but show only 'Maintenance mode is on — Site will be available soon.' Nothing could be read. Pages to recheck when it is back: /transparency/, /bidding-and-procurement/, /procurement/.",
+  "sections": []
+}

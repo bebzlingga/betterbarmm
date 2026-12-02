@@ -1,0 +1,8 @@
+{
+  "acronym": "MILG",
+  "page": "https://www.milgbarmm.com/transparency-seal",
+  "reachable": true,
+  "checked": "2026-12-01",
+  "note": "No working seal page. https://milg.bangsamoro.gov.ph/ redirects (301) to milgbarmm.com, whose home page carries an unlabelled seal badge linking to /transparency-seal; that page answers HTTP 404 and reads 'The page you are looking for is under construction. Go back to homepage'. The site is a Next.js app that answers every path with the same shell, so /transparency/, /transparency-seal-2/ and /sitemap.xml give no seal page either (sitemap.xml returns the HTML shell, not a sitemap). The menus (Who We Are, Issuances, Reports & Resources, Local Government Units) have no Transparency item. Outside any seal page, Reports & Resources > BFAR (https://www.milgbarmm.com/resources/bfar) lists 3 files, all published Nov 25, 2026: 'BFAR 3RD QUARTER FY 2026' (https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf), 'BFAR 3RD QUARTER EXTENDED FY 2025' (…BFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf) and 'BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025' (…BFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf); and every page's footer has a Citizen's Charter 'Download now' link (Citizen_s_Charter_2019 PDF). Bid opportunities are under Issuances > Bid Opportunities. None of these is presented as the Transparency Seal.",
+  "sections": []
+}

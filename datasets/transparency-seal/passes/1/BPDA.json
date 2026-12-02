@@ -1,0 +1,327 @@
+{
+ "acronym": "BPDA",
+ "page": "https://bpda.bangsamoro.gov.ph/transparency/annual-reports",
+ "reachable": true,
+ "checked": "2026-12-01",
+ "note": "TRANSPARENCY menu has two items: 'MANDATE, VISION, MISSON, CORE VALUES' and 'ANNUAL REPORTS'. The TRANSPARENCY parent link itself (https://bpda.bangsamoro.gov.ph/transparency) shows 'Page not found' (HTTP 200). Annual Reports page has four accordions with year buttons: BFARs (2022–2026, each a sub-page bfars-YYYY), Financial Accountability Reports (FAR) and Budget Accountability Reports (BAR) (year buttons 2022–2026 with no link at all), and Financial Statements (FS) (2023–2026 sub-pages fs-YYYY; the 2022 button has no link). Sub-pages list PDFs as cards; URLs are /storage/PageBuilderFiles/…, all answered (HTTP 206 to a range GET). Posted by mistake: on 'BFARs 2026' the third card, titled only 'PDF Document' (CTC.pdf, 120 KB), is a one-page 'Certification of Travel Completed' for a single BPDA staff member (travel order dated August 27, 2026), not a transparency document. Several files appear twice with ' (2)' appended (March 31, 2025; three December 31, 2024 titles); they are separate uploads of near-identical size and page count, scanned without a text layer, so not compared further. FS 2025 cards each hold two files (BPDA Funds / BTS-D, or Account 1 / BTS-D). [A personal file (a staff travel certificate) posted on the BFARs 2026 page was removed from this record.]",
+ "sections": [
+  {
+   "key": "I",
+   "title": "Transparency — Mandate, Vision, Misson, Core Values",
+   "pending": false,
+   "documents": [
+    {
+     "label": "Mandate, Vision, Misson, Core Values",
+     "url": "https://bpda.bangsamoro.gov.ph/transparency/mandate-vision-misson-core-values",
+     "fy": null,
+     "asOf": null,
+     "kind": "mandate",
+     "dead": false
+    }
+   ]
+  },
+  {
+   "key": "II",
+   "title": "Annual Reports — Annual Financial Report: Budget and Financial Accountability Reports (BFARs); Financial Accountability Reports (FAR) [no links]; Budget Accountability Reports (BAR) [no links]; Financial Statements (FS)",
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFARs 2026 — BFARs for FY2026 - March 31 2026",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-for-fy2026-march-31-2026_1786505166_Q9y9BOs7.pdf",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2026 — BFARs for FY2026 - June 30, 2026",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-for-fy2026-june-30-2026_1786505170_Ixj0YxXM.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2025 — BFARs as of March 31, 2025",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-as-of-march-31-2025_1786512111_BIKM4Ckq.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2025 — BFARs as of March 31, 2025 (2)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-as-of-march-31-2025-2_1786512113_1MbkEROJ.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs of BPDA as of December 31, 2024",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-of-bpda-as-of-december-31-2024_1786513059_GGrNIJQs.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs of BPDA as of December 31, 2024 (2)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-of-bpda-as-of-december-31-2024-2_1786513061_EcFMfVFE.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs and other reports of BPDA 2024 Funds as of December 31, 2024",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-and-other-reports-of-bpda-2024-funds-as-of-december-31-2024_1786513061_AfYo9LvC.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs and other reports of BPDA 2024 Funds as of December 31, 2024 (2)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-and-other-reports-of-bpda-2024-funds-as-of-december-31-2024-2_1786513062_g7zYL30a.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs as of December 31, 2024",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-as-of-december-31-2024_1786513064_CKkIQpEq.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2024 — BFARs as of December 31, 2024 (2)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-as-of-december-31-2024-2_1786513065_eRdL5GrX.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs - 1st Quarter of 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-1st-quarter-of-2023_1786513462_uq94RiN0.pdf",
+     "fy": 2023,
+     "asOf": "2023-03-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs - 2nd Quarter of 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-2nd-quarter-of-2023_1786513467_x1e1QFXG.pdf",
+     "fy": 2023,
+     "asOf": "2023-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs with BAR 1 - 1st and 2nd Quarter of 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-with-bar-1-1st-and-2nd-quarter-of-2023_1786513469_v1m2mVsi.pdf",
+     "fy": 2023,
+     "asOf": "2023-06-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs - 3rd Quarter of 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-3rd-quarter-of-2023_1786513472_eRUUf9B1.pdf",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs of BPDA 2023 Funds for Fiscal Year 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-of-bpda-2023-funds-for-fiscal-year-2023_1786513474_VhXsCXlQ.pdf",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs of BPDA 2022 Extended Funds for Fiscal Year 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-of-bpda-2022-extended-funds-for-fiscal-year-2023_1786513477_iiwsiuOu.pdf",
+     "fy": 2023,
+     "asOf": null,
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs for 1st to 4th Quarter of 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-for-1st-to-4th-quarter-of-2023_1786513478_Wz2eDVkX.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2023 — BFARs of BPDA Funds as of December 31, 2023",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-of-bpda-funds-as-of-december-31-2023_1786513478_n7GFQmvk.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2022 — BFARs for 2021 GAAB extended fund - December 31, 2022",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-for-2021-gaab-extended-fund-december-31-2022_1786513765_zyvvowXx.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bfar",
+     "dead": false
+    },
+    {
+     "label": "BFARs 2022 — BFARs Bar 1 - December 31, 2022",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/bfars-bar-1-december-31-2022_1786513766_5IojCFb5.pdf",
+     "fy": 2022,
+     "asOf": "2022-12-31",
+     "kind": "bar1",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2026 — FS 1ST QUARTER 2026 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-1st-quarter-2026-bpda-funds_1786892557_EFQnETiu.pdf",
+     "fy": 2026,
+     "asOf": "2026-03-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2026 — FS 2ND QUARTER 2026 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-2nd-quarter-2026-bpda-funds_1786892561_bUFqfoA4.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 1ST QUARTER 2025 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-1st-quarter-2025-bpda-funds_1786892153_vrFb4wnL.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 1ST QUARTER 2025 - BPDA (BTS-D)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-1st-quarter-2025-bpda-bts-d_1786892158_vvR2GHCx.pdf",
+     "fy": 2025,
+     "asOf": "2025-03-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 2ND QUARTER 2025 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-2nd-quarter-2025-bpda-funds_1786892164_UPZV1EfR.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 2ND QUARTER 2025 - BPDA (BTS-D)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-2nd-quarter-2025-bpda-bts-d_1786892169_DAPV2i3e.pdf",
+     "fy": 2025,
+     "asOf": "2025-06-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 3RD QUARTER 2025 - BPDA (Account 1)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-3rd-quarter-2025-bpda-account-1_1786892172_swrtMCpz.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 3RD QUARTER 2025 - BPDA (BTS-D)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-3rd-quarter-2025-bpda-bts-d_1786892175_XcwfcnM9.pdf",
+     "fy": 2025,
+     "asOf": "2025-09-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2025 — FS 4TH QUARTER 2025 - BPDA Funds (BTS-D)",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-4th-quarter-2025-bpda-funds-bts-d_1786892181_QlhdXoGD.pdf",
+     "fy": 2025,
+     "asOf": "2025-12-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2024 — FS 1ST QUARTER 2024 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-1st-quarter-2024-bpda-funds_1786592284_AOWngGkN.pdf",
+     "fy": 2024,
+     "asOf": "2024-03-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2024 — FS 2ND QUARTER 2024 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-2nd-quarter-2024-bpda-funds_1786592291_vFnRfmCY.pdf",
+     "fy": 2024,
+     "asOf": "2024-06-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2024 — FS 3RD QUARTER 2024 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-3rd-quarter-2024-bpda-funds_1786592293_dIPpe6sx.pdf",
+     "fy": 2024,
+     "asOf": "2024-09-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2024 — FS 4TH QUARTER 2024 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-4th-quarter-2024-bpda-funds_1786592299_1JRPzTmm.pdf",
+     "fy": 2024,
+     "asOf": "2024-12-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2023 — FS 1ST QUARTER 2023 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-1st-quarter-2023-bpda-funds_1786591683_T5XA2Evp.pdf",
+     "fy": 2023,
+     "asOf": "2023-03-31",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2023 — FS 2ND QUARTER 2023 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-2nd-quarter-2023-bpda-funds_1786591684_UL9ONiMS.pdf",
+     "fy": 2023,
+     "asOf": "2023-06-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2023 — FS 3RD QUARTER 2023 - BPDA Funds",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-3rd-quarter-2023-bpda-funds_1786591685_kgOtMCdy.pdf",
+     "fy": 2023,
+     "asOf": "2023-09-30",
+     "kind": "fs",
+     "dead": false
+    },
+    {
+     "label": "Financial Statements (FS) - 2023 — FS 4TH QUARTER 2023 - BPDA FUNDS",
+     "url": "https://bpda.bangsamoro.gov.ph/storage/PageBuilderFiles/fs-4th-quarter-2023-bpda-funds_1786591687_qAsveWbM.pdf",
+     "fy": 2023,
+     "asOf": "2023-12-31",
+     "kind": "fs",
+     "dead": false
+    }
+   ]
+  }
+ ]
+}

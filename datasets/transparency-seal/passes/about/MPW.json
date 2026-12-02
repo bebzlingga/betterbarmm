@@ -1,0 +1,54 @@
+{
+ "acronym": "MPW",
+ "page": "https://mpw.bangsamoro.gov.ph",
+ "reachable": true,
+ "checked": "2026-12-02",
+ "note": "Item I from its own website: 4 page(s), found three ways (the links in its home page’s HTML, 6 candidates; its sitemap, 4; its home page as a browser shows it, 6), and each opened and its own words checked.",
+ "sections": [
+  {
+   "key": "I",
+   "title": "About pages",
+   "url": "https://mpw.bangsamoro.gov.ph",
+   "documents": [
+    {
+     "label": "Organizational structure — Organizational Structure",
+     "url": "https://mpw.bangsamoro.gov.ph/organizational-structure/",
+     "kind": "structure",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Officials — Regional Officials",
+     "url": "https://mpw.bangsamoro.gov.ph/officials/",
+     "kind": "officials",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — Mission, Vision, and Office Mandate",
+     "url": "https://mpw.bangsamoro.gov.ph/office-mandate/",
+     "kind": "mandate",
+     "passes": [
+      "browser",
+      "home",
+      "sitemap"
+     ]
+    },
+    {
+     "label": "Mandate, vision and mission — About Us",
+     "url": "https://mpw.bangsamoro.gov.ph/about-us/",
+     "kind": "mandate",
+     "passes": [
+      "sitemap"
+     ]
+    }
+   ]
+  }
+ ]
+}

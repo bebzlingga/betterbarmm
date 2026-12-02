@@ -1,0 +1,127 @@
+{
+ "office": {
+  "acronym": "BAGO",
+  "slug": "bangsamoro-attorney-general-s-office",
+  "name": "Bangsamoro Attorney-General's Office",
+  "site": "https://bago.bangsamoro.gov.ph/"
+ },
+ "checked": "2026-12-02",
+ "reachable": true,
+ "page": "https://bago.bangsamoro.gov.ph/transparency/",
+ "notes": [
+  "The seal page lists only mandate/officials links, BFARs and audited financial statements; every PDF answers 200. No APP, budget, PPA, PBB, SALN, FOI, QMS, ARTA or AAPSI items are shown. The site's /transparency/file/ ('Resources') page has an empty file table, and /transparency/legalopinions/ ('Legal Opinions Archive') says 'To be updated'; neither is linked from the seal page body. The nav's Procurement and Citizen's Charter pages carry no PDF links either.",
+  "Reached from the home page's TRANSPARENCY dropdown > Transparency Seal (/transparency/). The page shows only items I–III; items IV, VI, VII, IX, X, XI ('to be updated') and XII (Organizational Structure, Citizen's Charter) exist in the HTML but are commented out, so visitors do not see them. Item III is an empty heading. The nav's separate 'Resources' page (/transparency/file/) is an empty file table, and 'LEGAL OPINIONS' (/transparency/legalopinions/) says 'To be updated'; neither is part of the seal page.",
+  "Menus checked: OFFICIALS, NEWS, ABOUT US, PRIME-HRM, TRANSPARENCY (Procurement, Transparency Seal), LEGAL OPINIONS, CONTACT US and the footer. The site is not WordPress: /sitemap.xml, /wp-sitemap.xml and /robots.txt are 404 and ?s= returns the home page. TRANSPARENCY › Procurement (/content/Procument/) has 4 categories (Invitation to Bid, Request for Quotation, Annual Procurement Plan, Procurement Monitoring Report); each reads 'No available year … No procurement documents found'. ABOUT US › Citizen's Charter is a heading only ('BAGO Citizen's Charter'), no file, image or embed in its HTML. ABOUT US › Resources (/transparency/file/) is an empty file table (Title, File Type, Date Uploaded, Download). LEGAL OPINIONS (/transparency/legalopinions/) says 'To be updated' (not a report page, not listed). PRIME-HRM pages each link one HR policy PDF (/media/prime/BAGO_MSP.pdf, BAGO_SPMS_Policy.pdf, BAGO_LD_Policy.pdf, BAGO_PRAISE_Policy_Redacted.pdf); these are HR policies, not reports, so not listed. The Transparency Seal page (/transparency/) was read separately.",
+  "Custom (non-WordPress) site; no sitemap (sitemap.xml/wp-sitemap.xml 404) and no site search beyond the Resources file search. Checked every menu item: About (Attorney General, Assistant AG, Special Programs & Events, News, Logo, Organizational Structure, Vision and Mission, Core values), Resources, Citizen's Charter, the PRIME-HRM pages, Procurement, Transparency Seal, Legal Opinions, Contact Us. Report-type pages exist but are empty: Procurement's 4 categories (Invitation to Bid, Request for Quotation, Annual Procurement Plan, Procurement Monitoring Report) each say 'No procurement documents found' with 'No available year'; the Citizen's Charter page has only its heading 'BAGO Citizen's Charter', no document or image; the Resources page is an empty file table (searches for 'report', 'charter' and 'a' return nothing); Legal Opinions lists nothing. Not listed as reports: the 4 PRIME-HRM pages each show one HR policy PDF (RSP: media/prime/BAGO_MSP.pdf; PM: BAGO_SPMS_Policy.pdf; L&D: BAGO_LD_Policy.pdf; R&R: BAGO_PRAISE_Policy_Redacted.pdf). The BFARs and audited financial statements are only on the Transparency Seal page (not relisted).",
+  "Item I from its own website: 2 page(s), found three ways (the links in its home page’s HTML, 3 candidates; its sitemap, 0; its home page as a browser shows it, 3), and each opened and its own words checked."
+ ],
+ "sections": [
+  {
+   "no": "I",
+   "title": "Mandate, vision, mission and officials",
+   "heading": [
+    "Transparency Seal — Mission, Vision & Mandate; Officials",
+    "I. MISSION, VISION, MANDATES AND DIRECTORY OFFCICIALS"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Mission, Vision & Mandate",
+     "url": "https://bago.bangsamoro.gov.ph/content/vision&mission/",
+     "kind": "mandate",
+     "seen": 2
+    },
+    {
+     "label": "Officials (Attorney General)",
+     "url": "https://bago.bangsamoro.gov.ph/content/attorney-general/",
+     "kind": "officials",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "II",
+   "title": "Annual financial reports",
+   "heading": [
+    "Budget and Financial Accountability Reports (BFARs); Financial Statements",
+    "II. ANNUAL FINANCIAL REPORT — Budget and Financial Accountability Reports (BFARs); Financial Statements"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "BFARs as of September 30, 2026 (F.Y. 2026)",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_as_of_SEPTEMBER_Redacted.pdf",
+     "fy": 2026,
+     "asOf": "2026-09-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs for the Quarter Ending June 30, 2026 (F.Y. 2026)",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARs_2nd_Quarter_FY.2026_Redacted.pdf",
+     "fy": 2026,
+     "asOf": "2026-06-30",
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs for FY 2025",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFAR_2025.pdf",
+     "fy": 2025,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "BFARs for 2024 Extended Funds (F.Y. 2024)",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_EXTENDED_FUNDS_2024_cHaw4mY.pdf",
+     "fy": 2024,
+     "kind": "bfar",
+     "seen": 2
+    },
+    {
+     "label": "Financial Statements F.Y. 2025 — Audited Financial Statements",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/Audited_Financial_Statement_for_FY_2025.pdf",
+     "fy": 2025,
+     "kind": "fs",
+     "seen": 2
+    },
+    {
+     "label": "Financial Statements F.Y. 2024 — Audited Financial Statements",
+     "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/2024_AUDITED_FINANCIAL_STATEMENTS.pdf",
+     "fy": 2024,
+     "kind": "fs",
+     "seen": 2
+    }
+   ]
+  },
+  {
+   "no": "III",
+   "title": "Approved budgets and targets",
+   "heading": [
+    "III. APPROVED BUDGETS AND CORRESPONDING TARGETS"
+   ],
+   "pending": false,
+   "documents": []
+  },
+  {
+   "no": "E",
+   "title": "Elsewhere on its website",
+   "heading": [
+    "TRANSPARENCY › Procurement (Invitation to Bid; Request for Quotation; Annual Procurement Plan; Procurement Monitoring Report)",
+    "ABOUT US › Citizen's Charter",
+    "ABOUT US › Resources (file table)"
+   ],
+   "pending": false,
+   "documents": [
+    {
+     "label": "Organizational structure — BAGO Organizational Structure",
+     "url": "https://bago.bangsamoro.gov.ph/content/bago/",
+     "kind": "structure",
+     "page": "https://bago.bangsamoro.gov.ph/",
+     "item": "I",
+     "seen": 2
+    }
+   ]
+  }
+ ]
+}
