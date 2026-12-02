@@ -475,6 +475,240 @@
    "source": "https://mssd.barmm.gov.ph/103-fishermen-in-south-ubian-receive-emergency-go-bags/",
    "as_of": "2025-10",
    "image": null
+  },
+  {
+   "name": "Primera Hotel",
+   "kind": "hotel",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Corner L.R. Sebastian and Andres Alonzo Streets, Rosary Heights 11, Cotabato City",
+   "note": "City-centre hotel above a 7-Eleven; posting on its own Facebook page in April 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/p/Primera-Hotel-100075914618588/",
+   "as_of": "2026-04",
+   "image": {
+    "url": "/places/stays/stay-primera-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1146855087854968&set=pb.100075914618588.-2207520000",
+    "author": "Primera Hotel (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1024,
+    "height": 768,
+    "caption": "Primera Hotel, Cotabato City: the lobby, with the hotel’s name on its wall"
+   }
+  },
+  {
+   "name": "Rockfort Hotel",
+   "kind": "hotel",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Lot 2, Block 2, San Isidro Avenue, Cotabato City",
+   "note": "Hotel below the Petron station on the highway, in the building formerly known as Casa Blanca; posting on its own Facebook page in October 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/rockforthotel/",
+   "as_of": "2026-10",
+   "image": null
+  },
+  {
+   "name": "Cotabato Diamond Hotel",
+   "kind": "hotel",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Corner Jose Lim Sr. and Makakua Streets, Cotabato City",
+   "note": "Hotel listed on Google Maps as of December 2026; its Facebook page shows no posts",
+   "accredited": false,
+   "source": "https://www.facebook.com/p/Cotabato-Diamond-Hotel-100087459216830/",
+   "as_of": "2026-12",
+   "image": null
+  },
+  {
+   "name": "Vanz Haven Travellers Home",
+   "kind": "guesthouse",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "37 Macapagal Street, Mother Barangay Rosary Heights, Cotabato City",
+   "note": "Mini hotel advertising air-conditioned rooms, gated parking, free Wi-Fi and a terrace; posting on its own Facebook page in September 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/Vanz-Haven-Travellers-Home/100082967067397/",
+   "as_of": "2026-09",
+   "image": {
+    "url": "/places/stays/stay-vanz-haven.jpg",
+    "page": "https://www.facebook.com/photo.php?fbid=714391598003069&set=pb.100082967067397.-2207520000&type=3",
+    "author": "Vanz Haven Travellers Home (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 720,
+    "caption": "Vanz Haven Travellers Home, Cotabato City: a guest’s motorcycle in the gated, roofed courtyard"
+   }
+  },
+  {
+   "name": "Hotel Almaseer",
+   "kind": "hotel",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "address": "Barangay Awang, Datu Odin Sinsuat",
+   "note": "Hotel in Awang, the barangay of Cotabato’s airport, which also caters events; its page gives its address as Cotabato City; posting in October 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/stayatalmaseer/",
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/stays/stay-hotel-almaseer.jpg",
+    "page": "https://www.facebook.com/photo.php?fbid=1710367264427940&set=pb.100063640490386.-2207520000&type=3",
+    "author": "Hotel Almaseer (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 960,
+    "caption": "Hotel Almaseer, Datu Odin Sinsuat: the function hall, with a buffet laid out"
+   }
+  },
+  {
+   "name": "Granny's Garden Resort",
+   "kind": "resort",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "address": "Tenorio Road 2, Barangay Awang, Datu Odin Sinsuat",
+   "note": "Garden resort with a swimming pool and water slide in Awang; posting on its own Facebook page in April 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/grannys-garden-resort/100088022422687/",
+   "as_of": "2026-04",
+   "image": {
+    "url": "/places/stays/stay-grannys-garden-resort.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=110234615253952&set=a.110234635253950",
+    "author": "granny’s garden resort (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 1280,
+    "caption": "Granny’s Garden Resort, Datu Odin Sinsuat: the pool, beside the resort building"
+   }
+  },
+  {
+   "name": "Snow White Beach Resort",
+   "kind": "resort",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "address": "Barangay Kusiong, Datu Odin Sinsuat",
+   "note": "Beach resort with cottages along the Kusiong shore; posting on its own Facebook page in October 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/Snow-White-Beach-Resort/100063959265169/",
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/stays/stay-snow-white-beach-resort.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=910543754420925&set=a.466148982193740",
+    "author": "Snow White Beach Resort (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 960,
+    "height": 720,
+    "caption": "Snow White Beach Resort, Datu Odin Sinsuat: a row of cottages on the beach"
+   }
+  },
+  {
+   "name": "Twinkle's Beach Resort",
+   "kind": "resort",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "address": "Barangay Badak (Kusiong), Datu Odin Sinsuat",
+   "note": "Seaside garden resort that hosts nikah ceremonies and receptions; posting on its own Facebook page in July 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/Twinkles-Beach-Resort/100064336412340/",
+   "as_of": "2026-07",
+   "image": {
+    "url": "/places/stays/stay-twinkles-beach-resort.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1448619543959246&set=pb.100064336412340.-2207520000",
+    "author": "Twinkle's Beach Resort (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 1707,
+    "caption": "Twinkle’s Beach Resort, Datu Odin Sinsuat: tables under a tree on the lawn above the sea"
+   }
+  },
+  {
+   "name": "Marawi Skylight Hotel and Garden Cafe",
+   "kind": "hotel",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Heaven Road, Barangay East Basak, Marawi",
+   "note": "Hotel with 10 rooms, a garden café and a conference room, as its page describes it; posting in July 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/Marawi-Skylight-Hotel-and-Garden-Cafe/61563324714099/",
+   "as_of": "2026-07",
+   "image": {
+    "url": "/places/stays/stay-marawi-skylight-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=122198219924444157&set=pb.61563324714099.-2207520000",
+    "author": "Marawi Skylight Hotel and Garden Cafe (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 960,
+    "caption": "Marawi Skylight Hotel and Garden Cafe, Marawi: the conference and dining room"
+   }
+  },
+  {
+   "name": "The Ridge Hotel",
+   "kind": "hotel",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Sagonsongan Diversion Road, Marawi",
+   "note": "Hotel and function hall with a restaurant, used for weddings; posting on its own Facebook page in July 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/The-Ridge-Hotel-Marawi-City/100075985420022/",
+   "as_of": "2026-07",
+   "image": {
+    "url": "/places/stays/stay-the-ridge-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1017427937466711&set=pb.100075985420022.-2207520000",
+    "author": "The Ridge Hotel - Marawi City (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 1707,
+    "caption": "The Ridge Hotel, Marawi: the function hall, dressed for a wedding"
+   }
+  },
+  {
+   "name": "Marawi Resort Hotel",
+   "kind": "hotel",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Mindanao State University Main Campus, Marawi",
+   "note": "Hotel resort on the MSU main campus that describes itself as a government-owned or controlled corporation; its page last posted in October 2024",
+   "accredited": false,
+   "source": "https://www.facebook.com/MARAWIRESORTHOTEL",
+   "as_of": "2024-10",
+   "image": {
+    "url": "/places/stays/stay-marawi-resort-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=829917499139829&set=a.266968672101384",
+    "author": "Marawi Resort Hotel (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 1280,
+    "caption": "Marawi Resort Hotel, Marawi: a function venue dressed for a wedding"
+   }
+  },
+  {
+   "name": "Yalus Beach House",
+   "kind": "resort",
+   "area": "tawi-tawi",
+   "municipality": "Bongao",
+   "address": "Sanga-Sanga, Bongao",
+   "note": "Beach house with a swimming pool on Sanga-Sanga, run by Rachel’s Place; posting on its own Facebook page in October 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/people/Yalus-Beach-House/61558782473736/",
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/stays/stay-yalus-beach-house.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=122113650926292749&set=a.122094644222292749",
+    "author": "Yalus Beach House (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1280,
+    "height": 960,
+    "caption": "Yalus Beach House, Bongao: the pool and the house, with Bud Bongao behind"
+   }
   }
  ]
 }

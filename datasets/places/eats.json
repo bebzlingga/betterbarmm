@@ -5289,6 +5289,710 @@
    "lat": 6.6576,
    "lon": 122.145,
    "placed": "town"
+  },
+  {
+   "name": "Kai's Lounge",
+   "kind": "restaurant",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Door 1, V. Ko Building, Pansacala Street, Rosary Heights 10",
+   "note": "Restaurant with a KTV room: party trays of fish fillet, beef and pasta, and milkshakes",
+   "halal": null,
+   "source": "https://www.facebook.com/kaislounge/",
+   "facebook": "https://www.facebook.com/kaislounge",
+   "instagram": null,
+   "website": null,
+   "phone": "0945 480 0899",
+   "email": "kais.lounge@yahoo.com",
+   "hours": null,
+   "about": "Kai’s Lounge is a diner on Pansacala Street with red brick walls and neon signs reading “Good food, good friends, good times”. Its menu runs from party trays of breaded fish fillet in buttercream sauce, creamy beef and mushroom, pompano pinangat and adobo cream pasta to a line of milkshakes. It also rents a private KTV room for 3 hours, the fee consumable on food. It suits a group meal or a sing-along night in the city centre.",
+   "why_go": "For party trays and a private KTV room in the city centre.",
+   "tips": [
+    "Rents a private KTV room for 3 hours, the fee consumable on food",
+    "Landline: (064) 421 5414"
+   ],
+   "specialties": [
+    "Breaded fish fillet with buttercream sauce",
+    "Creamy beef and mushroom",
+    "Pompano pinangat",
+    "Adobo cream pasta",
+    "Milkshakes"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Delivery"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-12",
+   "image": {
+    "url": "/places/eats/eat-kais-lounge.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1325134586082753&set=a.516136863649200",
+    "author": "Kai's Lounge (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1080,
+    "height": 811,
+    "caption": "Kai’s Lounge, Cotabato City: the dining room, with its brick wall and neon signs"
+   },
+   "gallery": [],
+   "lat": 7.20595,
+   "lon": 124.24164,
+   "placed": "place"
+  },
+  {
+   "name": "Afiara Café",
+   "kind": "cafe",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Esteros, Sinsuat Avenue (the former Dampa Express)",
+   "note": "Café serving coffee and pizza; hosts the Afiara Flea Market of local sellers",
+   "halal": null,
+   "source": "https://www.facebook.com/afiaracafe.cbo/",
+   "facebook": "https://www.facebook.com/afiaracafe.cbo",
+   "instagram": null,
+   "website": null,
+   "phone": "0956 649 7270",
+   "email": "afiarahcafe@gmail.com",
+   "hours": null,
+   "about": "Afiara Café opened on Sinsuat Avenue in Esteros, in the space Dampa Express used to occupy. It serves iced coffees and pizza, and its grounds host the Afiara Flea Market, with stalls of clothes, crafts and snacks from local sellers. It suits an evening coffee or a weekend browse.",
+   "why_go": "For an iced coffee and pizza, and its flea markets.",
+   "tips": [
+    "Hosts the Afiara Flea Market; one ran in August 2026"
+   ],
+   "specialties": [
+    "Iced coffee",
+    "Pizza"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-11",
+   "image": null,
+   "gallery": [],
+   "lat": 7.19306,
+   "lon": 124.23481,
+   "placed": "place"
+  },
+  {
+   "name": "Lutong Pinoy ni Aling Precy",
+   "kind": "restaurant",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "152-A Sinsuat Avenue",
+   "note": "Filipino eatery calling its food halal and affordable; trays of viands, empanadas and chilli garlic in jars",
+   "halal": "halal",
+   "source": "https://www.facebook.com/people/Lutong-Pinoy-Ni-Aling-Precy/100081224393833/",
+   "facebook": "https://www.facebook.com/profile.php?id=100081224393833",
+   "instagram": null,
+   "website": null,
+   "phone": "0955 443 2981",
+   "email": null,
+   "hours": "7:00 AM – 8:00 PM daily",
+   "about": "Lutong Pinoy ni Aling Precy is a Filipino eatery on Sinsuat Avenue that describes its food as delicious, affordable and halal. Its counter holds trays of home-style viands, fried empanadas and jars of chilli garlic, and it takes reservations by phone. It suits a cheap, quick lunch of rice and ulam in the city centre.",
+   "why_go": "For a cheap halal lunch of home-style Filipino viands.",
+   "tips": [
+    "Landline: (064) 421 1245"
+   ],
+   "specialties": [
+    "Empanada"
+   ],
+   "services": [
+    "Dine-in"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/eats/eat-lutong-pinoy-ni-aling-precy.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1025207090196761&set=pb.100081224393833.-2207520000",
+    "author": "Lutong Pinoy Ni Aling Precy (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "Lutong Pinoy ni Aling Precy, Cotabato City: empanadas on the counter, with the dining room behind"
+   },
+   "gallery": [],
+   "lat": 7.20415,
+   "lon": 124.24078,
+   "placed": "place"
+  },
+  {
+   "name": "Qahua Third Wave Coffee",
+   "kind": "cafe",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Gov. Gutierrez Avenue, Rosary Heights 7",
+   "note": "Third-wave coffee shop with baked goods such as cookies",
+   "halal": null,
+   "source": "https://www.facebook.com/QahuaThirdWaveCoffee/",
+   "facebook": "https://www.facebook.com/QahuaThirdWaveCoffee",
+   "instagram": null,
+   "website": null,
+   "phone": "0917 700 0491",
+   "email": null,
+   "hours": null,
+   "about": "Qahua (said “kah-wa”) is a third-wave coffee shop on Gov. Gutierrez Avenue that says it brews carefully crafted coffee, with cookies and other bakes alongside. The café is done in deep blue with warm pendant lights, and it invites guests to ask its baristas about the coffee. It suits a specialty coffee near the Bangsamoro Government Center.",
+   "why_go": "For specialty coffee near the Bangsamoro Government Center.",
+   "tips": [],
+   "specialties": [
+    "Iced coffee",
+    "Cookies"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/eats/eat-qahua-third-wave-coffee.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1768145365314320&set=pb.100063566211623.-2207520000",
+    "author": "Qahua Third Wave Coffee (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "An iced coffee at Qahua Third Wave Coffee, Cotabato City, with the café behind"
+   },
+   "gallery": [],
+   "lat": 7.19908,
+   "lon": 124.24293,
+   "placed": "place"
+  },
+  {
+   "name": "Jetoys Hitoan",
+   "kind": "restaurant",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Purok Mangga, Rosary Heights 4, Sinsuat Avenue",
+   "note": "Catfish (hito) specialist; deep-fried hito is its best seller",
+   "halal": null,
+   "source": "https://www.facebook.com/jetoys2017/",
+   "facebook": "https://www.facebook.com/jetoys2017",
+   "instagram": null,
+   "website": "https://jetoyshitoan.kyte.site/en",
+   "phone": "0915 805 8325",
+   "email": "jetoyshitoan@gmail.com",
+   "hours": "10:30 AM – 8:30 PM",
+   "about": "Jetoys Hitoan calls itself the hito specialist in Cotabato City: its best seller is deep-fried hito, catfish. The restaurant on Sinsuat Avenue lists itself as family-style, and groups fill its long tables. It suits anyone who wants to try catfish, the local way.",
+   "why_go": "For deep-fried hito, the region’s catfish, from a specialist.",
+   "tips": [],
+   "specialties": [
+    "Deep-fried hito"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/eats/eat-jetoys-hitoan.jpg",
+    "page": "https://www.facebook.com/photo.php?fbid=1455942106545777&set=pb.100063900046511.-2207520000&type=3",
+    "author": "Jetoys Hitoan (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "A table laid with dishes at Jetoys Hitoan, Cotabato City"
+   },
+   "gallery": [],
+   "lat": 7.21397,
+   "lon": 124.24559,
+   "placed": "place"
+  },
+  {
+   "name": "Overdose CBO",
+   "kind": "cafe",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Sinsuat Avenue, in front of Mercury Drug Santos",
+   "note": "Coffee and patisserie: ube burnt basque cheesecake and bolo nuvem (cloud cake)",
+   "halal": null,
+   "source": "https://www.facebook.com/people/Overdose-CBO/100092424104892/",
+   "facebook": "https://www.facebook.com/profile.php?id=100092424104892",
+   "instagram": null,
+   "website": null,
+   "phone": "0956 960 3361",
+   "email": "thewhitecompany.08@gmail.com",
+   "hours": null,
+   "about": "Overdose is a coffee and patisserie shop on Sinsuat Avenue. It is known for cakes: an ube burnt basque cheesecake and bolo nuvem, a light cream-topped cloud cake sold in boxes by reservation that has sold out on release days. New coffee flavours are announced on its page. It suits a dessert and coffee stop in the evening.",
+   "why_go": "For ube burnt basque cheesecake and cloud cake with a late coffee.",
+   "tips": [
+    "Posted hours: 9:00 AM – 12 midnight",
+    "Bolo nuvem is sold by reservation in limited boxes"
+   ],
+   "specialties": [
+    "Ube burnt basque cheesecake",
+    "Bolo nuvem (cloud cake)"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Delivery"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-12",
+   "image": {
+    "url": "/places/eats/eat-overdose-cbo.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1115090514915075&set=pb.100092424104892.-2207520000",
+    "author": "Overdose CBO (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 874,
+    "height": 1080,
+    "caption": "Ube burnt basque cheesecake from Overdose CBO, Cotabato City"
+   },
+   "gallery": [],
+   "lat": 7.20838,
+   "lon": 124.24332,
+   "placed": "place"
+  },
+  {
+   "name": "Hab Hub",
+   "kind": "restaurant",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "De Mazenod Avenue",
+   "note": "Filipino comfort food from breakfast to mid-afternoon: soups, fried fish and rice meals",
+   "halal": null,
+   "source": "https://www.facebook.com/habhub2021/",
+   "facebook": "https://www.facebook.com/habhub2021",
+   "instagram": null,
+   "website": "http://habhub2021.com/",
+   "phone": "0917 139 9007",
+   "email": null,
+   "hours": "6:00 AM – 3:30 PM",
+   "about": "Hab Hub serves Filipino comfort food on De Mazenod Avenue from early morning to mid-afternoon: soups, fried fish and rice meals, eaten in a bright dining room with wide open windows. It opened in 2021. It suits a breakfast or a hearty lunch.",
+   "why_go": "For Filipino comfort food at breakfast or lunch.",
+   "tips": [],
+   "specialties": [],
+   "services": [
+    "Dine-in"
+   ],
+   "opened": 2021,
+   "branches": [],
+   "as_of": "2026-11",
+   "image": {
+    "url": "/places/eats/eat-hab-hub.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1448191854188569&set=pb.100069933034546.-2207520000",
+    "author": "HAB HUB (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "A soup and fried fish at Hab Hub, Cotabato City"
+   },
+   "gallery": [],
+   "lat": 7.21134,
+   "lon": 124.24905,
+   "placed": "place"
+  },
+  {
+   "name": "Rebecca Buffet",
+   "kind": "restaurant",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "address": "Don Roman Vilo Street, Poblacion 6",
+   "note": "Eat-all-you-can buffet in a long hall with garden-style decor; seafood, stews and rice dishes",
+   "halal": null,
+   "source": "https://www.facebook.com/people/Rebecca-Buffet/100089482389344/",
+   "facebook": "https://www.facebook.com/profile.php?id=100089482389344",
+   "instagram": null,
+   "website": null,
+   "phone": "0926 371 1245",
+   "email": "drivewayfoodstreat@yahoo.com",
+   "hours": null,
+   "about": "Rebecca Buffet is an eat-all-you-can restaurant by Glamour Foods, established in 2017. Diners help themselves from chafing dishes of stews, fried chicken and seafood such as crab and mussels, in a long hall with hanging white flowers and wooden tables. It takes online bookings and delivers. It suits a hungry group or a family celebration.",
+   "why_go": "For an eat-all-you-can buffet with seafood.",
+   "tips": [
+    "Takes bookings online"
+   ],
+   "specialties": [
+    "Crab and mussels"
+   ],
+   "services": [
+    "Dine-in",
+    "Delivery"
+   ],
+   "opened": 2017,
+   "branches": [],
+   "as_of": "2026-09",
+   "image": {
+    "url": "/places/eats/eat-rebecca-buffet.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=103904379268975&set=a.103904409268972",
+    "author": "Rebecca Buffet (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1080,
+    "height": 810,
+    "caption": "Rebecca Buffet, Cotabato City: the dining hall"
+   },
+   "gallery": [],
+   "lat": 7.22184,
+   "lon": 124.24917,
+   "placed": "barangay"
+  },
+  {
+   "name": "Daniel's Place",
+   "kind": "restaurant",
+   "area": "lanao-del-sur",
+   "municipality": "Wao",
+   "address": "Barangay Extension",
+   "note": "Restaurant, bar and grill with Asian and Western dishes and its own bakery: ube roll, chiffon and banana cakes",
+   "halal": null,
+   "source": "https://www.facebook.com/DanielsPlace2022",
+   "facebook": "https://www.facebook.com/DanielsPlace2022",
+   "instagram": null,
+   "website": null,
+   "phone": "0956 401 7029",
+   "email": "danielsplace8@gmail.com",
+   "hours": null,
+   "about": "Daniel’s Place in Barangay Extension, Wao, describes itself as a cosy restaurant combining Asian and Western flavours, under a restaurant, bar and grill banner. Its bakery side, Daniels Bakery and Pastries, sells ube and yema roll cakes, chiffon cake, banana cake, cheesy mamon and sliced bread. It also books wedding receptions with set menus. It suits a meal or a box of cakes in Wao.",
+   "why_go": "For a sit-down meal and fresh-baked cakes in Wao.",
+   "tips": [
+    "Books wedding receptions with set menus"
+   ],
+   "specialties": [
+    "Ube roll cake",
+    "Yema roll cake",
+    "Chiffon cake",
+    "Banana cake",
+    "Cheesy mamon"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Delivery",
+    "Catering"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-02",
+   "image": {
+    "url": "/places/eats/eat-daniels-place.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=571866642267166&set=pb.100083315050118.-2207520000",
+    "author": "Daniel's Place (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 451,
+    "height": 1080,
+    "caption": "An ube roll cake from Daniel’s Place, Wao"
+   },
+   "gallery": [],
+   "lat": 7.64226,
+   "lon": 124.72874,
+   "placed": "place"
+  },
+  {
+   "name": "Demetrio's Pizzeria Marawi",
+   "kind": "restaurant",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "2nd floor, Ranaw Business Hub, New Capitol, East Basak",
+   "note": "Pizzeria with chicken tenders; orders for pickup online",
+   "halal": null,
+   "source": "https://www.facebook.com/people/Demetrios-Pizzeria-Marawi/61565466924879/",
+   "facebook": "https://www.facebook.com/profile.php?id=61565466924879",
+   "instagram": null,
+   "website": "https://demetrios.ph",
+   "phone": "0954 399 3110",
+   "email": "demetriosmarawi@gmail.com",
+   "hours": "10:00 AM – 10:00 PM daily",
+   "about": "Demetrio’s Pizzeria has a Marawi branch on the 2nd floor of the Ranaw Business Hub near the New Capitol, in a bright dining room with red banquettes. It serves pizza and chicken tenders, and takes orders for pickup through its website. It suits a casual meal near the provincial capitol.",
+   "why_go": "For pizza in a bright dining room near the capitol.",
+   "tips": [
+    "Order for pickup at demetrios.ph/order"
+   ],
+   "specialties": [
+    "Pizza",
+    "Chicken tenders"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-07",
+   "image": {
+    "url": "/places/eats/eat-demetrios-pizzeria-marawi.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=122206812632515564&set=pb.61565466924879.-2207520000",
+    "author": "Demetrio’s Pizzeria Marawi (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1080,
+    "height": 810,
+    "caption": "Demetrio’s Pizzeria Marawi: the dining room"
+   },
+   "gallery": [],
+   "lat": 8.00862,
+   "lon": 124.27463,
+   "placed": "place"
+  },
+  {
+   "name": "The Farm Grill Marawi",
+   "kind": "restaurant",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Heaven Road, Barangay Cabingan",
+   "note": "Halal Filipino grill: grilled fish, seafood, chicken and beef, all-day breakfasts and fruit juices",
+   "halal": "halal",
+   "source": "https://www.facebook.com/thefarmgrilllanao/",
+   "facebook": "https://www.facebook.com/thefarmgrilllanao",
+   "instagram": null,
+   "website": null,
+   "phone": "0917 713 5505",
+   "email": "thefarmgrill@emprise.business",
+   "hours": null,
+   "about": "The Farm Grill on Heaven Road, Marawi, serves what it calls halal food on the grill, with healthy options and a scenic view. Its menu runs from grilled and sizzling fish, seafood, chicken and beef to noodles, pasta, salads such as watermelon and feta, all-day breakfasts, kiddie meals, crêpes, churros and fresh fruit juices, sold single, by the platter or by the tray. It suits a family meal or a group order in Marawi.",
+   "why_go": "For halal grilled dishes by the platter on Heaven Road.",
+   "tips": [
+    "Dishes come single, by the platter or by the tray"
+   ],
+   "specialties": [
+    "Grilled fish",
+    "Watermelon feta salad",
+    "Pancit shumai"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Delivery"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-02",
+   "image": null,
+   "gallery": [],
+   "lat": 8.0092,
+   "lon": 124.26258,
+   "placed": "place"
+  },
+  {
+   "name": "Haven Coffee & Tea",
+   "kind": "cafe",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Heaven Road",
+   "note": "Café with a garden courtyard and live acoustic music on weekend afternoons",
+   "halal": null,
+   "source": "https://www.facebook.com/havencoffee.tea",
+   "facebook": "https://www.facebook.com/havencoffee.tea",
+   "instagram": null,
+   "website": null,
+   "phone": "0917 676 0625",
+   "email": "havencafemarawi@gmail.com",
+   "hours": null,
+   "about": "Haven Coffee & Tea on Heaven Road, Marawi, has been brewing since 2021. Its courtyard has a fountain and strings of lights, and on Saturday and Sunday afternoons local acoustic acts play on a small stage. It suits a coffee or a tea in the evening.",
+   "why_go": "For coffee in a lit garden courtyard, with live music at weekends.",
+   "tips": [
+    "Live acoustic music on Saturdays and Sundays, 4:00 – 8:00 PM"
+   ],
+   "specialties": [],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Outdoor seating"
+   ],
+   "opened": 2021,
+   "branches": [],
+   "as_of": "2026-05",
+   "image": {
+    "url": "/places/eats/eat-haven-coffee-and-tea.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=174362341782121&set=a.174362328448789",
+    "author": "HAVEN Coffee & Tea (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 720,
+    "height": 960,
+    "caption": "Haven Coffee & Tea, Marawi: the courtyard and fountain at night"
+   },
+   "gallery": [],
+   "lat": 8.01172,
+   "lon": 124.26935,
+   "placed": "place"
+  },
+  {
+   "name": "Binolawan Kape",
+   "kind": "cafe",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "address": "Boriongan Street, Amito Marantao",
+   "note": "Coffee shop sharing its counters with Bestea & Matcha; nachos and fries; a second branch at the Soti Food District",
+   "halal": null,
+   "source": "https://www.facebook.com/binolawankape/",
+   "facebook": "https://www.facebook.com/binolawankape",
+   "instagram": null,
+   "website": null,
+   "phone": "0926 615 3210",
+   "email": null,
+   "hours": null,
+   "about": "Binolawan Kape is a Marawi coffee shop in Amito Marantao that runs alongside Bestea & Matcha, a tea and matcha bar, under one roof. Besides coffee it serves snacks such as loaded nachos and fries. A second branch is at the Soti Food District on Heaven Road. During Ramadan it switches to evening dine-in after iftar. It suits a coffee or matcha in the evening.",
+   "why_go": "For coffee or matcha, with evening hours in Ramadan.",
+   "tips": [
+    "In Ramadan it opens for take-out in the afternoon and for dine-in from 8:00 PM"
+   ],
+   "specialties": [
+    "Nachos and fries"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Delivery"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-10",
+   "image": null,
+   "gallery": [],
+   "lat": 7.98275,
+   "lon": 124.27512,
+   "placed": "place"
+  },
+  {
+   "name": "Banig Restaurant",
+   "kind": "restaurant",
+   "area": "basilan",
+   "municipality": "Lamitan",
+   "address": "Santa Clara",
+   "note": "Filipino restaurant and caterer for weddings and events",
+   "halal": null,
+   "source": "https://www.facebook.com/BanigRestaurantSC/",
+   "facebook": "https://www.facebook.com/BanigRestaurantSC",
+   "instagram": null,
+   "website": null,
+   "phone": "0975 548 2176",
+   "email": "banigrestaurant2017@gmail.com",
+   "hours": null,
+   "about": "Banig Restaurant in Santa Clara, Lamitan, is a Filipino restaurant and catering service founded in 2018. Much of its work is events: it dresses reception halls with flowers, draped ceilings and set tables, and serves the food for weddings and celebrations. It suits a meal in Santa Clara or anyone planning an event in Lamitan.",
+   "why_go": "For a Filipino meal or event catering in Lamitan.",
+   "tips": [
+    "Takes event bookings: weddings and celebrations"
+   ],
+   "specialties": [],
+   "services": [
+    "Dine-in",
+    "Catering"
+   ],
+   "opened": 2018,
+   "branches": [],
+   "as_of": "2026-10",
+   "image": {
+    "url": "/places/eats/eat-banig-restaurant.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1167830652018218&set=pb.100063738832396.-2207520000",
+    "author": "Banig Restaurant (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "Tables set for an event catered by Banig Restaurant, Lamitan"
+   },
+   "gallery": [],
+   "lat": 6.6776,
+   "lon": 122.06329,
+   "placed": "place"
+  },
+  {
+   "name": "WrapSarap",
+   "kind": "restaurant",
+   "area": "tawi-tawi",
+   "municipality": "Bongao",
+   "address": "Pasiagan",
+   "note": "Pastil and party platters: pancit, calamares, chicken and beef",
+   "halal": null,
+   "source": "https://www.facebook.com/YangSakiliAlih/",
+   "facebook": "https://www.facebook.com/YangSakiliAlih",
+   "instagram": null,
+   "website": null,
+   "phone": "0935 684 8424",
+   "email": "nuraidatalip88@gmail.com",
+   "hours": null,
+   "about": "WrapSarap in Pasiagan, Bongao, says it is more than just Maguindanao pastil, the rice and shredded meat wrapped in banana leaf. It also sells platters on banana leaves: pancit, calamares, fried chicken with fries, spicy beef and glazed chicken wings. It suits a takeaway lunch or food for a group.",
+   "why_go": "For pastil and party platters in Bongao.",
+   "tips": [],
+   "specialties": [
+    "Pastil",
+    "Pancit platter",
+    "Calamares"
+   ],
+   "services": [
+    "Dine-in",
+    "Take-out",
+    "Outdoor seating"
+   ],
+   "opened": null,
+   "branches": [],
+   "as_of": "2026-11",
+   "image": {
+    "url": "/places/eats/eat-wrapsarap.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1736257675172435&set=pb.100063646586431.-2207520000",
+    "author": "WrapSarap (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1080,
+    "height": 810,
+    "caption": "A pancit platter on banana leaves from WrapSarap, Bongao"
+   },
+   "gallery": [],
+   "lat": 5.00858,
+   "lon": 119.75065,
+   "placed": "place"
+  },
+  {
+   "name": "Antonio's Place Pool and Restaurant",
+   "kind": "restaurant",
+   "area": "maguindanao-del-norte",
+   "municipality": "Parang",
+   "address": "Highway Zone 2, Barangay Sarmiento",
+   "note": "Restaurant with 2 swimming pools; also caters events with tray packages",
+   "halal": null,
+   "source": "https://www.facebook.com/people/Antonios-Place-Pool-and-Restaurant/100023689334734/",
+   "facebook": "https://www.facebook.com/profile.php?id=100023689334734",
+   "instagram": null,
+   "website": null,
+   "phone": "0908 946 8330",
+   "email": null,
+   "hours": null,
+   "about": "Antonio's Place on the highway in Barangay Sarmiento, Parang, is a restaurant with 2 swimming pools, one of them for children, established in 2008. Families come to swim and eat; it also caters events off site, sending out packed meals of soup, fried chicken and fruit, and sells party packages by the tray. It suits a family day out on the road between Cotabato City and Parang.",
+   "why_go": "For a swim and a family meal in Parang.",
+   "tips": [
+    "Sells party packages by the tray"
+   ],
+   "specialties": [
+    "Fried chicken"
+   ],
+   "services": [
+    "Dine-in",
+    "Catering",
+    "Swimming pool"
+   ],
+   "opened": 2008,
+   "branches": [],
+   "as_of": "2026-03",
+   "image": {
+    "url": "/places/eats/eat-antonios-place.jpg",
+    "page": "https://www.facebook.com/photo.php?fbid=2072887096844248&set=pb.100023689334734.-2207520000&type=3",
+    "author": "Antonio's Place Pool and Restaurant (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 810,
+    "height": 1080,
+    "caption": "A packed meal served by Antonio's Place, Parang, at a catered event"
+   },
+   "gallery": [],
+   "lat": 7.3337,
+   "lon": 124.24639,
+   "placed": "place"
   }
  ]
 }
