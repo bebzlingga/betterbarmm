@@ -191,6 +191,27 @@ GROUPS = [
 ]
 
 
+def trial_balance(text):
+	"""Every expense account (UACS 5...) in a year-end trial balance, summed into GROUPS, and the subsidy received."""
+	text = re.split(r'POST[- ]CLOSING', text, flags=re.I)[0]
+	groups, subsidy, seen = {}, 0.0, set()
+	value = lambda s: 0.0 if s == '-' else float(s.replace(',', ''))
+	for line in text.split('\n'):
+		a = re.match(r'\s*(.+?)\s+(\d{8})\s+(\d{2})\s+(.*)$', line)
+		if not a or (a[2], a[3]) in seen:
+			continue
+		nums = re.findall(r'[\d,]+\.\d\d|(?<!\S)-(?!\S)', a[4])
+		if not nums:
+			continue
+		seen.add((a[2], a[3]))
+		if a[2].startswith('5'):
+			group = next(name for name, prefixes in GROUPS if any(a[2].startswith(p) for p in prefixes.split()))
+			groups[group] = groups.get(group, 0) + value(nums[0])
+		elif a[2].startswith('40301'):
+			subsidy += value(nums[-1])
+	return {k: round(v, 2) for k, v in sorted(groups.items(), key=lambda x: -x[1])}, round(subsidy, 2)
+
+
 def expenses(sections):
 	out = []
 	for d in next(s for s in sections if s['no'] == 'II')['documents']:
@@ -198,23 +219,8 @@ def expenses(sections):
 		text = m and pdf(d['url'])
 		if not text:
 			continue  # 2022's is to September only, so not a year
-		text = re.split(r'POST[- ]CLOSING', text, flags=re.I)[0]
-		groups, subsidy, seen = {}, 0.0, set()
-		for line in text.split('\n'):
-			a = re.match(r'\s*(.+?)\s+(\d{8})\s+(\d{2})\s+(.*)$', line)
-			if not a or (a[2], a[3]) in seen:
-				continue
-			nums = re.findall(r'[\d,]+\.\d\d|(?<!\S)-(?!\S)', a[4])
-			if not nums:
-				continue
-			seen.add((a[2], a[3]))
-			value = lambda s: 0.0 if s == '-' else float(s.replace(',', ''))
-			if a[2].startswith('5'):
-				group = next(name for name, prefixes in GROUPS if any(a[2].startswith(p) for p in prefixes.split()))
-				groups[group] = groups.get(group, 0) + value(nums[0])
-			elif a[2].startswith('40301'):
-				subsidy += value(nums[-1])
-		out.append({'year': int(m[1]), 'subsidy': round(subsidy, 2), 'groups': {k: round(v, 2) for k, v in sorted(groups.items(), key=lambda x: -x[1])}, 'source': d['url']})
+		groups, subsidy = trial_balance(text)
+		out.append({'year': int(m[1]), 'subsidy': subsidy, 'groups': groups, 'source': d['url']})
 	return sorted(out, key=lambda r: r['year'])
 
 
