@@ -1,6 +1,6 @@
 {
 	"note": "Lives in brief: from Wikipedia’s opening (CC BY-SA) where an article exists, else the shelf’s own line. Edit shelf.json, not this file.",
-	"built": "2026-12-01",
+	"built": "2026-12-02",
 	"authors": [
 		{
 			"slug": "cesar-adib-majul",
@@ -251,7 +251,13 @@
 				"journalist"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "tjs-george.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:TJS_George.JPG",
+				"author": "Reshmie Shea",
+				"license": "Public domain"
+			},
 			"links": [
 				{
 					"label": "Wikipedia",
@@ -837,7 +843,13 @@
 				"journalist"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "rainer-werning.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Dr._Rainer_Werning.jpg",
+				"author": "Maria Lourdes U. Hardillo",
+				"license": "CC BY 3.0"
+			},
 			"links": []
 		},
 		{
@@ -2844,7 +2856,13 @@
 				"political scientist"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "joseph-liow.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Joseph_Liow_(cropped).jpg",
+				"author": "Varavour",
+				"license": "CC BY-SA 4.0"
+			},
 			"links": []
 		},
 		{
@@ -2919,7 +2937,13 @@
 				"president"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "fidel-ramos.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Fidel_Valdez_Ramos_Official_Photo_as_President_of_the_Philippines_(1995).jpg",
+				"author": "Office of the President – Malacañang",
+				"license": "Public domain"
+			},
 			"links": [
 				{
 					"label": "Wikipedia",
@@ -2940,7 +2964,13 @@
 				"soldier"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "fortunato-abat.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Major_General_Fortunato_U._Abat_(cropped).jpg",
+				"author": "Ken Juber / United States Army",
+				"license": "Public domain"
+			},
 			"links": [
 				{
 					"label": "Wikipedia",
@@ -3179,7 +3209,13 @@
 				"playwright"
 			],
 			"local": null,
-			"photo": null,
+			"photo": {
+				"file": "george-ade.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:George_Ade_1904.jpg",
+				"author": "Unknown photographer (New York Public Library)",
+				"license": "Public domain"
+			},
 			"links": [
 				{
 					"label": "Wikipedia",
@@ -3201,6 +3237,600 @@
 				"writer"
 			],
 			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "francisco-combes",
+			"name": "Francisco Combés",
+			"sort": "Combés, Francisco",
+			"bio": "Francisco Combés was a Spanish Jesuit priest who established Christian monasteries in the Philippines in the 17th century.",
+			"born": "1620",
+			"died": "1665",
+			"from": null,
+			"roles": [
+				"missionary",
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Francisco_Comb%C3%A9s"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "vicente-barrantes",
+			"name": "Vicente Barrantes",
+			"sort": "Barrantes, Vicente",
+			"bio": "Vicente Barrantes was a Spanish bibliophile, poet and writer.",
+			"born": "1829",
+			"died": "1898",
+			"from": null,
+			"roles": [
+				"writer",
+				"historian"
+			],
+			"local": null,
+			"photo": {
+				"file": "vicente-barrantes.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:1872-01-30,_La_Ilustraci%C3%B3n_de_Madrid,_Vicente_Barrantes,_A._Perea.jpg",
+				"author": "Alfredo Perea / Bernardo Rico, La Ilustración de Madrid",
+				"license": "CC BY 4.0"
+			},
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Vicente_Barrantes_Moreno"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "jose-montero-y-vidal",
+			"name": "José Montero y Vidal",
+			"sort": "Montero y Vidal, José",
+			"bio": "Spanish colonial official and historian of the Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"colonial official",
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "emilio-bernaldez",
+			"name": "Emilio Bernáldez",
+			"sort": "Bernáldez, Emilio",
+			"bio": "Spanish army engineer who wrote the history of Spain’s wars in the southern Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"soldier",
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "thomas-forrest",
+			"name": "Thomas Forrest",
+			"sort": "Forrest, Thomas",
+			"bio": "Thomas Forrest was a British navigator who served in the East India Company for more than 30 years. He is known for exploration, surveying, and diplomacy, and published three important accounts of his voyages in India and the Malay Archipelago.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"navigator",
+				"writer"
+			],
+			"local": null,
+			"photo": {
+				"file": "thomas-forrest.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Thomas_Forrest.jpg",
+				"author": "William Sharp (National Portrait Gallery)",
+				"license": "Public domain"
+			},
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Thomas_Forrest_(navigator)"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "john-r-white",
+			"name": "John R. White",
+			"sort": "White, John R.",
+			"bio": "American officer of the Philippine Constabulary in the first years of American rule.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"soldier"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "pablo-pastells",
+			"name": "Pablo Pastells",
+			"sort": "Pastells, Pablo",
+			"bio": "Spanish Jesuit who served in the Mindanao missions and later wrote the history of the Jesuits in the Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"Jesuit",
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "joseph-mccallus",
+			"name": "Joseph P. McCallus",
+			"sort": "McCallus, Joseph P.",
+			"bio": "American writer on the war stories of Americans who served in the Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "oona-paredes",
+			"name": "Oona Paredes",
+			"sort": "Paredes, Oona",
+			"bio": "Historian of the Philippines and Southeast Asia, who writes on the Lumad of Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "henry-funtecha",
+			"name": "Henry Florida Funtecha",
+			"sort": "Funtecha, Henry Florida",
+			"bio": "Filipino historian; his study of the American occupation of Lanao began as a thesis at the University of San Carlos.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "michael-leifer",
+			"name": "Michael Leifer",
+			"sort": "Leifer, Michael",
+			"bio": "Michael Leifer CMG was a British International Relations scholar specialising in the politics and international relations of South East Asia.",
+			"born": "1933",
+			"died": "2001",
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": {
+				"file": "michael-leifer.jpg",
+				"source": "Wikimedia Commons",
+				"url": "https://commons.wikimedia.org/wiki/File:Michael_Liefer,_c1990s.jpg",
+				"author": "LSE Library (Flickr Commons)",
+				"license": "No known copyright restrictions"
+			},
+			"links": [
+				{
+					"label": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Michael_Leifer"
+				}
+			],
+			"bioSource": "wikipedia"
+		},
+		{
+			"slug": "mark-turner",
+			"name": "Mark Turner",
+			"sort": "Turner, Mark",
+			"bio": "Australian scholar of development and public administration in Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "r-j-may",
+			"name": "R. J. May",
+			"sort": "May, R. J.",
+			"bio": "Australian political scientist at the Australian National University, who wrote on the Philippines and the Moro movements.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "lulu-respall-turner",
+			"name": "Lulu Respall Turner",
+			"sort": "Turner, Lulu Respall",
+			"bio": "Co-editor of the 1992 collection on Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "munap-hairulla",
+			"name": "Munap H. Hairulla",
+			"sort": "Hairulla, Munap H.",
+			"bio": "Tausug scholar who transcribed and translated the Basilan kitabs with Samuel K. Tan.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "frank-lynch",
+			"name": "Frank Lynch",
+			"sort": "Lynch, Frank",
+			"bio": "American Jesuit anthropologist at the Ateneo de Manila, founder of its Institute of Philippine Culture.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist",
+				"Jesuit"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "melvin-mednick",
+			"name": "Melvin Mednick",
+			"sort": "Mednick, Melvin",
+			"bio": "American anthropologist whose University of Chicago dissertation was the first full study of Maranao society.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "carlton-riemer",
+			"name": "Carlton L. Riemer",
+			"sort": "Riemer, Carlton L.",
+			"bio": "Writer at the Dansalan Research Center of Dansalan College, Marawi City.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "roy-hamilton",
+			"name": "Roy W. Hamilton",
+			"sort": "Hamilton, Roy W.",
+			"bio": "Curator of Asian and Pacific collections at the UCLA Fowler Museum.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"curator",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jose-tenorio",
+			"name": "José Tenorio (Sigayan)",
+			"sort": "Tenorio, José",
+			"bio": "Teduray writer, also called Sigayan, who set down his people’s customs for a Jesuit missionary; they were printed in Manila in 1892.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "robert-mcamis",
+			"name": "Robert D. McAmis",
+			"sort": "McAmis, Robert D.",
+			"bio": "American scholar of Islam in Southeast Asia, who worked with Peter Gowing in Marawi City.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"scholar",
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "kemp-pallesen",
+			"name": "A. Kemp Pallesen",
+			"sort": "Pallesen, A. Kemp",
+			"bio": "Linguist of the Sama languages of Sulu, whose study of them was his doctoral thesis at Berkeley.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"linguist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "bennet-gozo",
+			"name": "Bennet G. Gozo",
+			"sort": "Gozo, Bennet G.",
+			"bio": "Compiler of the Bangsamoro bibliography at MSU–Iligan Institute of Technology.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "felisa-orellana",
+			"name": "Felisa S. Orellana",
+			"sort": "Orellana, Felisa S.",
+			"bio": "Co-compiler of the Bangsamoro bibliography at MSU–Iligan Institute of Technology.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jose-torres-jr",
+			"name": "Jose Torres Jr.",
+			"sort": "Torres, Jose, Jr.",
+			"bio": "Filipino journalist who was held by the Abu Sayyaf in 2000.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"journalist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "roberto-aventajado",
+			"name": "Roberto N. Aventajado",
+			"sort": "Aventajado, Roberto N.",
+			"bio": "The government’s negotiator with the Abu Sayyaf during the 2000 hostage crisis.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"negotiator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "lloyd-van-vactor",
+			"name": "Lloyd Van Vactor",
+			"sort": "Van Vactor, Lloyd",
+			"bio": "American missionary in Lanao, held by kidnappers for twenty days.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"teacher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "lindy-washburn",
+			"name": "Lindy Washburn",
+			"sort": "Washburn, Lindy",
+			"bio": "American journalist, co-author of Lloyd Van Vactor’s account.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"journalist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "rizal-buendia",
+			"name": "Rizal G. Buendia",
+			"sort": "Buendia, Rizal G.",
+			"bio": "Filipino political scientist who has written on ethnicity, autonomy and federalism in the Philippines and Indonesia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jamil-maidan-flores",
+			"name": "Jamil Maidan Flores",
+			"sort": "Flores, Jamil Maidan",
+			"bio": "Writer based in Jakarta, whose history of Indonesia’s mediation in Mindanao was published by Indonesia’s foreign ministry.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "pacifico-agabin",
+			"name": "Pacifico A. Agabin",
+			"sort": "Agabin, Pacifico A.",
+			"bio": "Constitutional lawyer and former dean of the University of the Philippines College of Law.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "merlin-magallona",
+			"name": "Merlin M. Magallona",
+			"sort": "Magallona, Merlin M.",
+			"bio": "Scholar of international law and former dean of the University of the Philippines College of Law.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "vicente-mendoza",
+			"name": "Vicente V. Mendoza",
+			"sort": "Mendoza, Vicente V.",
+			"bio": "Retired justice of the Supreme Court of the Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"judge"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "sukarno-tanggol",
+			"name": "Sukarno D. Tanggol",
+			"sort": "Tanggol, Sukarno D.",
+			"bio": "Political scientist at MSU–Iligan Institute of Technology, who has written on autonomy for the Bangsamoro.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "arthur-casanova",
+			"name": "Arthur P. Casanova",
+			"sort": "Casanova, Arthur P.",
+			"bio": "Playwright and teacher of theatre, long with the Sining Kambayoka of Mindanao State University in Marawi City.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"playwright",
+				"editor"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "ibrahim-jubaira",
+			"name": "Ibrahim A. Jubaira",
+			"sort": "Jubaira, Ibrahim A.",
+			"bio": "Muslim Filipino writer of short stories in English about life in the southern Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"short story writer"
+			],
+			"local": "bangsamoro",
 			"photo": null,
 			"links": []
 		}

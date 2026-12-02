@@ -30,7 +30,7 @@ import { PageHero, type HeroPhoto } from './page-hero'
    each place's own page carries one. The filters live
    in the address bar too, so a filtered view can be linked.
 
-   All in the browser: 104 places are a few kilobytes of rows, and
+   All in the browser: 131 places are a few kilobytes of rows, and
    filtering them on every keystroke needs no server.
    ============================================================ */
 

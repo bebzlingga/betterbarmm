@@ -122,7 +122,7 @@ export const workspaces: Workspace[] = [
 		href: 'https://travel.betterbarmm.com',
 		blurb:
 			'Beaches, islands, lakes, mosques and heritage sites to browse like stays, with what to do and eat, where to sleep, how to get there and an honest account of the security picture in each area.',
-		measure: '104 places, seven areas',
+		measure: '131 places, seven areas',
 		// The only workspace here that is written rather than captured, and its
 		// pages say so: everything else on this index promises a record traced to
 		// the body that published it, and this one cannot make that promise.

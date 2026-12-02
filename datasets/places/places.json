@@ -1,6 +1,6 @@
 {
  "name": "Places of the Bangsamoro",
- "generatedAt": "2026-10-17",
+ "generatedAt": "2026-12-02",
  "note": "Places worth the journey in BARMM: the travel guide’s own 21, and more each traced to its sources. Photos are Wikimedia Commons files, or English Wikipedia files where a building cannot go to Commons, under free licences; Philippine government works; and, where neither exists, a photographer's or publisher's own photograph used with credit and a link to its source (licence 'All rights reserved').",
  "items": [
   {
@@ -8745,7 +8745,914 @@
     }
    ],
    "eat": []
+  },
+  {
+   "slug": "sumpitan-falls",
+   "name": "Sumpitan Falls",
+   "also_known_as": [],
+   "kind": "falls",
+   "area": "lanao-del-sur",
+   "municipality": "Balindong",
+   "summary": "A waterfall of 7 levels in Balindong, reached on a rugged trail about an hour from the town hall.",
+   "detail": [
+    "Sumpitan Falls drops in 7 levels, from 5 to 40 feet high, with a natural swimming pool. The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists it among the tourist spots of Lanao del Sur and describes the way in as heavy, rugged terrain about 3 km from the national highway.",
+    "A trekking guide puts the walk from the Balindong municipal hall at about an hour, and says the falls offer a cold spring as well as a trek. PhilAtlas lists it among the waterfalls of BARMM."
+   ],
+   "before_you_go": [
+    "Hire a local guide: the trail is rugged. The provincial tourism office can help arrange one."
+   ],
+   "getting_there": "About an hour on foot from the Balindong municipal hall, about 3 km off the national highway.",
+   "best_time": null,
+   "colors": [
+    "#2f5d3a",
+    "#7fa88a",
+    "#d9e2d6"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://phtraveldestinations.blogspot.com/2020/08/sumpitan-falls-lanao-del-sur.html",
+    "https://www.philatlas.com/lists/physical/waterfalls-barmm.html"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Swim in the pools below the falls",
+     "detail": "The falls come down in 7 levels with a natural swimming pool.",
+     "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+    },
+    {
+     "title": "Trek in from the town hall",
+     "detail": "The walk from the Balindong municipal hall takes about an hour.",
+     "source": "https://phtraveldestinations.blogspot.com/2020/08/sumpitan-falls-lanao-del-sur.html"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "selangan-island",
+   "name": "Selangan Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "lanao-del-sur",
+   "municipality": "Balindong",
+   "summary": "An island in Balindong where local families go for picnics and get-togethers.",
+   "detail": [
+    "A guide to Balindong, a town on the western shore of Lake Lanao, calls Selangan Island a pristine nature getaway best for picnics, visited regularly by locals for family get-togethers. The same town has Sumpitan Falls, and its lanzones are picked through the Buwaan season."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": "The Buwaan season, when Balindong picks its lanzones and offers them to visiting friends and relatives.",
+   "colors": [
+    "#2d6a73",
+    "#6fa58a",
+    "#dfe7df"
+   ],
+   "sources": [
+    "https://phtraveldestinations.blogspot.com/2020/08/sumpitan-falls-lanao-del-sur.html",
+    "https://en.wikipedia.org/wiki/Balindong"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "kanapnapan-falls",
+   "name": "Kanapnapan Falls",
+   "also_known_as": [],
+   "kind": "falls",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "summary": "A tall waterfall in the middle of a 400-hectare forest reserve, listed under Marawi.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, describes Kanapnapan Falls as standing in the heart of a 400 ha forest reservation at a height of 400 feet, its spray forming rainbows over the forest. It lists the falls under Marawi City, as PhilAtlas does."
+   ],
+   "before_you_go": [
+    "Ask in Marawi before going: the sources give no current access details."
+   ],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#234d32",
+    "#7a9e7e",
+    "#cfe0d8"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.philatlas.com/lists/physical/waterfalls-barmm.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "iga-bai-falls",
+   "name": "Iga-Bai Waterfalls",
+   "also_known_as": [],
+   "kind": "falls",
+   "area": "lanao-del-sur",
+   "municipality": "Balabagan",
+   "summary": "Small streams of mineral water breaking out of a boulder, about a mile west of Barangay Iga-Bai.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Iga-Bai Waterfalls among the tourist spots of Lanao del Sur. It places them in Balabagan, about a mile west of the growth centre of Barangay Iga-Bai (Igabay), where tiny streams of mineral water gush from breaks in a hill-sized boulder, shrouded by brush and tall trees."
+   ],
+   "before_you_go": [],
+   "getting_there": "About a mile west of the centre of Barangay Igabay, Balabagan.",
+   "best_time": null,
+   "colors": [
+    "#3a6b4a",
+    "#8fae8a",
+    "#d8d2bf"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "barurao-springs",
+   "name": "Barurao Springs",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "lanao-del-sur",
+   "municipality": "Balabagan",
+   "summary": "A clear spring pool in Balabagan, fed from many outlets beneath it, 300 m off the national highway.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Barurao Springs among the tourist spots of Lanao del Sur. It places them in Balabagan about 300 m west of the national highway, where crystalline water rises briskly from many outlets of different sizes underneath the pool."
+   ],
+   "before_you_go": [],
+   "getting_there": "In Balabagan, about 300 m west of the national highway.",
+   "best_time": null,
+   "colors": [
+    "#2f7a7a",
+    "#9fd0cf",
+    "#5a7a4a"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Swim in the spring pool",
+     "detail": "Clear water rises into the pool from many outlets beneath it.",
+     "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "mabul-beach",
+   "name": "Mabul Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "lanao-del-sur",
+   "municipality": "Malabang",
+   "summary": "A sandy beach about a mile long on the Malabang coast, good for fishing and sailing.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Mabul Beach in Malabang among the tourist spots of Lanao del Sur: a mile-long sandy beach washed by dark blue sea, which it calls perfect for fishing and sailing. Malabang, on Illana Bay, also has the José Abad Santos memorial."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1f4f7a",
+    "#7fa8c9",
+    "#e3d3a8"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "lake-uyaan",
+   "name": "Lake Uyaan",
+   "also_known_as": [
+    "Uyaan Lake"
+   ],
+   "kind": "lake",
+   "area": "lanao-del-sur",
+   "municipality": "Madamba",
+   "summary": "A 36-hectare lake in Madamba, studied by MSU for what it gives the people around it.",
+   "detail": [
+    "PhilAtlas lists Lake Uyaan in Madamba among the lakes of BARMM, at 36.13 ha. Uyaan Proper is also a barangay of Madamba.",
+    "Researchers from Mindanao State University in Marawi presented a study of the lake at the 2025 World Lake Conference. Most of the people they interviewed were young, long-time residents living near the lakeshore, and most saw the lake's regulating services, among them water purification and climate moderation, as moderately degraded."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#2d6a73",
+    "#8cb8a8",
+    "#dfe7df"
+   ],
+   "sources": [
+    "https://www.philatlas.com/lists/physical/lakes-barmm.html",
+    "https://world-lakes-2025.p.asnevents.com.au/days/2025-07-23/abstract/122516",
+    "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/madamba/uyaan-proper.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "binaan-falls",
+   "name": "Binaan Falls",
+   "also_known_as": [
+    "B'naan Falls"
+   ],
+   "kind": "falls",
+   "area": "maguindanao-del-norte",
+   "municipality": "Buldon",
+   "summary": "A waterfall over jagged rock in Barangay Karim, about 3.5 km south of the Buldon town hall.",
+   "detail": [
+    "Binaan Falls, also written B'naan, pours over jagged rock in the forest of Barangay Karim, Buldon, about 3.5 km south of the municipal hall. The jump-off is at Sitio Tala-o. The local government has been promoting it for ecotourism, and work is under way on access and facilities for visitors.",
+    "PhilAtlas lists it among the waterfalls of BARMM."
+   ],
+   "before_you_go": [
+    "Public transport is limited: coordinate with locals or a guide.",
+    "Road conditions vary with the weather; a private vehicle is recommended."
+   ],
+   "getting_there": "From Cotabato City, a van or bus bound for Parang or Matanog to the Buldon junction, then a habal-habal to Barangay Karim and on to Sitio Tala-o, where the trail begins.",
+   "best_time": null,
+   "colors": [
+    "#2f5d3a",
+    "#6b8f3e",
+    "#d9e4dc"
+   ],
+   "sources": [
+    "https://vismin.ph/2025/di-tika-biyaan-sa-binaan-falls/",
+    "https://www.philatlas.com/lists/physical/waterfalls-barmm.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "kiga-falls",
+   "name": "Kiga Falls",
+   "also_known_as": [],
+   "kind": "falls",
+   "area": "maguindanao-del-norte",
+   "municipality": "Upi",
+   "summary": "One of 3 mountain falls of Upi, with Sapala and Tabuan, where cool clear water comes down off the mountain.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Kiga Falls, Sapala Falls and Tabuan Falls in Upi together among the tourist spots of Maguindanao: cool, clear water gushing down from the top of the mountain, in preserved surroundings it also calls ideal for spiritual upliftment. PhilAtlas lists all 3 in Upi, as well as Ranao Pilayan Falls."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#2f5d3a",
+    "#7fa88a",
+    "#d9e2d6"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.philatlas.com/lists/physical/waterfalls-barmm.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "lake-balut",
+   "name": "Lake Balut",
+   "also_known_as": [
+    "Balut Lake"
+   ],
+   "kind": "lake",
+   "area": "maguindanao-del-norte",
+   "municipality": "Sultan Mastura",
+   "summary": "A small lake about 2 km off the Cotabato–Malabang highway, with tilapia and catfish of its own.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Lake Balut among the tourist spots of Maguindanao: about 2 km from the Cotabato–Malabang national highway, with naturally grown tilapia, catfish and other freshwater fish. It gives the area as 11 ha and places it in Sultan Kudarat; PhilAtlas places Balut Lake in Sultan Mastura, at 5.83 ha."
+   ],
+   "before_you_go": [],
+   "getting_there": "About 2 km from the Cotabato–Malabang national highway.",
+   "best_time": null,
+   "colors": [
+    "#3a6b5a",
+    "#8fb8a0",
+    "#d8e2d0"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.philatlas.com/lists/physical/lakes-barmm.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "limpongo-hot-spring",
+   "name": "Limpongo Hot Spring",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "maguindanao-del-sur",
+   "municipality": "Datu Hoffer Ampatuan",
+   "summary": "A warm spring that the 2016 Bangsamoro plan describes as a soak for city and upland people alike.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Limpongo Hotspring among the tourist spots of Maguindanao: warm water from the spring offers relaxation to people from Cotabato City and the hinterlands. The plan lists it under Shariff Aguak; Barangay Limpongo, where the Teduray women's crafts are made, is in neighbouring Datu Hoffer Ampatuan."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#7a8c5a",
+    "#d9cfae",
+    "#4a7a8c"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.philatlas.com/mindanao/barmm/maguindanao/datu-hoffer-ampatuan.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "langgas-island",
+   "name": "Langgas Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "basilan",
+   "municipality": "Maluso",
+   "summary": "An island off Maluso with a pinkish shore of crushed red coral, Basilan's budget swim.",
+   "detail": [
+    "Langgas Island has a pinkish-sand shore, coloured by crushed red coral in the sand. A travel guide to Basilan compares it to the Great Santa Cruz Island off Zamboanga City and calls it a popular swim among locals, accessible and budget-friendly."
+   ],
+   "before_you_go": [
+    "Secure a permit at Maluso Port before taking a boat across."
+   ],
+   "getting_there": "From Isabela City, a tricycle to the Maluso terminal and a van to Tabuh; walk to Maluso Port, secure a permit and take a boat to the island.",
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#8fd0d6",
+    "#e8c9b8"
+   ],
+   "sources": [
+    "https://www.taraletsanywhere.com/travel-guide-basilan"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "tinuse-island",
+   "name": "Tinuse Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "basilan",
+   "municipality": "Sumisip",
+   "summary": "One of the best beaches in Basilan, 5 minutes by boat from the Sumisip mainland.",
+   "detail": [
+    "A travel guide to Basilan ranks Tinuse, with Malamawi White Beach and Hami Beach, among the best beaches on the island, and puts it 5 minutes by boat from the mainland in Sumisip."
+   ],
+   "before_you_go": [],
+   "getting_there": "5 minutes by boat from the mainland at Sumisip.",
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#7fc8d6",
+    "#e3d3a8"
+   ],
+   "sources": [
+    "https://www.taraletsanywhere.com/travel-guide-basilan"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "tabawan-island",
+   "name": "Tabawan Island",
+   "also_known_as": [],
+   "kind": "heritage",
+   "area": "tawi-tawi",
+   "municipality": "South Ubian",
+   "summary": "A Sama island in South Ubian that still keeps rituals older than Islam, and honours its dead on Bumbun.",
+   "detail": [
+    "Tabawan is an island of South Ubian whose Sama people are perhaps the only Sama group still practising pre-Islamic rituals. A photo exhibit of those rituals by Paul Quiambao, who lived on the island for 2 months, was shown at the Bangsamoro Museum in Cotabato City in December 2020.",
+    "On the day of the Pagkamboan, families cross by boat to Bumbun, the graveyard island, to replenish the graves with sand and wash the sunduk grave markers with water from a coconut shell, then bring trays of food, dulang, to the house of the ancestors, where elders pray in Central Sama and Arabic before everyone feasts. A local ordinance passed unanimously on 16 November 2020 lists the island's heritage to be safeguarded, among it the langgal, Kuta Tabawan fort, the Bohe Deya forest well, Bumbun, sunduk carving, Tabawan mat weaving and the igal Tabawan dance."
+   ],
+   "before_you_go": [
+    "The Pagkamboan is a rite for the dead: ask before photographing graves or people praying."
+   ],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#4e92c5",
+    "#141723",
+    "#3f525d",
+    "#89b9da"
+   ],
+   "sources": [
+    "https://bangsamoro.gov.ph/news/latest-news/photo-exhibit-features-samas-traditional-rituals-in-tabawan-island/",
+    "https://tribune.net.ph/2024/09/09/honoring-the-dead-and-spirits-of-ancestors-in-tabawan"
+   ],
+   "images": [
+    {
+     "url": "/places/tabawan-island__1.jpg",
+     "page": "https://tribune.net.ph/2024/09/09/honoring-the-dead-and-spirits-of-ancestors-in-tabawan",
+     "author": "Roel Hoang Manipon (Daily Tribune)",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1600,
+     "height": 901,
+     "caption": "Boats crowding the shore of Bumbun, Tabawan's graveyard island, on the day of the Pagkamboan.",
+     "tone": [
+      215,
+      0.62
+     ]
+    }
+   ],
+   "do": [
+    {
+     "title": "Join the feast after the Pagkamboan",
+     "detail": "After the prayers, families take the food home and anyone passing is invited to eat.",
+     "source": "https://tribune.net.ph/2024/09/09/honoring-the-dead-and-spirits-of-ancestors-in-tabawan"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "manuk-mangkaw-island",
+   "name": "Manuk Mangkaw Island",
+   "also_known_as": [
+    "Manuk Manka",
+    "Mangkaw"
+   ],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Simunul",
+   "summary": "Simunul's second island, 3.5 km south of it, named for an old tree shaped like a hen.",
+   "detail": [
+    "Simunul is made up of 2 islands: Simunul itself and Manuk Mangkaw, 3.5 km to the south, which holds the barangays of Timundon, Manuk Mangkaw and Luuk Datan. The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists it among the tourist spots of Tawi-Tawi and says it takes its name from the branches of an ancient tree that form the image of a hen."
+   ],
+   "before_you_go": [],
+   "getting_there": "3.5 km south of Simunul Island, on the boat route from Bongao.",
+   "best_time": null,
+   "colors": [
+    "#eadecb",
+    "#908d87",
+    "#706f6a",
+    "#c6bcab"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Simunul",
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Philippine_Island_-_Tawieawi_Group_-_NARA_-_68156094.jpg/1280px-Philippine_Island_-_Tawieawi_Group_-_NARA_-_68156094.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippine_Island_-_Tawieawi_Group_-_NARA_-_68156094.jpg",
+     "author": "Unknown US military photographer (US National Archives)",
+     "license": "Public domain",
+     "license_url": null,
+     "width": 6895,
+     "height": 5360,
+     "caption": "Manuk Manka Island from the air in 1935, a long low wooded island fringed with white beach, on a US survey print.",
+     "tone": [
+      35,
+      0.19
+     ]
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "andulinang-island",
+   "name": "Andulinang Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Sitangkai",
+   "summary": "A 2-hectare island on the Andulinang Reef, one of the last of the Sulu Archipelago before Malaysia.",
+   "detail": [
+    "Andulinang Island in Sitangkai is one of the last islands of the Sulu Archipelago before the Philippine–Malaysian border, next to Panguan Island and Mardanas Island. The photographer who mapped it with the Philippine Marines in 2017 describes it as a 2 ha island, the larger of 2 on the Andulinang Reef in the Celebes Sea."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#93b2d4",
+    "#413435",
+    "#bfd4e2",
+    "#68738a"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Andulinang_Island",
+    "https://commons.wikimedia.org/wiki/File:Andulinang_Island.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Andulinang_Island.jpg/1280px-Andulinang_Island.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Andulinang_Island.jpg",
+     "author": "Ervin Malicdem",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4032,
+     "height": 3024,
+     "caption": "Andulinang Island at sunset: a red-earth bluff with coconut palms and a house above calm blue water.",
+     "tone": [
+      215,
+      0.32
+     ]
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "biraddali-falls",
+   "name": "Biraddali Falls",
+   "also_known_as": [],
+   "kind": "falls",
+   "area": "tawi-tawi",
+   "municipality": "Languyan",
+   "summary": "A forest waterfall in Languyan on Tawi-Tawi Island, falling over rock into a dark, still pool.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Biraddali Water Falls among the tourist spots of Tawi-Tawi, where cool, clear water gushes down from the top of the mountain. PhilAtlas places it in Languyan."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#2d2d1c",
+    "#8d8249",
+    "#c4ba6e",
+    "#575231"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.philatlas.com/lists/physical/waterfalls-barmm.html",
+    "https://commons.wikimedia.org/wiki/File:Biraddali_Falls,_Languyan,_Tawi-Tawi.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Biraddali_Falls%2C_Languyan%2C_Tawi-Tawi.jpg/1280px-Biraddali_Falls%2C_Languyan%2C_Tawi-Tawi.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Biraddali_Falls,_Languyan,_Tawi-Tawi.jpg",
+     "author": "DMuksan",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3000,
+     "height": 4000,
+     "caption": "Biraddali Falls running in white threads down a rock face into a still forest pool, a visitor standing at its edge.",
+     "tone": [
+      55,
+      0.48
+     ]
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "tangu-beach",
+   "name": "Tangu Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "tawi-tawi",
+   "municipality": "Panglima Sugala",
+   "summary": "An island beach known as the Paradise Beach of Panglima Sugala.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Tangu Beach among the tourist spots of Tawi-Tawi: an island beach also known as the Paradise Beach of Panglima Sugala."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#7fc8d6",
+    "#e8dcc0"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "tai-tai-beach",
+   "name": "Tai-Tai Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "tawi-tawi",
+   "municipality": "Simunul",
+   "summary": "A clear-water sand beach on the west side of Simunul Island.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, lists Tai-Tai Beach among the tourist spots of Tawi-Tawi, calling it one of the best beaches, with a crystalline shoreline and sand, on the west side of Simunul Island. Simunul has 6 beaches in all."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#8fd6d6",
+    "#ece0c0"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "marlboro-beach",
+   "name": "Marlboro Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "tawi-tawi",
+   "municipality": "Mapun",
+   "summary": "The most popular sandy beach on Mapun, the far island of Tawi-Tawi near Sabah and Palawan.",
+   "detail": [
+    "The Development Plan for the Bangsamoro, prepared with JICA in 2016, names Marlboro Beach as the most popular sandy beach in Mapun, Mapun lies in the Sulu Sea at the south-western edge of the country, very close to Sabah and Palawan."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1f5f8b",
+    "#7fc8d6",
+    "#e3d3a8"
+   ],
+   "sources": [
+    "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf",
+    "https://en.wikipedia.org/wiki/Mapun"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "papa-bull-simunul",
+   "name": "Papa Bull",
+   "also_known_as": [
+    "Papa Bulls"
+   ],
+   "kind": "nature",
+   "area": "tawi-tawi",
+   "municipality": "Simunul",
+   "summary": "A park in the interior of Simunul built around a giant saltwater crocodile kept there.",
+   "detail": [
+    "Inland on Simunul Island lives Papa Bull, a large saltwater crocodile with a park built in his name; feeding time draws the most visitors. A 2022 MindaNews writer who toured Tawi-Tawi called him the largest crocodile in captivity, and a photographer who saw him in Simunul in 2017 gives his length as 16 feet 11 inches.",
+    "Simunul also has a natural freshwater pool in the interior of the island, popular with locals for picnics."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#131910",
+    "#718856",
+    "#a5d889",
+    "#493629"
+   ],
+   "sources": [
+    "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi",
+    "https://mindanews.com/top-stories/2022/06/tawi-tawi-a-destination-you-must-choose-to-see/",
+    "https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_in_Tawi-Tawi.jpg"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Crocodylus_porosus_in_Tawi-Tawi.jpg/1280px-Crocodylus_porosus_in_Tawi-Tawi.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_in_Tawi-Tawi.jpg",
+     "author": "Rashwahiddan",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 2458,
+     "height": 1783,
+     "caption": "The great saltwater crocodile of Simunul lying in a dark mangrove pool, its back just above the water.",
+     "tone": [
+      105,
+      0.76
+     ]
+    }
+   ],
+   "do": [
+    {
+     "title": "Come at feeding time",
+     "detail": "The crocodile draws the most visitors at feeding time.",
+     "source": "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi"
+    },
+    {
+     "title": "Swim in the freshwater pool",
+     "detail": "A natural freshwater pool in the island's interior is a popular picnic spot.",
+     "source": "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "puracay-beach",
+   "name": "Puracay",
+   "also_known_as": [
+    "Puracay Beach"
+   ],
+   "kind": "beach",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Blah T. Sinsuat",
+   "summary": "A long white-sand beach in Barangay Pura, the best-known stop on the Datu Blah Sinsuat coast.",
+   "detail": [
+    "Puracay, a white-sand beach in Barangay Pura, is named by the Manila Bulletin as one of the top attractions of Datu Blah T. Sinsuat, the seaside town carved out of Upi in 2009. The P106-million Matuber Bridge, opened in April 2021, was expected to bring it more visitors; the Bangsamoro government said the town is rich in aquatic resources and white beaches.",
+    "The town is known for scenic beaches that people from Cotabato City crowd on days off. Its residents guard the town's waters against illegal fishing through volunteer beachfront ranger teams, and sports anglers from Cotabato City have been coming for troll and bait fishing since 2020."
+   ],
+   "before_you_go": [],
+   "getting_there": "In Barangay Pura, Datu Blah T. Sinsuat.",
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#7fc8d6",
+    "#ece0c0"
+   ],
+   "sources": [
+    "https://mb.com.ph/2021/04/14/p106-million-bridge-to-boost-eco-tourism-in-barmms-coastal-municipalities/",
+    "https://www.philstar.com/nation/2023/09/09/2295084/coc-filing-seaside-town-most-peaceful-maguindanao-del-norte",
+    "https://www.philstar.com/nation/2023/11/05/2309147/maguindanao-del-norte-seaside-towns-once-abused-territorial-seas-now-fully-protected"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Watch for dolphins and whale sharks",
+     "detail": "The Moro Gulf off the town offers dolphin and whale shark watching.",
+     "source": "https://mb.com.ph/2021/04/14/p106-million-bridge-to-boost-eco-tourism-in-barmms-coastal-municipalities/"
+    },
+    {
+     "title": "Go troll and bait fishing",
+     "detail": "Sports anglers from Cotabato City have fished these protected waters since 2020.",
+     "source": "https://www.philstar.com/nation/2023/11/05/2309147/maguindanao-del-norte-seaside-towns-once-abused-territorial-seas-now-fully-protected"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "lapaken-white-beach",
+   "name": "Lapaken White Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Blah T. Sinsuat",
+   "summary": "A quiet white-sand beach with calm, clear water in Barangay Lapaken, Datu Blah Sinsuat.",
+   "detail": [
+    "Lapaken White Beach in Barangay Lapaken, Datu Blah T. Sinsuat, has white sand, clear water and calm, gentle waves for swimming and wading. The area around it is still largely undeveloped, and the beach is described as clean and family-friendly."
+   ],
+   "before_you_go": [
+    "The last stretches of road may be unpaved or rough: a vehicle with good clearance helps, and a local guide is advisable."
+   ],
+   "getting_there": "From Cotabato City, drive or take a bus or van to Barangay Lapaken in Datu Blah T. Sinsuat, then follow the barangay roads towards Tulugon; a tricycle, habal-habal or boat may be needed for the last part.",
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#8fd6d6",
+    "#ece0c0"
+   ],
+   "sources": [
+    "https://vismin.ph/?p=36706"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Swim in the calm water",
+     "detail": "The calm water and gentle waves suit swimming and wading.",
+     "source": "https://vismin.ph/?p=36706"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "kaban-kaban-cave",
+   "name": "Kaban-Kaban Cave",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "tawi-tawi",
+   "municipality": "Sibutu",
+   "summary": "A very deep, cold natural pool inside a cave on Sibutu, its floor too far down to see.",
+   "detail": [
+    "Kaban-Kaban Cave on Sibutu holds a natural pool so deep its floor cannot be seen. A travel blogger who swam there in 2016 found it eerie until he jumped in, and remembered the cold water."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1d2b2a",
+    "#3f6a5a",
+    "#9fb8b0"
+   ],
+   "sources": [
+    "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Swim in the cave pool",
+     "detail": "The pool is deep and cold, with a floor too far down to see.",
+     "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "sikulan-kallo-sanctuary",
+   "name": "Sikulan Kallo Wildlife Sanctuary",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "tawi-tawi",
+   "municipality": "Sibutu",
+   "summary": "2 small wooded islets off Sibutu that are home to egrets, the sikulan kallo.",
+   "detail": [
+    "Off the coast of Sibutu lie lonely islets made lively by egrets, which the Sama of Sibutu call sikulan kallo. A travel blogger who toured the municipality in 2016 lists the islets as a wildlife sanctuary."
+   ],
+   "before_you_go": [],
+   "getting_there": "Off the coast of Sibutu, by boat.",
+   "best_time": null,
+   "colors": [
+    "#2f5d3a",
+    "#7a9e7e",
+    "#e8eef2"
+   ],
+   "sources": [
+    "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Watch the egrets",
+     "detail": "The islets are home to egrets, locally called sikulan kallo.",
+     "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "ungus-tahah-beach",
+   "name": "Ungus Tahah Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "tawi-tawi",
+   "municipality": "Sibutu",
+   "summary": "A long, empty white-sand beach on Sibutu; ungus tahah means long beach in Sinama.",
+   "detail": [
+    "In Sinama, ungus tahah means long beach. It is one of the many white-sand beaches of Sibutu that a travel blogger found, in 2016, free of crowds and commercial development."
+   ],
+   "before_you_go": [],
+   "getting_there": null,
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#8fd6d6",
+    "#f0ebe0"
+   ],
+   "sources": [
+    "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "tahing-beach",
+   "name": "Tahing Beach",
+   "also_known_as": [],
+   "kind": "beach",
+   "area": "tawi-tawi",
+   "municipality": "Sibutu",
+   "summary": "A beach in Barangay Ambutong Sapal that is also where Sibutu builds its boats.",
+   "detail": [
+    "Tahing Beach in Barangay Ambutong Sapal, Sibutu, is a beach and a boat-building yard at once. Boat-building and seaweed farming are among the big industries of Sibutu, whose people are known as boat builders."
+   ],
+   "before_you_go": [],
+   "getting_there": "In Barangay Ambutong Sapal, Sibutu.",
+   "best_time": null,
+   "colors": [
+    "#1f6f8b",
+    "#7fc8d6",
+    "#ece0c0",
+    "#5a6b3a"
+   ],
+   "sources": [
+    "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html",
+    "https://en.wikipedia.org/wiki/Sibutu"
+   ],
+   "images": [],
+   "do": [
+    {
+     "title": "Watch the boat builders",
+     "detail": "The beach is also a boat-building zone.",
+     "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+    }
+   ],
+   "eat": []
   }
  ],
- "notes": "104 places: the 21 from places.ts (summary, detail and before_you_go first copied from it; kind, sources, images, getting_there and best_time added) and 83 traced to sources since. Where a source corrected a guide line, the line was changed here and in places.ts together. Sulu is excluded throughout.\n\nSecurity: the UK FCDO advice (gov.uk, updated 15 July 2026) advises against all travel to western and central Mindanao and the Sulu archipelago, which covers all of BARMM. No entry carries it in before_you_go: the place pages leave security warnings out (user decision), and the area guides state the security picture area by area. The US State Department advisory page refused plain fetches (HTTP 403) and is not used.\n\nSettled since: the Cotabato Grand Mosque is the second-largest in the Philippines, after the rebuilt Marawi Grand Mosque (15,000 capacity against 20,000), and the guide now says so; Bud Bongao is given by its 317 m view deck (Wikipedia) rather than 314 m; the Simunul pillars are dated to the 17th century (National Museum), not to 1380. Still open: the guide puts Kawayan Torogan in Marantao; the 2018 PRECUP registry puts it in Pompongan-a-Marantao, a barangay of Marawi City, and the matter is unsettled. It dates Tamontaka Church to the 1870s; Wikipedia says 1872, moved to its present site in 1879, and rebuilt after the 1976 earthquake.\n\nMunicipality notes: Malamawi Island is in Isabela City (Region IX), as places.ts itself says. Basilan National Park is listed under Lamitan, but the park spans Isabela City, Lamitan, Tipo-Tipo and Sumisip. Fort Pikit is listed under Malidegao (SGA, created 2024).\n\nNo usable photo yet, so the entry has none: Lake Butig, Pantuwaraya Lake National Park, Maradugao River, José Abad Santos execution site, Hashim and Mimbantas burial site, Maluso River, Bual Spring, Mado Hot Spring National Park, Kumalarang River, Punta Matangal, Takumi Butai Memorial Shrine, Salikata National Park, Rungkunan National Park. Photos rejected in the October 2026 pass: a TV frame of Bubuludtua with news banners over it (a cleaner frame was used instead); a waterfall on the Upi trails whose caption does not name it; the Maranao Collectibles founder weaving at an event venue rather than the centre; rafting photos not shown to be on the Maradugao; and the Commons photos of José Abad Santos markers, which are all in San Fernando, Pampanga, not Malabang.\n\nPhotos rejected: the Tugaya craft photos on Commons were taken at a trade fair at SM Megamall, not in Tugaya, and have no author. Liguasan Marsh from Mt. Akir Akir is 600px wide and taken from Cotabato province. Mount Makaturing's only photo has a named person as its subject. Sitangkai from Tumindao Channel has a navy machine gun filling the foreground. The Sitangkai water-taxi photo has a boatload of passengers as its subject. The Amaya Beach Resort photo shows a resort house, not Kusiong beach. Kutawato Cave 1 and 2 are small and uncategorised, so it cannot be confirmed they show Kutawato. Sights of Marawi (01) shows a smoke plume, not the ruins its caption describes. Nangi Upi 1 shows only a concrete road. Satellite images were left out. The Fort Pikit photos are public domain on Commons (NHCP) but carry an NHCP copyright watermark in the image.\n\nPlaces dropped for want of a text source beyond a Commons caption or a bare list entry: Biraddali Falls in Languyan (a Commons photo exists), Bongao public market and the Chinese Pier, Pahut beach, Sangay Siapo off Simunul (one blog only; it says the island is privately owned and being quarried for sand), Masjid Bacolod in Bacolod-Kalawi (its photo is used on Lake Lanao instead), the Marawi School of Living Traditions, the Balabagan spring, Rungkunan National Park, Mount Makaturing as its own entry, and the falls PhilAtlas lists by name only (Busay, Kanapnapan, Sifaran, Sumpitan, Rainbow). Kilantan and Bual springs, Boboguiron Falls and Mango Grove in Maguindanao del Sur are named in one Manila Times piece only. The SGA has only Fort Pikit; no other site there could be sourced.\n\nSources: MindaNews, the Tourism Promotions Board World Expo pages and travel.state.gov returned 403 to plain fetches and were not used. Mount Minandar's entry therefore rests only on Wikipedia. The Manila Times feature on Maguindanao del Sur (August 2026) was read through its Newswav copy. Colours are approximate dominant tones from 250px thumbnails of the first 1-2 photos."
+ "notes": "131 places: the 21 from places.ts (summary, detail and before_you_go first copied from it; kind, sources, images, getting_there and best_time added) and 110 traced to sources since. Where a source corrected a guide line, the line was changed here and in places.ts together. Sulu is excluded throughout.\n\nSecurity: the UK FCDO advice (gov.uk, updated 15 July 2026) advises against all travel to western and central Mindanao and the Sulu archipelago, which covers all of BARMM. No entry carries it in before_you_go: the place pages leave security warnings out (user decision), and the area guides state the security picture area by area. The US State Department advisory page refused plain fetches (HTTP 403) and is not used.\n\nSettled since: the Cotabato Grand Mosque is the second-largest in the Philippines, after the rebuilt Marawi Grand Mosque (15,000 capacity against 20,000), and the guide now says so; Bud Bongao is given by its 317 m view deck (Wikipedia) rather than 314 m; the Simunul pillars are dated to the 17th century (National Museum), not to 1380. Still open: the guide puts Kawayan Torogan in Marantao; the 2018 PRECUP registry puts it in Pompongan-a-Marantao, a barangay of Marawi City, and the matter is unsettled. It dates Tamontaka Church to the 1870s; Wikipedia says 1872, moved to its present site in 1879, and rebuilt after the 1976 earthquake.\n\nMunicipality notes: Malamawi Island is in Isabela City (Region IX), as places.ts itself says. Basilan National Park is listed under Lamitan, but the park spans Isabela City, Lamitan, Tipo-Tipo and Sumisip. Fort Pikit is listed under Malidegao (SGA, created 2024).\n\nNo usable photo yet, so the entry has none: Lake Butig, Pantuwaraya Lake National Park, Maradugao River, José Abad Santos execution site, Hashim and Mimbantas burial site, Maluso River, Bual Spring, Mado Hot Spring National Park, Kumalarang River, Punta Matangal, Takumi Butai Memorial Shrine, Salikata National Park, Rungkunan National Park. Photos rejected in the October 2026 pass: a TV frame of Bubuludtua with news banners over it (a cleaner frame was used instead); a waterfall on the Upi trails whose caption does not name it; the Maranao Collectibles founder weaving at an event venue rather than the centre; rafting photos not shown to be on the Maradugao; and the Commons photos of José Abad Santos markers, which are all in San Fernando, Pampanga, not Malabang.\n\nPhotos rejected: the Tugaya craft photos on Commons were taken at a trade fair at SM Megamall, not in Tugaya, and have no author. Liguasan Marsh from Mt. Akir Akir is 600px wide and taken from Cotabato province. Mount Makaturing's only photo has a named person as its subject. Sitangkai from Tumindao Channel has a navy machine gun filling the foreground. The Sitangkai water-taxi photo has a boatload of passengers as its subject. The Amaya Beach Resort photo shows a resort house, not Kusiong beach. Kutawato Cave 1 and 2 are small and uncategorised, so it cannot be confirmed they show Kutawato. Sights of Marawi (01) shows a smoke plume, not the ruins its caption describes. Nangi Upi 1 shows only a concrete road. Satellite images were left out. The Fort Pikit photos are public domain on Commons (NHCP) but carry an NHCP copyright watermark in the image.\n\nPlaces dropped for want of a text source beyond a Commons caption or a bare list entry: Biraddali Falls in Languyan (a Commons photo exists), Bongao public market and the Chinese Pier, Pahut beach, Sangay Siapo off Simunul (one blog only; it says the island is privately owned and being quarried for sand), Masjid Bacolod in Bacolod-Kalawi (its photo is used on Lake Lanao instead), the Marawi School of Living Traditions, the Balabagan spring, Rungkunan National Park, Mount Makaturing as its own entry, and the falls PhilAtlas lists by name only (Busay, Kanapnapan, Sifaran, Sumpitan, Rainbow). Kilantan and Bual springs, Boboguiron Falls and Mango Grove in Maguindanao del Sur are named in one Manila Times piece only. The SGA has only Fort Pikit; no other site there could be sourced.\n\nSources: MindaNews, the Tourism Promotions Board World Expo pages and travel.state.gov returned 403 to plain fetches and were not used. Mount Minandar's entry therefore rests only on Wikipedia. The Manila Times feature on Maguindanao del Sur (August 2026) was read through its Newswav copy. Colours are approximate dominant tones from 250px thumbnails of the first 1-2 photos.\n\nDecember 2026 pass, falls, beaches, islands and outdoor places (27 added): the Development Plan for the Bangsamoro (BTC, BDA and JICA, April 2016), whose annex on tourist spots describes each one, now gives a text source for Sumpitan, Kanapnapan and Biraddali Falls, so they are added; so are Iga-Bai Falls, Barurao Springs, Mabul Beach, Kiga Falls, Lake Balut, Limpongo Hot Spring, Manuk Mangkaw Island and the Tai-Tai, Tangu and Marlboro beaches from the same annex. The rest come from travel and news writing: Binaan Falls and Lapaken White Beach (VisMin.ph), Puracay (Manila Bulletin, Philstar), Langgas and Tinuse islands (Tara Lets Anywhere), Tabawan (BARMM, Daily Tribune), Papa Bull (SunStar, MindaNews), Lake Uyaan (PhilAtlas and an MSU study), Selangan Island, Andulinang Island, and 4 Sibutu places from a 2016 town-by-town blog. Where the annex's location column does not line up with its rows (Tumingay Lake, Punta Beach, Gusong Reef, Tahing-Tahing Beach, Sukarno Beach, Block 35 Falls), the place is left out; its Kaban-Kaban pool is not tied to the Kaban-Kaban Cave of Sibutu for the same reason. The annex's Sleeping Lady is Mount Ragang (MTIT), already listed. Still dropped as bare list entries: Boboguiron Falls, Lake Pitian and the other PhilAtlas-only lakes and falls (Barao, Busay, Sifaran, Sapala, Tabuan, Garlayan, Mahayahay), and Luksumbang Beach (a list mention and Commons captions). Not BARMM: Tabiawan, Busay and Balagtasan Falls, Lampinigan Island (Isabela City), Timpuok Lake and Tambuang Falls (Sulu). Photos rejected: the edmaration.com photos of Sibutu (title banners and a watermark across each), the VisMin.ph photos of Binaan and Lapaken (the site refuses image downloads), and the Manila Bulletin photo of Puracay (no longer served)."
 }

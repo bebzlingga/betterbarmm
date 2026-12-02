@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-01T12:16:50.330Z",
+ "generatedAt": "2026-12-02T14:36:23.859Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google News’s index of them and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -295,6 +295,12 @@
    "via": "Philstar",
    "title": "Defense's decision to put VP Sara Duterte on stand is desperate move — prosecution",
    "reason": "not about the region: the Vice President's trial, a Lanao del Sur representative quoted"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2350805/soccsksargen-cops-seize-266-loose-firearms-in-november-drive",
+   "via": "Inquirer",
+   "title": "Soccsksargen cops seize 266 loose firearms in November drive",
+   "reason": "not about the region: Soccsksargen (Region 12) police, not BARMM"
   }
  ],
  "weeks": [

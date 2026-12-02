@@ -1,7 +1,7 @@
 {
 	"name": "Books about the Bangsamoro",
 	"note": "Chosen by hand; records from Open Library and the publishers, covers from Open Library’s covers service, Amazon and the publishers (each cover says where), links as checked on the build date. Edit shelf.json, not this file.",
-	"built": "2026-12-01",
+	"built": "2026-12-02",
 	"books": [
 		{
 			"slug": "muslims-in-the-philippines",
@@ -10359,6 +10359,1795 @@
 				{
 					"label": "Amazon",
 					"url": "https://www.amazon.com/dp/9715429270"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "historia-de-mindanao-y-jolo",
+			"title": "Historia de las islas de Mindanao, Iolo y sus adyacentes",
+			"subtitle": null,
+			"authors": [
+				"francisco-combes"
+			],
+			"role": "author",
+			"publisher": "herederos-de-pablo-de-val",
+			"year": 1667,
+			"edition": "Retana’s edition, Madrid 1897 (the free copy)",
+			"pages": 567,
+			"isbn": null,
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "The Jesuit Francisco Combés’ history of Mindanao, Jolo and the islands around them, printed in Madrid in 1667: one of the earliest European accounts of the Maguindanao and Sulu sultanates, and of Spain’s wars and missions among them.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/historiademinda00retagoog"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL7848466W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "guerras-piraticas-de-filipinas",
+			"title": "Guerras piráticas de Filipinas",
+			"subtitle": "contra mindanaos y joloanos",
+			"authors": [
+				"vicente-barrantes"
+			],
+			"role": "author",
+			"publisher": "m-g-hernandez",
+			"year": 1878,
+			"edition": null,
+			"pages": 448,
+			"isbn": null,
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "Accounts of Spain’s “piratical wars” against the peoples of Mindanao and Jolo, corrected and annotated by Vicente Barrantes and printed in Madrid in 1878.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": {
+				"file": "guerras-piraticas-de-filipinas.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5811674-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/guerraspirticas00barrgoog"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3730790W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "historia-de-la-pirateria-malayo-mahometana",
+			"title": "Historia de la piratería malayo-mahometana en Mindanao, Joló y Borneo",
+			"subtitle": null,
+			"authors": [
+				"jose-montero-y-vidal"
+			],
+			"role": "author",
+			"publisher": "manuel-tello",
+			"year": 1888,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "Two volumes by the Spanish official and historian José Montero y Vidal on the Moro raids and Spain’s campaigns against Mindanao, Jolo and Borneo, from the first Spanish arrival to June 1888.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": "In 2 volumes; the free copy is volume 1.",
+			"cover": {
+				"file": "historia-de-la-pirateria-malayo-mahometana.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5869813-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/historiadelapira01mont"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3730766W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "resena-historica-de-la-guerra-al-sur-de-filipinas",
+			"title": "Reseña histórica de la guerra al sur de Filipinas",
+			"subtitle": "sostenida por las armas españolas contra los piratas de aquel archipiélago, desde la conquista hasta nuestros días",
+			"authors": [
+				"emilio-bernaldez"
+			],
+			"role": "author",
+			"publisher": "memorial-de-ingenieros",
+			"year": 1857,
+			"edition": null,
+			"pages": 243,
+			"isbn": null,
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "A Spanish army engineer’s history of the wars in the south, from the conquest to the 1850s, printed by the engineers’ own press in Madrid.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/resenahistorica00berngoog"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL45475550W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "a-voyage-to-new-guinea-and-the-moluccas",
+			"title": "A Voyage to New Guinea, and the Moluccas, from Balambangan",
+			"subtitle": "Including an Account of Magindano, Sooloo, and Other Islands",
+			"authors": [
+				"thomas-forrest"
+			],
+			"role": "author",
+			"publisher": "g-scott",
+			"year": 1779,
+			"edition": "The free copy is the Dublin printing of 1779",
+			"pages": 388,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"language"
+			],
+			"summary": "A British captain’s account of his voyage in the galley Tartar for the East India Company in 1774–1776, with long chapters on Magindanao and Sulu as he found them, and a vocabulary of the Magindanao tongue.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": {
+				"file": "a-voyage-to-new-guinea-and-the-moluccas.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/5975293-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/voyagetonewguine00forr"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6803153W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-moro-problem",
+			"title": "The Moro Problem",
+			"subtitle": "An Academic Discussion of the History and Solution of the Problem of the Government of the Moros of the Philippine Islands",
+			"authors": [
+				"najeeb-saleeby"
+			],
+			"role": "author",
+			"publisher": "e-c-mccullough",
+			"year": 1913,
+			"edition": null,
+			"pages": 31,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics",
+				"colonial-period"
+			],
+			"summary": "Saleeby’s short case, printed in Manila in 1913, for governing the Moros through their own datus and institutions rather than against them.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": {
+				"file": "the-moro-problem.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/10265819-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/afj2200.0001.001.umich.edu"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL16903027W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "bullets-and-bolos",
+			"title": "Bullets and Bolos",
+			"subtitle": "Fifteen Years in the Philippine Islands",
+			"authors": [
+				"john-r-white"
+			],
+			"role": "author",
+			"publisher": "century-co",
+			"year": 1928,
+			"edition": null,
+			"pages": 348,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"memoir",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "The memoir of an American officer of the Philippine Constabulary, with chapters on Zamboanga, Sulu, the fighting at Bud Dajo and “the Moro problem”.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/afj2378.0001.001.umich.edu"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL7291724W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "jungle-patrol",
+			"title": "Jungle Patrol",
+			"subtitle": "The Story of the Philippine Constabulary",
+			"authors": [
+				"vic-hurley"
+			],
+			"role": "author",
+			"publisher": "dutton",
+			"year": 1938,
+			"edition": null,
+			"pages": 399,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "Vic Hurley’s popular history of the Philippine Constabulary, the police force the Americans raised in 1901, including its long campaigns in Mindanao and Sulu.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL7086854W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "mission-to-mindanao",
+			"title": "Mission to Mindanao, 1859–1900",
+			"subtitle": null,
+			"authors": [
+				"pablo-pastells"
+			],
+			"role": "author",
+			"publisher": "usc-publications",
+			"year": 1994,
+			"edition": null,
+			"pages": null,
+			"isbn": "9789711000639",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"religion",
+				"colonial-period"
+			],
+			"summary": "The Jesuit Pablo Pastells’ history of the Jesuit missions in Mindanao in the last decades of Spanish rule, translated from the Spanish and annotated by Peter Schreurs.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "In 3 volumes. Translated, annotated and indexed by Peter Schreurs.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3226125W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "forgotten-under-a-tropical-sun",
+			"title": "Forgotten under a Tropical Sun",
+			"subtitle": "War Stories by American Veterans in the Philippines, 1898–1913",
+			"authors": [
+				"joseph-mccallus"
+			],
+			"role": "author",
+			"publisher": "kent-state-up",
+			"year": 2017,
+			"edition": null,
+			"pages": 266,
+			"isbn": "9781606353196",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "A study of the memoirs American soldiers, sailors and marines wrote about the Spanish, Filipino and Moro wars, ending with the long campaigns against the Moros from 1899 to 1913.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "forgotten-under-a-tropical-sun.jpg",
+				"source": "Amazon",
+				"url": "https://images-na.ssl-images-amazon.com/images/P/1606353195.01.LZZZZZZZ.jpg"
+			},
+			"links": [
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/1606353195"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19733613W"
+				}
+			],
+			"blurb": "\"Forgotten under a Tropical Sun is the first examination of memoirs and autobiographies from officers and enlisted members of the Army, Navy, and Marines during the Spanish, Filipino, and Moro wars that attempts to understand how these struggles are remembered. It is through these stories that the American enterprise in the Philippines is commemorated. Arranged chronologically, beginning with veterans who recall the naval victory over the Spanish at Manila Bay in 1898 and continuing to the conventional and guerrilla wars with the Filipinos, the stories remember the major campaigns of 1899 and 1900, the blockade duties, and life in provincial garrisons. Finally, the lengthy (1899-1913) and often violent military governance in Moroland--the Muslim areas of Mindanao--is considered."
+		},
+		{
+			"slug": "a-mountain-of-difference",
+			"title": "A Mountain of Difference",
+			"subtitle": "The Lumad in Early Colonial Mindanao",
+			"authors": [
+				"oona-paredes"
+			],
+			"role": "author",
+			"publisher": "cornell-seap",
+			"year": 2013,
+			"edition": null,
+			"pages": 208,
+			"isbn": "9780877277910",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"anthropology"
+			],
+			"summary": "A history of the Lumad, the non-Muslim peoples of Mindanao’s uplands, in the first centuries of Spanish rule, read from Spanish colonial and missionary records.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "for-sale",
+			"note": null,
+			"cover": {
+				"file": "a-mountain-of-difference.jpg",
+				"source": "Amazon",
+				"url": "https://images-na.ssl-images-amazon.com/images/P/0877277915.01.LZZZZZZZ.jpg"
+			},
+			"links": [
+				{
+					"label": "Amazon",
+					"url": "https://www.amazon.com/dp/0877277915"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL21062333W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "american-military-occupation-of-the-lake-lanao-region",
+			"title": "American Military Occupation of the Lake Lanao Region, 1901–1913",
+			"subtitle": "An Historical Study",
+			"authors": [
+				"henry-funtecha"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1979,
+			"edition": null,
+			"pages": 127,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "A study of the American army’s occupation of the Maranao country around Lake Lanao, from 1901 to the end of military rule in 1913. It began as the author’s master’s thesis at the University of San Carlos.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1033955W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-global-economy-and-the-sulu-zone",
+			"title": "The Global Economy and the Sulu Zone",
+			"subtitle": "Connections, Commodities, and Culture",
+			"authors": [
+				"james-francis-warren"
+			],
+			"role": "author",
+			"publisher": "new-day",
+			"year": 2000,
+			"edition": null,
+			"pages": 62,
+			"isbn": "9789711010546",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"economy"
+			],
+			"summary": "A short essay by the historian of the Sulu Zone on how the sultanate’s trade tied it to China and the wider world economy, and on how its history should be written.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL676527W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-philippine-claim-to-sabah",
+			"title": "The Philippine Claim to Sabah",
+			"subtitle": null,
+			"authors": [
+				"michael-leifer"
+			],
+			"role": "author",
+			"publisher": "inter-documentation",
+			"year": 1968,
+			"edition": null,
+			"pages": 75,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics",
+				"history"
+			],
+			"summary": "A British scholar’s account of the Philippine claim to Sabah, which rests on the Sultan of Sulu’s rights in North Borneo, written as the claim strained relations with the new Malaysia in the 1960s.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22533554W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "mindanao-land-of-unfulfilled-promise",
+			"title": "Mindanao",
+			"subtitle": "Land of Unfulfilled Promise",
+			"authors": [
+				"mark-turner",
+				"r-j-may",
+				"lulu-respall-turner"
+			],
+			"role": "editor",
+			"publisher": "new-day",
+			"year": 1992,
+			"edition": null,
+			"pages": 268,
+			"isbn": "9789711005023",
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"politics",
+				"economy",
+				"history"
+			],
+			"summary": "Essays on Mindanao’s politics, economy and society at the start of the 1990s.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19012142W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "basilan-kitabs",
+			"title": "Basilan Kitabs",
+			"subtitle": null,
+			"authors": [
+				"samuel-k-tan",
+				"munap-hairulla"
+			],
+			"role": "author",
+			"publisher": "up-cids",
+			"year": 2007,
+			"edition": null,
+			"pages": 144,
+			"isbn": "9789717421049",
+			"language": "Tausug and English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"religion",
+				"language"
+			],
+			"summary": "Manuscripts in Jawi script collected in Basilan, given in Tausug in Jawi and roman letters with English translations and notes.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Collected by Majid N. Ahajin.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL15589890W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "sulus-people-and-their-art",
+			"title": "Sulu’s People and Their Art",
+			"subtitle": null,
+			"authors": [
+				"frank-lynch"
+			],
+			"role": "editor",
+			"publisher": "ateneo-press",
+			"year": 1963,
+			"edition": null,
+			"pages": 66,
+			"isbn": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"culture",
+				"anthropology"
+			],
+			"summary": "Papers on the peoples of Sulu and their arts, edited by the Jesuit anthropologist Frank Lynch.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL18429469W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "encampment-of-the-lake",
+			"title": "Encampment of the Lake",
+			"subtitle": "The Social Organization of a Moslem-Philippine (Moro) People",
+			"authors": [
+				"melvin-mednick"
+			],
+			"role": "author",
+			"publisher": "u-chicago",
+			"year": 1965,
+			"edition": null,
+			"pages": 380,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology"
+			],
+			"summary": "A study of the social organisation of the Maranao around Lake Lanao, written as a doctoral dissertation at the University of Chicago.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Doctoral dissertation.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL12158475W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "tausug-armed-conflict",
+			"title": "Tausug Armed Conflict",
+			"subtitle": "The Social Organization of Military Activity in a Philippine Moslem Society",
+			"authors": [
+				"thomas-kiefer"
+			],
+			"role": "author",
+			"publisher": "u-chicago",
+			"year": 1969,
+			"edition": null,
+			"pages": 202,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"conflict"
+			],
+			"summary": "Kiefer’s study of how feuds, alliances and armed bands worked among the Tausug of Jolo, published three years before his ethnography The Tausug.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published by the Philippine Studies Program of the University of Chicago.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL4753869W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "bajau-of-the-philippines",
+			"title": "Bajau of the Philippines",
+			"subtitle": null,
+			"authors": [
+				"harry-nimmo"
+			],
+			"role": "author",
+			"publisher": "hraf",
+			"year": 1972,
+			"edition": null,
+			"pages": 255,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology"
+			],
+			"summary": "Nimmo’s report on the Sama Dilaut (Bajau) of Tawi-Tawi and their relations with their neighbours, written for a cross-cultural study of ethnocentrism.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL3954191W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "maranao-maratabat",
+			"title": "Maranao Maratabat and the Concepts of Pride, Honor, and Self Esteem",
+			"subtitle": null,
+			"authors": [
+				"carlton-riemer"
+			],
+			"role": "author",
+			"publisher": "dansalan",
+			"year": 1976,
+			"edition": null,
+			"pages": 46,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"culture"
+			],
+			"summary": "A short study of maratabat, the Maranao sense of rank, honour and pride, published by the Dansalan Research Center in Marawi City.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6183517W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "from-the-rainbows-varied-hue",
+			"title": "From the Rainbow’s Varied Hue",
+			"subtitle": "Textiles of the Southern Philippines",
+			"authors": [
+				"roy-hamilton"
+			],
+			"role": "editor",
+			"publisher": "fowler-museum",
+			"year": 1998,
+			"edition": null,
+			"pages": 183,
+			"isbn": "9780930741648",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "The catalogue of a museum exhibition of the textiles of Mindanao and Sulu, with essays by several scholars.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "from-the-rainbows-varied-hue.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/4796613-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19237374W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "costumbres-de-los-indios-tirurayes",
+			"title": "Costumbres de los indios tirurayes",
+			"subtitle": null,
+			"authors": [
+				"jose-tenorio"
+			],
+			"role": "author",
+			"publisher": "amigos-del-pais",
+			"year": 1892,
+			"edition": null,
+			"pages": 91,
+			"isbn": null,
+			"language": "Teduray and Spanish",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"language"
+			],
+			"summary": "The customs of the Teduray, written down by José Tenorio (Sigayan), a Teduray, and printed in Manila in 1892 with a Spanish translation by a Jesuit missionary in facing columns.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": "Spanish translation by Guillermo Bennásar, S.J.",
+			"cover": {
+				"file": "costumbres-de-los-indios-tirurayes.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/10260981-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://archive.org/details/ads7594.0001.001.umich.edu"
+				},
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL16907073W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "tiruray-english-lexicon",
+			"title": "Tiruray–English Lexicon",
+			"subtitle": null,
+			"authors": [
+				"stuart-schlegel"
+			],
+			"role": "author",
+			"publisher": "uc-press",
+			"year": 1971,
+			"edition": null,
+			"pages": 294,
+			"isbn": "9780520093591",
+			"language": "Teduray and English",
+			"kind": "dictionary",
+			"subjects": [
+				"language",
+				"reference"
+			],
+			"summary": "Schlegel’s dictionary of the Teduray language of Maguindanao’s uplands, from his fieldwork in the early 1960s.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1827545W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/tirurayenglishle0000schl"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "mosque-and-moro",
+			"title": "Mosque and Moro",
+			"subtitle": "A Study of Muslims in the Philippines",
+			"authors": [
+				"peter-gowing"
+			],
+			"role": "author",
+			"publisher": "pfcc",
+			"year": 1964,
+			"edition": null,
+			"pages": 120,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history"
+			],
+			"summary": "A short introduction to the Muslims of the Philippines and their history, published by the Philippine Federation of Christian Churches.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6385284W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/mosquemoro0000pete"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-muslim-filipinos-1974",
+			"title": "The Muslim Filipinos",
+			"subtitle": "Their History, Society and Contemporary Problems",
+			"authors": [
+				"peter-gowing",
+				"robert-mcamis"
+			],
+			"role": "editor",
+			"publisher": "solidaridad",
+			"year": 1974,
+			"edition": null,
+			"pages": 311,
+			"isbn": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"history",
+				"anthropology",
+				"religion"
+			],
+			"summary": "A reader of essays on the history, society and problems of the Muslim Filipinos, published in 1974.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL19672469W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/muslimfilipinost0000gowi"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "culture-contact-and-language-convergence",
+			"title": "Culture Contact and Language Convergence",
+			"subtitle": null,
+			"authors": [
+				"kemp-pallesen"
+			],
+			"role": "author",
+			"publisher": "lsp",
+			"year": 1985,
+			"edition": null,
+			"pages": 365,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"language",
+				"anthropology"
+			],
+			"summary": "A study of the Sama languages of Sulu and how contact with their neighbours shaped them, first written as a doctoral thesis at the University of California, Berkeley.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL37375610W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-bangsamoro-bibliography",
+			"title": "The Bangsamoro Bibliography",
+			"subtitle": null,
+			"authors": [
+				"bennet-gozo",
+				"felisa-orellana"
+			],
+			"role": "compiler",
+			"publisher": "msu-iit",
+			"year": 1999,
+			"edition": null,
+			"pages": 129,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"reference"
+			],
+			"summary": "A bibliography of writing on the Bangsamoro, with an index, compiled at MSU–Iligan Institute of Technology.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5701265W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "into-the-mountain",
+			"title": "Into the Mountain",
+			"subtitle": "Hostaged by the Abu Sayyaf",
+			"authors": [
+				"jose-torres-jr"
+			],
+			"role": "author",
+			"publisher": "claretian",
+			"year": 2001,
+			"edition": null,
+			"pages": 173,
+			"isbn": "9789715019040",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"memoir",
+				"conflict"
+			],
+			"summary": "A journalist’s account of his captivity with the Abu Sayyaf in 2000, edited and introduced by John Nery.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6242639W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/intomountainhost0000torr"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "140-days-of-terror",
+			"title": "140 Days of Terror",
+			"subtitle": "In the Clutches of the Abu Sayyaf",
+			"authors": [
+				"roberto-aventajado"
+			],
+			"role": "author",
+			"publisher": "anvil",
+			"year": 2004,
+			"edition": null,
+			"pages": 199,
+			"isbn": "9789712714023",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"memoir",
+				"conflict"
+			],
+			"summary": "The government negotiator’s account of the 2000 hostage crisis, when the Abu Sayyaf held tourists and others taken from Sipadan in the jungles of Jolo, written with Teodoro Y. Montelibano.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL6085034W"
+				},
+				{
+					"label": "Borrow on the Internet Archive",
+					"url": "https://archive.org/details/140daysofterrori0000aven"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "al-harakatul-al-islamiyyah",
+			"title": "Al-Harakatul Al-Islamiyyah",
+			"subtitle": "Essays on the Abu Sayyaf Group",
+			"authors": [
+				"rommel-banlaoi"
+			],
+			"role": "author",
+			"publisher": "pipvtr",
+			"year": 2009,
+			"edition": null,
+			"pages": 100,
+			"isbn": "9789719376910",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"conflict",
+				"politics"
+			],
+			"summary": "Essays on the Abu Sayyaf Group by the security analyst Rommel Banlaoi.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "al-harakatul-al-islamiyyah.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/6678516-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL15646485W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "20-longest-days",
+			"title": "20 Longest Days",
+			"subtitle": "The Kidnapping of Lloyd Van Vactor in Southern Philippines",
+			"authors": [
+				"lloyd-van-vactor",
+				"lindy-washburn"
+			],
+			"role": "author",
+			"publisher": "new-day",
+			"year": 1980,
+			"edition": null,
+			"pages": 197,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"memoir",
+				"conflict"
+			],
+			"summary": "An American missionary tells of the twenty days he was held by kidnappers in Lanao, written with the journalist Lindy Washburn.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Published in cooperation with the Pilgrim Press, New York.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5925883W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-mindanao-peace-talks",
+			"title": "The Mindanao Peace Talks",
+			"subtitle": "Another Opportunity to Resolve the Moro Conflict in the Philippines",
+			"authors": [
+				"benedicto-r-bacani"
+			],
+			"role": "author",
+			"publisher": "usip",
+			"year": 2005,
+			"edition": null,
+			"pages": 12,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "A short report from January 2005 on the state of the government’s talks with the MILF and what it would take for them to succeed.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "USIP Special Report.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL12243547W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "ethnicity-and-sub-nationalist-independence-movements",
+			"title": "Ethnicity and Sub-nationalist Independence Movements in the Philippines and Indonesia",
+			"subtitle": "Implications for Regional Security",
+			"authors": [
+				"rizal-buendia"
+			],
+			"role": "author",
+			"publisher": "yuchengco-center",
+			"year": 2002,
+			"edition": null,
+			"pages": 83,
+			"isbn": "9789715554374",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics",
+				"conflict"
+			],
+			"summary": "A comparison of the Moro struggle in the Philippines with movements for independence in Indonesia, and what they mean for security in Southeast Asia.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "ethnicity-and-sub-nationalist-independence-movements.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/13819113-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5987714W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-art-of-mediation",
+			"title": "The Art of Mediation",
+			"subtitle": "Indonesia’s Role in the Quest for Peace in Southern Philippines",
+			"authors": [
+				"jamil-maidan-flores"
+			],
+			"role": "author",
+			"publisher": "indonesia-mfa",
+			"year": 2016,
+			"edition": null,
+			"pages": 251,
+			"isbn": "9786027005945",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "The story of Indonesia’s mediation between the Philippine government and the MNLF, which led to the 1996 Final Peace Agreement, published by Indonesia’s foreign ministry.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32569632W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "grp-milf-peace-process",
+			"title": "GRP–MILF Peace Process",
+			"subtitle": null,
+			"authors": [
+				"rudy-rodil"
+			],
+			"role": "author",
+			"publisher": "balay",
+			"year": 2009,
+			"edition": null,
+			"pages": 40,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "A short history of the talks between the government and the MILF by Rudy Rodil, who sat on the government panel.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": "Produced by the Mindanao Solidarity Network and Balay Rehabilitation Center.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL32684083W"
+				}
+			],
+			"blurb": "Peace process between Government of the Republic of Phillipines and Moro Islamic Liberation Front."
+		},
+		{
+			"slug": "turning-rage-into-courage",
+			"title": "Turning Rage into Courage",
+			"subtitle": "Mindanao under Martial Law",
+			"authors": [
+				"carolyn-arguillas"
+			],
+			"role": "editor",
+			"publisher": "mindanews",
+			"year": 2002,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English and Cebuano",
+			"kind": "collection",
+			"subjects": [
+				"history",
+				"memoir"
+			],
+			"summary": "Accounts of Mindanao under martial law, gathered by the editor of MindaNews, in English with some pieces in Cebuano.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL23800587W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "defining-the-bangsamoro-right-to-self-determination",
+			"title": "Defining the Bangsamoro Right to Self-Determination in the MILF Peace Process",
+			"subtitle": null,
+			"authors": [
+				"ayesah-abubakar",
+				"kamarulzaman-askandar"
+			],
+			"role": "author",
+			"publisher": "seacsn",
+			"year": 2010,
+			"edition": null,
+			"pages": 21,
+			"isbn": "9789673940066",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"peace-process",
+				"politics"
+			],
+			"summary": "A paper on what self-determination has meant for the Bangsamoro in the MILF’s talks with the government.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL23212192W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "peace-and-the-law",
+			"title": "Peace and the Law",
+			"subtitle": "Perspectives on the Draft Bangsamoro Basic Law",
+			"authors": [
+				"pacifico-agabin",
+				"merlin-magallona",
+				"vicente-mendoza"
+			],
+			"role": "author",
+			"publisher": "up-law-center",
+			"year": 2015,
+			"edition": null,
+			"pages": 99,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics",
+				"peace-process"
+			],
+			"summary": "Three senior lawyers, two former deans of the UP College of Law and a retired Supreme Court justice, on the constitutional questions raised by the draft Bangsamoro Basic Law.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22886652W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "in-defense-of-the-draft-bangsamoro-basic-law",
+			"title": "In Defense of the Draft Bangsamoro Basic Law",
+			"subtitle": "Selected Essays, January–March 2015",
+			"authors": [],
+			"role": "author",
+			"publisher": "opapru",
+			"year": 2015,
+			"edition": null,
+			"pages": 77,
+			"isbn": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"politics",
+				"peace-process"
+			],
+			"summary": "Essays from the first months of 2015, published by the government’s peace office, in defence of the draft law that would have created the Bangsamoro.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22886697W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "regional-autonomy-and-federalism",
+			"title": "Regional Autonomy and Federalism",
+			"subtitle": "Concepts and Issues for the Bangsamoro Government",
+			"authors": [
+				"sukarno-tanggol"
+			],
+			"role": "author",
+			"publisher": "msu-iit",
+			"year": 2012,
+			"edition": null,
+			"pages": 152,
+			"isbn": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics"
+			],
+			"summary": "A study of regional autonomy and federalism and what they would mean for a Bangsamoro government.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22655185W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "pro-isis-groups-in-mindanao",
+			"title": "Pro-ISIS Groups in Mindanao and Their Links to Indonesia and Malaysia",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2016,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict"
+			],
+			"summary": "A report on four pro-ISIS groups in Mindanao, the Basilan faction of the Abu Sayyaf, Ansarul Khilafa Philippines, the Maute group and the BIFF, and their ties to fighters in Indonesia and Malaysia.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": "IPAC Report No. 33, 25 October 2016.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://understandingconflict.org/en/publications/Pro-ISIS-Groups-in-Mindanao-and-Their-Links-to-Indonesia-and-Malaysia"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-jolo-bombing-and-the-legacy-of-isis",
+			"title": "The Jolo Bombing and the Legacy of ISIS in the Philippines",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2019,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict"
+			],
+			"summary": "A report on the bombing of Jolo cathedral in January 2019 and what it shows of the pro-ISIS groups still active, arguing that the new BARMM has to succeed to draw recruits away from them.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": "IPAC Report No. 54, 5 March 2019.",
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://understandingconflict.org/en/publications/The-Jolo-Bombing-and-the-Legacy-of-ISIS-in-the-Philippines"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "bangsamoro-development-plan-2023-2028",
+			"title": "Second Bangsamoro Development Plan, 2023–2028",
+			"subtitle": null,
+			"authors": [],
+			"role": "author",
+			"publisher": "bpda",
+			"year": 2023,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"economy",
+				"politics"
+			],
+			"summary": "The BARMM’s development plan for its second term, approved by the Bangsamoro Transition Authority in 2023: its goals for the economy, services, peace and governance to 2028. A midterm update has since been published.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://knowledge.bpda.bangsamoro.gov.ph/development-plans"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "bangsamoro-development-plan-2020-2022",
+			"title": "First Bangsamoro Development Plan, 2020–2022",
+			"subtitle": null,
+			"authors": [],
+			"role": "author",
+			"publisher": "bpda",
+			"year": 2020,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"economy",
+				"politics"
+			],
+			"summary": "The new region’s first development plan, for the transition years, approved by the Bangsamoro Transition Authority.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "open-access",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Read it free",
+					"url": "https://knowledge.bpda.bangsamoro.gov.ph/development-plans"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "subanons",
+			"title": "Subanons",
+			"subtitle": null,
+			"authors": [
+				"antonio-enriquez"
+			],
+			"role": "author",
+			"publisher": "up-press",
+			"year": 1999,
+			"edition": null,
+			"pages": 133,
+			"isbn": "9789715422369",
+			"language": "English",
+			"kind": "novel",
+			"subjects": [
+				"literature"
+			],
+			"summary": "Antonio Enriquez’s novel of the Subanen of the Zamboanga peninsula.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL1033017W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "very-far-place",
+			"title": "A Very Far Place",
+			"subtitle": "Tales of Tawi-Tawi",
+			"authors": [
+				"harry-nimmo"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 2014,
+			"edition": null,
+			"pages": 250,
+			"isbn": "9789715506571",
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature"
+			],
+			"summary": "Short stories by the anthropologist of the Sama Dilaut, set in Tawi-Tawi among the people he lived with in the 1960s.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": {
+				"file": "very-far-place.jpg",
+				"source": "Open Library",
+				"url": "https://covers.openlibrary.org/b/id/14112653-L.jpg"
+			},
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL21266417W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-kambayoka-book",
+			"title": "The Kambayoka Book",
+			"subtitle": "The First Thirty Years of the Sining Kambayoka of the Mindanao State University, Marawi City",
+			"authors": [
+				"arthur-casanova"
+			],
+			"role": "author",
+			"publisher": "ust-press",
+			"year": 2004,
+			"edition": null,
+			"pages": 192,
+			"isbn": "9789715062664",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"literature",
+				"culture"
+			],
+			"summary": "The history of the Sining Kambayoka, the theatre company of Mindanao State University in Marawi City, over its first thirty years, introduced and edited by Rolando C. Esteban.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5411986W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "mga-piling-dulang-mindanao",
+			"title": "Mga Piling Dulang Mindanao",
+			"subtitle": null,
+			"authors": [
+				"arthur-casanova"
+			],
+			"role": "editor",
+			"publisher": "ust-press",
+			"year": 2007,
+			"edition": null,
+			"pages": null,
+			"isbn": "9789715064507",
+			"language": "Filipino",
+			"kind": "plays",
+			"subjects": [
+				"literature"
+			],
+			"summary": "An anthology of plays from Mindanao in Filipino, edited by Arthur Casanova, with plays by Frank G. Rivera and others.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL5411990W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "a-canto-of-summer",
+			"title": "A Canto of Summer",
+			"subtitle": "A Collection of Fifteen Moslem Short Stories from the Heart of Southern Philippines",
+			"authors": [
+				"ibrahim-jubaira"
+			],
+			"role": "author",
+			"publisher": "times-of-ceylon",
+			"year": 1974,
+			"edition": null,
+			"pages": 120,
+			"isbn": null,
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature"
+			],
+			"summary": "Fifteen short stories of Muslim life in the southern Philippines by Ibrahim A. Jubaira, first published in Philippine and American magazines and gathered in a book in Colombo.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22487462W"
+				}
+			],
+			"blurb": null
+		},
+		{
+			"slug": "the-agamaniyog-folktales",
+			"title": "The Agamaniyog Folktales",
+			"subtitle": null,
+			"authors": [
+				"msu-research-center"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1979,
+			"edition": null,
+			"pages": null,
+			"isbn": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"literature",
+				"culture"
+			],
+			"summary": "Maranao folktales gathered by the Mindanao State University research centre.",
+			"overview": null,
+			"overviewSources": null,
+			"availability": "library",
+			"note": null,
+			"cover": null,
+			"links": [
+				{
+					"label": "Open Library",
+					"url": "https://openlibrary.org/works/OL22695989W"
 				}
 			],
 			"blurb": null

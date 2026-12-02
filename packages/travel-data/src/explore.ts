@@ -10,7 +10,7 @@ import { towns, type Town } from './towns'
 /* ============================================================
    Travel & Places: the places to browse
 
-   The guide's own places and the ones traced to sources since, 104
+   The guide's own places and the ones traced to sources since, 131
    in the places file plus the craft centres built below, most with free-licence photographs from Wikimedia Commons
    (`datasets/places/places.json`). This is what the explorer lists
    and what each place page is built from.

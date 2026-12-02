@@ -1,6 +1,6 @@
 {
 	"note": "Edit shelf.json, not this file.",
-	"built": "2026-12-01",
+	"built": "2026-12-02",
 	"publishers": [
 		{
 			"slug": "up-press",
@@ -1309,6 +1309,246 @@
 			"based": "New York",
 			"founded": null,
 			"about": "A New York publisher of the turn of the 20th century.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "herederos-de-pablo-de-val",
+			"name": "Herederos de Pablo de Val",
+			"kind": "trade",
+			"based": "Madrid",
+			"founded": null,
+			"about": "The Madrid printing house that issued Combés’ history in 1667.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "m-g-hernandez",
+			"name": "Imprenta de M. G. Hernández",
+			"kind": "trade",
+			"based": "Madrid",
+			"founded": null,
+			"about": "A Madrid printer of the 1870s.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "manuel-tello",
+			"name": "Imprenta de Manuel Tello",
+			"kind": "trade",
+			"based": "Madrid",
+			"founded": null,
+			"about": "A Madrid printer of the late 1800s, which printed Montero y Vidal’s histories.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "memorial-de-ingenieros",
+			"name": "Imprenta del Memorial de Ingenieros",
+			"kind": "government",
+			"based": "Madrid",
+			"founded": null,
+			"about": "The press of the Spanish army’s corps of engineers.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "g-scott",
+			"name": "G. Scott",
+			"kind": "trade",
+			"based": "London",
+			"founded": null,
+			"about": "The London printer of Thomas Forrest’s voyage.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "e-c-mccullough",
+			"name": "E. C. McCullough & Co.",
+			"kind": "trade",
+			"based": "Manila",
+			"founded": null,
+			"about": "A Manila printer of the American period.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "century-co",
+			"name": "The Century Co.",
+			"kind": "trade",
+			"based": "New York",
+			"founded": 1881,
+			"about": "An American publishing house.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "usc-publications",
+			"name": "San Carlos Publications",
+			"kind": "university press",
+			"based": "Cebu City",
+			"founded": null,
+			"about": "The press of the University of San Carlos.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "kent-state-up",
+			"name": "Kent State University Press",
+			"kind": "university press",
+			"based": "Kent, Ohio",
+			"founded": 1965,
+			"about": "The press of Kent State University.",
+			"url": "https://www.kentstateuniversitypress.com",
+			"logo": null
+		},
+		{
+			"slug": "inter-documentation",
+			"name": "Inter Documentation Company",
+			"kind": "trade",
+			"based": "Zug, Switzerland",
+			"founded": null,
+			"about": "A Swiss publisher of scholarly monographs and microfiche.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "u-chicago",
+			"name": "University of Chicago",
+			"kind": "university",
+			"based": "Chicago",
+			"founded": null,
+			"about": "The university whose Philippine Studies Program trained several of the first anthropologists of Mindanao and Sulu.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "hraf",
+			"name": "Human Relations Area Files",
+			"kind": "institute",
+			"based": "New Haven, Connecticut",
+			"founded": 1949,
+			"about": "A research body at Yale that gathers ethnographies for comparative study.",
+			"url": "https://hraf.yale.edu",
+			"logo": null
+		},
+		{
+			"slug": "dansalan",
+			"name": "Dansalan Research Center",
+			"kind": "institute",
+			"based": "Marawi City",
+			"founded": 1971,
+			"about": "The research centre of Dansalan College in Marawi City, founded by Peter Gowing, with a library of Maranao materials.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "fowler-museum",
+			"name": "UCLA Fowler Museum of Cultural History",
+			"kind": "institute",
+			"based": "Los Angeles",
+			"founded": 1963,
+			"about": "The museum of world arts at the University of California, Los Angeles.",
+			"url": "https://fowler.ucla.edu",
+			"logo": null
+		},
+		{
+			"slug": "pfcc",
+			"name": "Philippine Federation of Christian Churches",
+			"kind": "institute",
+			"based": "Manila",
+			"founded": null,
+			"about": "A council of Protestant churches in the Philippines.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "claretian",
+			"name": "Claretian Publications",
+			"kind": "trade",
+			"based": "Quezon City",
+			"founded": null,
+			"about": "The publishing house of the Claretian missionaries in the Philippines.",
+			"url": "https://www.claretianpublications.com",
+			"logo": null
+		},
+		{
+			"slug": "pipvtr",
+			"name": "Philippine Institute for Peace, Violence and Terrorism Research",
+			"kind": "institute",
+			"based": "Quezon City",
+			"founded": null,
+			"about": "A research institute on conflict and terrorism in the Philippines, chaired by Rommel Banlaoi.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "usip",
+			"name": "United States Institute of Peace",
+			"kind": "institute",
+			"based": "Washington, D.C.",
+			"founded": 1984,
+			"about": "An American institute for the study and practice of peacemaking, which supported the Mindanao peace talks.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "yuchengco-center",
+			"name": "Yuchengco Center, De La Salle University",
+			"kind": "institute",
+			"based": "Manila",
+			"founded": null,
+			"about": "A research centre for international and Asian studies at De La Salle University.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "indonesia-mfa",
+			"name": "Ministry of Foreign Affairs of the Republic of Indonesia",
+			"kind": "government",
+			"based": "Jakarta",
+			"founded": null,
+			"about": "Indonesia’s foreign ministry, which mediated the talks that led to the 1996 peace agreement with the MNLF.",
+			"url": "https://kemlu.go.id",
+			"logo": null
+		},
+		{
+			"slug": "balay",
+			"name": "Balay Rehabilitation Center",
+			"kind": "institute",
+			"based": "Quezon City",
+			"founded": null,
+			"about": "A Philippine organisation that works with people displaced and harmed by conflict.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "up-law-center",
+			"name": "UP Law Center",
+			"kind": "institute",
+			"based": "Quezon City",
+			"founded": null,
+			"about": "The research and publishing arm of the University of the Philippines College of Law.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "bpda",
+			"name": "Bangsamoro Planning and Development Authority",
+			"kind": "government",
+			"based": "Cotabato City",
+			"founded": 2019,
+			"about": "The BARMM’s planning office, which drafts the Bangsamoro Development Plan.",
+			"url": "https://bpda.bangsamoro.gov.ph",
+			"logo": null
+		},
+		{
+			"slug": "times-of-ceylon",
+			"name": "Times of Ceylon",
+			"kind": "trade",
+			"based": "Colombo",
+			"founded": null,
+			"about": "A newspaper and publishing house in Sri Lanka.",
 			"url": null,
 			"logo": null
 		}

@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-02",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,160 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-02",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Grade 11 student fires a gun inside Gani L. Abpi College in Buayan, Datu Piang; no one hurt",
+   "summary": "An 18-year-old Grade 11 student fired a gun inside Gani L. Abpi College, Inc. in Barangay Buayan, Datu Piang, Maguindanao del Sur, at about 8:20 a.m. on Wednesday, 2 December 2026. Datu Piang police, already on routine security duty at the school, arrested him with the school's guards and recovered a .45-caliber pistol, three magazines, 10 live rounds and the motorcycle he allegedly used. The school said no one was killed or hurt; teachers and students had locked classroom doors and closed windows, and classes were suspended. The Maguindanao del Sur police director said the student told police he had been bullied since Grade 10 and had been recruited through an online link tied to a so-called True Crime Community; police are to file charges, and the school and the municipality arranged psychosocial support.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Datu Piang",
+   "barangay": "Buayan",
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.0319,
+   "lon": 124.4941,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "BusinessWorld",
+     "url": "https://bworldonline.com/the-nation/2026/12/02/798357/student-detained-after-firing-gun-in-maguindanao-campus/",
+     "title": "Student detained after firing gun in Maguindanao campus",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "ABS-CBN",
+     "url": "https://www.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042",
+     "title": "Grade 11 student arrested after firing gun inside Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/1706590600881201/",
+     "title": "PAKINGGAN: UTOS mula sa True Crime Community ang nag-udyok sa 18-anyos na mag-aaral ng Gani L. Abpi College Inc. o GLACI, sa Brgy. Buayan, Datu Piang, Maguindanao del Sur para gawin ang pagpapaputok n",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid026oUx5Wup6YNrxacZT1Bzk8mrP1PucwWmHgdkhvtGF12uubywpebrmCmf49UTgQTPl&id=100068735708353",
+     "title": "LOOK: PAMBU-BULLY ang nag-udyok sa batang nagpaputok ng baril sa loob ng Gani L. Abpi College, Inc. sa Barangay Buayan, Datu Piang, dakong alas-8:20 ng umaga kanina.",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/regions/1011442/grade-11-student-arrested-for-firing-gun-inside-maguindanao-del-sur-school/story/",
+     "title": "Grade 11 student arrested for firing gun inside Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0SDSUGF8P1ysq2jmU82tGqRwWdzFM6HJrAHKNZsykrn2uKizvE6Vx9mRATj8pBKpnl&id=100068735708353",
+     "title": "LOOK: Datu Piang LGU, nagpahayag ng pagkabahala sa naiulat na pagpapaputok ng baril sa loob ng isang paaralan",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0fUPUbEDXfjoox5UN785StB4XRGgtWPVYJtEpGSyM1W69yqM7WBaMesMjVKMPQYqbl&id=100068735708353",
+     "title": "Grade-11 student, hawak na ng PNP matapos magpaputok ng baril sa loob ng paaralan sa Datu Piang; Psychosocial intervention gagawin sa mga naapektuhang mag-aaral at guro",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2350737/barmm-police-to-charge-grade-11-student-who-fired-gun-in-school",
+     "title": "BARMM police to charge Grade 11 student who fired gun in school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Cebu Daily News",
+     "url": "https://cebudailynews.inquirer.net/790069/grade-11-student-held-for-firing-gun-inside-maguindanao-sur-school",
+     "title": "Grade 11 student held for firing gun inside Maguindanao Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "philnews.ph",
+     "url": "https://philnews.ph/2026/12/02/grade-11-student-arrested-after-firing-gun-inside-maguindanao-school/",
+     "title": "Grade 11 Student Arrested After Firing Gun Inside Maguindanao School",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "SunStar",
+     "url": "https://www.sunstar.com.ph/manila/grade-11-student-fires-gun-inside-maguindanao-del-sur-school",
+     "title": "Grade 11 student fires gun inside Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/02/2574149/18-year-old-arrested-firing-gun-inside-maguindanao-school",
+     "title": "18-year-old arrested for firing gun inside Maguindanao school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "thechronicle.com.ph",
+     "url": "https://thechronicle.com.ph/grade-11-student-arrested-for-allegedly-firing-gun-inside-maguindanao-del-sur-school/",
+     "title": "Grade 11 student arrested for allegedly firing gun inside Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/02/grade-11-student-arrested-over-school-gunfire-in-maguindanao-del-sur",
+     "title": "Grade 11 student arrested over school gunfire in Maguindanao del Sur",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Manila Bulletin",
+     "url": "https://mb.com.ph/2026/12/02/grade-11-student-fires-gun-inside-maguindanao-del-sur-school-amid-alleged-bullying",
+     "title": "Grade 11 student fires gun inside Maguindanao del Sur school amid alleged bullying",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2350598/grade-11-student-held-for-firing-gun-in-maguindanao-del-sur-school",
+     "title": "Grade 11 student held for firing gun in Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "ABS-CBN",
+     "url": "https://news.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042",
+     "title": "Student arrested for firing gun in Maguindanao del Sur school",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/02/regions/bullied-student-in-maguindanao-del-sur-held-for-campus-shooting/2481743",
+     "title": "'Bullied' student in Maguindanao del Sur held for campus shooting",
+     "date": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-02-datu-piang-shooting"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Man, 26, wounded in an ambush on Oblates Drive, Rosary Heights, Cotabato City",
+   "summary": "Two unidentified men ambushed a 26-year-old man, a resident of Kabacan, North Cotabato, identified by police only as alias Ali, as he was heading home along Oblates Drive, Barangay Rosary Heights, Cotabato City, at about 11 p.m. on Tuesday, 1 December 2026. He was wounded. Police said a personal grudge was a possible motive.",
+   "province": "Cotabato City",
+   "municipality": "Cotabato City",
+   "barangay": "Rosary Heights",
+   "deaths": 0,
+   "injured": 1,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.2104,
+   "lon": 124.2437,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Z7NCdC4uH6YYjzMquyNuR9A9waDtr6Xxgc46ZZxLJ2JRJdAcdhSLvqso7reMRypTl&id=100068735708353",
+     "title": "Lalaki, sugatan sa pamamaril sa Cotabato City, personal grudge, posibleng motibo ayon sa PNP",
+     "date": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-01-cotabato-shooting"
+  },
   {
    "date": "2026-11-30",
    "type": "shooting",
@@ -74,6 +228,18 @@
      "outlet": "DXMS Radyo Bida (Facebook)",
      "title": "WATCH: Pakinggan ang paliwanag ni Commander Gringo kaugnay ng naganap na kaguluhan sa mga bayan ng Sultan Mastura at Sultan Kudarat, Maguindanao del Norte.",
      "url": "https://www.facebook.com/reel/2614777102335792/"
+    },
+    {
+     "date": "2026-12-02",
+     "outlet": "DXMS Radyo Bida",
+     "title": "NANG DAHIL sa alagang baka na sumira ng maisan, nagkagulo ang dalawang armadong grupo sa Sultan Mastura at Sultan Kudarat, Maguindanao del Norte",
+     "url": "https://www.facebook.com/reel/1103193089411591/"
+    },
+    {
+     "date": "2026-12-01",
+     "outlet": "DZRH",
+     "title": "3 armed group members killed as military launches clearing operations in Maguindanao del Norte",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2dHRElqcVhmZEVNbm41NngxLTVWV185VlRNXzBlTExwMkR4TzJwR1BRdzhnTHpWTW1NQ2xjQy1yVDNvTjhGbWdmNGRSN3d3QzY4WENYd0k0d25VTWMtZnlYdkNSbVpPNEZqdXRIbmdTbG1QZ1BGVHZpSzZHUzJjXzBNRjJSLWFCcnFjNV9VTFRQVzk1amZUSG5jRmdqMm9ZY01td3p2d1JQSmdrM09BNnJJc2JJR2QxSFNVU0FUZkQ?oc=5"
     }
    ],
    "id": "2026-11-30-sultan-kudarat-shooting"
