@@ -86,7 +86,7 @@ const TALLEST = Math.max(...ACTS.map((act) => act.total))
    what a row of bars sitting on a baseline is — it resolves to `auto`, which
    is nothing. The bars were in the markup with the right ratios and drew zero
    pixels tall. */
-const BAR_H = 160
+const BAR_H = 200
 /* The offices tab: every place someone works, and nothing else.
 
    The trend file is every line the Acts print, which is two different kinds of
@@ -220,55 +220,84 @@ function YearTable({
 
 /* The chart under the claim, full width (user decision).
 
+   It sits on paper now, not the crimson band, so it can say more than seven
+   heights: a scale to read them against, each Act split into what it gave the
+   offices and what it held in special purpose funds (the lead's third claim),
+   and the change from the Act before.
 
-   Drawn the way `BudgetTrend` draws its line: a soft wash for the body, a
-   solid edge on top. That is the estate's one chart idiom, and two charts
-   on one site should look like the same hand made them. It also lets the
-   okir lattice this band is woven with show through — seven solid blocks
-   covered it and read as a slab laid over the masthead rather than part of
-   it. The edge is what is read, so it carries the weight.
+   Plain elements rather than an SVG — rectangles whose heights are a ratio is
+   a thing CSS already does, and it stays a server component. */
+const TICKS = [25e9, 50e9, 75e9, 100e9].filter((tick) => tick < TALLEST)
+const FUNDS_TONE = 'color-mix(in oklab, var(--accent) 38%, var(--paper))'
 
-   One color, not three stacked by expense class: those tones are chosen
-   against paper and land between 3.0 and 3.3:1 on this crimson, too thin
-   for marks whose whole job is being told apart. `--accent` re-points to
-   the warm gold here.
-
-   Plain elements rather than an SVG — seven rectangles whose heights are a
-   ratio is a thing CSS already does, and it stays a server component. */
 function ActBars() {
 	return (
 		<figure
-			className='m-0 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 sm:p-8'
+			className='m-0 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-8'
 			role='img'
-			aria-label={`What each Act appropriated: ${ACTS.map((act) => `FY ${act.year}, ${peso(act.total)}`).join('; ')}.`}
+			aria-label={`What each Act appropriated: ${ACTS.map((act) => `FY ${act.year}, ${peso(act.total)}, ${percent((act.funds / act.total) * 100, 0)} of it in special purpose funds`).join('; ')}.`}
 		>
-			<div className='flex items-end gap-1.5 border-b border-[var(--rule)] sm:gap-6'>
-				{ACTS.map((act) => (
-					<div key={act.year} className='flex min-w-0 flex-1 flex-col items-stretch gap-2.5'>
-						<p className='num whitespace-nowrap text-center font-[family-name:var(--font-display)] text-[0.5625rem] font-bold tabular-nums text-[var(--ink)] sm:text-[0.8125rem]'>
-							{short(act.total)}
-						</p>
-						{/* Capped and centerd in its track. Across the full container a
-						    seventh of the width is a 180px slab, and seven of those is a
-						    fence rather than a chart. */}
-						<div
-							title={peso(act.total)}
-							className='mx-auto w-full max-w-[5rem] rounded-t-lg bg-[var(--accent)] transition hover:brightness-110'
-							style={{ height: `${Math.round((act.total / TALLEST) * BAR_H)}px` }}
-						/>
+			<figcaption className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2'>
+				<p className='font-mono text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[var(--brass)]'>What each Act appropriated</p>
+				<div className='flex flex-wrap gap-x-5 gap-y-1.5'>
+					{[
+						{ label: 'To the offices', tone: 'var(--accent)' },
+						{ label: 'Special purpose funds', tone: FUNDS_TONE },
+					].map((key) => (
+						<span key={key.label} className='inline-flex items-center gap-2 text-[0.75rem] text-[var(--ink-2)]'>
+							<span aria-hidden='true' className='size-2.5 rounded-[2px]' style={{ background: key.tone }} />
+							{key.label}
+						</span>
+					))}
+				</div>
+			</figcaption>
+
+			{/* The plot: gridlines under the bars, their labels in a gutter on the left. */}
+			<div className='relative mt-10 ml-9 border-b border-[var(--ink-3)] sm:ml-12' style={{ height: BAR_H }}>
+				{TICKS.map((tick) => (
+					<div
+						key={tick}
+						aria-hidden='true'
+						className='absolute inset-x-0 border-t border-dashed border-[var(--rule)]'
+						style={{ bottom: Math.round((tick / TALLEST) * BAR_H) }}
+					>
+						<span className='num absolute right-full mr-2 -translate-y-1/2 text-[0.5625rem] tabular-nums text-[var(--ink-3)] sm:mr-3 sm:text-[0.6875rem]'>
+							₱{tick / 1e9}B
+						</span>
 					</div>
 				))}
+				<div className='absolute inset-0 flex items-end gap-1.5 sm:gap-4'>
+					{ACTS.map((act) => (
+						<div key={act.year} className='flex min-w-0 flex-1 flex-col items-center gap-2'>
+							<p
+								className={`num whitespace-nowrap text-center font-[family-name:var(--font-display)] text-[0.5625rem] font-bold tabular-nums sm:text-[0.8125rem] ${act === LATEST ? 'text-[var(--accent)]' : 'text-[var(--ink)]'}`}
+							>
+								{short(act.total)}
+							</p>
+							<div
+								className='flex w-full max-w-[6.5rem] flex-col gap-px overflow-hidden rounded-t-md transition hover:brightness-110'
+								style={{ height: Math.round((act.total / TALLEST) * BAR_H) }}
+							>
+								<div title={`Special purpose funds: ${peso(act.funds)}`} style={{ height: `${(act.funds / act.total) * 100}%`, background: FUNDS_TONE }} />
+								<div title={`To the offices: ${peso(act.total - act.funds)}`} className='flex-1' style={{ background: 'var(--accent)' }} />
+							</div>
+						</div>
+					))}
+				</div>
 			</div>
 
-			<div className='mt-3 flex gap-1.5 sm:gap-6'>
-				{ACTS.map((act) => (
-					<p
-						key={act.year}
-						className='num min-w-0 flex-1 text-center text-[0.625rem] font-semibold text-[var(--ink-3)] sm:text-[0.75rem]'
-					>
-						FY {act.year}
-					</p>
-				))}
+			<div className='mt-3 ml-9 flex gap-1.5 sm:ml-12 sm:gap-4'>
+				{ACTS.map((act, i) => {
+					const change = i > 0 ? ((act.total - ACTS[i - 1]!.total) / ACTS[i - 1]!.total) * 100 : null
+					return (
+						<div key={act.year} className='min-w-0 flex-1 text-center'>
+							<p className={`num text-[0.625rem] font-semibold sm:text-[0.75rem] ${act === LATEST ? 'text-[var(--ink)]' : 'text-[var(--ink-3)]'}`}>FY {act.year}</p>
+							<p className={`num mt-0.5 text-[0.5625rem] tabular-nums sm:text-[0.6875rem] ${change !== null && change < 0 ? 'text-[var(--accent)]' : 'text-[var(--ink-3)]'}`}>
+								{change === null ? 'First Act' : `${change > 0 ? '+' : '−'}${percent(Math.abs(change), 0)}`}
+							</p>
+						</div>
+					)
+				})}
 			</div>
 		</figure>
 	)
@@ -297,11 +326,7 @@ export default function CompositionPage() {
 				title='Every budget the region has passed'
 				lead={`${short(SPAN)} across ${YEARS.length} Acts, from the first Bangsamoro budget to this year's: what each one gave, to which office and sector, and how much sat in a fund no ministry holds.`}
 			>
-				<ActBars />
-			</Masthead>
-
-			{/* The span at a glance, as cards under the band. */}
-			<section className='bb-container pt-[clamp(3.75rem,7vw,6.5rem)]'>
+				{/* The span at a glance, as cards above the chart (user decision). */}
 				<dl className='grid grid-cols-2 gap-4 lg:grid-cols-4'>
 					{[
 						{ label: 'All seven Acts', value: short(SPAN), note: `FY ${YEARS[0]} to FY ${YEARS[YEARS.length - 1]}, together` },
@@ -316,7 +341,10 @@ export default function CompositionPage() {
 						</div>
 					))}
 				</dl>
-			</section>
+				<div className='mt-6'>
+					<ActBars />
+				</div>
+			</Masthead>
 
 			{/* Out of the header and onto the paper above the funds strip (user
 			    decision). The header keeps the claim and the chart — one picture of
