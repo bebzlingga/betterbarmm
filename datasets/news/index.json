@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-02T14:36:23.859Z",
+ "generatedAt": "2026-12-03T13:15:31.103Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google News’s index of them and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -301,6 +301,27 @@
    "via": "Inquirer",
    "title": "Soccsksargen cops seize 266 loose firearms in November drive",
    "reason": "not about the region: Soccsksargen (Region 12) police, not BARMM"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2351484/adiong-confident-congress-can-resolve-budget-row-avert-reenactment",
+   "title": "Adiong confident Congress can resolve budget row, avert reenactment",
+   "reason": "not about the region: the national budget, a Lanao del Sur representative quoted"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/03/2574385/prosecution-questions-cale88-ex-owners-stress-explanation-giving-company",
+   "title": "Prosecution questions Cale88 ex-owner's 'stress' explanation for giving up company",
+   "reason": "not about the region: the Vice President's trial, a Lanao del Sur representative quoted"
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02f49FaFQVyeFxyaeZ42a6RAdz47KWrBHmPVmn9xwDf8JKJFAirDsUQ7kGrHcDzdfVl&id=100068735708353",
+   "title": "ATTENTION! CCSPC HIGH SCHOOL BATCH 87!",
+   "reason": "not a news report: a class reunion notice"
+  },
+  {
+   "url": "https://www.magzter.com/stories/newspaper/Manila-Bulletin/MARCOS-BARMM-CHIEF-MINISTER-DISCUSS-BANGSAMORO-PRIORITIES",
+   "via": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTVCNzNVN1hfVDNOdTRKejUxY3BwOGJzeVZlWHFGNS1YYjF4MlJJUzVheVRQQVZqX3dJZTk5dE95V2FGajRIOXdUV1lwN1RwU0tZZmo1UGtCRVJ4RXl2eUxTMHlCU2NIVkcyWjFGOHBFdUtFUm5rTjBfNGVkUXVUcV91MWJGQzctS0VQaXFaRkpQY2RfdFVWLWJOQjI4TE9rYmJvQTZmd25LcDhMaEdIODJpUUNGUQ?oc=5",
+   "title": "Marcos, BARMM chief minister discuss Bangsamoro priorities | Manila Bulletin - newspaper",
+   "reason": "a copy of the Manila Bulletin story"
   }
  ],
  "weeks": [

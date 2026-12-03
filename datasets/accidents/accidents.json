@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-03",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -134,6 +134,54 @@
      "url": "https://www.manilatimes.net/2026/12/02/regions/bullied-student-in-maguindanao-del-sur-held-for-campus-shooting/2481743",
      "title": "'Bullied' student in Maguindanao del Sur held for campus shooting",
      "date": "2026-12-02"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "DXMS Radyo Bida",
+     "title": "LOOK: PRO BAR, pinuri ang mabilis na pagresponde ng pulisya sa pamamaril sa loob ng paaralan sa Datu Piang",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid055mvUwNqmUxteGTHR1SZeDUvhUzsmwtn5Pzs2zEkUwKmz6kaum5ZF9PSj1ZUmANvl&id=100068735708353"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "Inquirer",
+     "title": "PNP pushes anti-bullying drive after Maguindanao school shooting",
+     "url": "https://newsinfo.inquirer.net/2351163/pnp-pushes-anti-bullying-drive-after-maguindanao-school-shooting"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "brigadanews.ph",
+     "title": "Grade 11 student arrested for firing gun inside Maguindanao school",
+     "url": "https://www.brigadanews.ph/grade-11-student-arrested-for-firing-gun-inside-maguindanao-school/"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "Inquirer",
+     "title": "Grade 11 student arrested for firing gun in Maguindanao school",
+     "url": "https://newsinfo.inquirer.net/2350964/grade-11-student-arrested-for-firing-gun-in-maguindanao-school"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "Philstar",
+     "title": "SHS student nabbed for firing gun at school",
+     "url": "https://www.philstar.com/nation/2026/12/03/2574223/shs-student-nabbed-firing-gun-school"
+    },
+    {
+     "date": "2026-12-02",
+     "outlet": "Malaya Business Insight",
+     "title": "Maguindanao student nabbed after firing gun in school",
+     "url": "https://malaya.com.ph/business/business-news/maguindanao-student-nabbed-after-firing-gun-in-school/"
+    },
+    {
+     "date": "2026-12-02",
+     "outlet": "ABS-CBN",
+     "title": "TV PATROL: Estudyante arestado sa pagpapaputok ng baril sa eskwelahan sa Maguindanao del Sur",
+     "url": "https://www.abs-cbn.com/news/regions/2026/12/2/tv-patrol-estudyante-arestado-sa-pagpapaputok-ng-baril-sa-eskwelahan-sa-maguindanao-del-sur-1942"
+    },
+    {
+     "date": "2026-12-02",
+     "outlet": "Manila Bulletin",
+     "title": "Bullied teen fires gun inside Maguindanao school",
+     "url": "https://tempo.mb.com.ph/2026/12/02/bullied-teen-fires-gun-inside-maguindanao-school"
     }
    ],
    "id": "2026-12-02-datu-piang-shooting"
@@ -163,6 +211,32 @@
     }
    ],
    "id": "2026-12-01-cotabato-shooting"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Woman shot dead by a drinking companion at a resort in Magsaysay, Parang; suspect arrested",
+   "summary": "A housewife and former overseas Filipino worker from Barangay Lipawan, Barira, was shot dead inside a beach resort in Barangay Magsaysay, Parang, Maguindanao del Norte, on the night of Tuesday, 1 December 2026. Parang’s police chief said she and her husband had been drinking with the suspect, a driver also from Barira, who allegedly opened fire with a 9mm pistol when the husband stepped away. She was hit several times and declared dead; police recovered 11 spent shells and arrested the suspect in a hot pursuit. Police said he admitted the shooting and blamed drunkenness and an alleged insult, which they are still investigating.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Parang",
+   "barangay": "Magsaysay",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.3756,
+   "lon": 124.2675,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/1474126301477394/",
+     "title": "MISIS binaril habang nakatalikod si mister sa isang beach resort sa Maguindanao del Norte; suspect kainuman ng mag-asawa",
+     "date": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-01-parang-shooting"
   },
   {
    "date": "2026-11-30",
@@ -240,6 +314,12 @@
      "outlet": "DZRH",
      "title": "3 armed group members killed as military launches clearing operations in Maguindanao del Norte",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2dHRElqcVhmZEVNbm41NngxLTVWV185VlRNXzBlTExwMkR4TzJwR1BRdzhnTHpWTW1NQ2xjQy1yVDNvTjhGbWdmNGRSN3d3QzY4WENYd0k0d25VTWMtZnlYdkNSbVpPNEZqdXRIbmdTbG1QZ1BGVHZpSzZHUzJjXzBNRjJSLWFCcnFjNV9VTFRQVzk1amZUSG5jRmdqMm9ZY01td3p2d1JQSmdrM09BNnJJc2JJR2QxSFNVU0FUZkQ?oc=5"
+    },
+    {
+     "date": "2026-12-03",
+     "outlet": "NewsLine Philippines",
+     "title": "Military tightens security in Maguindanao village after deadly clan clashes",
+     "url": "https://newsline.ph/military-tightens-security-in-maguindanao-village-after-deadly-clan-clashes/"
     }
    ],
    "id": "2026-11-30-sultan-kudarat-shooting"
