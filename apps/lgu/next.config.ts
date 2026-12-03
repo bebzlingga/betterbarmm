@@ -25,6 +25,12 @@ const nextConfig: NextConfig = {
 			{ source: '/how-it-works', destination: '/what-each-level-does', permanent: true },
 		]
 	},
+	/* The ordinance PDFs (170 MB and growing) are served as static files. The assistant's disk reads made the tracer
+	   copy them into its function, close to Vercel's 250 MB; the ordinance pages look for a PDF only while building. */
+	outputFileTracingExcludes: {
+		'/api/ask': ['./public/**'],
+		'/ordinances/*': ['./public/**'],
+	},
 }
 
 export default nextConfig
