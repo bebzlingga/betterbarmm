@@ -10,11 +10,13 @@ export function GET() {
 	const items = getChanges()
 		.slice(0, 100)
 		.map((c) => {
+			// A First Parliament measure links to Parliament's own page, and Parliament can give two the same number (Bill 4, twice).
+			const away = c.href?.startsWith('http') ? `|${c.href}` : ''
 			const title = `${c.label}: ${c.stage}${c.note ? ` (${c.note})` : ''}`
 			return `<item>
 <title>${esc(title)}</title>
-<link>${SITE}${c.href ?? '/latest'}</link>
-<guid isPermaLink="false">${esc(`${c.label}|${c.stage}|${c.note ?? ""}|${c.date}`)}</guid>
+<link>${esc(new URL(c.href ?? '/latest', SITE).href)}</link>
+<guid isPermaLink="false">${esc(`${c.label}|${c.stage}|${c.note ?? ""}|${c.date}${away}`)}</guid>
 <pubDate>${new Date(`${c.date}T12:00:00Z`).toUTCString()}</pubDate>
 <description>${esc(c.title)}</description>
 </item>`
