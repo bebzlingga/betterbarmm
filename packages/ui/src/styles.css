@@ -1540,4 +1540,9 @@ figcaption {
   input[type='radio']:not(:disabled) {
     cursor: pointer;
   }
+
+  /* Tailwind's own hint text is half the field's ink, 3.4 to 1 on white. A field's placeholder: class still wins. */
+  ::placeholder {
+    color: var(--ink-mute);
+  }
 }

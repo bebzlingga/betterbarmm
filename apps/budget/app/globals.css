@@ -965,7 +965,6 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 .finder-field,
 .filter-trigger,
 .chip-field { border-radius: 999px; padding-inline: 1.25rem; }
-.finder-field,
 .chip-field[aria-pressed='true'] { border-color: var(--accent-fill); background: var(--accent-fill); color: #fff; }
 .rank-track, .rank-bar, .split-bar { border-radius: 999px; }
 .disclose[open] { border-radius: var(--dv-r); }

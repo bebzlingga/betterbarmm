@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-04T13:22:45.532Z",
+ "generatedAt": "2026-12-04T22:34:09.202Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -379,6 +379,16 @@
    "checked": "2026-12-04",
    "pictured": true,
    "reason": "not about the region"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2352242/mindanao-bishop-calls-on-filipinos-to-tie-white-ribbons-vs-corruption",
+   "title": "Mindanao bishop calls on Filipinos to tie white ribbons vs corruption",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY—Kidapawan Bishop Jose Colin Bagaforo asked the nation to add one more ornament during the Christmas season: a white ribbon. “This Christmas, I ask every family, parish, school, office, and barangay to tie white ribbons on…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-04T21:17:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/Regions1342924.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -391,7 +401,5 @@
   "2026-10-19",
   "2026-10-12"
  ],
- "feedErrors": [
-  "Malaya: Malaya: HTTP 403"
- ]
+ "feedErrors": []
 }
