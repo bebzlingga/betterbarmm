@@ -2,11 +2,12 @@
 
 import { RocketLaunchIcon } from "@phosphor-icons/react";
 import { useActionState } from "react";
-import { publishNow, type PublishState } from "./actions";
+import type { JobState } from "../../_lib/github";
+import { publishNow } from "./actions";
 
 /** Starts the publish job now instead of at the top of the hour. */
 export function PublishButton() {
-  const [state, action, pending] = useActionState<PublishState, FormData>(() => publishNow(), { message: null, ok: false });
+  const [state, action, pending] = useActionState<JobState, FormData>(() => publishNow(), { message: null, ok: false });
   return (
     <form action={action} className="flex flex-col items-end gap-1">
       <button type="submit" className="btn btn-secondary" disabled={pending}>

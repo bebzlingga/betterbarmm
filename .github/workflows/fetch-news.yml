@@ -1,27 +1,65 @@
-# Run by hand (Actions → Fetch news → Run workflow): read the news feeds and
-# add what is new to the news table, which the site's Latest news page and the admin's News page read.
-# Nothing is committed; the news lives in the database.
+# Five times a day, or when an editor presses Run now in the admin: read the
+# news feeds, strike what the rules say is not about the region, check each
+# story's date on its outlet's own page, find its picture, and commit
+# datasets/news to main. Vercel then rebuilds the site. No AI, no database and no
+# secrets: `bun news:update` is plain scripts, the same ones run at a desk.
 #
-# Secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY.
+# A run that finds nothing new commits nothing, so it deploys nothing.
 
 name: Fetch news
 
 on:
+  schedule:
+    # 5:17am, 9:17am, 12:17pm, 3:17pm and 9:17pm in Manila (UTC+8): off the
+    # hour, when GitHub's schedule is least crowded and least late.
+    - cron: '17 21,1,4,7,13 * * *'
   workflow_dispatch:
 
 concurrency:
   group: fetch-news
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     env:
-      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      TZ: Asia/Manila
+      # Google News refuses link readers for a while when asked too often. Wait twice, then leave the rest to the next run.
+      GNEWS_TRIES: '2'
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-      - run: bun install --frozen-lockfile
-      - run: bun db:news
+        with:
+          bun-version: '1.3.9'
+      # No install: the readers use nothing but Bun and Python.
+      - run: bun news:update
+      # Each try starts from the newest main and adds the stories it does not have, so an editor's strike or anyone's push
+      # while this ran is kept (store.py, `add`).
+      - name: Commit and push
+        run: |
+          cp -R datasets/news "$RUNNER_TEMP/fetched"
+          git config user.name "BetterBARMM updates"
+          git config user.email "support@betterbarmm.com"
+          for try in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fdq datasets/news
+            python3 -I datasets/news/scripts/store.py add "$RUNNER_TEMP/fetched"
+            python3 -I datasets/news/scripts/store.py
+            git add -A datasets/news packages/ai/src/news-weeks.ts
+            if git diff --cached --quiet -- datasets/news/weeks; then
+              echo "Nothing new" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git commit -m "data(news): the news to $(date '+%-d %B %Y, %-I:%M %p')"
+            if git push; then
+              git show --stat --format=%s HEAD >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          exit 1

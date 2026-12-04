@@ -20,7 +20,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import store  # noqa: E402  the news, a week to a file
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
 # Not news reports, whatever the index calls them.
-NOT_NEWS = ('volcanodiscovery.com', 'frontiersin.org')
+NOT_NEWS = ('volcanodiscovery.com', 'frontiersin.org', 'ssbcrack.com', 'headtopics.com', 'magzter.com', 't.co')
+TOPIC = re.compile(r'^https?://[^/]+/(topic|tag|category)/')  # an outlet's list of stories, not one of them
 STAMP = re.compile(r'(?:article:published_time|datePublished|"pubdate"|name="date")[^0-9]{0,40}(20\d\d-\d\d-\d\d(?:[T ]\d\d:\d\d(?::\d\d)?(?:\.\d+)?(?:Z|[+-]\d\d:?\d\d)?)?)')
 OWN = re.compile(r'property="article:published_time"[^>]*content="(20\d\d-\d\d-\d\d[^"]*)"|content="(20\d\d-\d\d-\d\d[^"]*)"[^>]*property="article:published_time"')
 MANILA = timezone(timedelta(hours=8))
@@ -69,22 +70,23 @@ def page_stamp(url):
 
 
 manila_day = lambda d: d.astimezone(MANILA).date()
-kept, struck, moved = [], 0, 0
+kept, struck, moved, unopened = [], 0, 0, 0
 for item in data['items']:
     if item.get('checked') and not again:
         kept.append(item); continue
     host = re.sub(r'^https?://(www\.)?', '', item['url']).split('/')[0]
     reason = None
-    if any(host.endswith(h) for h in NOT_NEWS):
+    if any(host == h or host.endswith('.' + h) for h in NOT_NEWS) or TOPIC.match(item['url']):
         reason = 'not a news report'
     else:
-        # A Google link resolve_links.py could not swap is tried once more; one that still will not open waits for the next run.
+        # A Google link resolve_links.py could not swap is tried once more. One that still will not open is left out:
+        # its date cannot be checked, and Google's feed brings it again at the next run.
         if 'news.google.com' in item['url']:
             try: url = decode(item['url'])
             except Exception: url = None
             time.sleep(1.2)
             if not url:
-                kept.append(item); continue
+                unopened += 1; continue
             item['via'], item['url'] = item['url'], url
         real = page_stamp(item['url'])
         time.sleep(0.5)
@@ -110,7 +112,7 @@ for item in data['items']:
                     item['published_at'] = stamp
                     moved += 1
     if reason:
-        data['dropped'].append({'url': item['url'], 'via': item.get('via'), 'title': item['title'], 'reason': reason})
+        data['dropped'].append({**item, 'reason': reason})  # whole, so an editor can put it back
         print('  struck:', item['title'][:70], '-', reason, file=sys.stderr)
         struck += 1
         continue
@@ -119,4 +121,4 @@ for item in data['items']:
 kept.sort(key=lambda i: i.get('published_at') or '', reverse=True)
 data['items'] = kept
 store.save(data)
-print(f'checked the dates; struck {struck}, re-dated {moved}, {len(kept)} remain')
+print(f'checked the dates; struck {struck}, re-dated {moved}, left {unopened} unopened Google links for the next run, {len(kept)} remain')

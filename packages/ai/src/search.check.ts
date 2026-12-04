@@ -19,7 +19,7 @@ const all = corpus()
 assert.ok(all.length > 500, `the corpus should hold the whole estate, got ${all.length}`)
 
 // Every news week the index lists is bundled, or a deployed app's Brain stops at the last one imported.
-assert.deepEqual(unbundledWeeks(), [], 'a news week has no import in workspaces.ts BUNDLED')
+assert.deepEqual(unbundledWeeks(), [], 'a news week has no import in news-weeks.ts: run python3 -I datasets/news/scripts/store.py')
 for (const space of ['legislation', 'budget', 'election', 'travel', 'lgu'] as const) {
 	assert.ok(all.some((entry) => entry.space === space), `${space} put nothing in the corpus`)
 	assert.ok(

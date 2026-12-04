@@ -1,5 +1,3 @@
-import type { SupabaseClient } from '@supabase/supabase-js'
-
 /* ============================================================
    Latest news about the Bangsamoro
 
@@ -9,36 +7,35 @@ import type { SupabaseClient } from '@supabase/supabase-js'
    by definition; a national outlet's item is kept only when its
    headline or teaser names the region.
 
-   Run by hand: scripts/news.ts from GitHub Actions, or the admin's Run now.
+   The news scripts (`bun news:update`) read them into the news files, five
+   times a day from GitHub Actions (fetch-news.yml), or when an editor presses
+   Run now in the admin. Nothing here asks a model: what is kept, and what is
+   struck, is decided by the rules below.
    ============================================================ */
 
-export type NewsItem = {
-	id: string
+/** An item as a feed gives it; `image` is the feed's own picture for the story, where it carries one. */
+export type FetchedItem = {
 	url: string
 	title: string
 	source: string
 	published_at: string | null
 	summary: string
+	/** Which feed it came from. */
 	feed: string
-	hidden: boolean
-	fetched_at: string
-}
-
-export type NewsRun = {
-	id: string
-	trigger: 'schedule' | 'manual'
-	started_at: string
-	finished_at: string | null
-	seen: number
-	added: number
-	errors: string[]
-	by_email: string
+	image?: string | null
+	/** Why the rules strike it, where they do (`offTopic`). */
+	reason?: string
 }
 
 type Feed = { name: string; url: string; source?: string; regional?: boolean }
 
 const google = (query: string, edition: 'PH' | 'US' = 'PH') =>
 	`https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=en-${edition}&gl=${edition}&ceid=${edition}:en`
+
+const bing = (query: string): Feed => ({
+	name: 'Bing News',
+	url: `https://www.bing.com/news/search?q=${encodeURIComponent(query)}&format=rss&setmkt=en-PH&qft=interval%3d%228%22`,
+})
 
 const ABOUT = '(BARMM OR Bangsamoro OR Cotabato OR Maguindanao OR Marawi OR Basilan OR Tawi-Tawi)'
 
@@ -55,7 +52,17 @@ export const NEWS_FEEDS: Feed[] = [
 	{ name: 'GMA Regions', url: 'https://data.gmanetwork.com/gno/rss/news/regions/feed.xml', source: 'GMA News' },
 	{ name: 'Manila Times', url: 'https://www.manilatimes.net/news/regions/feed', source: 'The Manila Times' },
 	{ name: 'BusinessWorld', url: 'https://www.bworldonline.com/feed/', source: 'BusinessWorld' },
-	// Outlets that turn away feed readers (ABS-CBN, Manila Bulletin, PNA, MindaNews,
+	{ name: 'Malaya', url: 'https://malaya.com.ph/feed/', source: 'Malaya Business Insight' },
+	// Mindanao's own.
+	{ name: 'MindaNews', url: 'https://mindanews.com/feed/', source: 'MindaNews' },
+	{ name: 'NewsLine Philippines', url: 'https://newsline.ph/feed/', source: 'NewsLine Philippines' },
+	{ name: 'The Mindanao Sentinel', url: 'https://themindanaosentinel.com/feed/', source: 'The Mindanao Sentinel' },
+	{ name: 'The Chronicle PH', url: 'https://thechronicle.com.ph/feed/', source: 'The Chronicle PH' },
+	{ name: 'Brigada News', url: 'https://brigadanews.ph/feed/', source: 'Brigada News' },
+	// Bing's index, past 7 days, 12 stories a search. It gives each outlet's own link and teaser, so it goes before
+	// Google's, whose links have to be decoded one by one and whose index carries neither.
+	...['BARMM', 'Bangsamoro', '"Cotabato City"', 'Maguindanao', 'Marawi', '"Lanao del Sur"', 'Basilan', 'Tawi-Tawi', 'MILF Bangsamoro'].map(bing),
+	// Outlets that turn away feed readers (ABS-CBN, Manila Bulletin, PNA,
 	// SunStar, BusinessMirror, Daily Tribune), read through Google News's index of them.
 	{
 		name: 'Google News (PH outlets)',
@@ -86,17 +93,42 @@ const OUTLET_NAMES: Record<string, string> = {
 	'ptvnews.ph': 'PTV News',
 	'Philippine News Agency': 'PNA',
 	'BusinessWorld Online': 'BusinessWorld',
+	bangsamoro: 'Bangsamoro Government',
 	'The Diplomat – Asia-Pacific Current Affairs Magazine': 'The Diplomat',
 }
 
-/** The region named in a headline or teaser. Sulu left the region in 2024 and is not on the list. */
+/** The region named in a headline or teaser. Sulu left the region in 2024 and is not on the list; Al-Marawi'ah is in Yemen. */
 const ABOUT_THE_REGION =
-	/\b(BARMM|Bangsamoro|Cotabato City|Maguindanao|Lanao del Sur|Marawi|Basilan|Lamitan|Tawi-?Tawi|Special Geographic Area|MNLF)\b/i
+	/\b(BARMM|Bangsamoro|Cotabato City|Maguindanao|Lanao del Sur|Marawi(?!['’]ah)|Basilan|Lamitan|Tawi-?Tawi|Special Geographic Area|MNLF)\b/i
 /* "MILF" alone also names a genre of spam, and Google News indexes it: a bare MILF counts only beside a word of the
    peace process. */
 const MILF = /\bMILF\b/
 const MILF_CONTEXT = /Moro|combatant|decommission|peace|Murad|OPAPRU|UBJP|rebel|camp|commander|stronghold|Mindanao/i
 export const aboutTheRegion = (text: string) => ABOUT_THE_REGION.test(text) || (MILF.test(text) && MILF_CONTEXT.test(text))
+
+/* ---- What the rules strike ----
+   Drawn from the stories struck by hand in the record's first six weeks, and tried on the 1,117 it kept: 15 more would
+   have gone, 13 of them Region 12's police news. A struck story is kept in the index's `dropped` list with the reason, and an editor
+   can put it back from the admin. */
+
+/** "COTABATO CITY – " says where the reporter filed from, and half of Region 12's news is filed from there. */
+const DATELINE = /^[A-Z][A-Z .,'’/-]{3,60}?(?:\s*\([^)]*\))?\s*(?:[–—-]|\/\/)+\s*/
+/** A headline set in Region 12. Under one, a dateline that names the province too ("DATU ODIN SINSUAT, Maguindanao del Norte – ") is put aside as well. */
+const REGION_12 = /\b(North Cotabato|South Cotabato|Cotabato province|Kidapawan|Soccsksargen|Tacurong|Koronadal|General Santos|GenSan|Sarangani)\b/i
+const LONG_DATELINE = /^[A-Z]{3}[^–—.]{3,60}?\s*(?:[–—]|\s-)+\s*/
+/** "Lanao del Sur 1st District Rep. Adiong" says who is speaking, on whatever subject. */
+const DISTRICT =
+	/\b(?:Lanao del Sur|Maguindanao del (?:Norte|Sur)(?: (?:with|and) Cotabato City)?|Basilan|Tawi-?Tawi)(?:['’]s)?\s+(?:(?:\d|first|second|third|lone)\w*\s+)?(?:district\s+)?(?:Reps?\b\.?|representatives?\b|congress(?:man|woman)\b|lawmakers?\b|solons?\b)/gi
+
+/** Why a story that names the region is not news about it, or null when it is. */
+export function offTopic(title: string, description: string) {
+	if (/^(weak|minor|light|moderate|strong) mag\. ?\d/i.test(title)) return 'not a news report: an automated earthquake listing'
+	if (/^google map of\b/i.test(title)) return 'not a news report: the caption of a map'
+	if (/\| [^|]+ - newspaper$/i.test(title)) return 'a copy of the newspaper’s own story'
+	const said = description.replace(REGION_12.test(title) ? LONG_DATELINE : DATELINE, '').replace(DISTRICT, '')
+	if (!aboutTheRegion(title) && !aboutTheRegion(said)) return 'not about the region: named only in the dateline or a representative’s title'
+	return null
+}
 
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' }
 
@@ -115,14 +147,14 @@ function text(raw: string) {
 
 const tag = (item: string, name: string) => item.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, 'i'))?.[1] ?? ''
 
+/** Without what a site's feed wraps around every teaser: "The post … appeared first on …", and NewsLine's motto. */
+const unwrap = (s: string) => s.replace(/\s*The post .{0,300}? appeared first on .*$/, '').replace(/^.{0,250}Building Information Highway for the Community\s*/, '')
+
 /** A teaser cut at a word, never the article. */
 function teaser(s: string, max = 240) {
 	if (s.length <= max) return s
 	return `${s.slice(0, s.lastIndexOf(' ', max))}…`
 }
-
-/** An item as a feed gives it; `image` is the feed's own picture for the story, where it carries one. */
-export type FetchedItem = Omit<NewsItem, 'id' | 'hidden' | 'fetched_at'> & { image?: string | null }
 
 /** The story's picture as the feed carries it: media:content or media:thumbnail, an image enclosure, or the first image in its body. */
 function feedImage(item: string) {
@@ -144,65 +176,43 @@ export async function readFeed(feed: Feed): Promise<FetchedItem[]> {
 	const out: FetchedItem[] = []
 	for (const item of xml.match(/<item[\s>][\s\S]*?<\/item>/gi) ?? []) {
 		let title = text(tag(item, 'title'))
-		const url = text(tag(item, 'link')) || text(tag(item, 'guid'))
+		let url = text(tag(item, 'link')) || text(tag(item, 'guid'))
+		// Bing wraps the outlet's address in its own.
+		if (url.includes('bing.com/news/apiclick')) url = new URL(url).searchParams.get('url') ?? ''
 		if (!title || !/^https?:\/\//.test(url)) continue
-		// Google News names the outlet in <source> and appends it to the headline.
-		const named = text(tag(item, 'source'))
+		// Google News names the outlet in <source> and appends it to the headline; Bing names it in <News:Source>.
+		const named = text(tag(item, 'source') || tag(item, 'News:Source'))
 		if (named && NOT_OUTLETS.test(named)) continue
+		if (/(^|\.)msn\.com$/.test(new URL(url).hostname)) continue // a repost of the outlet's own story
 		const source = feed.source ?? (OUTLET_NAMES[named] ?? (named || feed.name))
 		if (named && title.endsWith(` - ${named}`)) title = title.slice(0, -(named.length + 3))
-		const summary = feed.name.startsWith('Google News') ? '' : teaser(text(tag(item, 'description')))
+		const description = feed.name.startsWith('Google News') ? '' : unwrap(text(tag(item, 'description')))
+		const summary = teaser(description)
 		if (!feed.regional && !aboutTheRegion(`${title} ${summary}`)) continue
+		const reason = feed.regional ? null : offTopic(title, description)
 		const date = new Date(text(tag(item, 'pubDate')) || text(tag(item, 'dc:date')))
-		out.push({ url, title, source, summary, feed: feed.name, published_at: Number.isNaN(date.getTime()) ? null : date.toISOString(), image: feedImage(item) })
+		out.push({ url, title, source, summary, feed: feed.name, published_at: Number.isNaN(date.getTime()) ? null : date.toISOString(), image: feedImage(item), ...(reason ? { reason } : {}) })
 	}
 	return out
 }
 
-const key = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
-
-/**
- * Read every feed, add what is new, and log the run. The client must be
- * allowed to write news: the service role from a script, or an editor's
- * session from the admin.
- */
-export async function runNewsFetch(db: SupabaseClient, trigger: NewsRun['trigger'], byEmail = ''): Promise<NewsRun> {
-	const { data: run, error: startError } = await db.from('news_runs').insert({ trigger, by_email: byEmail }).select().single()
-	if (startError) throw new Error(`news_runs: ${startError.message}`)
-
-	const errors: string[] = []
-	const items: FetchedItem[] = []
-	const results = await Promise.allSettled(NEWS_FEEDS.map(readFeed))
-	results.forEach((r, i) => (r.status === 'fulfilled' ? items.push(...r.value) : errors.push(String(r.reason?.message ?? r.reason ?? NEWS_FEEDS[i]!.name))))
-
-	// One story once: the first feed to carry a headline keeps it, so an
-	// outlet's own feed wins over the same story through Google News.
-	const seenTitles = new Set<string>()
-	const unique = items.filter((item) => {
-		const k = key(item.title)
-		if (seenTitles.has(k)) return false
-		seenTitles.add(k)
-		return true
-	})
-
-	// Skip what is already stored, by link or by headline.
-	const { data: recent } = await db.from('news_items').select('url,title').order('fetched_at', { ascending: false }).limit(2000)
-	const haveUrls = new Set((recent ?? []).map((r) => r.url as string))
-	const haveTitles = new Set((recent ?? []).map((r) => key(r.title as string)))
-	const fresh = unique.filter((item) => !haveUrls.has(item.url) && !haveTitles.has(key(item.title)))
-
-	if (fresh.length) {
-		// The table has no image column: the picture is the file's (datasets/news), not the database's.
-		const { error } = await db.from('news_items').upsert(fresh.map(({ image: _image, ...row }) => row), { onConflict: 'url', ignoreDuplicates: true })
-		if (error) errors.push(`news_items: ${error.message}`)
-	}
-
-	const { data: done, error: endError } = await db
-		.from('news_runs')
-		.update({ finished_at: new Date().toISOString(), seen: unique.length, added: errors.some((e) => e.startsWith('news_items')) ? 0 : fresh.length, errors })
-		.eq('id', run.id)
-		.select()
-		.single()
-	if (endError) throw new Error(`news_runs: ${endError.message}`)
-	return done as NewsRun
+// `bun packages/db/src/news.ts`: the rules, on headlines they were drawn from and ones they must keep.
+if (import.meta.main) {
+	const strike: [string, string][] = [
+		['Cops arrest 2 men with unlicensed pistols in Soccsksargen', 'COTABATO CITY – Police authorities arrested two men with unlicensed pistols in Midsayap town, Cotabato.'],
+		['Adiong confident Congress can resolve budget row, avert reenactment', 'MANILA, Philippines – Lanao del Sur 1st District Rep. Zia Alonto Adiong said Congress can settle the national budget.'],
+		['Quarry worker, villager find live mortar shells in North Cotabato', 'DATU ODIN SINSUAT, Maguindanao del Norte – Army bomb experts safely disposed of two mortar shells in Libungan.'],
+		['Weak mag. 2.1 earthquake - Cotabato City, 5.3 km west of Cotabato, Philippines', ''],
+		['Pursuit of justice for Maguindanao massacre victims continues | Manila Bulletin - newspaper', ''],
+	]
+	const keep: [string, string][] = [
+		['Multimillion hospital expansion launched', 'COTABATO CITY — Officials launched a hospital expansion project in Barangay Nituan in Parang, Maguindanao del Norte.'],
+		['Police captain shot dead inside Kidapawan boarding house', 'COTABATO CITY — A police officer assigned in Lanao del Sur was shot dead.'],
+		['Lanao del Sur solon seeks more funds for Marawi', ''],
+		['BARMM to open 2027 on a reenacted budget', 'COTABATO CITY – The Parliament has 2 session days left.'],
+	]
+	if (aboutTheRegion('Tribal rallies in Al-Marawi’ah, Hodeidah')) throw new Error('kept: Yemen')
+	for (const [t, d] of strike) if (!offTopic(t, d)) throw new Error(`kept: ${t}`)
+	for (const [t, d] of keep) if (offTopic(t, d)) throw new Error(`struck: ${t}`)
+	console.log('ok: the rules')
 }

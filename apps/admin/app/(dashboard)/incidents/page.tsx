@@ -4,6 +4,7 @@ import dataset from "../../../../../datasets/accidents/accidents.json";
 import verify from "../../../../../datasets/accidents/enrichment/2026-10-16-zy-verify-2.json";
 import { EmptyState, PageHeader, Pagination } from "../../_components/ui";
 import { requireEditor } from "../../_lib/auth";
+import { addIncidentHref, blankIncident } from "../../_lib/incidents";
 
 /* ============================================================
    Incident Watch: the map's records, as the site shows them
@@ -54,11 +55,6 @@ function correction(a: Incident) {
   return fields;
 }
 
-/** A blank incident, in the shape the build reads from reports/. */
-function blankIncident(ref: string) {
-  return { ref, date: "", type: "shooting", title: "", summary: "", province: "", municipality: "", barangay: "", deaths: 0, injured: 0, missing: 0, vehicles: [], sources: [{ outlet: "", url: "", title: "", date: "" }] };
-}
-
 export default async function IncidentsPage({ searchParams }: { searchParams: Promise<{ tab?: string; q?: string; page?: string }> }) {
   const { supabase } = await requireEditor();
   const { tab: wanted, q = "", page = "1" } = await searchParams;
@@ -86,7 +82,7 @@ export default async function IncidentsPage({ searchParams }: { searchParams: Pr
 
   // The next added incident's key: numbered after those already added, so it is unique without a clock or a dice roll.
   const newRef = `admin-${(added ?? 0) + 1}`;
-  const addHref = `/data/accidents/added/edit?${new URLSearchParams({ newkey: newRef, init: JSON.stringify(blankIncident(newRef)) })}`;
+  const addHref = addIncidentHref(blankIncident(newRef));
 
   return (
     <div>

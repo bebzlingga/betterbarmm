@@ -1,15 +1,23 @@
 """Resolve Google News RSS article links to the outlet's own URL (the batchexecute method). Generic User-Agent."""
-import json, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
 
+# How many times a refused link is asked for: 6 at a desk (about half an hour), fewer in a scheduled run (GNEWS_TRIES).
+TRIES = int(os.environ.get('GNEWS_TRIES', 6))
+refused = False
+
 def get(req):
-    # Google answers 429 when asked too often; wait it out rather than lose the link.
-    for attempt in range(6):
+    # Google answers 429 when asked too often; wait it out rather than lose the link. Once it has outlasted every
+    # wait, the links after it are not asked for either: they keep till the next run.
+    global refused
+    if refused: raise RuntimeError('still 429')
+    for attempt in range(TRIES):
         try:
             with urllib.request.urlopen(req, timeout=30) as r: return r.read().decode('utf-8', 'replace')
         except urllib.error.HTTPError as e:
             if e.code != 429: raise
             print('429, waiting', 90 * (attempt + 1), file=sys.stderr); time.sleep(90 * (attempt + 1))
+    refused = True
     raise RuntimeError('still 429')
 
 def decode(link):

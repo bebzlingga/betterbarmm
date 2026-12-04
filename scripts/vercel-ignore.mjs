@@ -74,6 +74,10 @@ const grep = (pattern) => {
 const data = new Set(grep('datasets/[A-Za-z0-9_./-]+').map((hit) => hit.replace(/[./]+$/, '')))
 for (const hit of grep(`['"]datasets['"], *['"][A-Za-z0-9_-]+`)) data.add(`datasets/${hit.match(/([A-Za-z0-9_-]+)$/)[1]}`)
 if (grep("/datasets['\"`]").length) data.add('datasets')
+// The news changes five times a day, and most apps read it only through the assistant's corpus (packages/ai), which is
+// switched off. They pick it up at their next build instead of rebuilding for it; an app that shows news itself still builds.
+code.push(':(exclude)packages/ai')
+if (!grep('datasets/news').length) for (const d of data) if (d.startsWith('datasets/news')) data.delete(d)
 // Folders end in a slash, so apps/lgu is not taken for apps/lgu-old; data paths stay prefixes.
 const watched = [...[...dirs].map((d) => `${d}/`), ...(data.has('datasets') ? ['datasets/'] : [...data]), 'package.json', 'bun.lock', 'turbo.json']
 

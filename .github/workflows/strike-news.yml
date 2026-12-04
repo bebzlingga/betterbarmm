@@ -1,0 +1,43 @@
+# Started from the admin's News page: take stories off the news, or put them
+# back, and commit. Each run starts from the newest main and tries again if
+# someone pushed first, so several at once all land.
+
+name: Strike news
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'The stories, as a JSON list of their addresses'
+        required: true
+      reason:
+        type: choice
+        required: true
+        options: [off-topic, not-news, copy, restore]
+
+permissions:
+  contents: write
+
+jobs:
+  strike:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      STRIKE_URLS: ${{ inputs.urls }}
+      STRIKE_REASON: ${{ inputs.reason }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "BetterBARMM updates"
+          git config user.email "support@betterbarmm.com"
+          for try in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 -I datasets/news/scripts/strike.py
+            git add -A datasets/news packages/ai/src/news-weeks.ts
+            if git diff --cached --quiet; then echo "Nothing to change"; exit 0; fi
+            git commit -m "data(news): an editor's strike ($STRIKE_REASON)"
+            if git push; then exit 0; fi
+            sleep $((RANDOM % 8 + 2))
+          done
+          exit 1

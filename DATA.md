@@ -45,7 +45,7 @@ spent is not published by anyone, and is not here. See [Gaps](#what-is-not-here)
 | Directory | `datasets/directory/` | small | Heads, past heads, field offices and phones of the 35 regional offices; emergency lines by town |
 | Crafts | `datasets/crafts/` | small | 60 crafts of the region in 11 kinds, from research, the BCPCH's Pusaka and the CCP Encyclopedia, with makers and honours, heritage status, places to buy, dated prices, festivals and free-licence photos |
 | Preparedness | `datasets/preparedness/` | 1.4 MB + tiles | Every barangay's land in Project NOAH's flood, landslide and storm surge hazard classes, its 2024 population, and emergency facilities from OpenStreetMap |
-| Latest news | `datasets/news/` | small | Headlines about the region from 19 October 2026, read from outlets' RSS feeds and Google News (`scripts/fetch_news.ts`), each linked to the outlet's own page (`scripts/resolve_links.py`) |
+| Latest news | `datasets/news/` | small | Headlines about the region from 19 October 2026, read five times a day from outlets' RSS feeds and Google's and Bing's news indexes (`bun news:update`, from GitHub Actions), each linked to the outlet's own page |
 | Travel guide | `packages/travel-data/` | — | **Written**, not captured |
 | Region primer | `packages/primer-data/` | — | **Written**, not captured |
 

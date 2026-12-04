@@ -18,7 +18,7 @@
 		"db:pull": "bun packages/db/scripts/pull.ts",
 		"db:propose": "bun packages/db/scripts/propose.ts",
 		"db:publish": "bun packages/db/scripts/publish.ts",
-		"db:news": "bun packages/db/scripts/news.ts"
+		"news:update": "bun datasets/news/scripts/fetch_news.ts && python3 -I datasets/news/scripts/resolve_links.py && python3 -I datasets/news/scripts/check_dates.py && python3 -I datasets/news/scripts/fetch_images.py && python3 -I datasets/news/scripts/store.py"
 	},
 	"dependencies": {
 		"next": "16.2.6",

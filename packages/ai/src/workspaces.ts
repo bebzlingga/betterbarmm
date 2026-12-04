@@ -24,14 +24,7 @@ import historiesFile from '../../../datasets/education/school-histories.json'
 import ministryFile from '../../../datasets/education/mbhte-figures.json'
 import healthFile from '../../../datasets/health/facilities.json'
 import newsIndex from '../../../datasets/news/index.json'
-import week20261012 from '../../../datasets/news/weeks/2026-10-12.json'
-import week20261019 from '../../../datasets/news/weeks/2026-10-19.json'
-import week20261026 from '../../../datasets/news/weeks/2026-10-26.json'
-import week20261102 from '../../../datasets/news/weeks/2026-11-02.json'
-import week20261109 from '../../../datasets/news/weeks/2026-11-09.json'
-import week20261116 from '../../../datasets/news/weeks/2026-11-16.json'
-import week20261123 from '../../../datasets/news/weeks/2026-11-23.json'
-import week20261130 from '../../../datasets/news/weeks/2026-11-30.json'
+import { NEWS_WEEKS } from './news-weeks'
 import scholarshipsFile from '../../../datasets/opportunities/scholarships.json'
 import jobsFile from '../../../datasets/opportunities/jobs.json'
 import facilitiesFile from '../../../datasets/preparedness/facilities.json'
@@ -264,18 +257,10 @@ type Story = { url: string; title: string; source: string; summary: string; publ
 type Week = { items: Story[] }
 
 /* The weeks bundled with the package. Imported rather than read from disk because every app's /api/ask
-   carries this corpus and not every app traces the datasets into its deployment. A new week file needs a
-   line here: `unbundledWeeks()` names any the index lists without one, and search.check.ts fails on it. */
-const BUNDLED: Record<string, Week> = {
-	'2026-10-12': week20261012,
-	'2026-10-19': week20261019,
-	'2026-10-26': week20261026,
-	'2026-11-02': week20261102,
-	'2026-11-09': week20261109,
-	'2026-11-16': week20261116,
-	'2026-11-23': week20261123,
-	'2026-11-30': week20261130,
-} as unknown as Record<string, Week>
+   carries this corpus and not every app traces the datasets into its deployment. The news scripts write the
+   imports (datasets/news/scripts/store.py); `unbundledWeeks()` names any the index lists without one, and
+   search.check.ts fails on it. */
+const BUNDLED = NEWS_WEEKS as Record<string, Week>
 
 /** The weeks `datasets/news/index.json` lists that have no import above. */
 export const unbundledWeeks = () => (newsIndex.weeks as string[]).filter((w) => !BUNDLED[w])

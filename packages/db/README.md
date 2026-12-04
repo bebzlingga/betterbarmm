@@ -89,15 +89,14 @@ the same change is not filed again.
 writes approved records — and any other admin edit since the last sync — into
 `datasets/`, writes approved files, rebuilds the accident map if its admin
 files changed, commits to main, and the sites redeploy. **Publish approved
-now** in the admin starts it too. `.github/workflows/fetch-news.yml` reads the
-news feeds into the news table; the admin's News page has **Run now**.
+now** in the admin starts it too.
 
 Setup, once:
 
 1. Run `migrations/0003_updates.sql`, then `bun db:seed legislation`.
 2. In GitHub → Settings → Secrets and variables → Actions, add
    `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`.
-3. Optional, for **Publish approved now**: a fine-grained GitHub token for
+3. For **Publish approved now**, and the News page's **Run now** and striking: a fine-grained GitHub token for
    this repository with Actions read and write, added to the admin's Vercel
    project as `GITHUB_TOKEN`, with `GITHUB_REPOSITORY=bebzlingga/betterbarmm`.
 
@@ -142,10 +141,11 @@ ones; close each as **Fixed** (say what changed) or **Not an error** (say why).
 
 ## Latest news
 
-`migrations/0006_news.sql` adds `news_items` and `news_runs`. Run it after `0005_reports.sql`.
+The news is files, not tables: `datasets/news/weeks/<Monday>.json`, and `index.json` for the stories struck. The tables
+`0006_news.sql` adds are no longer read or written.
 
-- **Schedule:** `.github/workflows/fetch-news.yml` runs `bun db:news` at 5am, 9am, 12nn, 3pm and 9pm Manila time. It uses the same `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` secrets as the updates workflows, and commits nothing.
-- **By hand:** `bun db:news manual` from a machine with the service key in `.env`, or **Run now** on the admin's News page.
-- **What is kept:** only what a feed publishes to be shared — headline, outlet, date, link and the outlet's own teaser (cut at 240 characters). Feeds are listed in `src/news.ts`; a national outlet's item is kept only when it names the region.
-- **Editors** can hide an off-topic item from the admin's News page; hidden items stay out of the public page.
-- The public page is `/news` on the www site. It is left out of the navigation for now (see `site-header.tsx`).
+- **Schedule:** `.github/workflows/fetch-news.yml` runs `bun news:update` at about 5am, 9am, 12nn, 3pm and 9pm Manila time and commits what is new to main; the site rebuilds from that. It needs no secrets and uses no AI.
+- **By hand:** **Run now** on the admin's News page, or `bun news:update` at a desk (pull first: the schedule commits to main).
+- **The rules:** the feeds, and what is struck as off-topic, are in `src/news.ts` (`bun packages/db/src/news.ts` checks them). A struck story keeps its reason in `index.json`.
+- **Editors** strike a story, or put one back, from the News page, which starts `strike-news.yml`. **Possible incidents** lists the week's headlines that may belong on the map and starts an incident from one.
+- **What is kept:** only what a feed publishes to be shared: headline, outlet, date, link, picture and the outlet's own teaser (cut at 240 characters).

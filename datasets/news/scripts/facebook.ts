@@ -2,12 +2,12 @@ import { aboutTheRegion, type FetchedItem } from '../../../packages/db/src/news'
 
 /* The posts of a public Facebook page as news items: for outlets whose news lives on Facebook (user decision: DXMS
    Radyo Bida Cotabato City, NDBC's station in the region, as a source). Facebook gives a page no feed and loads its
-   posts as the page scrolls, so this drives the Mac's own Chrome, headless, over its DevTools socket: no browser
+   posts as the page scrolls, so this drives the machine's own Chrome (the Mac's, or a GitHub runner's), headless, over its DevTools socket: no browser
    library to install. Each post keeps its own link; the first line is its headline and the rest its teaser, the
    station's words. Live programmes are not news and are left out; so is the station talking to its listeners (user
    decision); posts must name the region, as Google News's must. */
 
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const CHROME = process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : 'google-chrome'
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
 
 export const FACEBOOK_PAGES = [{ name: 'DXMS Radyo Bida', url: 'https://www.facebook.com/profile.php?id=100068735708353' }]
@@ -103,8 +103,11 @@ function when(head: string) {
 export async function readFacebookPage(page: { name: string; url: string }, scrolls = 8): Promise<FetchedItem[]> {
 	const { send, close } = await chrome()
 	try {
-		const { targetId } = await send('Target.createTarget', { url: page.url })
+		const { targetId } = await send('Target.createTarget', { url: 'about:blank' })
 		const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true })
+		// The page writes its times on the browser's clock, and `when` reads them as Manila's: a runner's clock is UTC.
+		await send('Emulation.setTimezoneOverride', { timezoneId: 'Asia/Manila' }, sessionId)
+		await send('Page.navigate', { url: page.url }, sessionId)
 		await Bun.sleep(8000)
 		const { result } = await send('Runtime.evaluate', { expression: `(${READ.toString()})(${scrolls})`, awaitPromise: true, returnByValue: true }, sessionId)
 		const posts = (result.value ?? []) as Post[]
