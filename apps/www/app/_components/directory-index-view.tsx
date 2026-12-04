@@ -86,7 +86,7 @@ function OfficeCard({
 						{phones[0] ? (
 							<a
 								href={telHref(phones[0])}
-								className='inline-flex min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold tabular-nums transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'
+								className='inline-flex min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold tabular-nums transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'
 							>
 								<PhoneIcon size={13} weight='bold' className='shrink-0' aria-hidden='true' />
 								{phones[0]}
@@ -94,7 +94,7 @@ function OfficeCard({
 							</a>
 						) : null}
 						{emails[0] ? (
-							<a href={`mailto:${emails[0]}`} title={emails[0]} className='inline-flex max-w-full min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'>
+							<a href={`mailto:${emails[0]}`} title={emails[0]} className='inline-flex max-w-full min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'>
 								<EnvelopeSimpleIcon size={13} weight='bold' className='shrink-0' aria-hidden='true' />
 								<span className='truncate'>{emails[0]}</span>
 							</a>

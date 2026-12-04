@@ -123,7 +123,7 @@ export function Figures({ items }: { items: { value: string; label: string; icon
 							<dd className='num font-[family-name:var(--font-display)] text-[clamp(2rem,3.4vw,2.75rem)] font-extrabold leading-none tracking-[-0.035em] text-[var(--ink)]'>{item.value}</dd>
 							<dt className='mt-2 text-[0.875rem] leading-snug text-[var(--ink-3)]'>{item.label}</dt>
 						</div>
-						<span className='grid size-10 shrink-0 place-items-center rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)] transition group-hover:bg-[var(--accent)] group-hover:text-white'>
+						<span className='grid size-10 shrink-0 place-items-center rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)] transition group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 							<Glyph size={19} weight='duotone' />
 						</span>
 					</div>

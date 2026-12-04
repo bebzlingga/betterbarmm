@@ -37,7 +37,7 @@ export function HonestBand({
 					<div className='mt-8 flex flex-wrap gap-3'>
 						<Link
 							href={primary.href}
-							className='inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3.5 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:-translate-y-px hover:brightness-110'
+							className='inline-flex items-center gap-2 rounded-full bg-[var(--accent-fill)] px-6 py-3.5 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:-translate-y-px hover:brightness-110'
 						>
 							{primary.label}
 							<ArrowRightIcon size={15} weight='bold' aria-hidden='true' />

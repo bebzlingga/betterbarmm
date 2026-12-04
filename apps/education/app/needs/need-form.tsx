@@ -9,7 +9,7 @@ import { postNeed, type NeedState } from './actions'
 const field = 'w-full rounded-2xl border border-[var(--rule)] bg-[var(--paper)] px-4 py-3 text-[0.9375rem] outline-none focus:border-[var(--accent)]'
 const label = 'mb-2 block text-[0.8125rem] font-semibold text-[var(--ink)]'
 const hint = 'mt-1.5 block text-[0.78125rem] leading-5 text-[var(--ink-3)]'
-const CHIP = 'cursor-pointer rounded-full border border-[var(--rule)] px-3.5 py-1.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--ink)] aria-pressed:border-[var(--accent)] aria-pressed:bg-[var(--accent)] aria-pressed:text-white'
+const CHIP = 'cursor-pointer rounded-full border border-[var(--rule)] px-3.5 py-1.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--ink)] aria-pressed:border-[var(--accent-fill)] aria-pressed:bg-[var(--accent-fill)] aria-pressed:text-white'
 
 /** The needs schools post most: one tap fills in the kind and the title, and only the details are left to write. */
 const COMMON: { kind: string; title: string }[] = [

@@ -75,7 +75,7 @@ export function CraftStage({ name, model, images, className = '' }: { name: stri
 						</span>
 					)}
 				</div>
-				<figcaption className='mt-3 min-h-8 text-[0.71875rem] leading-4 text-[#8a6d5c] lg:ml-auto lg:max-w-[22rem] lg:text-right'>
+				<figcaption className='mt-3 min-h-8 text-[0.71875rem] leading-4 text-[#7d614f] lg:ml-auto lg:max-w-[22rem] lg:text-right'>
 					{photo ? (
 						<span className='line-clamp-2'>{photo.caption}</span>
 					) : model ? (

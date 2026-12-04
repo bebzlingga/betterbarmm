@@ -59,7 +59,7 @@ export function ReportForm({ url, title }: { url: string; title: string }) {
 					{state.error}
 				</p>
 			) : null}
-			<button type='submit' disabled={pending} className='inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3.5 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:-translate-y-px hover:brightness-110 disabled:opacity-60'>
+			<button type='submit' disabled={pending} className='inline-flex items-center gap-2 rounded-full bg-[var(--accent-fill)] px-6 py-3.5 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:-translate-y-px hover:brightness-110 disabled:opacity-60'>
 				{pending ? 'Sending…' : 'Send the report'}
 			</button>
 		</form>

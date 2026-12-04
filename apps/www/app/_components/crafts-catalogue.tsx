@@ -195,7 +195,7 @@ export function CraftsCatalogue() {
 								<p className='mt-3 flex flex-wrap gap-1.5 text-[0.75rem]'>
 									{b.crafts.length ? null : <span className='rounded-full bg-[var(--paper-2)] px-2.5 py-1 text-[var(--ink-3)]'>Crafts of many kinds</span>}
 									{b.crafts.map((c) => (
-										<Link key={c.slug} href={`/crafts/${c.slug}`} scroll={false} className='rounded-full bg-[color-mix(in_srgb,var(--accent)_8%,var(--paper))] px-2.5 py-1 font-semibold text-[var(--accent)] transition hover:bg-[var(--accent)] hover:text-white'>
+										<Link key={c.slug} href={`/crafts/${c.slug}`} scroll={false} className='rounded-full bg-[color-mix(in_srgb,var(--accent)_8%,var(--paper))] px-2.5 py-1 font-semibold text-[var(--accent)] transition hover:bg-[var(--accent-fill)] hover:text-white'>
 											{c.name}
 										</Link>
 									))}

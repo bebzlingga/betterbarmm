@@ -55,7 +55,7 @@ function FilterGroup({
 						type='button'
 						aria-pressed={selected.has(option.value)}
 						onClick={() => onToggle(option.value)}
-						className='chip !rounded-full !px-3.5 aria-pressed:!border-[var(--accent)] aria-pressed:!bg-[var(--accent)] aria-pressed:!text-white'
+						className='chip !rounded-full !px-3.5 aria-pressed:!border-[var(--accent-fill)] aria-pressed:!bg-[var(--accent-fill)] aria-pressed:!text-white'
 					>
 						{option.label}
 						<span className='chip-count'>{option.count}</span>
@@ -351,7 +351,7 @@ export function MemberBrowser({ dataset }: { dataset: RosterDataset }) {
 										type='button'
 										aria-pressed={creditedOnly}
 										onClick={() => setCreditedOnly((current) => !current)}
-										className='chip !rounded-full !px-3.5 aria-pressed:!border-[var(--accent)] aria-pressed:!bg-[var(--accent)] aria-pressed:!text-white'
+										className='chip !rounded-full !px-3.5 aria-pressed:!border-[var(--accent-fill)] aria-pressed:!bg-[var(--accent-fill)] aria-pressed:!text-white'
 									>
 										Credited on a measure
 										<span className='chip-count'>{dataset.stats.withMeasures}</span>

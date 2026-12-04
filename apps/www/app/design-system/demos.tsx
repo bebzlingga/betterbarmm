@@ -80,7 +80,7 @@ export function EaseDemo({ curve, name }: { curve: string; name: string }) {
 	const [over, setOver] = useState(false)
 	return (
 		<button type='button' onClick={() => setOver((v) => !v)} aria-label={`Play ${name}`} className='group flex w-full items-center gap-4'>
-			<span className='grid size-9 shrink-0 place-items-center rounded-full bg-[var(--accent-soft)] text-[var(--accent)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'>
+			<span className='grid size-9 shrink-0 place-items-center rounded-full bg-[var(--accent-soft)] text-[var(--accent)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 				<PlayIcon size={14} weight='fill' aria-hidden='true' />
 			</span>
 			<span className='relative h-4 flex-1 [container-type:inline-size]'>

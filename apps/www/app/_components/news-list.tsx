@@ -95,7 +95,7 @@ export function NewsList({ stories, head }: { stories: Story[]; head: { kicker: 
 							onChange={(e) => setQ(e.target.value)}
 							placeholder='A town, a name, an outlet, a subject…'
 							aria-controls='news-results'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 						/>
 						{q ? (
 							<button type='button' onClick={() => setQ('')} aria-label='Clear the search' className='grid size-8 shrink-0 cursor-pointer place-items-center rounded-full text-[#5c574c] hover:bg-[#f1ede6]'>

@@ -118,7 +118,7 @@
   backdrop-filter: blur(12px);
 }
 .dv-btn-glass:hover { background: rgba(255, 255, 255, 0.22); }
-.dv-btn-accent { background: var(--accent); color: #fff; }
+.dv-btn-accent { background: var(--accent-fill); color: #fff; }
 .dv-btn-accent:hover { filter: brightness(1.1); }
 .dv-btn-line { border: 1px solid var(--rule); background: var(--paper); color: var(--ink); }
 .dv-btn-line:hover { border-color: var(--ink); }

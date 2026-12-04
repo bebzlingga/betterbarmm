@@ -622,7 +622,7 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 														className={`size-10 shrink-0 rounded-full object-cover object-top ${isPrincipal ? 'ring-2 ring-[var(--accent)] ring-offset-2 ring-offset-[var(--paper)]' : 'border border-[var(--rule)]'}`}
 													/>
 												) : (
-													<span className={`grid size-10 shrink-0 place-items-center rounded-full text-[0.6875rem] font-bold ${isPrincipal ? 'bg-[var(--accent)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)]'}`}>
+													<span className={`grid size-10 shrink-0 place-items-center rounded-full text-[0.6875rem] font-bold ${isPrincipal ? 'bg-[var(--accent-fill)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)]'}`}>
 														{initials}
 													</span>
 												)}

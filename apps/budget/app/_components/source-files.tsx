@@ -46,7 +46,7 @@ export function SourceFiles({ files }: { files: SourceFile[] }) {
 						<ul className='divide-y divide-[var(--rule-soft)] border-t border-[var(--rule)]'>
 							{mine.map((one) => (
 								<li key={one.file}>
-									<a href={href(one.file)} className='group/row flex items-center gap-3 px-5 py-3 transition-colors hover:bg-[var(--accent)] hover:text-white sm:px-6'>
+									<a href={href(one.file)} className='group/row flex items-center gap-3 px-5 py-3 transition-colors hover:bg-[var(--accent-fill)] hover:text-white sm:px-6'>
 										<DownloadSimpleIcon className='size-4 shrink-0 text-[var(--accent)] transition group-hover/row:translate-y-0.5 group-hover/row:text-white' aria-hidden='true' />
 										<span className='min-w-0 flex-1'>
 											<span className='block text-[0.84375rem] font-semibold'>{one.kind}</span>

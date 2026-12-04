@@ -67,7 +67,7 @@ function Details({ place, fy, onClose }: { place: MapPlace; fy?: string; onClose
 					</li>
 				))}
 			</ul>
-			<a href={href} className='mt-4 inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-4 py-2.5 text-[0.8125rem] font-semibold text-white transition hover:brightness-110'>
+			<a href={href} className='mt-4 inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-fill)] px-4 py-2.5 text-[0.8125rem] font-semibold text-white transition hover:brightness-110'>
 				List {place.projects.length === 1 ? 'it' : 'them'} with the rest
 				<ArrowUpRightIcon size={12} aria-hidden='true' />
 			</a>

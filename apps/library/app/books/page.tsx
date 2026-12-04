@@ -61,7 +61,7 @@ export default async function BooksPage({ searchParams }: { searchParams: Promis
 								Find a book
 							</label>
 							<input id='q' name='q' type='search' defaultValue={q} autoComplete='off' placeholder='Title, author, publisher or year' className='h-full min-w-0 flex-1 bg-transparent text-[0.875rem] text-[var(--ink)] outline-none placeholder:text-[var(--ink-3)] [&::-webkit-search-cancel-button]:hidden' />
-							<button type='submit' className='h-9 shrink-0 cursor-pointer rounded-full bg-[var(--accent)] px-5 font-[family-name:var(--font-display)] text-[0.8125rem] font-semibold text-white transition hover:brightness-110'>
+							<button type='submit' className='h-9 shrink-0 cursor-pointer rounded-full bg-[var(--accent-fill)] px-5 font-[family-name:var(--font-display)] text-[0.8125rem] font-semibold text-white transition hover:brightness-110'>
 								Find
 							</button>
 						</div>

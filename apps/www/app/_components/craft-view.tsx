@@ -108,7 +108,7 @@ export function CraftView({ c }: { c: Craft }) {
 						className='h-[26rem] lg:absolute lg:top-20 lg:right-10 lg:bottom-48 lg:left-[49%] lg:h-auto'
 					/>
 					<Link href={`/crafts/${next.slug}`} replace className='group mt-8 block lg:mt-auto'>
-						<p className={`${serif} text-[0.875rem] text-[#8a6d5c]`}>More like it</p>
+						<p className={`${serif} text-[0.875rem] text-[#7d614f]`}>More like it</p>
 						<span className='mt-2 flex items-center gap-4 rounded-2xl bg-white p-3 shadow-[0_14px_30px_-22px_rgba(0,0,0,0.5)]'>
 							{next.images[0] ? (
 								<span className='relative size-16 shrink-0 overflow-hidden rounded-xl'>
@@ -121,8 +121,8 @@ export function CraftView({ c }: { c: Craft }) {
 								</span>
 							)}
 							<span className='min-w-0'>
-								<span className={`${serif} block text-[0.9375rem] font-bold leading-snug group-hover:text-[#7b4a35]`}>{next.name}</span>
-								<span className='block truncate text-[0.75rem] text-[#8a6d5c]'>
+								<span className={`${serif} block text-[0.9375rem] font-bold leading-snug text-[#191713] group-hover:text-[#7b4a35]`}>{next.name}</span>
+								<span className='block truncate text-[0.75rem] text-[#7d614f]'>
 									{next.people} · {PROVINCE[next.province]}
 								</span>
 							</span>
@@ -339,7 +339,7 @@ export function CraftView({ c }: { c: Craft }) {
 					<p className={`${label} text-[var(--accent)]`}>Help complete this page</p>
 					<h2 className={`${serif} mt-3 text-[clamp(1.75rem,3.4vw,2.6rem)] font-extrabold leading-[1.12] text-[var(--ink)]`}>Know more about the {c.name.toLowerCase().startsWith('the ') ? c.name.slice(4) : c.name}?</h2>
 					<p className='mt-4 max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-2)]'>Send it with a source, a link, a document or how you know, and it is checked before it goes up.</p>
-					<a href={mailto(c)} className='mt-7 inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:brightness-110'>
+					<a href={mailto(c)} className='mt-7 inline-flex items-center gap-2 rounded-full bg-[var(--accent-fill)] px-6 py-3 font-[family-name:var(--font-display)] text-[0.9375rem] font-semibold text-white transition hover:brightness-110'>
 						<EnvelopeSimpleIcon size={16} weight='bold' aria-hidden='true' /> Send it
 					</a>
 				</div>

@@ -67,7 +67,7 @@ export function OrdinanceLibrary({ items, categories }: { items: LibraryItem[]; 
 
 	const pill = (on: boolean) =>
 		`rounded-full border px-3 py-1 text-[0.78125rem] font-semibold transition-colors ${
-			on ? 'border-[var(--accent)] bg-[var(--accent)] text-white' : 'border-[var(--rule)] text-[var(--ink-2)] hover:border-[var(--accent)] hover:text-[var(--accent)]'
+			on ? 'border-[var(--accent-fill)] bg-[var(--accent-fill)] text-white' : 'border-[var(--rule)] text-[var(--ink-2)] hover:border-[var(--accent)] hover:text-[var(--accent)]'
 		}`
 
 	return (

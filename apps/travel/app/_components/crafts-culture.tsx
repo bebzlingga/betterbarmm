@@ -103,7 +103,7 @@ export function CraftsCulture({ area, areaName }: { area: string; areaName: stri
 						{festivals.map((f) => (
 							<a key={f.name} href={f.source} target='_blank' rel='noreferrer' className='tv-card group !flex-row gap-5'>
 								<span className='flex h-[4.5rem] w-16 shrink-0 flex-col overflow-hidden rounded-xl border border-[var(--rule)] text-center'>
-									<span className='bg-[var(--accent)] py-1 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white'>{f.month.slice(0, 3)}</span>
+									<span className='bg-[var(--accent-fill)] py-1 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white'>{f.month.slice(0, 3)}</span>
 									<span className='grid flex-1 place-items-center text-[var(--accent)]'>
 										<CalendarStarIcon size={24} weight='duotone' aria-hidden='true' />
 									</span>

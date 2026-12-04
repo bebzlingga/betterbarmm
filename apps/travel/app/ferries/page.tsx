@@ -42,7 +42,7 @@ export default function FerriesPage() {
 						<div key={port} className={index ? 'mt-16' : ''}>
 							<div className='flex flex-wrap items-end justify-between gap-3'>
 								<h2 className='flex items-center gap-3 font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.6vw,2rem)] font-extrabold tracking-[-0.025em] text-[var(--ink)]'>
-									<span className='grid size-10 place-items-center rounded-full bg-[var(--accent)] text-white'>
+									<span className='grid size-10 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 										<BoatIcon size={20} weight='fill' aria-hidden='true' />
 									</span>
 									From {port}

@@ -638,7 +638,7 @@ export function RecordBrowser({ dataset }: { dataset: LegislationDataset }) {
 									</div>
 
 									{/* The date and the way in, filling crimson with the card's hover. */}
-									<div className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'>
+									<div className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 										<span className='text-[var(--ink-3)] group-hover:text-white/85'>{record.dateDisplay}</span>
 										<span className='inline-flex items-center gap-1.5 font-semibold'>
 											Read it

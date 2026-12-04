@@ -172,14 +172,14 @@ export function ServicesSearch({
 							onKeyDown={onKeyDown}
 							placeholder='Scholarship, medical assistance, permit, accreditation…'
 							aria-controls='services-results'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 						/>
 						{q ? (
 							<button type='button' onClick={() => (setQ(''), input.current?.focus())} aria-label='Clear the search' className='grid size-9 shrink-0 cursor-pointer place-items-center rounded-full text-[#5c574c] hover:bg-[#f1ede6]'>
 								<XIcon size={15} weight='bold' aria-hidden='true' />
 							</button>
 						) : (
-							<kbd className='hidden shrink-0 rounded-md border border-[#e7e2d8] px-2 py-0.5 font-mono text-[0.75rem] text-[#8a857a] sm:block'>/</kbd>
+							<kbd className='hidden shrink-0 rounded-md border border-[#e7e2d8] px-2 py-0.5 font-mono text-[0.75rem] text-[#6d675a] sm:block'>/</kbd>
 						)}
 					</span>
 				</form>

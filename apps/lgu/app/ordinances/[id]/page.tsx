@@ -272,8 +272,8 @@ function Sheet({ o, where }: { o: Ordinance; where: string }) {
 	return (
 		<div aria-hidden='true' className='relative hidden rotate-[1.5deg] bg-[#fbf8f1] p-6 text-[#2a2520] shadow-[0_30px_60px_-24px_rgba(0,0,0,0.55)] [clip-path:polygon(0_0,calc(100%-2rem)_0,100%_2rem,100%_100%,0_100%)] lg:block'>
 			<span className='absolute right-0 top-0 size-8 bg-[#e6dfd0] [clip-path:polygon(0_0,100%_100%,0_100%)]' />
-			<p className='text-center font-mono text-[0.5625rem] font-bold uppercase tracking-[0.18em] text-[#8a7a5c]'>{LEVEL[o.level] ?? 'LGU'} of {where}</p>
-			<p className='mt-1 text-center font-mono text-[0.5625rem] uppercase tracking-[0.18em] text-[#8a7a5c]'>Office of the Sanggunian</p>
+			<p className='text-center font-mono text-[0.5625rem] font-bold uppercase tracking-[0.18em] text-[#6f6146]'>{LEVEL[o.level] ?? 'LGU'} of {where}</p>
+			<p className='mt-1 text-center font-mono text-[0.5625rem] uppercase tracking-[0.18em] text-[#6f6146]'>Office of the Sanggunian</p>
 			<p className='mt-5 text-center text-[1.375rem] font-black uppercase tracking-[0.12em] [font-family:var(--font-display)]'>Ordinance</p>
 			<p className='mt-1 text-center text-[0.8125rem] leading-snug text-[#5a5248]'>{o.number}</p>
 			<div className='mt-5 space-y-1.5' aria-hidden='true'>
@@ -284,7 +284,7 @@ function Sheet({ o, where }: { o: Ordinance; where: string }) {
 			<dl className='mt-5 grid gap-2 border-t border-[#e3dccd] pt-4 text-[0.75rem]'>
 				{rows.map(([k, v]) => (
 					<div key={k} className='flex justify-between gap-4'>
-						<dt className='text-[#8a7a5c]'>{k}</dt>
+						<dt className='text-[#6f6146]'>{k}</dt>
 						<dd className='text-right font-semibold'>{v}</dd>
 					</div>
 				))}
@@ -388,7 +388,7 @@ function Step({ o, dir }: { o: Ordinance; dir: 'prev' | 'next' }) {
 			href={`/ordinances/${o.id}`}
 			className={`group flex min-w-0 items-center gap-5 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 transition duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))] sm:p-7 ${dir === 'next' ? 'flex-row-reverse text-right' : ''}`}
 		>
-			<span className='grid size-11 shrink-0 place-items-center rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)] transition group-hover:bg-[var(--accent)] group-hover:text-white'>
+			<span className='grid size-11 shrink-0 place-items-center rounded-full bg-[color-mix(in_srgb,var(--accent)_10%,transparent)] text-[var(--accent)] transition group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 				<Arrow size={18} weight='bold' aria-hidden='true' />
 			</span>
 			<span className='min-w-0'>

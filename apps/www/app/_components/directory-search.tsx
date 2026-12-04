@@ -134,14 +134,14 @@ export function DirectorySearch({ hero, children }: { hero: { kicker: string; ti
 							onKeyDown={onKeyDown}
 							placeholder='An office, a minister, a town, a mayor, a barangay…'
 							aria-controls='directory-results'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 						/>
 						{q ? (
 							<button type='button' onClick={() => (setQ(''), input.current?.focus())} aria-label='Clear the search' className='grid size-8 shrink-0 cursor-pointer place-items-center rounded-full text-[#5c574c] hover:bg-[#f1ede6]'>
 								<XIcon size={15} weight='bold' aria-hidden='true' />
 							</button>
 						) : (
-							<kbd className='mr-1 hidden shrink-0 rounded-md border border-[#d9d4ca] px-1.5 py-0.5 font-mono text-[0.6875rem] text-[#8a857a] sm:block'>/</kbd>
+							<kbd className='mr-1 hidden shrink-0 rounded-md border border-[#d9d4ca] px-1.5 py-0.5 font-mono text-[0.6875rem] text-[#6d675a] sm:block'>/</kbd>
 						)}
 					</span>
 				</form>

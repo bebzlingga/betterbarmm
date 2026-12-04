@@ -59,7 +59,7 @@ function Row({ u, depth }: { u: OrgUnit; depth: number }) {
 		<div className='grid gap-x-6 gap-y-0.5 py-2.5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]'>
 			<p className={`${depth ? 'text-[0.8125rem] font-semibold' : 'text-[0.875rem] font-bold'} leading-snug`}>
 				{tidy(u.name)}
-				{u.source_kind === 'law' ? <span className='ml-2 font-mono text-[0.5625rem] font-semibold whitespace-nowrap uppercase tracking-[0.12em] text-[var(--ink-mute)] opacity-60'>By law</span> : null}
+				{u.source_kind === 'law' ? <span className='ml-2 font-mono text-[0.5625rem] font-semibold whitespace-nowrap uppercase tracking-[0.12em] text-[var(--ink-mute)]'>By law</span> : null}
 				{u.units?.length ? <span className='ml-2 text-[0.71875rem] font-normal text-[var(--ink-mute)]'>{count(u.units).all}</span> : null}
 			</p>
 			<p className='text-[0.8125rem] leading-snug'>
@@ -116,7 +116,7 @@ export function OfficeStructure({ org }: { org: OrgStructure }) {
 				))}
 			</ul>
 			{org.sources.length ? (
-				<p className='mt-3 text-[0.78125rem] leading-6 text-[var(--ink-mute)] opacity-70'>
+				<p className='mt-3 text-[0.78125rem] leading-6 text-[var(--ink-mute)]'>
 					From{' '}
 					{org.sources.map((s, i) => (
 						<span key={s.url}>

@@ -194,7 +194,7 @@ export function JourneyList({ stages }: { stages: JourneyStage[] }) {
                   className={`hyphens-auto break-words text-[0.8125rem] leading-snug ${
                     stage.reached
                       ? "font-[family-name:var(--font-display)] font-semibold text-[var(--ink)]"
-                      : "text-[var(--ink-display)]"
+                      : "text-[var(--ink-mute)]"
                   }`}
                 >
                   {stage.label}

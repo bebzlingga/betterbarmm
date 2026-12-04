@@ -5,11 +5,11 @@ import type { AuditReport } from '@betterbarmm/lgu-data/coa'
    was acted on. Each linked to the report it came from. */
 
 export const OPINION: Record<string, { label: string; tone: string; means: string }> = {
-	unmodified: { label: 'Unmodified', tone: 'text-[#2f6b3a]', means: 'the books fairly present its finances' },
-	qualified: { label: 'Qualified', tone: 'text-[#8a5a10]', means: 'fair except for the matters the auditor names' },
+	unmodified: { label: 'Unmodified', tone: 'text-[#2f6b3a] dark:text-[#7fc9a1]', means: 'the books fairly present its finances' },
+	qualified: { label: 'Qualified', tone: 'text-[#8a5a10] dark:text-[#d9a441]', means: 'fair except for the matters the auditor names' },
 	adverse: { label: 'Adverse', tone: 'text-[var(--accent)]', means: 'the books do not fairly present its finances' },
 	disclaimer: { label: 'Disclaimer', tone: 'text-[var(--accent)]', means: 'the auditor could not form an opinion' },
-	modified: { label: 'Modified', tone: 'text-[#8a5a10]', means: 'the report says modified without saying how' },
+	modified: { label: 'Modified', tone: 'text-[#8a5a10] dark:text-[#d9a441]', means: 'the report says modified without saying how' },
 }
 
 const peso = (n: number) => (n >= 1e9 ? `₱${(n / 1e9).toFixed(2)}B` : n >= 1e6 ? `₱${(n / 1e6).toFixed(1)}M` : `₱${Math.round(n).toLocaleString('en-PH')}`)

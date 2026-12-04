@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const ORDER: Status[] = ['read', 'empty', 'posted', 'broken', 'none', 'building', 'no-site']
 
 const CHIP: Record<Status, string> = {
-	read: 'bg-[var(--accent)] text-white',
+	read: 'bg-[var(--accent-fill)] text-white',
 	empty: 'border border-[var(--accent)] text-[var(--accent)]',
 	posted: 'border border-[var(--ink-3)] text-[var(--ink)]',
 	broken: 'border border-[var(--rule)] text-[var(--ink-3)]',

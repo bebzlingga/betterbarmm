@@ -158,7 +158,7 @@ export default function ContributePage() {
 					<ul className='grid gap-3 sm:grid-cols-2'>
 						{include.map((line) => (
 							<li key={line} className='flex gap-3 bg-[var(--paper)] p-3.5 text-[0.90625rem] leading-[1.55] text-[var(--ink-2)]'>
-								<span className='grid size-6 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-white'>
+								<span className='grid size-6 shrink-0 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 									<CheckIcon size={13} weight='bold' aria-hidden='true' />
 								</span>
 								{line}

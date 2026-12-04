@@ -151,7 +151,7 @@ function Guides() {
 						return (
 							<article key={name} className='mb-5 break-inside-avoid overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)]'>
 								<header className='flex items-center gap-3 border-b border-[var(--rule)] px-5 py-4'>
-									<span className='grid size-10 shrink-0 place-items-center bg-[var(--accent)] text-white'>
+									<span className='grid size-10 shrink-0 place-items-center bg-[var(--accent-fill)] text-white'>
 										<Icon size={20} weight='fill' aria-hidden='true' />
 									</span>
 									<span className='min-w-0 flex-1'>
@@ -162,7 +162,7 @@ function Guides() {
 									</span>
 									<a
 										href={home}
-										className='inline-flex shrink-0 items-center gap-1 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'
+										className='inline-flex shrink-0 items-center gap-1 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'
 									>
 										Open workspace <ArrowUpRightIcon size={11} weight='bold' aria-hidden='true' />
 									</a>

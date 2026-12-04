@@ -28,7 +28,7 @@ export default async function AuditsPage({ searchParams }: { searchParams: Promi
 		return p.size ? `/audits?${p}` : '/audits'
 	}
 	const chip = (on: boolean, to: string, text: string) => (
-		<Link key={text} href={to} className={`rounded-full border px-3.5 py-1.5 text-[0.8125rem] font-semibold transition-colors ${on ? 'border-[var(--accent)] bg-[var(--accent)] text-white' : 'border-[var(--rule)] text-[var(--ink-2)] hover:border-[var(--accent)] hover:text-[var(--accent)]'}`}>
+		<Link key={text} href={to} className={`rounded-full border px-3.5 py-1.5 text-[0.8125rem] font-semibold transition-colors ${on ? 'border-[var(--accent-fill)] bg-[var(--accent-fill)] text-white' : 'border-[var(--rule)] text-[var(--ink-2)] hover:border-[var(--accent)] hover:text-[var(--accent)]'}`}>
 			{text}
 		</Link>
 	)

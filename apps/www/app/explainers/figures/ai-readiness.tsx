@@ -90,7 +90,7 @@ function PartNote({ part, side }: { part: Part; side: 'left' | 'right' }) {
 	return (
 		<li className={`flex gap-3 ${side === 'left' ? 'lg:flex-row-reverse lg:text-right' : ''}`}>
 			<span
-				className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full font-mono text-[0.6875rem] font-bold ${part.limit ? 'border-2 border-dashed border-[var(--accent)] text-[var(--accent)]' : 'bg-[var(--accent)] text-white'}`}
+				className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full font-mono text-[0.6875rem] font-bold ${part.limit ? 'border-2 border-dashed border-[var(--accent)] text-[var(--accent)]' : 'bg-[var(--accent-fill)] text-white'}`}
 			>
 				{part.n}
 			</span>
@@ -256,7 +256,7 @@ function ToolTag({ tool }: { tool: Tool }) {
 	const ai = tool !== 'Automation'
 	return (
 		<span
-			className={`shrink-0 rounded-full px-2 py-0.5 font-mono text-[0.59375rem] font-semibold uppercase leading-4 tracking-[0.1em] ${ai ? 'bg-[var(--accent)] text-white' : 'border border-[var(--ink-mute)] text-[var(--ink-3)]'}`}
+			className={`shrink-0 rounded-full px-2 py-0.5 font-mono text-[0.59375rem] font-semibold uppercase leading-4 tracking-[0.1em] ${ai ? 'bg-[var(--accent-fill)] text-white' : 'border border-[var(--ink-mute)] text-[var(--ink-3)]'}`}
 		>
 			{tool === 'Both' ? 'AI + automation' : tool}
 		</span>
@@ -368,7 +368,7 @@ const STANDING: Record<Standing, { label: string; mark: React.ReactNode }> = {
 	'in place': {
 		label: 'In place',
 		mark: (
-			<span className='grid size-6 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-white'>
+			<span className='grid size-6 shrink-0 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 				<CheckIcon size={13} weight='bold' aria-hidden='true' />
 			</span>
 		),

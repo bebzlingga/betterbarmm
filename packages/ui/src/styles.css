@@ -24,6 +24,9 @@
    modifier class here rather than a utility at the call site.
    ============================================================ */
 
+/* `dark:` follows the site's own theme switch, not the device. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 :root {
   color-scheme: light;
 
@@ -60,6 +63,10 @@
   /* Brand accent. */
   --accent: #8a2418;
   --accent-deep: #6b1a11;
+  /* Crimson under white text. The dark theme lifts --accent to a coral that
+     reads as text but not behind it (white on it is 2.8:1), so a filled
+     button, tab or badge takes this instead and holds 5.4:1 or better. */
+  --accent-fill: #8a2418;
   --accent-soft: #fbf1ef;
 
   /* Status tones — soft fills, readable text, no borders needed.
@@ -82,7 +89,7 @@
   --tone-done-bg: #edf6ef;
   --tone-done-fg: #2f6b40;
   --tone-idle-bg: #f3f3f1;
-  --tone-idle-fg: #77776f;
+  --tone-idle-fg: #696962;
 
   /* ---- The bill funnel ----
 
@@ -108,7 +115,7 @@
      with these, and a chart color is not a UI surface. */
   --slate: #2d3e4f;
   --positive: #4a5a3a;
-  --ochre: #9a7530;
+  --ochre: #8f6c2a;
 
   --radius: 10px;
   --radius-sm: 7px;
@@ -175,6 +182,7 @@
 
   --accent: #e8796a;
   --accent-deep: #f0907f;
+  --accent-fill: #b84133;
   --accent-soft: #2b1a16;
 
   /* The chart colors lift with the accent, and for the same reason.
@@ -662,7 +670,7 @@ figcaption {
 .chip-count {
   color: currentColor;
   font-variant-numeric: tabular-nums;
-  opacity: 0.55;
+  opacity: 0.85;
 }
 
 /* Tabs — one rule under the row, the selected label sitting on it. A chip
@@ -822,12 +830,12 @@ figcaption {
 /* The one button that carries the brand rather than the neutral. Reserved
    for the single most-wanted action on a page — Contribute, mainly. */
 .btn-accent {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #ffffff;
 }
 
 .btn-accent:hover {
-  background: var(--accent-deep);
+  background: color-mix(in srgb, var(--accent-fill), #000 18%);
 }
 
 /* A larger cut for a landing page, where a button stands alone rather than
@@ -1391,6 +1399,7 @@ figcaption {
   --ink-3: #a8a89f;
   --ink-mute: #8a8a81;
   --accent: #e8796a;
+  --accent-fill: #b84133;
   --accent-soft: rgba(232, 121, 106, 0.14);
   --rule: rgba(247, 247, 247, 0.16);
   --rule-soft: rgba(247, 247, 247, 0.09);

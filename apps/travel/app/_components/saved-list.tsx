@@ -26,7 +26,7 @@ export function SavedList({ places }: { places: CardPlace[] }) {
 		return (
 			<>
 				<div className='tv-wash relative overflow-hidden rounded-[2rem] px-6 py-14 text-center sm:px-12 lg:py-20'>
-					<span className='mx-auto grid size-20 place-items-center rounded-full bg-[var(--accent)] text-white shadow-[0_18px_40px_-16px_var(--accent)]'>
+					<span className='mx-auto grid size-20 place-items-center rounded-full bg-[var(--accent-fill)] text-white shadow-[0_18px_40px_-16px_var(--accent)]'>
 						<HeartIcon size={36} weight='fill' aria-hidden='true' />
 					</span>
 					<h2 className='mt-7 font-[family-name:var(--font-display)] text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)]'>Nothing saved yet</h2>

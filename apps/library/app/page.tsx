@@ -48,9 +48,9 @@ export default function LibraryHome() {
 							type='search'
 							autoComplete='off'
 							placeholder='A title, an author, a publisher or a year'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 						/>
-						<button type='submit' className='h-12 shrink-0 cursor-pointer rounded-full bg-[var(--accent)] px-6 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition hover:brightness-110'>
+						<button type='submit' className='h-12 shrink-0 cursor-pointer rounded-full bg-[var(--accent-fill)] px-6 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition hover:brightness-110'>
 							Find
 						</button>
 					</span>

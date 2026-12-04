@@ -64,11 +64,11 @@ export default async function ServicesPage({ searchParams }: { searchParams: Pro
 								href={a ? `/services?for=${a}` : '/services'}
 								aria-current={on ? 'page' : undefined}
 								className={`inline-flex h-10 shrink-0 items-center gap-2 rounded-full border px-4 text-[0.84375rem] font-semibold transition ${
-									on ? 'border-[var(--accent)] bg-[var(--accent)] text-white' : 'border-[var(--rule)] bg-[var(--paper)] text-[var(--ink-2)] hover:border-[var(--ink)] hover:text-[var(--ink)]'
+									on ? 'border-[var(--accent-fill)] bg-[var(--accent-fill)] text-white' : 'border-[var(--rule)] bg-[var(--paper)] text-[var(--ink-2)] hover:border-[var(--ink)] hover:text-[var(--ink)]'
 								}`}
 							>
 								{label}
-								<span className={`num text-[0.71875rem] font-normal ${on ? 'opacity-70' : 'text-[var(--ink-3)]'}`}>{n}</span>
+								<span className={`num text-[0.71875rem] font-normal ${on ? '' : 'text-[var(--ink-3)]'}`}>{n}</span>
 							</Link>
 						)
 					})}
@@ -99,7 +99,7 @@ export default async function ServicesPage({ searchParams }: { searchParams: Pro
 										<span className={ICON_TILE}>
 											<StudentIcon size={20} weight='duotone' aria-hidden='true' />
 										</span>
-										<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-white'>
+										<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 											<ArrowUpRightIcon size={14} weight='bold' aria-hidden='true' />
 										</span>
 									</span>

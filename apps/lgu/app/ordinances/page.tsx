@@ -78,7 +78,7 @@ export default function OrdinancesPage() {
 					<div className='mt-10 grid gap-4 md:grid-cols-3'>
 						{BASICS.map(({ Icon, ...b }) => (
 							<article key={b.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-6 lg:p-7'>
-								<span className='grid size-11 place-items-center bg-[var(--accent)] text-white'>
+								<span className='grid size-11 place-items-center bg-[var(--accent-fill)] text-white'>
 									<Icon size={22} aria-hidden='true' />
 								</span>
 								<p className={`mt-6 ${LABEL}`}>{b.label}</p>

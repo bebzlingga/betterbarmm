@@ -31,7 +31,7 @@ export default async function LoginPage({
             Review what changed at Parliament and PhilGEPS overnight, edit the records behind every workspace, and publish explainers.
           </p>
         </div>
-        <p className="relative text-xs text-white/50">For BetterBARMM editors only.</p>
+        <p className="relative text-xs text-white/75">For BetterBARMM editors only.</p>
       </section>
 
       <section className="grid place-items-center px-5 py-12">

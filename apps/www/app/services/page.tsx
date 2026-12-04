@@ -157,7 +157,7 @@ function WithCharter() {
 										</dl>
 										</div>
 									</div>
-									<p className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] group-hover:bg-[var(--accent)] group-hover:text-white'>
+									<p className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 										See its services <ArrowRightIcon size={13} weight='bold' aria-hidden='true' />
 									</p>
 								</li>

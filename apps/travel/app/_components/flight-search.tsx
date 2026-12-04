@@ -74,7 +74,7 @@ export function FlightSearch({ origins, destinations }: { origins: Option[]; des
 			<button
 				type='submit'
 				disabled={!from || !to || from === to}
-				className='flex items-center justify-center gap-2 bg-[var(--accent)] px-10 py-6 font-[family-name:var(--font-display)] text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-white transition hover:brightness-110 disabled:opacity-50 sm:col-span-2 lg:col-span-1'
+				className='flex items-center justify-center gap-2 bg-[var(--accent-fill)] px-10 py-6 font-[family-name:var(--font-display)] text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-white transition hover:brightness-110 disabled:opacity-50 sm:col-span-2 lg:col-span-1'
 			>
 				<MagnifyingGlassIcon size={16} weight='bold' aria-hidden='true' />
 				Search fares

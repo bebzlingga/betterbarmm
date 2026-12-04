@@ -96,7 +96,7 @@ function NextUp({ data, today }: { data: CalendarData; today: string | null }) {
 				<div className='mt-5 flex min-h-8 flex-wrap items-center gap-2'>
 					{next
 						? daysOf(next.start, next.end).map((d) => (
-								<span key={d} className={`inline-flex h-8 items-center rounded-full px-3 text-[0.75rem] font-semibold ${d === today ? 'bg-[var(--accent)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)]'}`}>
+								<span key={d} className={`inline-flex h-8 items-center rounded-full px-3 text-[0.75rem] font-semibold ${d === today ? 'bg-[var(--accent-fill)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)]'}`}>
 									{fmt(d, { weekday: 'long' })}
 								</span>
 							))
@@ -237,7 +237,7 @@ function Sittings({ data, today }: { data: CalendarData; today: string | null })
 												{range(s.start, s.end, false)}
 												<span className='ml-2 inline-flex gap-1 align-middle'>
 													{daysOf(s.start, s.end).map((d) => (
-														<span key={d} className={`inline-flex h-5 min-w-5 items-center justify-center rounded px-1 font-mono text-[0.5625rem] font-bold uppercase ${done ? 'bg-[var(--paper-3)] text-[var(--ink-mute)]' : 'bg-[var(--accent)] text-white'}`}>
+														<span key={d} className={`inline-flex h-5 min-w-5 items-center justify-center rounded px-1 font-mono text-[0.5625rem] font-bold uppercase ${done ? 'bg-[var(--paper-3)] text-[var(--ink-mute)]' : 'bg-[var(--accent-fill)] text-white'}`}>
 															{fmt(d, { weekday: 'short' }).slice(0, 2)}
 														</span>
 													))}
@@ -255,7 +255,7 @@ function Sittings({ data, today }: { data: CalendarData; today: string | null })
 													Sat
 												</span>
 											) : isNext ? (
-												<span className='rounded-full bg-[var(--accent)] px-2.5 py-1 text-white'>{now ? 'Sitting now' : 'Next'}</span>
+												<span className='rounded-full bg-[var(--accent-fill)] px-2.5 py-1 text-white'>{now ? 'Sitting now' : 'Next'}</span>
 											) : null}
 										</span>
 									</li>

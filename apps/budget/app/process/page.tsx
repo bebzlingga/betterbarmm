@@ -164,7 +164,7 @@ export default function ProcessPage() {
 									<span className='mt-4 text-[1.125rem] font-extrabold tracking-[-0.02em] text-[var(--ink)] group-hover:text-[var(--accent)]'>{phase.phase}</span>
 									<span className='mt-1.5 text-[0.8125rem] leading-[1.5] text-[var(--ink-3)]'>{phase.who}</span>
 								</span>
-								<span className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white sm:px-6'>
+								<span className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white sm:px-6'>
 									{phase.steps.length} steps
 									<span aria-hidden='true'>↓</span>
 								</span>
@@ -190,7 +190,7 @@ export default function ProcessPage() {
 						<ol className='mt-8 grid gap-3 md:grid-flow-col md:grid-cols-2 md:grid-rows-(--rows-md)' style={byColumns(phase.steps.length, { md: 2 })}>
 							{phase.steps.map((step, at) => (
 								<li key={step} className='flex gap-4 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5'>
-									<span className='num grid size-8 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-[0.75rem] font-black text-white'>{at + 1}</span>
+									<span className='num grid size-8 shrink-0 place-items-center rounded-full bg-[var(--accent-fill)] text-[0.75rem] font-black text-white'>{at + 1}</span>
 									<span className='text-[0.90625rem] leading-[1.65] text-[var(--ink-2)]'>{step}</span>
 								</li>
 							))}
@@ -200,7 +200,7 @@ export default function ProcessPage() {
 							<p className='font-mono text-[0.625rem] font-bold uppercase tracking-[0.16em] text-[#f6cf7a]'>Why this phase matters</p>
 							<p className='mt-3 text-[0.9375rem] leading-[1.75] text-white/90'>{phase.stakes}</p>
 							{'basis' in phase && phase.basis ? (
-								<p className='mt-5 border-t border-white/20 pt-3 font-mono text-[0.625rem] uppercase leading-5 tracking-[0.1em] text-white/65'>{phase.basis}</p>
+								<p className='mt-5 border-t border-white/20 pt-3 font-mono text-[0.625rem] uppercase leading-5 tracking-[0.1em] text-white/80'>{phase.basis}</p>
 							) : null}
 						</div>
 					</div>

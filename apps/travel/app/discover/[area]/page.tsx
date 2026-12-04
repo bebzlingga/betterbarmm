@@ -267,7 +267,7 @@ export default async function DiscoverPage({ params }: { params: Promise<{ area:
 			<section className='bb-container grid gap-4 py-[clamp(4.5rem,9vw,8rem)] lg:grid-cols-2'>
 				<Link href={`/guide/${slug}`} className='group flex items-center justify-between gap-6 rounded-[1.75rem] bg-[var(--ink)] p-8 text-[var(--paper)] md:p-10'>
 					<span>
-						<span className='block text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[#f1c453]'>Before you go</span>
+						<span className='block text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[#f1c453] dark:text-[#7c5e2c]'>Before you go</span>
 						<span className='mt-2 block font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.4vw,2rem)] font-extrabold leading-tight tracking-[-0.025em]'>
 							The {area.name} travel guide
 						</span>
@@ -277,15 +277,15 @@ export default async function DiscoverPage({ params }: { params: Promise<{ area:
 						<ArrowRightIcon size={22} weight='bold' aria-hidden='true' />
 					</span>
 				</Link>
-				<Link href='/calendar' className='group flex items-center justify-between gap-6 rounded-[1.75rem] bg-[var(--accent)] p-8 text-white md:p-10'>
+				<Link href='/calendar' className='group flex items-center justify-between gap-6 rounded-[1.75rem] bg-[var(--accent-fill)] p-8 text-white md:p-10'>
 					<span>
-						<span className='block text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[#f1c453]'>What’s on</span>
+						<span className='block text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-[#f1c453] dark:text-white'>What’s on</span>
 						<span className='mt-2 block font-[family-name:var(--font-display)] text-[clamp(1.5rem,2.4vw,2rem)] font-extrabold leading-tight tracking-[-0.025em]'>
 							The year in {area.name}
 						</span>
-						<span className='mt-2 block text-[0.9375rem] leading-relaxed opacity-80'>Its festivals, the founding anniversaries of its towns, and the best months to go, on the Bangsamoro calendar.</span>
+						<span className='mt-2 block text-[0.9375rem] leading-relaxed opacity-95'>Its festivals, the founding anniversaries of its towns, and the best months to go, on the Bangsamoro calendar.</span>
 					</span>
-					<span className='grid size-14 shrink-0 place-items-center rounded-full bg-white text-[var(--accent)] transition group-hover:translate-x-1'>
+					<span className='grid size-14 shrink-0 place-items-center rounded-full bg-white text-[var(--accent-fill)] transition group-hover:translate-x-1'>
 						<ArrowRightIcon size={22} weight='bold' aria-hidden='true' />
 					</span>
 				</Link>

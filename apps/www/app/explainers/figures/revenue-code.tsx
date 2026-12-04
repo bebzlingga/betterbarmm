@@ -35,7 +35,7 @@ export function Codes() {
 					const passed = c.act !== null
 					return (
 						<li key={c.name} className={`flex gap-3 p-4 ${passed ? 'bg-[var(--paper)]' : 'bg-[var(--paper-2)] sm:col-span-2'}`}>
-							<span className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${passed ? 'bg-[var(--accent)] text-white' : 'border-2 border-dashed border-[var(--accent)] text-[var(--accent)]'}`}>
+							<span className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${passed ? 'bg-[var(--accent-fill)] text-white' : 'border-2 border-dashed border-[var(--accent)] text-[var(--accent)]'}`}>
 								{passed ? <CheckIcon size={13} weight='bold' aria-hidden='true' /> : <ClockIcon size={13} weight='bold' aria-hidden='true' />}
 							</span>
 							<span className='min-w-0'>
@@ -172,7 +172,7 @@ export function Road() {
 						{i < ROAD.length - 1 ? <span aria-hidden='true' className='absolute left-[11px] top-6 bottom-0 w-px bg-[var(--rule)]' /> : null}
 						<span
 							className={`relative z-10 mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${
-								r.state === 'done' ? 'bg-[var(--accent)] text-white' : r.state === 'stuck' ? 'border-2 border-[var(--accent)] bg-[var(--paper)] text-[var(--accent)]' : 'border-2 border-dashed border-[var(--ink-3)] bg-[var(--paper)] text-[var(--ink-3)]'
+								r.state === 'done' ? 'bg-[var(--accent-fill)] text-white' : r.state === 'stuck' ? 'border-2 border-[var(--accent)] bg-[var(--paper)] text-[var(--accent)]' : 'border-2 border-dashed border-[var(--ink-3)] bg-[var(--paper)] text-[var(--ink-3)]'
 							}`}
 						>
 							{r.state === 'done' ? <CheckIcon size={12} weight='bold' aria-hidden='true' /> : <ClockIcon size={12} weight='bold' aria-hidden='true' />}

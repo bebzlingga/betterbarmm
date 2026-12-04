@@ -138,7 +138,7 @@ export function Explorer({
 								sync({ q: e.target.value })
 							}}
 							placeholder='A place, a town, an island, a mosque…'
-							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+							className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 						/>
 						{query ? (
 							<button

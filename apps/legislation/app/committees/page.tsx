@@ -129,7 +129,7 @@ function CommitteeCard({ committee, index }: { committee: Committee; index: numb
 			className='row-in group relative flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 		>
 			<div className='flex flex-1 flex-col p-6 sm:p-7'>
-			<CommitteeIcon name={committee.name} className='mb-5 size-12 transition duration-300 group-hover:bg-[var(--accent)] group-hover:text-white' />
+			<CommitteeIcon name={committee.name} className='mb-5 size-12 transition duration-300 group-hover:bg-[var(--accent-fill)] group-hover:text-white' />
 			<h3 className='font-[family-name:var(--font-display)] text-[1.1875rem] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] group-hover:text-[var(--accent)]'>
 				<Link href={`/committees/${committee.slug}`} className='after:absolute after:inset-0 after:content-[""]'>
 					{committee.name}
@@ -202,7 +202,7 @@ function CommitteeCard({ committee, index }: { committee: Committee; index: numb
 			</div>
 			</div>
 			{/* The way in, filling crimson with the card's hover. */}
-			<span className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white sm:px-7'>
+			<span className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white sm:px-7'>
 				Open the committee
 				<svg className='size-3.5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' aria-hidden='true'>
 					<path d='M5 12h14M13 6l6 6-6 6' />
@@ -412,7 +412,7 @@ export default function CommitteesPage() {
 				{/* The one thing on this page a reader can act on, so it is set apart
 				    from the steps rather than being the sixth of them. */}
 				<Reveal>
-					<div className='mt-12 rounded-[var(--dv-r)] bg-[var(--accent)] px-7 py-7 text-white sm:px-10 sm:py-9 [&_.bb-body]:!text-white/85'>
+					<div className='mt-12 rounded-[var(--dv-r)] bg-[var(--accent-fill)] px-7 py-7 text-white sm:px-10 sm:py-9 [&_.bb-body]:!text-white/85'>
 						<p className='pg-hero-kicker'>You can go</p>
 						<p className='mt-3 bb-body text-[var(--ink-2)]'>
 							Committee hearings and consultations are open to the general public. A committee holds

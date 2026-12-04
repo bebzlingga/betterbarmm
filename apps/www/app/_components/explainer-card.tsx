@@ -33,7 +33,7 @@ export function ExplainerCard({ e, heading: Heading = 'h2' }: { e: Article; head
 				{e.summary ? <p className='mt-3 line-clamp-3 text-[0.8125rem] leading-[1.65] text-[var(--ink-3)]'>{e.summary}</p> : null}
 				<p className='mt-auto flex items-center justify-between gap-3 pt-6 text-[0.75rem] text-[var(--ink-3)]'>
 					{[e.published_at ? longDate(e.published_at) : null, `${minutes(e.body)} min read`].filter(Boolean).join(' · ')}
-					<span className='grid size-8 shrink-0 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition duration-300 group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-white'>
+					<span className='grid size-8 shrink-0 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition duration-300 group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 						<ArrowRightIcon className='size-3.5' weight='bold' aria-hidden='true' />
 					</span>
 				</p>

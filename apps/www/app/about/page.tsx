@@ -132,7 +132,7 @@ export default function AboutPage() {
 									<span className={ICON_TILE}>
 										<p.icon size={24} weight='duotone' aria-hidden='true' />
 									</span>
-									<span className='num text-[1.75rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--rule)] transition-colors group-hover:text-[var(--accent)]'>
+									<span className='num text-[1.75rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--ink-display)] transition-colors group-hover:text-[var(--accent)]'>
 										{String(i + 1).padStart(2, '0')}
 									</span>
 								</span>
@@ -150,7 +150,7 @@ export default function AboutPage() {
 				<ul className='mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>
 					{readers.map((r) => (
 						<li key={r.who} className='flex items-start gap-4 rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] p-5'>
-							<span className='grid size-11 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-white'>
+							<span className='grid size-11 shrink-0 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 								<r.icon size={22} weight='fill' aria-hidden='true' />
 							</span>
 							<span className='min-w-0'>

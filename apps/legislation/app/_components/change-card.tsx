@@ -67,7 +67,7 @@ export function ChangeCard({ measure, maxSteps = 4 }: { measure: MeasureSteps; m
 			{measure.href ? (
 				<span className='mt-auto flex items-center justify-between gap-3 px-6 pb-5 text-[0.84375rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:text-[var(--accent)]'>
 					Open the record
-					<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] transition group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-white'>
+					<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] transition group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 						<ArrowRightIcon size={15} weight='bold' aria-hidden='true' />
 					</span>
 				</span>

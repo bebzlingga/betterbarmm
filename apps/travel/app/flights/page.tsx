@@ -96,7 +96,7 @@ export default function FlightsPage() {
 					{byDestination.map(({ airport, routes }) => (
 						<div key={airport.code} className='mt-12'>
 							<h3 className='flex items-center gap-2.5 font-[family-name:var(--font-display)] text-[1.25rem] font-extrabold tracking-[-0.02em] text-[var(--ink)]'>
-								<span className='grid size-9 place-items-center rounded-full bg-[var(--accent)] text-white'>
+								<span className='grid size-9 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 									<AirplaneTiltIcon size={18} weight='fill' aria-hidden='true' />
 								</span>
 								Into {airport.name}

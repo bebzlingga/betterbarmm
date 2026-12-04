@@ -27,7 +27,7 @@ function TribeRail({ tribes, active }: { tribes: BangsamoroTribe[]; active: stri
 						key={tribe.slug}
 						href={`#tribe-${tribe.slug}`}
 						data-active={active === tribe.slug}
-						className='flex shrink-0 items-baseline gap-2 rounded-full border border-[var(--rule)] px-3.5 py-1.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] data-[active=true]:border-[var(--accent)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-white'
+						className='flex shrink-0 items-baseline gap-2 rounded-full border border-[var(--rule)] px-3.5 py-1.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition hover:border-[var(--accent)] hover:text-[var(--accent)] data-[active=true]:border-[var(--accent-fill)] data-[active=true]:bg-[var(--accent-fill)] data-[active=true]:text-white'
 					>
 						<span className='opacity-60'>{String(index + 1).padStart(2, '0')}</span>
 						{tribe.name}
@@ -126,7 +126,7 @@ function TribeSection({ tribe, index }: { tribe: BangsamoroTribe; index: number 
 											placeholder='blur'
 											className='size-full object-cover'
 										/>
-										<span className='absolute left-2.5 top-2.5 z-2 rounded-full bg-[var(--accent)] px-2.5 py-1 text-[0.6875rem] font-semibold text-white'>
+										<span className='absolute left-2.5 top-2.5 z-2 rounded-full bg-[var(--accent-fill)] px-2.5 py-1 text-[0.6875rem] font-semibold text-white'>
 											{i === 0 ? 'Table' : 'Hand'}
 										</span>
 									</div>

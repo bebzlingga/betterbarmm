@@ -96,7 +96,7 @@ function JobCard({ j }: { j: Job }) {
 				</dl>
 			) : null}
 			<div className='mt-4 flex flex-wrap items-center gap-x-5 gap-y-2'>
-				<a href={j.url} target='_blank' rel='noreferrer' className='inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-4 py-2 text-[0.8125rem] font-semibold text-white hover:opacity-90'>
+				<a href={j.url} target='_blank' rel='noreferrer' className='inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-fill)] px-4 py-2 text-[0.8125rem] font-semibold text-white hover:opacity-90'>
 					Apply on the Bangsamoro Job Portal <ArrowUpRightIcon size={12} weight='bold' aria-hidden='true' />
 				</a>
 				{j.description || j.howToApply ? (

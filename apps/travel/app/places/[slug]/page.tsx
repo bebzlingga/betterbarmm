@@ -217,7 +217,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
 							<ul className='mt-6 grid gap-x-10 gap-y-5 md:grid-cols-2'>
 								{place.before_you_go.map((line) => (
 									<li key={line.slice(0, 40)} className='flex gap-3.5 text-[0.9375rem] leading-[1.65] text-[var(--ink-2)]'>
-										<span className='mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-[var(--accent)] text-white'>
+										<span className='mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-[var(--accent-fill)] text-white'>
 											<CheckIcon size={14} weight='bold' aria-hidden='true' />
 										</span>
 										{line}

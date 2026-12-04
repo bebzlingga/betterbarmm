@@ -46,7 +46,7 @@ export function AnniversaryRow({ a, year, province = false }: { a: Anniversary; 
 	const turns = year - d.getFullYear()
 	const body = (
 		<>
-			<span className={`flex size-12 shrink-0 flex-col items-center justify-center rounded-xl ${province ? 'bg-[var(--accent)] text-white' : 'bg-[color-mix(in_srgb,var(--accent)_8%,var(--paper))] text-[var(--accent)]'}`}>
+			<span className={`flex size-12 shrink-0 flex-col items-center justify-center rounded-xl ${province ? 'bg-[var(--accent-fill)] text-white' : 'bg-[color-mix(in_srgb,var(--accent)_8%,var(--paper))] text-[var(--accent)]'}`}>
 				<span className='font-[family-name:var(--font-display)] text-[1.125rem] font-extrabold leading-none'>{d.getDate()}</span>
 			</span>
 			<span className='min-w-0 flex-1'>
@@ -151,7 +151,7 @@ export function MonthSection({ month: { name, events, areas, towns }, m, year, t
 										<span aria-hidden='true' className='absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgba(8,12,16,0.75)_0%,rgba(8,12,16,0.1)_55%,transparent_100%)]' />
 										{/* The month, as a page torn from a calendar. */}
 										<span className='absolute left-4 top-4 flex w-14 flex-col overflow-hidden rounded-xl bg-white text-center shadow-[0_10px_24px_-10px_rgba(0,0,0,0.6)]'>
-											<span className='bg-[var(--accent)] py-0.5 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white'>{name.slice(0, 3)}</span>
+											<span className='bg-[var(--accent-fill)] py-0.5 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white'>{name.slice(0, 3)}</span>
 											<span className='grid h-9 place-items-center text-[#10161b]'>
 												<Glyph size={22} weight='duotone' aria-hidden='true' />
 											</span>

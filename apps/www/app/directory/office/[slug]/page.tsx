@@ -234,7 +234,7 @@ export default async function OfficeDirectoryPage({ params }: { params: Promise<
 					) : (
 						<p className='mt-3 text-[0.84375rem] text-[var(--ink-3)]'>No dated list of past heads found yet.</p>
 					)}
-					<p className='mt-3 text-[0.78125rem] text-[var(--ink-mute)] opacity-70'>
+					<p className='mt-3 text-[0.78125rem] text-[var(--ink-mute)]'>
 						Read with the office’s{' '}
 						<a href={budget} className={linkClass}>
 							budget

@@ -151,6 +151,7 @@ const COLOURS: { title: string; note: string; tokens: [name: string, use: string
 		text: true,
 		tokens: [
 			['accent', 'The main action, the current tab, links on hover'],
+			['accent-fill', 'Behind white text: buttons, the chosen tab, badges'],
 			['accent-deep', 'Pressed and hovered crimson'],
 			['accent-soft', 'The tile behind an icon, a warning’s ground'],
 		],
@@ -273,7 +274,7 @@ const WRITING: Pair[] = [
 ]
 
 const ACCESS = [
-	{ title: 'Contrast', body: 'Text should reach 4.5 to 1 on its ground, and large headings 3 to 1. Two things still fall short: white words on the dark theme’s coral, and small brass labels on white.' },
+	{ title: 'Contrast', body: 'Text should reach 4.5 to 1 on its ground, and large headings 3 to 1, in both themes. White words go on accent-fill, never on accent, which turns coral on the dark theme.' },
 	{ title: 'Keyboard', body: 'Everything that can be pressed can be reached with Tab and shows a crimson ring. Dialogs close with Escape.' },
 	{ title: 'Pointer', body: 'Anything that can be clicked shows the hand. Targets on a phone are at least 40 pixels tall.' },
 	{ title: 'Color is never alone', body: 'A state has a word beside its color, and a chart has its figures in text or in a table.' },
@@ -358,8 +359,8 @@ function Swatch({ name, use, text }: { name: string; use: string; text?: boolean
 		{ theme: 'Light', value: t.light, on: paper.light },
 		{ theme: 'Dark', value: t.dark, on: paper.dark },
 	]
-	// A soft ground is never text, so it has no contrast figure.
-	const ratio = text && !name.endsWith('-soft') && !name.endsWith('-line')
+	// A ground is never text, so it has no contrast figure.
+	const ratio = text && !name.endsWith('-soft') && !name.endsWith('-line') && !name.endsWith('-fill')
 	return (
 		<li className='flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)]'>
 			<div className='grid grid-cols-2' aria-hidden='true'>

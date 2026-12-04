@@ -85,7 +85,7 @@ export function FaqSearch() {
 						? 'Maghanap — “ambulansya”, “bonus”…'
 						: 'Search — “ambulance”, “bonus”, “who approves”…'
 				}
-				className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+				className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 			/>
 			<span className='num shrink-0 font-mono text-[0.75rem] font-semibold text-[#5c574c]'>
 				{query ? `${found}/${entries.length}` : entries.length}
@@ -210,7 +210,7 @@ export function FaqList() {
 												{sayAll(entry.pays, lang).map((item) => (
 													<tr key={item} className='border-b border-[var(--rule-soft)]'>
 														<td className='w-14 py-3 pr-4 align-top'>
-															<span className='inline-flex items-center justify-center rounded-full bg-[var(--accent)] px-2.5 py-1 font-mono text-[0.5625rem] font-black uppercase tracking-[0.14em] text-white'>
+															<span className='inline-flex items-center justify-center rounded-full bg-[var(--accent-fill)] px-2.5 py-1 font-mono text-[0.5625rem] font-black uppercase tracking-[0.14em] text-white'>
 																{lang === 'fil' ? 'Oo' : 'Yes'}
 															</span>
 														</td>

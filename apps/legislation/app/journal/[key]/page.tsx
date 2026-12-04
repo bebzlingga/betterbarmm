@@ -94,7 +94,7 @@ export default async function Page({ params }: { params: Promise<{ key: string }
 										</span>
 										{item.measure ? (
 											href ? (
-												<Link href={href} className='inline-block rounded-full border border-[var(--rule)] px-3 py-1 text-[0.75rem] font-semibold text-[var(--ink)] transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'>
+												<Link href={href} className='inline-block rounded-full border border-[var(--rule)] px-3 py-1 text-[0.75rem] font-semibold text-[var(--ink)] transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'>
 													{measureLabel(item.measure)}
 												</Link>
 											) : (

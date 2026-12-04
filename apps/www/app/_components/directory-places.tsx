@@ -214,7 +214,7 @@ export function DirectoryPlaces() {
 															key={i}
 															href={telHref(l.phones[0]!)}
 															title={`${LINE_LABEL[l.kind]}: ${l.phones[0]}`}
-															className='inline-flex items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'
+															className='inline-flex items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'
 														>
 															<PhoneIcon size={13} weight='bold' className='shrink-0' aria-hidden='true' />
 															{/* The number itself (user decision); which line it is, on hover. */}
@@ -222,7 +222,7 @@ export function DirectoryPlaces() {
 														</a>
 													))}
 													{email ? (
-														<a href={`mailto:${email}`} title={email} className='inline-flex max-w-full min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-white'>
+														<a href={`mailto:${email}`} title={email} className='inline-flex max-w-full min-w-0 items-center gap-1.5 rounded-full border border-[var(--rule)] px-3 py-1.5 text-[0.75rem] font-semibold transition hover:border-[var(--accent-fill)] hover:bg-[var(--accent-fill)] hover:text-white'>
 															<EnvelopeSimpleIcon size={13} weight='bold' className='shrink-0' aria-hidden='true' />
 															<span className='truncate'>{email}</span>
 														</a>

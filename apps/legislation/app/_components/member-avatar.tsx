@@ -77,4 +77,4 @@ export const MEMBER_CARD =
 	'group flex h-full min-w-0 flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] text-center transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 /** The bar at a card's foot on a warm tint, filling crimson with the card's hover. */
 export const MEMBER_CARD_FOOT =
-	'mt-auto flex items-center justify-between gap-3 bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))] px-5 py-3.5 text-left text-[0.78125rem] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'
+	'mt-auto flex items-center justify-between gap-3 bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))] px-5 py-3.5 text-left text-[0.78125rem] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'

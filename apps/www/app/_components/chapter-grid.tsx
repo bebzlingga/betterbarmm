@@ -69,7 +69,7 @@ export function ChapterTile({
 			<span className='flex w-full flex-col justify-between p-5 sm:p-6'>
 				<span className='flex items-start justify-between gap-4'>
 					<span className='bb-locator static!'>{String(index + 1).padStart(2, '0')}</span>
-					<span className='grid size-9 place-items-center rounded-full border border-white/30 text-white transition duration-300 group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)]'>
+					<span className='grid size-9 place-items-center rounded-full border border-white/30 text-white transition duration-300 group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)]'>
 						<ArrowUpRightIcon className='size-4' weight='bold' aria-hidden='true' />
 					</span>
 				</span>

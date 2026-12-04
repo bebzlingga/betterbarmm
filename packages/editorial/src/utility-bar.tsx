@@ -107,7 +107,7 @@ function Switch({
 					className={`group flex items-start gap-3 rounded-2xl p-3 transition-colors ${on ? 'bg-[color-mix(in_srgb,var(--accent)_7%,var(--paper))]' : 'hover:bg-[color-mix(in_srgb,var(--accent)_5%,var(--paper))]'}`}
 				>
 					<span
-						className={`grid size-10 shrink-0 place-items-center rounded-xl transition-colors ${on ? 'bg-[var(--accent)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-white'}`}
+						className={`grid size-10 shrink-0 place-items-center rounded-xl transition-colors ${on ? 'bg-[var(--accent-fill)] text-white' : 'bg-[var(--accent-soft)] text-[var(--accent)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'}`}
 					>
 						<Icon size={18} weight={on ? 'fill' : 'duotone'} aria-hidden='true' />
 					</span>

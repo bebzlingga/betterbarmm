@@ -46,7 +46,7 @@ export function BillPath({
 								<h3 className='flex flex-wrap items-center gap-3 font-[family-name:var(--font-display)] text-[1.5rem] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)]'>
 									{step.label}
 									{step.publicAction ? (
-										<span className='inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-3 py-1 text-[0.6875rem] font-semibold uppercase tracking-[0.1em] text-white'>
+										<span className='inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-fill)] px-3 py-1 text-[0.6875rem] font-semibold uppercase tracking-[0.1em] text-white'>
 											<HandWavingIcon size={13} weight='fill' aria-hidden='true' />
 											Your stage
 										</span>

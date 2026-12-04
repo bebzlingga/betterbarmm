@@ -19,7 +19,7 @@ export function Tags({ list, category, base = '/services', className = 'mt-2' }:
 	return (
 		<span className={`flex flex-wrap gap-1.5 ${className}`}>
 			{category ? (
-				<Link href={`${base}?cat=${category}`} className={`${chip} border-[var(--accent)] font-semibold text-[var(--accent)] hover:bg-[var(--accent)] hover:text-white`}>
+				<Link href={`${base}?cat=${category}`} className={`${chip} border-[var(--accent)] font-semibold text-[var(--accent)] hover:bg-[var(--accent-fill)] hover:text-white`}>
 					{Glyph ? <Glyph size={13} weight='duotone' aria-hidden='true' /> : null}
 					{categoryLabel(category)}
 				</Link>

@@ -102,7 +102,7 @@ function JournalCard({ journal }: { journal: Journal }) {
 						) : null}
 					</p>
 				</div>
-				<span className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'>
+				<span className='flex items-center justify-between gap-3 border-t border-[var(--rule-soft)] px-6 py-3.5 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 					Read the journal
 					<svg className='size-3.5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' aria-hidden='true'>
 						<path d='M5 12h14M13 6l6 6-6 6' />

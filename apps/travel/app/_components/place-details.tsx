@@ -110,7 +110,7 @@ export function PlaceDetails({ detail }: { detail: PlaceDetail }) {
 							href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`}
 							target='_blank'
 							rel='noreferrer'
-							className='inline-flex h-9 items-center gap-2 bg-[var(--accent)] px-3.5 text-[0.8125rem] font-semibold text-white transition hover:opacity-90'
+							className='inline-flex h-9 items-center gap-2 bg-[var(--accent-fill)] px-3.5 text-[0.8125rem] font-semibold text-white transition hover:opacity-90'
 						>
 							<NavigationArrowIcon size={15} weight='fill' aria-hidden='true' />
 							Directions

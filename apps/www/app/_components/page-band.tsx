@@ -58,8 +58,8 @@ export const CARD =
 	'group relative flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_srgb,var(--ink)_30%,var(--rule))]'
 /** The bar at a card's foot that says where it goes, filling crimson with the card's hover. */
 export const CARD_FOOT =
-	'flex items-center justify-between gap-3 border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'
+	'flex items-center justify-between gap-3 border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'
 /** An icon on a soft crimson tile, filling on the card's hover. */
 export const ICON_TILE =
-	'grid size-12 place-items-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white'
+	'grid size-12 place-items-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white'
 export const BADGE = 'inline-block rounded-full bg-[var(--paper-2)] px-2.5 py-0.5 font-mono text-[0.5625rem] font-bold uppercase tracking-[0.12em] text-[var(--ink-2)]'

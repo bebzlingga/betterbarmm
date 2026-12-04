@@ -103,7 +103,7 @@
   --ink: #191713;
   --ink-2: #3d3931;
   --ink-3: #5c574c;
-  --ink-mute: #7a7466;
+  --ink-mute: #6d675a;
   --ink-display: #9c9384;
 
   /* ---- Brass ----
@@ -111,8 +111,9 @@
      The ornament color. Deliberately desaturated — a true gold at these
      sizes reads as a warning state, and this has to sit under a photograph
      without pulling the eye off it. `--brass-line` is the one used for
-     hairlines and okir strokes, held low enough to read as texture. */
-  --brass: #a8813f;
+     hairlines and okir strokes, held low enough to read as texture. Brass is
+     also the small labels, so it is dark enough to read: 5.1:1 on white. */
+  --brass: #8a682e;
   --brass-deep: #7c5e2c;
   --brass-soft: #f4ead6;
   --brass-line: rgba(168, 129, 63, 0.42);
@@ -164,7 +165,7 @@
    * hover tint and the sunken cell somewhere to stand. Lifted a step further
    * to a charcoal (user decision): at #131312 the page read as black. Every ink
    * still clears AA: 15.1:1 at `--ink`, 10.3 at `--ink-2`, 6.2 at `--ink-3`,
-   * 4.9 at `--ink-mute`, 7.8 for the brass and 6.0 for the accent. */
+   * 5.5 at `--ink-mute`, 7.8 for the brass and 6.0 for the accent. */
   --paper: #1c1c1a;
   --paper-2: #232321;
   --paper-3: #2b2b28;
@@ -175,7 +176,7 @@
   --ink: #f4f1e9;
   --ink-2: #cfc9bb;
   --ink-3: #a29b8c;
-  --ink-mute: #8f887a;
+  --ink-mute: #999284;
   --ink-display: #6f6859;
 
   /* Lifted, because the crimson at #8a2418 only reaches 2.3:1 on a dark
@@ -212,6 +213,7 @@
   --ink-display: #6b6353;
   --accent: #e8796a;
   --accent-deep: #f0907f;
+  --accent-fill: #b84133;
   --accent-soft: rgba(232, 121, 106, 0.14);
   --brass: #d3a95f;
   --brass-deep: #e5c288;
@@ -909,7 +911,7 @@
   z-index: 2;
   padding: 0.4rem 0.7rem;
   background: var(--brass);
-  color: #17140d;
+  color: var(--paper);
   font-family: var(--font-display);
   font-size: 0.59375rem;
   font-weight: 700;
@@ -976,7 +978,7 @@
 }
 
 .bb-btn-solid::before {
-  background: var(--accent);
+  background: var(--accent-fill);
 }
 
 .bb-btn-solid:hover,
@@ -996,7 +998,7 @@
 }
 
 .bb-btn-accent {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #fff;
 }
 
@@ -1036,7 +1038,7 @@
 
 .bb-btn-brass {
   background: var(--brass);
-  color: #17140d;
+  color: var(--paper);
 }
 
 .bb-btn-brass::before {
@@ -1236,7 +1238,7 @@
 }
 .seg-tab:hover { background: var(--paper); color: var(--ink); }
 .seg-tab:is([aria-selected='true'], [aria-pressed='true'], [aria-current]:not([aria-current='false'])) {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #fff;
   box-shadow: 0 10px 24px -14px rgba(138, 36, 24, 0.8);
 }
@@ -1249,7 +1251,7 @@
   font-variant-numeric: tabular-nums;
   color: inherit;
 }
-.seg-tab:is([aria-selected='true'], [aria-pressed='true'], [aria-current]:not([aria-current='false'])) .seg-count { background: rgba(255, 255, 255, 0.2); }
+.seg-tab:is([aria-selected='true'], [aria-pressed='true'], [aria-current]:not([aria-current='false'])) .seg-count { background: rgba(0, 0, 0, 0.18); }
 
 /* The bar's dropdown panels, in every workspace (user decision: the travel look): a rounded panel with no border, lifted
    on a soft shadow, its rows rounded and spaced. Each workspace's panel carries `.nav-menu`. Unlayered, so it beats the

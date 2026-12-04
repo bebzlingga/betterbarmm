@@ -54,7 +54,7 @@ export function HomeSearch() {
 					value={q}
 					onChange={(e) => setQ(e.target.value)}
 					placeholder='A bill, a town, a budget line, an official…'
-					className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+					className='min-w-0 flex-1 bg-transparent text-[1rem] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 				/>
 				<button type='submit' className='h-12 shrink-0 cursor-pointer rounded-full bg-[#8f2328] px-6 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition hover:brightness-110'>
 					Search

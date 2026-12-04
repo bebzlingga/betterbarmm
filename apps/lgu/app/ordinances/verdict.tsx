@@ -2,7 +2,7 @@
 export function VerdictTag({ verdict }: { verdict: string }) {
 	const style =
 		verdict === 'Ready to adapt'
-			? 'border-[var(--accent)] bg-[var(--accent)] text-white'
+			? 'border-[var(--accent-fill)] bg-[var(--accent-fill)] text-white'
 			: verdict === 'Take the idea, not the text'
 				? 'border-[var(--rule)] text-[var(--ink-3)]'
 				: 'border-[var(--accent)] text-[var(--accent)]'

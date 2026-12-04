@@ -89,7 +89,7 @@ export default async function EducationHome() {
 						type='search'
 						autoComplete='off'
 						placeholder='A school, a municipality, a school ID…'
-						className='h-11 min-w-0 flex-1 bg-transparent text-[1rem] text-[#191713] outline-none placeholder:text-[#8a857a] [&::-webkit-search-cancel-button]:hidden'
+						className='h-11 min-w-0 flex-1 bg-transparent text-[1rem] text-[#191713] outline-none placeholder:text-[#6d675a] [&::-webkit-search-cancel-button]:hidden'
 					/>
 					<button type='submit' className='h-11 shrink-0 cursor-pointer rounded-full bg-[#8f2328] px-6 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition hover:brightness-110'>
 						Search
@@ -251,7 +251,7 @@ export default async function EducationHome() {
 											<span className={ICON_TILE}>
 												<StudentIcon size={20} weight='duotone' aria-hidden='true' />
 											</span>
-											<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition group-hover:border-[var(--accent)] group-hover:bg-[var(--accent)] group-hover:text-white'>
+											<span className='grid size-9 place-items-center rounded-full border border-[var(--rule)] text-[var(--ink-3)] transition group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)] group-hover:text-white'>
 												<ArrowUpRightIcon size={14} weight='bold' aria-hidden='true' />
 											</span>
 										</span>
@@ -406,7 +406,7 @@ export default async function EducationHome() {
 							The education ministry was given {peso(latest.totals.total)} for FY {latestYear}, {spending.at(-1)!.share.toFixed(1)}% of the
 							regional budget.
 						</span>
-						<span className='mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition group-hover:brightness-110'>
+						<span className='mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--accent-fill)] px-5 py-3 font-[family-name:var(--font-display)] text-[0.875rem] font-semibold text-white transition group-hover:brightness-110'>
 							Where it goes, and who buys for the schools
 							<ArrowRightIcon size={15} weight='bold' className='transition group-hover:translate-x-1' aria-hidden='true' />
 						</span>
@@ -482,7 +482,7 @@ function OutcomeCard({ o }: { o: Outcome }) {
 			<div className={`flex items-center gap-2.5 px-6 py-3.5 sm:px-7 ${s.band}`}>
 				<s.icon size={18} weight='fill' aria-hidden='true' />
 				<span className='font-[family-name:var(--font-display)] text-[0.8125rem] font-semibold'>{s.label}</span>
-				<span className='num ml-auto text-[0.75rem] font-semibold opacity-80'>{o.latest.year}</span>
+				<span className='num ml-auto text-[0.75rem] font-semibold'>{o.latest.year}</span>
 			</div>
 			<div className='flex flex-1 flex-col p-6 sm:p-7'>
 				<h3 className='font-[family-name:var(--font-display)] text-[1.0625rem] font-bold leading-snug text-[var(--ink)]'>{o.name.replace(/\s*\(.*\)$/, '')}</h3>
