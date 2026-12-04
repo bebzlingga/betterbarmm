@@ -383,15 +383,11 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 				lede={lead ? <p className='copy !max-w-none text-white/85'>{lead}</p> : null}
 			/>
 
-			{/* Where it stands, under the head on the paper ground. The rail
+			{/* Where it stands, under the head, straight on the page: no card or wash (user decision). The rail
 			    scrolls horizontally on narrow screens inside `JourneyList`. */}
 			{record.journey.length > 0 ? (
-				<div className='tv-wash'>
-					<div className='bb-container py-10 lg:py-12'>
-						<div className='rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] px-3 py-7 sm:px-6'>
-							<JourneyList stages={record.journey} />
-						</div>
-					</div>
+				<div className='bb-container pt-12 lg:pt-16'>
+					<JourneyList stages={record.journey} />
 				</div>
 			) : null}
 
@@ -604,8 +600,9 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 							<Section small label={`Authors · ${authors.length}`}>
 								{/* Principal authors first, then co-authors, each block A–Z by
 								    surname. A name the roster knows opens that member's
-								    profile; one it doesn't is still shown, just not linked. */}
-								<ul className='grid gap-0.5 rounded-[var(--dv-r)] border border-[var(--rule)] p-2'>
+								    profile; one it doesn't is still shown, just not linked. Pulled
+								    out by the rows' own padding, so portraits meet the heading's edge. */}
+								<ul className='-mx-3 grid gap-0.5'>
 									{authors.map(({ name, displayName, isPrincipal }) => {
 										const slug = memberSlugs[name.toUpperCase()]
 										const photo = memberPhotos[name.toUpperCase()]
