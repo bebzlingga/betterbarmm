@@ -1,8 +1,8 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-03T13:15:31.103Z",
+ "generatedAt": "2026-12-04T10:48:26.921Z",
  "since": "2026-10-18",
- "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google News’s index of them and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
+ "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
   {
    "url": "https://www.rappler.com/philippines/elections/toto-mangudadatu-congressional-race-results-maguindanao-del-sur-2025/",
@@ -322,6 +322,63 @@
    "via": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTVCNzNVN1hfVDNOdTRKejUxY3BwOGJzeVZlWHFGNS1YYjF4MlJJUzVheVRQQVZqX3dJZTk5dE95V2FGajRIOXdUV1lwN1RwU0tZZmo1UGtCRVJ4RXl2eUxTMHlCU2NIVkcyWjFGOHBFdUtFUm5rTjBfNGVkUXVUcV91MWJGQzctS0VQaXFaRkpQY2RfdFVWLWJOQjI4TE9rYmJvQTZmd25LcDhMaEdIODJpUUNGUQ?oc=5",
    "title": "Marcos, BARMM chief minister discuss Bangsamoro priorities | Manila Bulletin - newspaper",
    "reason": "a copy of the Manila Bulletin story"
+  },
+  {
+   "url": "https://theglobalfilipinomagazine.com/adiong-questions-padillas-remarks-linking-muslim-identity-to-isis-during-vp-duterte-impeachment-trial/",
+   "title": "Adiong questions Padilla’s remarks linking Muslim identity to ISIS during VP Duterte impeachment trial",
+   "source": "theglobalfilipinomagazine",
+   "summary": "Lanao del Sur 1st District Representative Zia Alonto Adiong expressed puzzlement over Senator-Judge Robinhood Padilla’s intervention during the December 3 hearing of Vice President Sara Duterte’s ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-03T16:00:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://businessmirror.com.ph/2026/03/27/former-barmm-senior-advisor-warns-peace-process-at-risk-under-opapru-urges-restoring-equal-milf-partnership/",
+   "title": "Former BARMM senior advisor warns peace process at risk under OPAPRU, urges restoring equal MILF partnership",
+   "source": "BusinessMirror",
+   "summary": "COTABATO City - Former senior adviser Bong Montesa of the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) government has warned that recent government actions in the region undermine the ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-02T16:00:00.000Z",
+   "image": null,
+   "reason": "published 2026-03-27"
+  },
+  {
+   "url": "https://t.co/MGFrrLx5gF",
+   "title": "₱13.5-M smuggled cigarettes seized in Maguindanao del Norte - newswatchplus.ph",
+   "source": "Howl.Link",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-03T13:42:49.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11X3JQZVlVQk1CTC15TWs5aVNMX0ZfbVFsVEVCVDFpcGRiOEN2cEpVSmlTN2Y3aTgzMGN3?oc=5",
+   "checked": "2026-12-04",
+   "pictured": true,
+   "reason": "not a news report"
+  },
+  {
+   "url": "https://tribune.net.ph/topic/abdulraof-macacua-barmm-transition",
+   "title": "Abdulraof Macacua BARMM transition",
+   "source": "Daily Tribune",
+   "summary": "Latest on Abdulraof Macacua BARMM transition from Daily Tribune: PBBM, Macacua reaffirm BARMM peace, investment push, plus 9 more stories.",
+   "feed": "Bing News",
+   "published_at": "2026-12-02T10:13:00.000Z",
+   "image": "https://tribune.net.ph/tribune-og-fallback.jpg",
+   "checked": "2026-12-04",
+   "pictured": true,
+   "reason": "not a news report"
+  },
+  {
+   "url": "https://thediplomaticinsight.com/when-terrorism-turns-civilian-lives-battleground/",
+   "title": "When Terrorism Turns Civilian Lives Into a Battleground",
+   "source": "thediplomaticinsight",
+   "summary": "What Pakistan and other states can learn from the fight against terrorist groups in Mosul, Marawi and Northeast Nigeria.",
+   "feed": "Bing News",
+   "published_at": "2026-12-04T09:33:06.000Z",
+   "image": "https://thediplomaticinsight.com/wp-content/uploads/0-157.jpeg",
+   "checked": "2026-12-04",
+   "pictured": true,
+   "reason": "not about the region"
   }
  ],
  "weeks": [
@@ -333,5 +390,6 @@
   "2026-10-26",
   "2026-10-19",
   "2026-10-12"
- ]
+ ],
+ "feedErrors": []
 }
