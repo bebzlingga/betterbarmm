@@ -27,7 +27,7 @@ const SECTOR_TOPIC: Record<string, Topic> = {
 
 /** A record of a different kind: a page on this site rather than a workspace of its own. */
 export type Project = {
-	key: 'accidents' | 'preparedness' | 'plan' | 'crafts' | 'data' | 'analytics' | 'services'
+	key: 'accidents' | 'preparedness' | 'plan' | 'crafts' | 'map' | 'data' | 'analytics' | 'services'
 	label: string
 	topic: Topic
 	href?: string
@@ -170,6 +170,15 @@ export const projects: Project[] = [
 		href: '/crafts',
 		measure: 'Weaves, Brass, Gongs',
 		blurb: 'The weaves, mats, brass and gongs of the region: where each is made, who makes it, and where to see it.',
+		state: 'live',
+	},
+	{
+		key: 'map',
+		label: 'Map of the Bangsamoro',
+		topic: 'places',
+		href: '/#bangsamoro-map',
+		measure: 'Every building, hill and river',
+		blurb: 'One map of all 108 municipalities and cities in 3D: hills from satellite heights, every building, the rivers and roads, and the history of each landmark.',
 		state: 'live',
 	},
 	{

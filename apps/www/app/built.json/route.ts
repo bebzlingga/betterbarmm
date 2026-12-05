@@ -78,6 +78,11 @@ const CAN: Record<string, string[]> = {
 		'Browse the region’s weaves, mats, brass, woodwork and gongs, and who makes each',
 		'See where each is made, and where to see or buy it',
 	],
+	'p-map': [
+		'See the whole region as one 3D map: hills, rivers, roads and every building',
+		'Fly from the region down to a street, in any of the 108 municipalities and cities',
+		'Read the history of each landmark, every date with its source',
+	],
 	'p-data': [
 		'Download any table as CSV for a spreadsheet or JSON for code',
 		'Read each table’s source, licence and every column described',
@@ -103,7 +108,7 @@ const WORKSPACE_ID: Record<string, string> = {
 	Library: 'w-library',
 	'Travel & Places': 'w-places',
 }
-const PROJECT_ID: Record<string, string> = { accidents: 'w-incidents', preparedness: 'w-preparedness', plan: 'p-plan', crafts: 'w-crafts', data: 'p-data', analytics: 'p-analytics' }
+const PROJECT_ID: Record<string, string> = { accidents: 'w-incidents', preparedness: 'w-preparedness', plan: 'p-plan', crafts: 'w-crafts', map: 'p-map', data: 'p-data', analytics: 'p-analytics' }
 
 export type BuiltEntry = {
 	id: string

@@ -30,6 +30,7 @@ import {
 	NewspaperIcon,
 	ScrollIcon,
 	ShoppingCartIcon,
+	MapTrifoldIcon,
 } from '@phosphor-icons/react/ssr'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -149,6 +150,7 @@ const COLUMNS: { title: string; links: Row[] }[][] = [
 				{ href: '/development-plan', label: 'Development plan', icon: TargetIcon },
 				{ href: '/opportunities', label: 'Opportunities', icon: BriefcaseIcon },
 				{ href: '/crafts', label: 'Crafts', icon: SpiralIcon },
+				{ href: '/#bangsamoro-map', label: 'Map', icon: MapTrifoldIcon },
 				{ href: '/analytics', label: 'Analytics', icon: ChartLineIcon },
 			],
 		},

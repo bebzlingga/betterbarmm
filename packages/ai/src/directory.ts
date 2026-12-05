@@ -4,7 +4,8 @@
    The Directory (who heads each regional office, how to reach
    it, who led it before, its offices in the provinces, the
    hotlines and each town's emergency lines and email), the
-   Places catalogue and its places to stay, the Crafts, and
+   Places catalogue and its places to stay, the Crafts, the
+   histories of the landmarks on the region map, and
    Incident Watch.
 
    Without these Jo answered "who heads the Ministry of Health"
@@ -18,6 +19,7 @@
 import { lguProvinces } from '@betterbarmm/lgu-data'
 import accidentsFile from '../../../datasets/accidents/accidents.json'
 import craftsFile from '../../../datasets/crafts/crafts.json'
+import mapPlacesFile from '../../../datasets/map/places.json'
 import emergencyFile from '../../../datasets/directory/emergency.json'
 import fieldFile from '../../../datasets/directory/field-offices.json'
 import historyFile from '../../../datasets/directory/history.json'
@@ -314,6 +316,36 @@ function crafts(): Entry[] {
 	}))
 }
 
+/** Each landmark on the region map with a dated history: when it was built, damaged, rebuilt or declared. */
+/** Where each municipal and city hall stands, as the map places it. */
+function halls(): Entry[] {
+	type Hall = { slug: string; name: string; municipality: string; line: string; kind?: string | null; precision: string }
+	return (mapPlacesFile as Hall[])
+		.filter((p) => p.kind === 'hall')
+		.map((p) => ({
+			space: 'travel',
+			kind: 'Municipal hall',
+			title: p.name,
+			note: trim(joined([p.line, p.precision === 'area' ? 'Only its barangay is known.' : '']), 400),
+			href: `${TRAVEL}/map?place=${p.slug}`,
+			text: joined([p.name, p.municipality, p.line, 'municipio munisipyo town hall']).toLowerCase(),
+		}))
+}
+
+function landmarks(): Entry[] {
+	type Landmark = { slug: string; name: string; municipality: string; line: string; kind?: string | null; history?: { year: string; text: string }[] }
+	return (mapPlacesFile as Landmark[])
+		.filter((p) => p.history?.length && p.kind !== 'hall')
+		.map((p) => ({
+			space: 'travel',
+			kind: 'Landmark history',
+			title: `${p.name}, ${p.municipality}`,
+			note: trim(joined([p.line, ...p.history!.map((h) => `${h.year}: ${h.text}`)]), 900),
+			href: `${TRAVEL}/map?place=${p.slug}`,
+			text: joined([p.name, p.municipality, p.line, ...p.history!.map((h) => `${h.year} ${h.text}`)]).toLowerCase(),
+		}))
+}
+
 type Incident = { id: string; date: string; kind: string; title: string; summary: string; province: string; municipality: string | null; barangay: string | null; deaths: number | null; injured: number | null; missing: number | null }
 
 /**
@@ -380,7 +412,7 @@ function incidents(): Entry[] {
 }
 
 export function directory(): Entry[] {
-	return [...regionalOffices(), ...officers(), ...pastHeads(), ...fieldOffices(), ...hotlines(), ...localLines(), ...catalogue(), ...stays(), ...eats(), ...crafts(), ...anniversaries(), ...incidents()]
+	return [...regionalOffices(), ...officers(), ...pastHeads(), ...fieldOffices(), ...hotlines(), ...localLines(), ...catalogue(), ...stays(), ...eats(), ...crafts(), ...landmarks(), ...halls(), ...anniversaries(), ...incidents()]
 }
 
 /** The words a question uses for each kind of row here. */
@@ -394,6 +426,8 @@ export const DIRECTORY_ASKED: Record<string, string> = {
 	'Emergency lines': 'emergency number numbers hotline police fire ambulance rescue drrm disaster health contact phone call email town hall',
 	Place: 'place visit see go attraction destination travel tourist spot beach island mosque lake falls mountain',
 	'Place to stay': 'hotel hotels stay accommodation inn resort lodging room sleep',
+	'Landmark history': 'history when built founded constructed opened old oldest bridge mosque church fort capitol landmark heritage damaged destroyed rebuilt earthquake siege declared year',
+	'Municipal hall': 'municipal hall city hall town hall munisipyo municipio seat office mayor where located address',
 	Craft: 'craft crafts weaving woven textile cloth brass handicraft souvenir made artisan',
 	Incident: 'incident accident crash shooting shot gunman ambush stabbed drowning drowned fire killed dead died injured wounded hurt',
 	'Incident count': 'how many incidents accidents crashes shootings deaths died dead people killed injured hurt count total number',

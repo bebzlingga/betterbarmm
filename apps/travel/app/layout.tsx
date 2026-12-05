@@ -4,6 +4,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { AskDock } from '@betterbarmm/ai/dock'
 import { MotionProvider, PageBeacon } from '@betterbarmm/editorial'
 import { Shell } from './_components/shell'
+import { MapDialog } from './map/map-dialog'
 import { themeInitScript } from './_components/theme-toggle'
 import './globals.css'
 
@@ -84,6 +85,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 				<Analytics />
 				<PageBeacon />
 				<AskDock />
+				{/* the map, full screen over any page: the nav's Map opens it (#map) */}
+				<MapDialog />
 			</body>
 		</html>
 	)

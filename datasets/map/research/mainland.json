@@ -1,0 +1,1880 @@
+[
+ {
+  "slug": "marawi-grand-mosque",
+  "name": "Marawi Grand Mosque (Islamic Center of Marawi)",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00053,
+  "lon": 124.29323,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/relation/7509974",
+  "line": "The great mosque of Marawi in Pangarungan Village, rebuilt after 2017 to hold 20,000 worshippers.",
+  "history": [
+   {
+    "year": "1950s",
+    "text": "Work on the first phase of the mosque began, led by landowner Datu Pangarungan Disalongan with money from local families and foreign donors.",
+    "source": "https://en.wikipedia.org/wiki/Marawi_Grand_Mosque"
+   },
+   {
+    "year": "1970",
+    "text": "The first phase of the mosque was completed.",
+    "source": "https://en.wikipedia.org/wiki/Marawi_Grand_Mosque"
+   },
+   {
+    "year": "2017",
+    "text": "During the siege of Marawi militants captured the mosque; it was left heavily damaged when government forces retook it.",
+    "source": "https://en.wikipedia.org/wiki/Marawi_Grand_Mosque"
+   },
+   {
+    "year": "2021",
+    "text": "Repairs by Task Force Bangon Marawi were completed in October, and the rebuilt mosque was turned over to its president and chairman on 2 December.",
+    "source": "https://en.wikipedia.org/wiki/Marawi_Grand_Mosque"
+   }
+  ],
+  "conflicts": "Wikipedia gives 2,500 m2 and 5,000 worshippers before the siege, and 9,434 m2 over 3 floors and a basement for 20,000 after it.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Sights_of_Marawi_City,_Lanao_del_Sur_(39).jpg",
+   "https://commons.wikimedia.org/wiki/File:Marawi_Grand_Mosque_top_view_(Disalongan_Street,_Marawi,_Lanao_Del_Sur;_10-14-2023).jpg",
+   "https://commons.wikimedia.org/wiki/File:Grand_Mosque_of_Marawi.jpg",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Footprint about 60 x 60 m (OSM outline 62 x 59 m, turned about 26 degrees off north), a square block with cut-off corners. 3 storeys plus basement, about 13 m to the flat roof: white walls, the top storey a band of large pointed-arch panels filled with gold lattice, lower storeys with rows of small lattice windows, a gold line between storeys. Entrance: a projecting grey stone-clad bay with 3 yellow-gold double doors under a big lattice arch and the gold sign JAMEO MINDANAO AL-ISLAMIE ISLAMIC CENTER OF MARAWI; it sits on the corner facing the road junction, which the satellite image places on the south-east (not fully certain). Domes: 1 large gold ribbed onion dome, about 14 m across, on a drum ringed with green-glass arched windows, set a little west of centre, top about 33 m; 1 smaller gold dome (about 7 m) on its own windowed drum beside it; small gold domelets on the roof corners. Minarets: 2, white octagonal shafts with 2 railed balconies, gold bands and gold onion tops with crescents, about 45 m tall, at 2 opposite corners set back from the entrance so both rise behind it in front views. Roof flat, dark grey #4a4a4a. Colours: walls #f2f0ea, gold trim and domes #d4af37, entrance panel #6b6872, doors #e0b23a, window glass #2f7d4f."
+ },
+ {
+  "slug": "marawi-ground-zero",
+  "name": "Marawi's Most Affected Area",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00098,
+  "lon": 124.29103,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA barangay outline of Banggolo Poblacion, centre)",
+  "line": "The old city centre of Marawi destroyed in the 2017 siege and slowly rebuilt since.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "Militants held the city centre from 23 May; the defence secretary announced on 23 October that the 5-month battle had ended.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   },
+   {
+    "year": "2017",
+    "text": "Through the siege the militants held 2 of the 3 bridges into the centre, Mapandi and Bayabao, with roadblocks.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   },
+   {
+    "year": "2020",
+    "text": "The rebuilt Banggolo Bridge was opened on 17 October to give equipment and building materials easier access to the most affected area.",
+    "source": "https://mb.com.ph/2020/10/18/tf-bangon-marawi-inaugurates-agus-1-bridge-breaks-ground-on-bato-mosque"
+   },
+   {
+    "year": "2021",
+    "text": "The repaired Grand Mosque inside the area was completed in October and turned over on 2 December.",
+    "source": "https://en.wikipedia.org/wiki/Marawi_Grand_Mosque"
+   }
+  ],
+  "conflicts": "The area has no single centre; the point is the middle of Banggolo Poblacion, between the Grand Mosque and the Banggolo Bridge.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "banggolo-bridge",
+  "name": "Banggolo Bridge (Bayabao Bridge)",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00166,
+  "lon": 124.28927,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/988940023",
+  "line": "The bridge over the Agus River into the old city centre of Marawi, rebuilt after the 2017 siege.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "Militants kept roadblocks on the Bayabao Bridge, which the military calls Banggolo, while they held the city centre.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   },
+   {
+    "year": "2017",
+    "text": "Government forces used the bridge in the fight; the peace adviser later said it saved the lives of hundreds of soldiers.",
+    "source": "https://mb.com.ph/2020/10/18/tf-bangon-marawi-inaugurates-agus-1-bridge-breaks-ground-on-bato-mosque"
+   },
+   {
+    "year": "2020",
+    "text": "On 17 October Task Force Bangon Marawi opened the widened and rebuilt bridge, also called Agus 1 Bridge, 3 years after the city was declared liberated.",
+    "source": "https://mb.com.ph/2020/10/18/tf-bangon-marawi-inaugurates-agus-1-bridge-breaks-ground-on-bato-mosque"
+   }
+  ],
+  "conflicts": "Also called Bayabao Bridge and Agus 1 Bridge. OSM has a second way tagged Banggolo Bridge on the road east of the city (8.00803, 124.32198); the one used here is the river crossing next to the most affected area.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Strategic_bridges_Battle_of_Marawi.png",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": null
+ },
+ {
+  "slug": "mapandi-bridge",
+  "name": "Mapandi Bridge (Baloi Bridge)",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00505,
+  "lon": 124.29348,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/229394203",
+  "line": "The bridge on the Marawi-Marcos road over the Agus River, fought over for 2 months in 2017.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "Militants kept roadblocks and vehicles with a black flag on the Mapandi Bridge while they held the city centre.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   },
+   {
+    "year": "2017",
+    "text": "Militant control of the bridge ended when government forces took it.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   }
+  ],
+  "conflicts": "OSM names this crossing Agus II Bridge, not Mapandi. It is taken to be Mapandi because it is the upstream bridge of the 3 strategic bridges on the Wikimedia siege map, carries the road toward Baloi, and Mapandi Memorial College stands 250 m away. Rehabilitation and a reopening date were not confirmed from a page I could open.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Strategic_bridges_Battle_of_Marawi.png",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": null
+ },
+ {
+  "slug": "lanao-del-sur-provincial-capitol",
+  "name": "Lanao del Sur Provincial Capitol",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00956,
+  "lon": 124.27784,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/102309199",
+  "line": "The seat of the Lanao del Sur provincial government, a 2-storey capitol complex in Marawi Poblacion.",
+  "history": [
+   {
+    "year": "1959",
+    "text": "Republic Act 2228 divided Lanao into 2 provinces and made Marawi, then Dansalan, the capital of Lanao del Sur.",
+    "source": "https://en.wikipedia.org/wiki/Marawi"
+   },
+   {
+    "year": "2017",
+    "text": "Fresh fighting took place near the provincial capitol in the city centre during the first weeks of the siege.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Marawi"
+   }
+  ],
+  "conflicts": "No construction date for the current building was found.",
+  "photos": [
+   "https://en.wikipedia.org/wiki/File:Lanao_Del_Sur_Provincial_Capitol_side_view_(Poblacion,_Marawi,_Lanao_Del_Sur;_10-14-2023).jpg",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Main executive building about 83 x 26 m, long side east-west (OSM way 102309199), with short wings stepping out on the south side. 2 storeys, about 9 m to the eaves: long horizontal bands of silver-grey aluminium cladding over dark window strips, square grey columns at ground floor. Entrance faces south, onto a forecourt with a round fountain, an oval garden and parking (satellite); it is marked by 2 projecting gabled canopies in grey cladding, one carrying the sign PROVINCIAL CAPITOL COMPLEX, over red-brown double doors reached by a few steps. Roofs: low hipped and gabled roofs of light green glazed tile behind the cladding. No domes or minarets on this building; the gold-domed Capitol mosque stands about 100 m north-west in the same complex. Colours: walls and cladding #c9cbc8, roof #7cc5a0, window glass #2b2f33, doors #7a2a22, ground-floor trim #d8c9a0."
+ },
+ {
+  "slug": "kilometer-zero-marawi",
+  "name": "Kilometer Zero of Mindanao",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00314,
+  "lon": 124.28494,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/4419700489",
+  "line": "The marker in Marawi used as the reference point for road distances in Mindanao.",
+  "history": [],
+  "conflicts": "No dated history found in a source I could open; the year the marker was set is unknown.",
+  "photos": [
+   "https://en.wikipedia.org/wiki/File:Marawi_KM0_marker,_Al_Ikhlas_(Marawi,_Lanao_Del_Sur;_10-14-2023).jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "lanao-peoples-park",
+  "name": "Lanao People's Park",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.0034,
+  "lon": 124.2849,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q129788486",
+  "line": "A park in Marawi on the site of Fort Marawi, Amai Pakpak's fort, carved out of the old Camp Keithley.",
+  "history": [
+   {
+    "year": "1895",
+    "text": "Spanish forces took Marawi on their second attempt; Datu Amai Pakpak and Datu Sinal died in the fighting.",
+    "source": "https://en.wikipedia.org/wiki/Marawi"
+   },
+   {
+    "year": "1953",
+    "text": "Proclamation 453 of 17 December set up the Camp Amai Pakpak military reservation, formerly Camp Keithley, which included this ground.",
+    "source": "https://lawphil.net/executive/proc/proc1992/proc_922_1992.html"
+   },
+   {
+    "year": "1992",
+    "text": "President Corazon Aquino took 30,697 m2 out of the reservation for the Lanao Peoples Park and Public Library.",
+    "source": "https://lawphil.net/executive/proc/proc1992/proc_922_1992.html"
+   },
+   {
+    "year": "2024",
+    "text": "The National Historical Commission placed markers here on the 1891 battle of Marawi and on the defence of Marawi under Amai Pakpak.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Position is that of the 2 NHCP markers in the park on Wikidata (Q129788486, Q129787829), which are 7 m apart.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "camp-keithley",
+  "name": "Camp Keithley site",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00981,
+  "lon": 124.28248,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/547720990",
+  "line": "The American army post founded at Marawi in 1903, now an army camp and an archaeological dig.",
+  "history": [
+   {
+    "year": "1903",
+    "text": "After the Battle of Bayang, American forces set up an outpost called Camp Marahui at the foot of Signal Hill.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/camp-keithley-archaeological-project-showcases-findings-in-marawi-exhibit/"
+   },
+   {
+    "year": "1905",
+    "text": "It was renamed Camp Keithley after Private Fernando Guy Keithley, killed in a Meranaw attack on the camp in 1903.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/camp-keithley-archaeological-project-showcases-findings-in-marawi-exhibit/"
+   },
+   {
+    "year": "1939",
+    "text": "A monument to the camp was put up; it was removed during the Japanese occupation in 1942.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/camp-keithley-archaeological-project-showcases-findings-in-marawi-exhibit/"
+   },
+   {
+    "year": "1953",
+    "text": "Proclamation 453 made the land the Camp Amai Pakpak military reservation, formerly Camp Keithley.",
+    "source": "https://lawphil.net/executive/proc/proc1992/proc_922_1992.html"
+   },
+   {
+    "year": "2026",
+    "text": "Finds from 4 trenches in Barangay Datu Saber, among them earthenware, obsidian, chert and glass, were shown in Marawi on 18 June.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/camp-keithley-archaeological-project-showcases-findings-in-marawi-exhibit/"
+   }
+  ],
+  "conflicts": "Point is the centre of the present army camp mapped in OSM as Campo Ranao, next to Signal Hill; that it is the old Camp Keithley ground is inferred from the Signal Hill location and the 1953/1992 proclamations, not stated by one source.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "msu-main-campus",
+  "name": "Mindanao State University main campus",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99688,
+  "lon": 124.26192,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/20732445",
+  "line": "The first state university in Mindanao, on a wide hill campus above Lake Lanao in Marawi.",
+  "history": [
+   {
+    "year": "1961",
+    "text": "Republic Act 1387 created the university; its Board of Regents first met in Marawi on 19 August and it was formally set up on 1 September.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University"
+   },
+   {
+    "year": "1962",
+    "text": "The first 282 students, all scholarship holders, enrolled on 13 June with 12 regular faculty members.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University"
+   },
+   {
+    "year": "1962",
+    "text": "Dr. Mamitua Saber opened the University Folk Arts Center on 13 June; with the Aga Khan donation it became the Aga Khan Museum, opened in 1969.",
+    "source": "https://langyaw.com/2013/08/14/the-aga-khan-museum-marawi-city/"
+   },
+   {
+    "year": "2017",
+    "text": "Classes were suspended during the siege of Marawi and resumed on campus in August.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University"
+   }
+  ],
+  "conflicts": "Wikidata (Q1641536) puts the university at 7.99861, 124.26694, about 600 m east of the OSM campus centre used here.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "aga-khan-museum",
+  "name": "Aga Khan Museum of Islamic Arts",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99819,
+  "lon": 124.25868,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/5509765257",
+  "line": "The museum of Maranao and Mindanao Muslim art on the Mindanao State University campus.",
+  "history": [
+   {
+    "year": "1962",
+    "text": "Dr. Mamitua Saber opened the University Folk Arts Center on 13 June, the start of the museum.",
+    "source": "https://langyaw.com/2013/08/14/the-aga-khan-museum-marawi-city/"
+   },
+   {
+    "year": "1969",
+    "text": "With a donation from Prince Karim Aga Khan IV for its building, the museum opened to the public on 23 March.",
+    "source": "https://langyaw.com/2013/08/14/the-aga-khan-museum-marawi-city/"
+   }
+  ],
+  "conflicts": "Wikipedia says the museum moved and took its present name in 1963, before its 1969 inauguration; the blog gives only the 1962 and 1969 dates.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "king-faisal-mosque",
+  "name": "King Faisal Mosque",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99974,
+  "lon": 124.2656,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/498106117",
+  "line": "The green-domed mosque of Mindanao State University, given by the King of Saudi Arabia.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "A delegation from Aceh toured the King Faisal Mosque with the Aga Khan Museum during a July visit to the university.",
+    "source": "https://www.msumain.edu.ph/?p=52071"
+   }
+  ],
+  "conflicts": "No source found for the year it was built; a heritage blog says it was donated by the King of Saudi Arabia.",
+  "photos": [
+   "https://www.msumain.edu.ph/extension-services-department/",
+   "https://en.shafaqna.com/79915/photos-king-faisal-mosque-in-marawi-philippines/",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Main block about 22 x 22 m (OSM way 498106117) with notched corners where 4 square corner towers stand. 2 storeys, about 10 m to the parapet, walls turquoise green with a frieze of small white arches under the roof line and large white lattice screens in the tower faces. Domes: 1 central green dome about 12 m across, painted with a ring of yellow petals at its base, top about 22 m with a silver needle spire about 8 m; 4 smaller dark green domes on the corner towers, each with a tall silver spire. Minaret: 1 slender square lattice tower about 30 m with a small green dome and spire, standing at one rear corner (on the left in both photos). A long low 1-storey arcade with a white zig-zag folded-plate canopy runs from the main block; the satellite image shows these low wings and the forecourt path on the east side, so the entrance most likely faces east. Roof flat. Colours: walls #3fbfa0, darker trim #2e8b6e, central dome #2fa66a with petals #e8d44d, corner domes #2f6b4f, spires #c0c0c0, canopy and lattice #f4f4f0."
+ },
+ {
+  "slug": "sacred-mountain",
+  "name": "Sacred Mountain National Park (Mount Mupo)",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.02086,
+  "lon": 124.29767,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/332021209",
+  "line": "A 94-hectare national park on an extinct volcanic cone with a summit pond, on the edge of Marawi.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Republic Act 4190 of 5 August declared the 94-hectare park in Barangays Guimba and Papandayan.",
+    "source": "https://en.wikipedia.org/wiki/Sacred_Mountain_National_Park"
+   }
+  ],
+  "conflicts": "Point is the summit of Mount Mupo; Wikidata gives the park at 8.02075, 124.29797, 35 m away.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "msu-golf-course",
+  "name": "MSU Golf Course",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99688,
+  "lon": 124.26192,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/20732445",
+  "line": "A 9-hole golf course on the Mindanao State University campus with views of Lake Lanao.",
+  "history": [],
+  "conflicts": "The course is not mapped in OSM or Wikidata; the point is the campus centre. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "agus-river",
+  "name": "Agus River",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.00931,
+  "lon": 124.29461,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/1463658677",
+  "line": "The 36.5 km river that drains Lake Lanao through Marawi to Iligan Bay and drives the Agus power plants.",
+  "history": [
+   {
+    "year": "1950",
+    "text": "The National Power Corporation began building the Agus I to VII hydroelectric plants on the river system.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "1978",
+    "text": "The Marawi Lake Regulation Dam was built at the mouth of the Agus, where it leaves the lake.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "1992",
+    "text": "The Agus I plant in Marawi began operating on 14 January after protests by the Save Lake Lanao Movement delayed it.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   }
+  ],
+  "conflicts": "Point is on the river in Marawi near where it leaves the lake (Lilod Saduc); the river runs on into Lanao del Norte.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kanapnapan-falls",
+  "name": "Kanapnapan Falls",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.0262,
+  "lon": 124.2844,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Marawi, box centre)",
+  "line": "A tall waterfall inside a 400-hectare forest reserve, listed under Marawi.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the falls, about 400 feet high in a 400 ha forest reservation, among Lanao del Sur tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Only the city is known; no map source places the falls.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lake-lanao",
+  "name": "Lake Lanao",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.88,
+  "lon": 124.2525,
+  "precision": "area",
+  "coordSource": "https://en.wikipedia.org/wiki/Lake_Lanao",
+  "line": "The largest lake in Mindanao and one of about 15 ancient lakes in the world, home of the Maranao.",
+  "history": [
+   {
+    "year": "1950",
+    "text": "The National Power Corporation began the Agus I to VII hydroelectric plants on the river that drains the lake.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "1965",
+    "text": "Republic Act 4260 renamed it Lake Sultan Alonto; Republic Act 6434 repealed the change in 1972.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "1978",
+    "text": "The Marawi Lake Regulation Dam was built at the lake outlet.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "1992",
+    "text": "Agus I, built on the lakeshore in Marawi, began operating on 14 January after protests by the Save Lake Lanao Movement.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   },
+   {
+    "year": "2006",
+    "text": "A Mindanao State University study found large-scale algae contamination in the lake in October.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Lanao"
+   }
+  ],
+  "conflicts": "Point is the middle of the lake.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tugaya",
+  "name": "Tugaya",
+  "area": "lanao-del-sur",
+  "municipality": "Tugaya",
+  "lat": 7.883014,
+  "lon": 124.176789,
+  "precision": "area",
+  "coordSource": "https://en.wikipedia.org/wiki/Tugaya",
+  "line": "The lakeshore craft municipality of the Maranao, where brass, carving and weaving are made in homes.",
+  "history": [
+   {
+    "year": "1955",
+    "text": "An earthquake sank the oldest mosque in Lanao del Sur, at Tugaya, into Lake Lanao with many heritage pieces.",
+    "source": "https://en.wikipedia.org/wiki/Tugaya"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kawayan-torogan",
+  "name": "Kawayan Torogan",
+  "area": "lanao-del-sur",
+  "municipality": "Marantao",
+  "lat": 7.94768,
+  "lon": 124.2176,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Bubong Madanding, Marantao, centre)",
+  "line": "The last habitable Maranao royal house, raised on whole tree-trunk posts with carved panolong beam-ends.",
+  "history": [
+   {
+    "year": "Unknown",
+    "text": "Built by Sultan sa Kawayan Makaantal in Bubung Malanding, Marantao.",
+    "source": "https://en.wikipedia.org/wiki/Kawayan_Torogan"
+   },
+   {
+    "year": "2008",
+    "text": "The National Museum declared it a National Cultural Treasure by Museum Declaration No. 4.",
+    "source": "https://en.wikipedia.org/wiki/Kawayan_Torogan"
+   },
+   {
+    "year": "2015",
+    "text": "A new declaration gave its location as Marantao; the 2008 one had said Marawi.",
+    "source": "https://en.wikipedia.org/wiki/Kawayan_Torogan"
+   }
+  ],
+  "conflicts": "Location: the 2008 declaration says Marawi, the 2015 one Marantao, and the 2018 PRECUP Pompongan-a-Marantao in Marawi; the travel blog and Wikipedia say Bubung Malanding, Marantao. Bubung Malanding is matched here to Barangay Bubong Madanding in the PSA list; the house itself is not mapped. The year of building is not in any source I opened.",
+  "photos": [
+   "https://www.proudmindanaoan.com/2019/08/kawayan-torogan-in-marantao-lanao-del.html"
+  ],
+  "model": "Raised timber hall, about 14 x 9 m (estimated from about 6 post bays of 2.3 m), long side to the front in the photo. Floor about 2 m up on massive whole tree-trunk posts, roughly 0.8 to 1 m thick and slightly tapered, resting on rounded boulders. Walls of vertical grey weathered planks with carved okir panels along the floor beam; at least 6 carved panolong (beam-ends in a curling winged shape) project about 1.5 m from the front floor line, and a lean-to side roof shelters the front. Roof: one tall steep thatch-profile roof covered in corrugated iron, a hip roof whose ridge ends in high gables with a small upper gable vent, about 8 m from eaves to ridge, total height about 12 m. Entrance: a timber ladder-stair at the left gable end in the photo; compass direction unknown. Colours: wood #8a8378, carved trim #5d5850, roof iron #6b5a4a, posts #a39a8c."
+ },
+ {
+  "slug": "lake-dapao",
+  "name": "Lake Dapao",
+  "area": "lanao-del-sur",
+  "municipality": "Pualas",
+  "lat": 7.78469,
+  "lon": 124.05028,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/27166359",
+  "line": "One of the deepest lakes in the country, up to 120 m deep, south-west of Lake Lanao.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Republic Act 4190 declared the lake and its surroundings a national park.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Dapao"
+   },
+   {
+    "year": "1982",
+    "text": "Fieldwork found none of the endangered Barbodes tumba once common in the lake; it is thought locally extinct.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Dapao"
+   }
+  ],
+  "conflicts": "Wikipedia gives the park area as about 1,500 km2, which is far larger than the 10 km2 lake; the figure looks wrong. PhilAtlas lists the lake under Pualas and Calanogas.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lake-butig",
+  "name": "Lake Butig",
+  "area": "lanao-del-sur",
+  "municipality": "Butig",
+  "lat": 7.73421,
+  "lon": 124.28793,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/relation/21305219",
+  "line": "A small forest lake at 500 m in Barangay Pindolonan, Butig, protected as a 68-hectare national park.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Republic Act 4190 declared Lake Butig and its forest a national park of 68 hectares.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Butig_National_Park"
+   }
+  ],
+  "conflicts": "The Wikipedia park coordinates (7.98, 124.48) point far north of Butig; OSM and Wikidata (Q31810621, 7.7361, 124.2886) agree on the lake used here.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mount-makaturing",
+  "name": "Mount Makaturing",
+  "area": "lanao-del-sur",
+  "municipality": "Butig",
+  "lat": 7.65453,
+  "lon": 124.30313,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/319478134",
+  "line": "A 1,940 m stratovolcano in Butig, part of the Central Mindanao Arc.",
+  "history": [
+   {
+    "year": "18th century",
+    "text": "A travel writer on Cotabato history links an eruption of Makaturing to the decline of the Maguindanao Sultanate.",
+    "source": "https://langyaw.com/2018/12/17/things-to-do-in-cotabato-city-revisit/"
+   },
+   {
+    "year": "1947",
+    "text": "On 18 May a Philippine Air Force C-47 carrying General Edwin Andrews, Senator Francisco Zulueta and 15 others crashed on the mountain.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Makaturing"
+   },
+   {
+    "year": "2022",
+    "text": "Bangsamoro officials visited Mount Makaturing from Barira while a road linking Barira to Butig was being built.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/completion-of-public-market-in-barira-expected-to-spur-local-economy/"
+   }
+  ],
+  "conflicts": "Wikidata gives 7.65, 124.3167 (rounded), about 1.5 km east of the OSM summit node. The Smithsonian volcano catalogue says some eruptions credited to Makaturing may have been from Ragang.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mount-ragang",
+  "name": "Mount Ragang (Piapayungan)",
+  "area": "lanao-del-sur",
+  "municipality": "Lumba-Bayabao",
+  "lat": 7.69444,
+  "lon": 124.5075,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q1514920",
+  "line": "An active stratovolcano of 2,815 m, the highest point of Lanao del Sur.",
+  "history": [
+   {
+    "year": "1916",
+    "text": "Its last recorded eruption was in July 1916; PHIVOLCS lists 8 eruptions in all.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Ragang"
+   },
+   {
+    "year": "2021",
+    "text": "A photo from Mount Matampor of the lake and Ragang won the Lanao del Sur prize in the region's tourism photo contest.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+   }
+  ],
+  "conflicts": "Summit position differs: Wikidata 7.69444, 124.5075; OSM node \"Mount Piapayungan\" 7.69083, 124.50722 (400 m away); OSM node \"Mount Ragang\" 7.70972, 124.53472 (3.4 km away). Wikidata is used. Places.json lists the municipality as Southern Lanao del Sur; the PSA outlines put the summit in Lumba-Bayabao.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mount-matampor",
+  "name": "Mount Matampor",
+  "area": "lanao-del-sur",
+  "municipality": "Balindong",
+  "lat": 7.90874,
+  "lon": 124.14078,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/6880157685",
+  "line": "A Gurain Range peak with a campsite over Lake Lanao and Mount Ragang.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "A photo from its campsite won the Lanao del Sur prize in the regional tourism ministry's 2021 photo contest.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+   }
+  ],
+  "conflicts": "The tourism ministry places it in Barangay Bualan, Balindong; the OSM summit falls inside the Tugaya outline (Mapantao) on the PSA map, close to the boundary.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "pantuwaraya-lake",
+  "name": "Pantuwaraya Lake National Park",
+  "area": "lanao-del-sur",
+  "municipality": "Saguiaran",
+  "lat": 8.0357,
+  "lon": 124.25962,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1123541223",
+  "line": "A 20-hectare lake park in Saguiaran, on the Iligan-Marawi road.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Republic Act 4190 declared Lake Pantao Raya and its surroundings a 20-hectare national park.",
+    "source": "https://en.wikipedia.org/wiki/Pantuwaraya_Lake_National_Park"
+   }
+  ],
+  "conflicts": "Wikipedia coordinates (7.98, 124.48) are wrong; the OSM lake is used.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "salikata-national-park",
+  "name": "Salikata National Park",
+  "area": "lanao-del-sur",
+  "municipality": "Lumba-Bayabao",
+  "lat": 7.86038,
+  "lon": 124.35835,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Salaman, Lumba-Bayabao)",
+  "line": "A forest park of waterfalls and river gorge along the Gata River in the foothills of Mount Ragang.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "It was one of 6 national parks in Lanao del Sur declared in 1965.",
+    "source": "https://en.wikipedia.org/wiki/Salikata_National_Park"
+   }
+  ],
+  "conflicts": "Wikipedia coordinates (7.95, 124.6) fall outside BARMM on the PSA map; the point is Barangay Salaman, where the park is said to start.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "rungkunan-national-park",
+  "name": "Rungkunan National Park",
+  "area": "lanao-del-sur",
+  "municipality": "Ditsaan-Ramain and Tagoloan II",
+  "lat": 8.05905,
+  "lon": 124.39811,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/1123536220",
+  "line": "A mountain forest park east of Marawi in the Lake Lanao and Agus River watershed.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Republic Act 4190 declared it a national park.",
+    "source": "https://en.wikipedia.org/wiki/Rungkunan_National_Park"
+   }
+  ],
+  "conflicts": "Point is the centre of the OSM park outline; Wikipedia (7.98, 124.68) is about 35 km east and looks wrong. The OSM centre falls in Kapai on the PSA map.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sumpitan-falls",
+  "name": "Sumpitan Falls",
+  "area": "lanao-del-sur",
+  "municipality": "Balindong",
+  "lat": 7.91533,
+  "lon": 124.20551,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/884013473",
+  "line": "A 7-level waterfall in Balindong, about an hour on foot from the municipal hall.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the 7-level falls, about 3 km from the national highway, among Lanao del Sur tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Not mapped; point is the Balindong municipal hall, where the walk starts.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "selangan-island",
+  "name": "Selangan Island",
+  "area": "lanao-del-sur",
+  "municipality": "Balindong",
+  "lat": 7.91533,
+  "lon": 124.20551,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/884013473",
+  "line": "An island in Balindong where local families go for picnics.",
+  "history": [],
+  "conflicts": "Not mapped; may be the Salungan Island named by Wikipedia among the 4 islands of Lake Lanao, but no source confirms it. Point is the Balindong municipal hall. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lake-uyaan",
+  "name": "Lake Uyaan",
+  "area": "lanao-del-sur",
+  "municipality": "Madamba",
+  "lat": 7.86124,
+  "lon": 124.05844,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/558361937",
+  "line": "A 36-hectare lake in Madamba, studied by Mindanao State University.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "Researchers presented a study of how residents see the natural services of the lake at the World Lake Conference in July.",
+    "source": "https://world-lakes-2025.p.asnevents.com.au/days/2025-07-23/abstract/122516"
+   }
+  ],
+  "conflicts": "OSM names it Lake Ugaan; Wikidata Q31810715 (7.86139, 124.05889) agrees on the position.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kota-kalawi",
+  "name": "Kota Kalawi",
+  "area": "lanao-del-sur",
+  "municipality": "Bacolod-Kalawi",
+  "lat": 7.86559,
+  "lon": 124.14164,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Poblacion II, Bacolod-Kalawi)",
+  "line": "A Maranao fort on Lake Lanao, scene of a 1903 clash with the US Army and of the first dig in BARMM.",
+  "history": [
+   {
+    "year": "1903",
+    "text": "The heritage commission records the Battle of Kota Kalawi between the US Army and Maranao defenders in April 1903.",
+    "source": "https://bcpch.bangsamoro.gov.ph/?p=2418"
+   },
+   {
+    "year": "2023",
+    "text": "The Bangsamoro heritage commission validated the site in July.",
+    "source": "https://bcpch.bangsamoro.gov.ph/?p=2418"
+   },
+   {
+    "year": "2026",
+    "text": "On 18 May archaeologists reported occupation from Neolithic times, a gap from 1000 to 1800 AD, and the fort built in the 19th to 20th century.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/archaeological-finds-in-lanaos-kota-kalawi-shed-new-light-on-bangsamoro-past/"
+   }
+  ],
+  "conflicts": "The 2026 dig questions parts of the American account of a 1903 siege. The fort is not mapped; the point is the poblacion.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "padang-karbala",
+  "name": "Padang Karbala (Kota Pandapatan)",
+  "area": "lanao-del-sur",
+  "municipality": "Bayang",
+  "lat": 7.79011,
+  "lon": 124.17708,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Sultan Pandapatan, Bayang)",
+  "line": "The field in Bayang where the Sultan of Bayang and his followers fought American forces in May 1902.",
+  "history": [
+   {
+    "year": "1902",
+    "text": "Colonel Frank Baldwin led American troops against the forts of Binidayan and Pandapatan on 2 May; the Sultan of Bayang was killed.",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Bayang"
+   },
+   {
+    "year": "2023",
+    "text": "The Bangsamoro heritage commission validated Padang Karbala as a historical site in July.",
+    "source": "https://bcpch.bangsamoro.gov.ph/?p=2418"
+   },
+   {
+    "year": "2026",
+    "text": "Bayang marked the 124th anniversary of the battle with a programme and a re-enactment.",
+    "source": "https://tribune.net.ph/2026/05/03/historic-padang-karbala-resistance-commemorated"
+   }
+  ],
+  "conflicts": "Placed at the barangay named Sultan Pandapatan; the exact fort site is not mapped.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "jose-abad-santos-malabang",
+  "name": "José Abad Santos execution site",
+  "area": "lanao-del-sur",
+  "municipality": "Malabang",
+  "lat": 7.5907,
+  "lon": 124.0687,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q134383899",
+  "line": "The monument in Malabang where Chief Justice José Abad Santos was executed by Japanese forces in 1942.",
+  "history": [
+   {
+    "year": "1942",
+    "text": "Abad Santos, acting for the Commonwealth government, was executed in Malabang for refusing to serve the Japanese.",
+    "source": "https://en.wikipedia.org/wiki/Malabang"
+   },
+   {
+    "year": "1959",
+    "text": "Freemasons built a monument on the site, which sits on a private lot.",
+    "source": "https://www.sunstar.com.ph/more-articles/jose-abad-santos-marker-monument-in-lanao-finished"
+   },
+   {
+    "year": "2009",
+    "text": "The City of San Fernando, Pampanga, put up its own marker in Malabang.",
+    "source": "https://www.sunstar.com.ph/more-articles/jose-abad-santos-marker-monument-in-lanao-finished"
+   },
+   {
+    "year": "2025",
+    "text": "The National Historical Commission marked the site on 6 March.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Date of death: SunStar says 2 May 1942; Wikipedia says 7 May 1942. Barangay: Pacific Wrecks says he was buried in Curahab, later renamed Jose Abad Santos; Wikidata puts the NHCP marker in Corahab, and OSM has a bust 900 m north-east (7.59709, 124.0749). The NHCP marker is used.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mabul-beach",
+  "name": "Mabul Beach",
+  "area": "lanao-del-sur",
+  "municipality": "Malabang",
+  "lat": 7.59317,
+  "lon": 124.06869,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/480536879",
+  "line": "A sandy beach about a mile long on the Malabang coast.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the mile-long beach among Lanao del Sur tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Not mapped; point is the Malabang municipal hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "iga-bai-falls",
+  "name": "Iga-Bai Waterfalls",
+  "area": "lanao-del-sur",
+  "municipality": "Balabagan",
+  "lat": 7.54068,
+  "lon": 124.18787,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/14311844332",
+  "line": "Small streams of mineral water breaking out of a boulder near Barangay Igabay.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the falls, about a mile west of Barangay Iga-Bai, among Lanao del Sur tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Point is the Igabay village node; the falls are about 1.6 km west.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "barurao-springs",
+  "name": "Barurao Springs",
+  "area": "lanao-del-sur",
+  "municipality": "Balabagan",
+  "lat": 7.50353,
+  "lon": 124.1271,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Poblacion, Balabagan)",
+  "line": "A clear spring pool in Balabagan, 300 m off the national highway.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the springs, about 300 m west of the highway, among Lanao del Sur tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Not mapped; point is the Balabagan poblacion.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "maradugao-river-wao",
+  "name": "Maradugao River",
+  "area": "lanao-del-sur",
+  "municipality": "Wao",
+  "lat": 7.60388,
+  "lon": 124.81018,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/1014123496",
+  "line": "The river on Wao's border with Bukidnon, run as a 3-hour whitewater rafting trip.",
+  "history": [],
+  "conflicts": "Point is a mapped stretch of the river in Barangay Pagalongan, Wao. No dated history was confirmed from a page I could open.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "hashim-mimbantas-burial-site",
+  "name": "Hashim and Mimbantas burial site",
+  "area": "lanao-del-sur",
+  "municipality": "Butig",
+  "lat": 7.72095,
+  "lon": 124.31126,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/13741923531",
+  "line": "The graves of the MILF's founding chairman and its military chief at Camp Bushra Somiorang, Butig.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "The Bangsamoro Memorial Management Board met on 15 May to start carrying out BAA No. 60, which protects the burial site.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-govt-honors-moro-martyrs-through-construction-of-memorial-sites/"
+   }
+  ],
+  "conflicts": "Camp Bushra Somiorang is not mapped; point is the Butig town hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "awang-airport",
+  "name": "Cotabato (Awang) Airport",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.16455,
+  "lon": 124.21056,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/400976298",
+  "line": "The main airport of Cotabato City and the two Maguindanao provinces, in Barangay Awang.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "On 18 June work began to correct the grade of the runway strip, with the Army 549th Engineering Brigade.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_Airport"
+   },
+   {
+    "year": "2023",
+    "text": "The airport closed on 22 June for runway repairs.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_Airport"
+   },
+   {
+    "year": "2023",
+    "text": "It reopened on 1 October; a Cebu Pacific flight from Manila was the first to land.",
+    "source": "https://www.portcalls.com/cotabato-airport-reopens-after-runway-rehab/"
+   }
+  ],
+  "conflicts": "Point is the centre of the OSM airport area; the terminal is at 7.1617, 124.21525 (OSM way 118716432). No source opened gives the year it was built.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Cotabato_Airport_1.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "polloc-port",
+  "name": "Polloc Port",
+  "area": "maguindanao-del-norte",
+  "municipality": "Parang",
+  "lat": 7.35198,
+  "lon": 124.2235,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/relation/13801111",
+  "line": "The deepwater port of Parang on Illana Bay, the core of the Polloc Freeport.",
+  "history": [
+   {
+    "year": "1977",
+    "text": "The modern Polloc Port was built.",
+    "source": "https://en.wikipedia.org/wiki/Parang,_Maguindanao_del_Norte"
+   },
+   {
+    "year": "2014",
+    "text": "The ARMM government began relocating about 500 families around the port to rehabilitate it as a regional economic zone.",
+    "source": "https://www.philstar.com/nation/2014/09/30/1374908/armm-govt-begins-plan-transform-port-economic-zone"
+   },
+   {
+    "year": "2017",
+    "text": "Port income rose from P695,411 in 2013 to P18.7 million over 2016 and 2017 under reforms by the ARMM.",
+    "source": "https://www.philstar.com/nation/2018/03/31/1801560/maguindanao-port-yearly-profit-continues-soar"
+   }
+  ],
+  "conflicts": "Wikipedia says built in 1977; a 2014 Philstar report says established in the early 1980s.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Polloc_Port.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "illana-bay-coast",
+  "name": "The Illana Bay coast",
+  "area": "maguindanao-del-norte",
+  "municipality": "Parang",
+  "lat": 7.37568,
+  "lon": 124.26742,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/1549790759",
+  "line": "The beaches, islets and working port of Parang on Illana Bay, north-west of Cotabato City.",
+  "history": [
+   {
+    "year": "1977",
+    "text": "The modern Polloc Port was built on this coast.",
+    "source": "https://en.wikipedia.org/wiki/Parang,_Maguindanao_del_Norte"
+   }
+  ],
+  "conflicts": "A stretch of coast, not a point; the point is the Parang municipal hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mdn-provincial-capitol",
+  "name": "Maguindanao del Norte Provincial Capitol (old Maguindanao capitol, Simuay)",
+  "area": "maguindanao-del-norte",
+  "municipality": "Sultan Kudarat",
+  "lat": 7.27646,
+  "lon": 124.3094,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/643557985",
+  "line": "The former Maguindanao capitol at Crossing Simuay, from which the Maguindanao del Norte government works.",
+  "history": [
+   {
+    "year": "1986",
+    "text": "After the People Power Revolution the Maguindanao capitol moved from Shariff Aguak to Sultan Kudarat.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   },
+   {
+    "year": "2022",
+    "text": "Republic Act 11550 named Datu Odin Sinsuat the capital, but the new province kept working from the old capitol in Sultan Kudarat.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_del_Norte"
+   }
+  ],
+  "conflicts": "By law the capital is Datu Odin Sinsuat; no capitol building there was found. The building used is the one Wikipedia and OSM give in Sultan Kudarat.",
+  "photos": [
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": null
+ },
+ {
+  "slug": "upi-uplands",
+  "name": "The Upi uplands",
+  "area": "maguindanao-del-norte",
+  "municipality": "Upi",
+  "lat": 7.01039,
+  "lon": 124.15965,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/4201835997",
+  "line": "Cool rolling farm country in Upi, home of the Teduray.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "Upi closed its 23rd Meguyaya Festival with a culmination programme on 22 December.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/peace-unity-take-center-stage-in-upis-23rd-meguyaya-festival/"
+   }
+  ],
+  "conflicts": "A region, not a point; the point is the Upi municipal hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "ranao-pilayan-falls",
+  "name": "Ranao Pilayan Falls",
+  "area": "maguindanao-del-norte",
+  "municipality": "Upi",
+  "lat": 6.86928,
+  "lon": 124.11165,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Ranao Pilayan, Upi)",
+  "line": "A modest waterfall in the Upi uplands, 10 minutes' walk from the trailhead.",
+  "history": [],
+  "conflicts": "Placed at the barangay of the same name; the falls themselves are not mapped. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kiga-falls",
+  "name": "Kiga Falls",
+  "area": "maguindanao-del-norte",
+  "municipality": "Upi",
+  "lat": 7.01039,
+  "lon": 124.15965,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/4201835997",
+  "line": "One of 3 mountain falls of Upi, with Sapala and Tabuan.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed Kiga, Sapala and Tabuan Falls in Upi among Maguindanao tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "Not mapped; point is the Upi municipal hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mount-minandar",
+  "name": "Mount Minandar",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.11452,
+  "lon": 124.08606,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/6079807842",
+  "line": "A grass-covered mountain in Barangay Kusiong, about a 2-hour hike to the top.",
+  "history": [],
+  "conflicts": "No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "blue-lagoon-datu-odin-sinsuat",
+  "name": "The Blue Lagoon (Margues)",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.13483,
+  "lon": 124.29628,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/4540521391",
+  "line": "A small spring-fed pool of bright blue water a few steps off the highway in Barangay Margues.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "A travel writer found the lagoon about 200 m off the Shariff Aguak road, barely a third of a football field in size.",
+    "source": "https://www.nomadicexperiences.com/2019/07/dipping-sans-brooke-shields-in-blue.html"
+   }
+  ],
+  "conflicts": "Point is Margues Elementary School, which a travel guide gives as the stop for the lagoon a few steps away. A Commons photo of the lagoon is geotagged at 7.1889, 124.1839 in Dinaig Proper, 12 km west, which looks wrong.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kusiong-beach",
+  "name": "Kusiong Beach",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.147281,
+  "lon": 124.102775,
+  "precision": "near",
+  "coordSource": "https://commons.wikimedia.org/wiki/File:Amaya_Beach_Resort_Maguindanao.jpg",
+  "line": "A grey-sand beach lined with small resorts, the nearest beach to Cotabato City.",
+  "history": [],
+  "conflicts": "Point is the geotag of a photo of Amaya Beach Resort, one of the resorts on the beach. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "masjid-taviran",
+  "name": "Masjid Datu Untong Balabaran (Taviran mosque)",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.1157,
+  "lon": 124.29627,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Taviran, centre)",
+  "line": "A small tiered-roof mosque in Taviran, one of the last pagoda-style mosques in the Philippines.",
+  "history": [
+   {
+    "year": "19th century",
+    "text": "A Wikipedia list dates this pagoda-style mosque to the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/List_of_mosques_in_the_Philippines"
+   }
+  ],
+  "conflicts": "The building is not mapped; the point is the centre of Barangay Taviran (about 3 x 7 km). Wikipedia also calls it Taviran Pusaka Masjid; no year of building is given.",
+  "photos": [
+   "https://www.flickr.com/photos/199747714@N05/53420020196/"
+  ],
+  "model": "Small single-storey hall, about 15 x 8 m (estimated from the photo), on a grassy rise reached by concrete steps. Walls white, about 3 m high, with a green band along the base and rows of louvred windows; a flat concrete roof slab overhangs the walls. From the middle of the slab rises a 2-tier pyramid roof, each tier a low hipped roof edged in green with red-brown roofing, the top tier smaller, total height about 7 m, with a thin metal spire at the peak. No dome or minaret visible. Entrance side and compass direction not known from the one photo. Colours: walls #f2f2ee, base band #3aa76d, roof tiers #8b4a3a, roof edging #3c8a5a."
+ },
+ {
+  "slug": "masjid-al-nasser-abpi",
+  "name": "Masjid Al-Nasser Abpi (White Mosque)",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.02325,
+  "lon": 124.3154,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/118715886",
+  "line": "A white-and-gold mosque built in 2016 by the Abpi family, holding more than 10,000 worshippers.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Abpi family built the mosque on a 20,000 m2 lot; it began small and was later enlarged.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/masjid-al-nasser-abpi-a-gift-to-the-community-a-house-in-paradise/"
+   }
+  ],
+  "conflicts": "The source gives only the municipality; point is the Datu Odin Sinsuat municipal hall.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mado-hot-spring-national-park",
+  "name": "Mado Hot Spring National Park",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.14975,
+  "lon": 124.21999,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Awang, Datu Odin Sinsuat)",
+  "line": "A 48-hectare national park around a hot spring near Awang Airport.",
+  "history": [
+   {
+    "year": "1939",
+    "text": "President Quezon declared the park on 25 September by Proclamation No. 456.",
+    "source": "https://lawphil.net/executive/proc/proc1939/proc_456_1939.html"
+   }
+  ],
+  "conflicts": "Wikipedia coordinates (7.2667, 124.35) fall in Sultan Kudarat, 14 km away; the point is Barangay Awang, which Wikipedia names.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "masjid-alqudra",
+  "name": "Masjid Alqudra",
+  "area": "maguindanao-del-norte",
+  "municipality": "Sultan Kudarat",
+  "lat": 7.23481,
+  "lon": 124.25866,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Bulalo, Sultan Kudarat)",
+  "line": "A white mosque with orange-gold domes in Barangay Bulalo, Sultan Kudarat.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "A photo of the mosque won the Maguindanao first prize in the regional tourism ministry's 2021 photo contest.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+   }
+  ],
+  "conflicts": "The mosque is not mapped; the point is the centre of Barangay Bulalo (about 1.8 x 1.3 km). No year of building found.",
+  "photos": [
+   "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+  ],
+  "model": "Long white building fronted by an arcade of tall scalloped (many-lobed) arches with orange-gold rims and dark recessed openings, about 8 m high, seen over a garden with a stepping-stone path. Footprint not known; the arcade wall in the photo runs at least 50 m. Domes: at least 6 squat orange-gold onion domes with small finials along the roof, about 6 to 8 m across; a larger pair near the middle. Minaret: 1 square white tower with orange edging and an 8-point star panel, a railed balcony and an orange-gold onion dome, about 20 m tall, at one end of the arcade. Entrance and compass direction not known from the one photo. Colours: walls #f4f1ea, trim #e07b22, domes #d9952b, openings #2a2a2a."
+ },
+ {
+  "slug": "bongo-island",
+  "name": "Bongo Island",
+  "area": "maguindanao-del-norte",
+  "municipality": "Parang",
+  "lat": 7.33554,
+  "lon": 124.04671,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/relation/6689384",
+  "line": "The island at the mouth of Illana Bay that belongs to Parang, with a white-sand beach at Limbayan.",
+  "history": [],
+  "conflicts": "Wikidata gives 7.34451, 124.04423, 1 km north. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "bubuludtua-falls",
+  "name": "Bubuludtua Falls",
+  "area": "maguindanao-del-norte",
+  "municipality": "Barira",
+  "lat": 7.5815,
+  "lon": 124.34671,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/2224236438",
+  "line": "A swimming waterfall in Barira on land that was once part of an MILF camp.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "GMA News reported the former camp ground turned into a summer spot with a 10-peso entrance fee.",
+    "source": "https://www.gmanetwork.com/news/lifestyle/content/689696/hidden-paradise-in-a-former-milf-camp/story/"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "binaan-falls",
+  "name": "Binaan Falls",
+  "area": "maguindanao-del-norte",
+  "municipality": "Buldon",
+  "lat": 7.57882,
+  "lon": 124.39231,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Karim, Buldon)",
+  "line": "A waterfall over jagged rock in Barangay Karim, Buldon.",
+  "history": [],
+  "conflicts": "Vismin says Karim and 3.5 km south of the municipal hall, but Karim lies north of the hall on the PSA map. OSM has an unnamed waterfall in Karim at 7.58062, 124.39917 and a \"Binaan Falls\" information node at the town hall. Point is the Karim barangay centre. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lake-balut",
+  "name": "Lake Balut",
+  "area": "maguindanao-del-norte",
+  "municipality": "Sultan Mastura",
+  "lat": 7.30255,
+  "lon": 124.29262,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/805940926",
+  "line": "A small lake about 2 km off the Cotabato-Malabang highway with its own tilapia and catfish.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed the lake among Maguindanao tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "The plan puts it in Sultan Kudarat at 11 ha; PhilAtlas, OSM and Wikidata put it in Sultan Mastura (5.83 ha).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "camp-abubakar-hashim-residence",
+  "name": "Salamat Hashim residence, Camp Abubakar",
+  "area": "maguindanao-del-norte",
+  "municipality": "Barira",
+  "lat": 7.5434,
+  "lon": 124.3111,
+  "precision": "area",
+  "coordSource": "https://www.wikidata.org/wiki/Q27628327",
+  "line": "The 1990 house of the MILF founder in the former stronghold of Camp Abubakar.",
+  "history": [
+   {
+    "year": "1990",
+    "text": "The residence of Sheikh Salamat Hashim was built; it served as a command centre during the armed struggle.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmms-first-historical-marker-honors-salamat-hashims-legacy/"
+   },
+   {
+    "year": "2000",
+    "text": "Government forces took Camp Abubakar in the campaign against the MILF.",
+    "source": "https://en.wikipedia.org/wiki/2000_Philippine_campaign_against_the_Moro_Islamic_Liberation_Front"
+   },
+   {
+    "year": "2025",
+    "text": "On 3 July the Bangsamoro heritage commission unveiled its first historical marker at the residence.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmms-first-historical-marker-honors-salamat-hashims-legacy/"
+   }
+  ],
+  "conflicts": "Point is the Wikidata location of the Battle of Camp Abubakar, not the house itself.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "puracay-beach",
+  "name": "Puracay",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Blah T. Sinsuat",
+  "lat": 7.06705,
+  "lon": 124.0186,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/6084398792",
+  "line": "A white-sand beach in Barangay Pura, the best-known stop on the Datu Blah Sinsuat coast.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "The P106-million Matuber Bridge, expected to bring more visitors to the coast, opened in April.",
+    "source": "https://mb.com.ph/2021/04/14/p106-million-bridge-to-boost-eco-tourism-in-barmms-coastal-municipalities/"
+   }
+  ],
+  "conflicts": "Point is the Pura village node; the beach is on the coast nearby.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lapaken-white-beach",
+  "name": "Lapaken White Beach",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Blah T. Sinsuat",
+  "lat": 6.81881,
+  "lon": 123.95401,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/648016202",
+  "line": "A quiet white-sand beach with calm water in Barangay Lapaken.",
+  "history": [],
+  "conflicts": "No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mds-provincial-capitol",
+  "name": "Maguindanao del Sur Provincial Capitol",
+  "area": "maguindanao-del-sur",
+  "municipality": "Buluan",
+  "lat": 6.71414,
+  "lon": 124.78392,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/900827708",
+  "line": "The domed 2-storey capitol in Buluan, nicknamed the White House, now the seat of Maguindanao del Sur.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "Governor Esmael Mangudadatu broke ground for the capitol complex beside the highway in Buluan.",
+    "source": "https://www.philstar.com/nation/2016/01/19/1544528/nation"
+   },
+   {
+    "year": "2018",
+    "text": "Building work, begun in December 2016, finished in August; offices began moving in.",
+    "source": "https://mb.com.ph/2018/10/07/maguindanao-white-house-awaiting-prrd-inauguration"
+   },
+   {
+    "year": "2019",
+    "text": "President Duterte inaugurated the capitol in February.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_del_Sur_Provincial_Capitol"
+   },
+   {
+    "year": "2022",
+    "text": "Maguindanao was split, and the Buluan building became the capitol of Maguindanao del Sur.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_del_Sur_Provincial_Capitol"
+   }
+  ],
+  "conflicts": "Cost and size differ: Philstar (2016) says over P300 million; Manila Bulletin says a P500-million programme on 12 ha; Wikipedia says P500 million and 5 ha.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Kidapawan-Allah_Jct_Road,_Maguindanao_Capitol_(Buluan,_Maguindanao_Del_Sur;_08-14-2023).jpg",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Main building about 105 x 36 m (OSM way 900827708, 2 levels), long side turned about 24 degrees from east-west, with stepped bays along both long sides. 2 storeys, about 10 m to the roof line, white walls; Wikipedia gives 6,000 m2 of floor. One central round dome, white-silver, about 12 m across on a short drum, top about 20 m. Roof otherwise flat, dark grey. No minarets. The front faces north-north-west toward the highway across a formal garden with a round plaza and fountain (satellite); the distant photo from the highway shows a white 2 to 3-storey front with flags. Colours: walls #f3f1ea, dome #dcdcd6, flat roof #4d5156, trim #c9c3b5."
+ },
+ {
+  "slug": "masjid-dimaukom",
+  "name": "Masjid Dimaukom (Pink Mosque)",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Saudi-Ampatuan",
+  "lat": 6.92775,
+  "lon": 124.41511,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/829969032",
+  "line": "A mosque painted entirely pink in Datu Saudi-Ampatuan, built by Christian workmen as a sign of unity.",
+  "history": [
+   {
+    "year": "2014",
+    "text": "Built at the expense of Mayor Samsudin Dimaukom on his family land, the mosque first opened during Ramadan.",
+    "source": "https://en.wikipedia.org/wiki/Dimaukom_Mosque"
+   },
+   {
+    "year": "2014",
+    "text": "The provincial government says construction was completed in mid-2014, and that the pink stands for peace and love.",
+    "source": "http://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf"
+   }
+  ],
+  "conflicts": "",
+  "photos": [
+   "https://en.wikipedia.org/wiki/File:Masjid_Dimaukom_Pink_Mosque_(Salbu-Pagatin_Road,_Datu_Saudi_Ampatuan,_Maguindanao_Del_Norte;_08-15-2023).jpg",
+   "https://www.tourism.gov.ph/destination/barmm/barmm_maguindanao-del-sur_dimaukom-mosque-pink-mosque-3/",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Footprint about 27 x 25 m, nearly square, set square to north (OSM way 829969032), on a slightly larger pale pink platform. 2 storeys, about 11 m to the parapet: arched windows with gold frames, a row of round-arched niches with gold columns on the ground floor, decorative balustrades on the roof edges. Entrance: a tall projecting pointed-arch portal with a carved door and a row of small arched windows, under a small onion dome; it faces the open lawn and the road side. Domes: 1 large onion dome about 10 m across, top about 23 m; 1 smaller onion dome over the entrance; about 6 small domes on turrets around the roof, each with a metal finial. Minarets: 1 main square minaret at the front left corner, about 30 m, with an open columned lantern and onion top; 2 or 3 slimmer round turrets with open lanterns, 16 to 20 m. Everything is pink: walls and domes #e8357f (OSM colour tag #FF1493), gold trim #c8a96a, windows dark #3a2a2a."
+ },
+ {
+  "slug": "ligawasan-marsh",
+  "name": "Ligawasan Marsh",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Piang",
+  "lat": 6.92963,
+  "lon": 124.70257,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/12230886",
+  "line": "The largest marsh in south-central Mindanao, about 2,200 km2 of channels, lakes and floating plants.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "Bangsamoro Parliament Bill No. 310, the LigMarsh Act, proposed a commission to protect and manage the marsh.",
+    "source": "https://en.wikipedia.org/wiki/Liguasan_Marsh"
+   }
+  ],
+  "conflicts": "Point is the centre of the OSM wetland; places.json gives Datu Piang as the municipality but the marsh spans several provinces. No other dated events were found in pages I opened.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "lake-buluan",
+  "name": "Lake Buluan",
+  "area": "maguindanao-del-sur",
+  "municipality": "Buluan",
+  "lat": 6.64056,
+  "lon": 124.825,
+  "precision": "area",
+  "coordSource": "https://en.wikipedia.org/wiki/Lake_Buluan",
+  "line": "The third-largest lake in Mindanao, shared by Maguindanao del Sur and Sultan Kudarat.",
+  "history": [
+   {
+    "year": "Before 1898",
+    "text": "The lake was surrounded by the Sultanate of Buayan before the American era.",
+    "source": "https://en.wikipedia.org/wiki/Lake_Buluan"
+   }
+  ],
+  "conflicts": "Point is the middle of the lake; Wikidata places it in Mangudadatu.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "maliga-walay",
+  "name": "Maliga Walay (The Red House)",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Piang",
+  "lat": 7.02746,
+  "lon": 124.50601,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/289000768",
+  "line": "The 1936 red house of Datu Piang, now the municipal hall of the town named after him.",
+  "history": [
+   {
+    "year": "1936",
+    "text": "Maliga Walay, the house of Amay Mingka or Datu Piang, was built; it is the oldest house in the municipality.",
+    "source": "http://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf"
+   },
+   {
+    "year": "Today",
+    "text": "The house serves as the seat of the municipal government of Datu Piang.",
+    "source": "http://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf"
+   }
+  ],
+  "conflicts": "Point is the OSM Datu Piang Municipal Hall, taken to be Maliga Walay because the province says the house is the seat of government.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kuhan-falls",
+  "name": "Kuhan Falls",
+  "area": "maguindanao-del-sur",
+  "municipality": "South Upi",
+  "lat": 6.8162,
+  "lon": 124.235,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of South Upi, box centre)",
+  "line": "A falls with a bathing pool in the mountains of South Upi.",
+  "history": [],
+  "conflicts": "Not mapped; only the municipality is known. The province spells it Kohan. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tamburi-falls",
+  "name": "Tamburi Falls",
+  "area": "maguindanao-del-sur",
+  "municipality": "South Upi",
+  "lat": 6.8162,
+  "lon": 124.235,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of South Upi, box centre)",
+  "line": "A waterfall over layered rock into a cold pool in South Upi.",
+  "history": [],
+  "conflicts": "Not mapped; only the municipality is known. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "salipada-pendatun-tomb",
+  "name": "Tomb of Salipada K. Pendatun",
+  "area": "maguindanao-del-sur",
+  "municipality": "General Salipada K. Pendatun",
+  "lat": 6.826,
+  "lon": 124.75526,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q80927415",
+  "line": "The grave of the war-time guerrilla leader and lawmaker after whom the municipality is named.",
+  "history": [
+   {
+    "year": "1985",
+    "text": "Salipada K. Pendatun, who set up the guerrilla movement in Cotabato in World War II, died; the National Historical Commission later marked his tomb.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Point is the Wikidata position of the NHCP marker. The year the marker was placed was not confirmed.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "masjidil-haron-rashid",
+  "name": "Masjidil Haron Rashid",
+  "area": "maguindanao-del-sur",
+  "municipality": "Guindulungan",
+  "lat": 6.97276,
+  "lon": 124.39094,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Tambunan II, Guindulungan)",
+  "line": "A highway mosque in Guindulungan, opened in 1995, that sheltered MILF fighters in the war years.",
+  "history": [
+   {
+    "year": "1995",
+    "text": "The first call to prayer sounded on 20 January, at the opening attended by nearly 1,000 people.",
+    "source": "https://bangsamoro.gov.ph/news/feature-story/masjidil-haron-rashid-a-place-of-worship-a-refuge-for-bangsamoro-mujahideen/"
+   },
+   {
+    "year": "2024",
+    "text": "Hafidz painted the inside walls by hand with Qur'anic verses and Islamic sayings.",
+    "source": "https://bangsamoro.gov.ph/news/feature-story/masjidil-haron-rashid-a-place-of-worship-a-refuge-for-bangsamoro-mujahideen/"
+   }
+  ],
+  "conflicts": "Not mapped; point is the centre of Barangay Tambunan II.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kilantan-spring",
+  "name": "Kilantan Spring",
+  "area": "maguindanao-del-sur",
+  "municipality": "Ampatuan",
+  "lat": 6.8318,
+  "lon": 124.45668,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/149306688",
+  "line": "A cool spring in Ampatuan on ground the Teduray hold as a sacred hunting ground.",
+  "history": [],
+  "conflicts": "Only the municipality is known; point is the Ampatuan municipal hall. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "bual-spring",
+  "name": "Bual Spring (Seven Pools)",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Abdullah Sangki",
+  "lat": 6.75427,
+  "lon": 124.48171,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Talisawa, Datu Abdullah Sangki)",
+  "line": "A spring of clear, cold pools in Sitio Bisang, Talisawa, kept by the Indigenous community.",
+  "history": [],
+  "conflicts": "Point is the Talisawa barangay centre; Sitio Bisang is not mapped. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sa-wa-river",
+  "name": "Sa-Wa River",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Hoffer Ampatuan",
+  "lat": 6.86059,
+  "lon": 124.41381,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/13742358238",
+  "line": "A clear river pool about 7 feet deep in Sitio Tangkapa, Datu Hoffer Ampatuan.",
+  "history": [],
+  "conflicts": "Point is the OSM node for Sitio Tangkapa; the province places the pool there in Barangay Talibadok. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "limpongo-teduray-crafts",
+  "name": "Limpongo Teduray crafts",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Hoffer Ampatuan",
+  "lat": 6.85156,
+  "lon": 124.42097,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/12791077181",
+  "line": "A Teduray village where women make and sell rattan and bamboo goods.",
+  "history": [],
+  "conflicts": "Point is the Limpongo village node. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "limpongo-hot-spring",
+  "name": "Limpongo Hot Spring",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Hoffer Ampatuan",
+  "lat": 6.85156,
+  "lon": 124.42097,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/12791077181",
+  "line": "A warm spring in the Limpongo area, listed in the 2016 Bangsamoro plan.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "The Development Plan for the Bangsamoro listed Limpongo Hotspring among Maguindanao tourist spots.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_01.pdf"
+   }
+  ],
+  "conflicts": "The spring is not mapped; point is the Limpongo village node in Datu Hoffer Ampatuan.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "mamasapano-miracle-mosque",
+  "name": "Miracle Mosque",
+  "area": "maguindanao-del-sur",
+  "municipality": "Mamasapano",
+  "lat": 6.9024,
+  "lon": 124.5158,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Barangay Mamasapano, Mamasapano)",
+  "line": "A mosque in Mamasapano that the community dates to 1444, known for a pulpit that survived a flood.",
+  "history": [
+   {
+    "year": "1444",
+    "text": "The community believes the mosque has stood since 5 March 1444.",
+    "source": "http://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf"
+   },
+   {
+    "year": "1951",
+    "text": "A heavy flash flood swept the area, but the mimbar inside the mosque was not carried away.",
+    "source": "http://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf"
+   }
+  ],
+  "conflicts": "1444 is a community belief given by the province, not a documented date. Not mapped; point is Barangay Mamasapano.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tomb-of-datu-udtog-matalam",
+  "name": "Tomb of Datu Udtog Matalam and the Old Mosque",
+  "area": "maguindanao-del-sur",
+  "municipality": "Pagalungan",
+  "lat": 7.05248,
+  "lon": 124.70283,
+  "precision": "area",
+  "coordSource": "https://github.com/faeldon/philippines-json-maps (PSA outline of Poblacion, Pagalungan)",
+  "line": "The tomb of the first elected governor of old Cotabato beside an old mosque in Pagalungan.",
+  "history": [
+   {
+    "year": "1968",
+    "text": "On 1 May Matalam issued the manifesto of the Muslim Independence Movement.",
+    "source": "https://en.wikipedia.org/wiki/Muslim_Independence_Movement"
+   }
+  ],
+  "conflicts": "Not mapped; point is the Pagalungan poblacion.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "ampatuan-massacre-memorial",
+  "name": "Ampatuan massacre memorial",
+  "area": "maguindanao-del-sur",
+  "municipality": "Ampatuan",
+  "lat": 6.80939,
+  "lon": 124.43947,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/4730497131",
+  "line": "The site in Masalay, Ampatuan, where 58 people, many of them journalists, were killed on 23 November 2009.",
+  "history": [
+   {
+    "year": "2009",
+    "text": "On 23 November 58 people on their way to file a certificate of candidacy were stopped at a checkpoint in Masalay, taken and killed.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_massacre"
+   },
+   {
+    "year": "2017",
+    "text": "Families held a mass at the site on 19 November; at least 38 tombstones stand at the memorial marker.",
+    "source": "https://davaotoday.com/human-rights/in-photos-ampatuan-massacre-eight-years-later/"
+   }
+  ],
+  "conflicts": "Number of journalists: the authorities and Davao Today say 32; the Philippine Daily Inquirer later said 34. Wikidata (Q1518023) puts the site at 6.8094, 124.4394, the same place.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "old-maguindanao-provincial-capitol",
+  "name": "Old Maguindanao Provincial Capitol (Shariff Aguak)",
+  "area": "maguindanao-del-sur",
+  "municipality": "Shariff Aguak",
+  "lat": 6.86957,
+  "lon": 124.43603,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/251432938",
+  "line": "The 3-storey capitol in Shariff Aguak, inaugurated in 2009 and now used by an army brigade.",
+  "history": [
+   {
+    "year": "1986",
+    "text": "After the People Power Revolution the capitol moved from Shariff Aguak to Sultan Kudarat.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   },
+   {
+    "year": "2007",
+    "text": "The new 3-storey capitol was finished and occupied before the 2007 election.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   },
+   {
+    "year": "2009",
+    "text": "It was inaugurated in March with President Arroyo present; after the massacre in November it was used as a warehouse.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   },
+   {
+    "year": "2019",
+    "text": "Governor Mariam Mangudadatu moved back into the building.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   },
+   {
+    "year": "2020",
+    "text": "It was used as a COVID-19 isolation facility in July.",
+    "source": "https://en.wikipedia.org/wiki/Maguindanao_Provincial_Capitol_(Shariff_Aguak)"
+   }
+  ],
+  "conflicts": "Wikidata (Q136557455) gives 6.86947, 124.43592, 15 m away.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Maguindanao_Old_Provincial_Capitol,_Shariff_Aguak,_Maguindanao.jpg",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "Footprint a cross shape about 69 x 45 m (OSM way 251432938), main axis running north-west to south-east, with a central block and wings. 3 storeys (OSM), about 13 m to the eaves, walls pale pink and white with pink pilasters and gabled bays; rows of square windows. Entrance: a white central block with a flat-roofed porch facing north-east onto a large curved driveway and ramps around a round flag plaza (satellite and the army photo agree). Roof: hipped red-pink metal roof over each wing, with small gabled dormers and a raised central hip; no domes or minarets. Colours: walls #ead7d7, pilasters #d98a96, roof #c8424a, entrance block #f2f0ec, ramps #e8e8e2."
+ },
+ {
+  "slug": "fort-pikit",
+  "name": "Fort Pikit",
+  "area": "special-geographic-area",
+  "municipality": "Malidegao",
+  "lat": 7.06133,
+  "lon": 124.67801,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/818993461",
+  "line": "An 1893 Spanish stone fort on a hilltop above the national highway, a National Historical Landmark.",
+  "history": [
+   {
+    "year": "1893",
+    "text": "The Spanish built the fort during their campaign against the Moro.",
+    "source": "https://en.wikipedia.org/wiki/Fort_Pikit"
+   },
+   {
+    "year": "1902",
+    "text": "The American colonial government took control of the fort; the Philippine Constabulary later held it.",
+    "source": "https://en.wikipedia.org/wiki/Fort_Pikit"
+   },
+   {
+    "year": "1942",
+    "text": "Japanese forces occupied the fort until American forces retook it in April 1945.",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Pikit_historical_marker_-_NHCP.jpg"
+   },
+   {
+    "year": "2012",
+    "text": "The National Historical Commission declared it a National Historical Landmark on 24 April.",
+    "source": "https://en.wikipedia.org/wiki/Fort_Pikit"
+   }
+  ],
+  "conflicts": "The Marines left in 2007 according to Wikipedia; the NHCP marker says it was a Marine Corps post until 2005.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Fort_Pikit_03.jpg",
+   "https://commons.wikimedia.org/wiki/File:Fort_Pikit_01.jpg",
+   "https://commons.wikimedia.org/wiki/File:Fort_Pikit_historical_marker_-_NHCP.jpg",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (Esri World Imagery tiles at the given position)"
+  ],
+  "model": "A square walled enclosure set diamond-wise (corners pointing roughly north, east, south and west), each side about 38 m (Wikipedia; OSM outline about 47 m including corner works), with small square bastions about 6 m across at the corners. Walls of coral-stone rubble about 3 to 4 m high and 1 m thick, patched with grey render; one corner bastion carries a small concrete watch post with round arched openings under a low hipped roof of corrugated iron (about 4 m above the wall), another has a balustraded parapet with ball finials. Inside stands a later single building about 29 x 14 m with a red-brown hipped roof (OSM and satellite). Entrance: not settled from the photos; the fort faces the national highway at the foot of the hill. Colours: stone #9a958a, render #b5b0a5, watch-post roof #5a5550, inner building roof #b5562e."
+ }
+]

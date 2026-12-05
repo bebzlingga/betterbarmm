@@ -1,0 +1,854 @@
+[
+ {
+  "slug": "quirino-bridge",
+  "name": "Quirino Bridge",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.2274,
+  "lon": 124.25509,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/988547978",
+  "line": "A 162 m, four-span steel truss bridge carrying the old highway across the Rio Grande de Mindanao to Sultan Kudarat.",
+  "history": [
+   {
+    "year": "1950s",
+    "text": "Built by the United States Bureau of Public Roads and the Philippine public works agency, as the road link across the Rio Grande de Mindanao.",
+    "source": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2025/09/AR-559.pdf"
+   },
+   {
+    "year": "1976",
+    "text": "The 17 August 1976 earthquake slid the second of its four 40 m steel spans off its supports and into the river.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "1976",
+    "text": "A Bailey bridge was laid over the gap, due to open on 29 August 1976, with the old bridge to be rebuilt afterwards.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "2019",
+    "text": "DPWH closed the bridge to all vehicles in September 2019 for repairs, but no work followed; from 2022 only people on foot and bicycles crossed.",
+    "source": "https://www.rappler.com/philippines/mindanao/cotabato-mayor-matabalao-fumes-dpwh-bridge-repair-pace/"
+   },
+   {
+    "year": "2025",
+    "text": "On 20 August 2025 the Bangsamoro Parliament adopted Resolution 559 urging DPWH to fast-track the renovation of the deteriorated bridge.",
+    "source": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2025/09/AR-559.pdf"
+   },
+   {
+    "year": "2026",
+    "text": "DPWH's bridge inventory, as of July 2026, still rates the 162 m, 11.65 m wide steel bridge in Bad condition.",
+    "source": "https://services1.arcgis.com/IwZZTMxZCmAmFYvF/arcgis/rest/services/Detailed_Bridge_Inventory_Final/FeatureServer/9/query?where=BRIDGE_ID%20IN%20('B02124MN','B00295MN')&outFields=*&f=html"
+   }
+  ],
+  "conflicts": "Who it is named after: no source found. It shares the name of President Elpidio Quirino (in office 1948-1953, matching the 1950s build), but no page states that. Build year: Parliament Resolution 559 and a city councilor (Rappler 2023) say 1950s; Wikipedia's list of bridges says 1950 citing the DPWH map, but the DPWH inventory itself leaves the year blank. When it was rebuilt after 1976 is not stated. DPWH files the bridge under Barangay Bulalo, Sultan Kudarat (the far bank), and under the Maguindanao 1st District office, not Cotabato City. A January 2023 DPWH record adds that some steel parts are 'beyond repair due to extensive rusting'. No report of a bombing of this bridge was found; the 2017 bomb was under Tamontaka Bridge.",
+  "photos": [
+   "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf#page=79"
+  ],
+  "model": null
+ },
+ {
+  "slug": "delta-bridge",
+  "name": "Delta Bridge",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22649,
+  "lon": 124.25903,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/988568794",
+  "line": "The newer road bridge over the Rio Grande de Mindanao, just upstream of Quirino Bridge, carrying traffic to Sultan Kudarat.",
+  "history": [
+   {
+    "year": "1976",
+    "text": "After the earthquake broke Quirino Bridge, engineers planned a temporary bridge a short way east of it while the old bridge was rebuilt.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "2008",
+    "text": "In the Typhoon Frank floods, water hyacinth piled up at the 'New Delta Bridge', blocking the river and helping flood Cotabato City and Sultan Kudarat.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_02.pdf"
+   },
+   {
+    "year": "2011",
+    "text": "A mat of water hyacinth about 20 hectares wide jammed under the bridge in June 2011; soldiers and workers cleared it by 26 June.",
+    "source": "https://mindanews.com/top-stories/2011/06/delta-bridge-cleared-of-water-hyacinths-sunday-morning-but/"
+   },
+   {
+    "year": "2011",
+    "text": "A river task force warned the bridge could wash out as creeks cut around both ends; it was the main link to North Cotabato and Davao.",
+    "source": "https://mindanews.com/top-stories/2011/06/cotabato-flooding-flood-situation-short-term-efforts-and-long-term-solutions/"
+   },
+   {
+    "year": "2021",
+    "text": "Bangsamoro 'Bantay-Tulay' teams were sent in January 2021 to clear hyacinths choking the river at Delta Bridge.",
+    "source": "https://mindanews.com/top-stories/2021/01/bantay-tulay-teams-deployed-to-remove-water-hyacinths-from-clogged-cotabato-river/"
+   },
+   {
+    "year": "2022",
+    "text": "On 31 October 2022, after Tropical Storm Paeng, the Ministry of Public Works sent crews to remove hyacinths under the bridge.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/as-it-happened-barmms-disaster-response-for-ts-paeng/"
+   }
+  ],
+  "conflicts": "When it was built and by whom: no source found. The 1976 EERI report plans a temporary bridge east of Quirino Bridge, and Delta Bridge stands about 400 m east, but no source links the two, so the first entry is about the plan only. It is not in the DPWH national bridge inventory, which suggests it is not on the national road list. The 2011 task-force warning names 'the said bridge' in a section on the Delta Bridge clog; read as Delta Bridge.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tamontaka-bridge",
+  "name": "Tamontaka Bridge",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.18083,
+  "lon": 124.22188,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/988547984",
+  "line": "A 209 m concrete bridge over the Tamontaka River, the city's road link south to the airport and Maguindanao.",
+  "history": [
+   {
+    "year": "1965",
+    "text": "Built in reinforced concrete, per the year in DPWH's bridge inventory.",
+    "source": "https://services1.arcgis.com/IwZZTMxZCmAmFYvF/arcgis/rest/services/Bridge_Age/FeatureServer/0/query?where=BRIDGE_ID%20IN%20('B02124MN','B00295MN')&outFields=*&f=html"
+   },
+   {
+    "year": "1976",
+    "text": "The 17 August 1976 earthquake shifted its spans up to 46 cm sideways and broke the city water main it carried, but traffic kept moving.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "2011",
+    "text": "Retrofitted, according to DPWH, which records that its spans were left out of line by up to 0.47 m after 1976.",
+    "source": "https://services1.arcgis.com/IwZZTMxZCmAmFYvF/arcgis/rest/services/Bridge_Age/FeatureServer/0/query?where=BRIDGE_ID%20IN%20('B02124MN','B00295MN')&outFields=*&f=html"
+   },
+   {
+    "year": "2017",
+    "text": "On 27 March 2017 police found and detonated a bomb planted under the bridge near its police and army post.",
+    "source": "https://counteriedreport.com/news/ieds-exploded-defused-in-central-mindanao/"
+   },
+   {
+    "year": "2025",
+    "text": "Listed in June 2025 among 25 bridges in an ADB-funded DPWH study to build or replace bridges, as a new arch bridge.",
+    "source": "https://manilastandard.net/transport/314602200/dpwh-secures-adb-funding-for-major-bridge-project.html"
+   },
+   {
+    "year": "2026",
+    "text": "DPWH's inventory as of July 2026 rates it in Good condition: 7 spans, 8.36 m wide, 15-tonne load limit.",
+    "source": "https://services1.arcgis.com/IwZZTMxZCmAmFYvF/arcgis/rest/services/Detailed_Bridge_Inventory_Final/FeatureServer/9/query?where=BRIDGE_ID%20IN%20('B02124MN','B00295MN')&outFields=*&f=html"
+   }
+  ],
+  "conflicts": "Length: EERI (1976) gives about 230 m and six spans; DPWH and a 2024 Bangsamoro government guide give 209 m (DPWH) and 230 m (guide); DPWH counts 7 spans. The 2017 bomb date is from Counter-IED Report's 29 March 2017 post saying 'Monday night' (27 March); the Inquirer original could not be opened.",
+  "photos": [
+   "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf#page=83"
+  ],
+  "model": null
+ },
+ {
+  "slug": "grand-mosque-cotabato",
+  "name": "Sultan Haji Hassanal Bolkiah Masjid",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.20237,
+  "lon": 124.16522,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/234003335",
+  "line": "The Grand Mosque of Cotabato: a white and gold mosque with 43 m minarets on the coast at Kalanganan II.",
+  "history": [
+   {
+    "year": "2009",
+    "text": "Work began about two years before April 2011; Brunei paid 53% of the reported 48 million US dollar cost.",
+    "source": "https://mindanews.com/top-stories/2011/04/brunei-funded-grand-mosque-in-mindanao-to-open-soon/"
+   },
+   {
+    "year": "2011",
+    "text": "By April 2011 the mosque, designed by Palafox Associates, was 99% built: a half-hectare building on a 5-hectare donated lot.",
+    "source": "https://mindanews.com/top-stories/2011/04/brunei-funded-grand-mosque-in-mindanao-to-open-soon/"
+   },
+   {
+    "year": "2011",
+    "text": "Completed in 2011, but its formal handover then stayed stuck for 9 years.",
+    "source": "https://mindanews.com/top-stories/2020/01/barmm-is-new-caretaker-of-grand-mosque/"
+   },
+   {
+    "year": "2020",
+    "text": "On 8 January 2020 DPWH handed the mosque to the Bangsamoro government, which set aside about 11 million pesos to repair it.",
+    "source": "https://mindanews.com/top-stories/2020/01/barmm-is-new-caretaker-of-grand-mosque/"
+   },
+   {
+    "year": "2025",
+    "text": "On 1 July 2025 the Ministry of Public Works handed back the repaired mosque: waterproofing, new paint, air-conditioning, an office and a fence.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/"
+   }
+  ],
+  "conflicts": "Capacity: MindaNews (2011) quotes 800 men and 400 women; Wikipedia and the Inquirer say 15,000; Manila Bulletin (2019) says 60,000. Largest or second largest in the country also varies by source.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "bangsamoro-government-center",
+  "name": "Bangsamoro Government Center",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.197083,
+  "lon": 124.245139,
+  "precision": "near",
+  "coordSource": "https://en.wikipedia.org/wiki/Bangsamoro_Government_Center",
+  "line": "The 32-hectare seat of the Bangsamoro government: Office of the Chief Minister, Parliament building and Shariff Kabunsuan Cultural Complex.",
+  "history": [
+   {
+    "year": "1976",
+    "text": "Its main building went up in 1976 under President Marcos as the Office of the Regional Governor, nicknamed 'Little Malacañan of the South'.",
+    "source": "https://en.wikipedia.org/wiki/Bangsamoro_Government_Center"
+   },
+   {
+    "year": "1979",
+    "text": "The compound became the seat of Regional Autonomous Government 12 in 1979, then of the ARMM from 1990.",
+    "source": "https://mindanews.com/top-stories/2023/06/parliament-oks-transfer-of-barmm-seat-to-parang-maguindanao-norte/"
+   },
+   {
+    "year": "2014",
+    "text": "After a 7-month renovation the main building reopened on 30 July 2014 as the Office of the Bangsamoro People.",
+    "source": "https://en.wikipedia.org/wiki/Bangsamoro_Government_Center"
+   },
+   {
+    "year": "2019",
+    "text": "The ARMM handed over to the Bangsamoro government here on 26 February 2019; the region was inaugurated in the cultural complex on 29 March.",
+    "source": "https://mindanews.com/peace-process/2019/03/duterte-to-bta-bangsamoros-future-is-now-in-your-handsregion-awaits-release-of-budget/"
+   },
+   {
+    "year": "2023",
+    "text": "In June 2023 the Parliament voted 47 to 0, with 6 abstentions, to move the regional seat to Parang, 31 km away.",
+    "source": "https://mindanews.com/top-stories/2023/06/parliament-oks-transfer-of-barmm-seat-to-parang-maguindanao-norte/"
+   },
+   {
+    "year": "2026",
+    "text": "An EU-funded refurbishment of the Parliament building, costing 7.4 million pesos, was opened on 25 May 2026.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/european-union-completes-refurbishment-of-bta-parliament-building/"
+   }
+  ],
+  "conflicts": "The 1976 date and 2014 renaming rest on Wikipedia (citing Daily Zamboanga Times, 2014), not opened directly. Wikipedia has the Parliament meeting in the Shariff Kabunsuan Cultural Complex from 2019 to 2022 before using the Parliament building. Size: 32 hectares (Manila Bulletin 2019, Langyaw 2018). Position is the Wikipedia point for the compound; the OCM building, Parliament building (7.19742, 124.24617) and cultural complex (7.19636, 124.24610) sit within about 150 m.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "peoples-palace-cotabato",
+  "name": "People's Palace",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.197245,
+  "lon": 124.234716,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/185936795",
+  "line": "Cotabato City's city hall since 2006, mixing neo-classical and Muslim design, in Rosary Heights X.",
+  "history": [
+   {
+    "year": "2006",
+    "text": "The 82-million-peso, 9,000 square metre city hall was set to open on 20 June 2006, the city's 47th charter anniversary.",
+    "source": "https://www.philstar.com/nation/2006/06/19/342692/cotabato-city-rises-conflict"
+   },
+   {
+    "year": "2018",
+    "text": "A 2018 guide describes it as housing all offices of the city's executive government, in a mix of neo-classical and Muslim design.",
+    "source": "https://langyaw.com/2018/12/17/things-to-do-in-cotabato-city-revisit/"
+   }
+  ],
+  "conflicts": "Opening: Philstar (2006) reports the inauguration on 20 June 2006; a 2011 heritage blog (habagatcentral.com) says city offices moved in during 2009.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "pedro-colina-hill",
+  "name": "Pedro Colina Hill (PC Hill)",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.219889,
+  "lon": 124.243972,
+  "precision": "exact",
+  "coordSource": "https://en.wikipedia.org/wiki/Pedro_Colina_Hill",
+  "line": "The low hill, also called Tantawan, at the heart of downtown; the old stone fort that named Cotabato stood here.",
+  "history": [
+   {
+    "year": "Before 1900s",
+    "text": "The name Cotabato, from kuta wato or stone fort, came from a real stone fort that stood on Tantawan Hill.",
+    "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft0199n64c&chunk.id=d0e482&doc.view=print"
+   },
+   {
+    "year": "American period",
+    "text": "Locally called P.C. Hill because the Philippine Constabulary had its local headquarters there under American rule.",
+    "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft0199n64c&chunk.id=d0e482&doc.view=print"
+   },
+   {
+    "year": "1917",
+    "text": "On 7 October 1917 the 12-bed Cotabato hospital, now the Cotabato Regional and Medical Center, moved to PC Hill.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   },
+   {
+    "year": "1976",
+    "text": "In the 17 August 1976 earthquake the army buildings, water tank and power plant on the hill were almost undamaged, unlike the low city.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "2018",
+    "text": "From January 2018 the city and the tourism department painted houses on the Sinsuat Avenue side with boats, gongs and crabs.",
+    "source": "https://manilastandard.net/lifestyle/destinations/283034/revisiting-cotabato-city.html"
+   }
+  ],
+  "conflicts": "Height: JICA (2016) via Wikipedia gives 27.4 m, OSM 27 m, the city profile 90 feet. Wikipedia says 'Pedro Colina' was a Spanish name (Saint Peter + hill), while McKenna (1998) says P.C. comes from the Philippine Constabulary; Wikipedia, citing a blog, calls the Constabulary reading a mistake. The fort's date is not given.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kutawato-caves",
+  "name": "Kutawato Caves",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.21973,
+  "lon": 124.241797,
+  "precision": "exact",
+  "coordSource": "https://en.wikipedia.org/wiki/Kutawato_Caves",
+  "line": "A cave with four entrances at the foot of PC Hill, tied by name to kuta wato, the stone fort.",
+  "history": [
+   {
+    "year": "1940s",
+    "text": "Wikipedia says the cave sheltered local fighters and later served Japanese forces as an armoury during the Second World War.",
+    "source": "https://en.wikipedia.org/wiki/Kutawato_Caves"
+   },
+   {
+    "year": "2012",
+    "text": "A 2012 travel account linked the cave to a tunnel said to run to Tamontaka Church; whether it is real or legend is unclear.",
+    "source": "https://en.wikipedia.org/wiki/Kutawato_Caves"
+   },
+   {
+    "year": "2018",
+    "text": "In December 2018 the caves under PC Hill were described as being rehabilitated.",
+    "source": "https://manilastandard.net/lifestyle/destinations/283034/revisiting-cotabato-city.html"
+   }
+  ],
+  "conflicts": "Thin sourcing: the wartime and tunnel claims rest on Wikipedia (citing a 2012 blog, now offline). A city-government page titled 'Kutawato Cave reopens as Cotabato City celebrates 67th Araw ng Cotabato' (cityofcotabato.com, implying June 2026) could not be read because the site loads by script, so the reopening is left out. Wikipedia names the entrances Provincial Capitol Cave, Bagua Cave, Caverna Español and Kuweba ni Satur.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tantawan-park",
+  "name": "Tantawan Park and Sultan Kudarat monument",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22144,
+  "lon": 124.24596,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/471663250",
+  "line": "A small park at the foot of PC Hill with a gold-coloured statue of Sultan Muhammad Dipatuan Kudarat.",
+  "history": [
+   {
+    "year": "1619",
+    "text": "Sultan Dipatuan Kudarat, 7th sultan of Maguindanao, ruled from 1619 to 1671, per the national marker on the statue.",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_Dipatuan_Kudarat_NHI_historical_marker.png"
+   },
+   {
+    "year": "1635-1645",
+    "text": "A Maguindanao watchtower is said to have stood here to defend the sultanate against Spanish attacks.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_City"
+   },
+   {
+    "year": "1645",
+    "text": "Kudarat, who led Muslim rulers against Spain from 1635, signed a peace treaty in 1645, the marker says; he died in 1671.",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_Dipatuan_Kudarat_NHI_historical_marker.png"
+   },
+   {
+    "year": "2004",
+    "text": "The National Historical Institute placed its marker on the statue's base on 19 December 2004.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "The watchtower and the belief that Shariff Kabunsuan landed here rest on Wikipedia's Cotabato City page without a cited source. The statue's own unveiling date is not stated; 2004 is the marker's date (OSM also tags the memorial start_date 2004-12-19).",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Sultan_Dipatuan_Kudarat_NHI_historical_marker.png"
+  ],
+  "model": null
+ },
+ {
+  "slug": "old-cotabato-city-hall",
+  "name": "Old Cotabato City Hall",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22393,
+  "lon": 124.24616,
+  "precision": "exact",
+  "coordSource": "https://en.wikipedia.org/wiki/Old_Cotabato_City_Hall_Museum",
+  "line": "The 1936 municipal hall by Juan Arellano facing the plaza, with okir carving; now the city museum.",
+  "history": [
+   {
+    "year": "1936",
+    "text": "Built as the Cotabato municipal hall at the foot of the old stone fort hill, under Mayor Jose Lim.",
+    "source": "https://www.philstar.com/nation/2006/06/19/342692/cotabato-city-rises-conflict"
+   },
+   {
+    "year": "1936",
+    "text": "Designed by Juan Arellano, later National Artist, who drew on Moro roof forms and okir carving in an Art Deco way.",
+    "source": "https://en.wikipedia.org/wiki/Old_Cotabato_City_Hall_Museum"
+   },
+   {
+    "year": "1959",
+    "text": "Cotabato became a chartered city on 20 June 1959, and the hall became the City Hall.",
+    "source": "https://en.wikipedia.org/wiki/Old_Cotabato_City_Hall_Museum"
+   },
+   {
+    "year": "2006",
+    "text": "The city government's new home, the People's Palace, opened on 20 June 2006.",
+    "source": "https://www.philstar.com/nation/2006/06/19/342692/cotabato-city-rises-conflict"
+   },
+   {
+    "year": "2018",
+    "text": "By 2018 it was a museum of woven cloth and old photographs, including the 1976 earthquake, and the visitor centre.",
+    "source": "https://manilastandard.net/lifestyle/destinations/283034/revisiting-cotabato-city.html"
+   }
+  ],
+  "conflicts": "Build date: Philstar and Wikipedia say 1936; Langyaw and Manila Standard say 1940s. A 2011 blog says the Philippine Marines were using it then. Wikipedia gives a 2016 renovation without a source.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "old-cotabato-provincial-capitol",
+  "name": "Old Cotabato Provincial Capitol",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22092,
+  "lon": 124.24411,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/289511860",
+  "line": "The two-storey capitol of the old undivided Cotabato province, near PC Hill in downtown.",
+  "history": [
+   {
+    "year": "1950",
+    "text": "Finished in 1950 under Governor Datu Duma Sinsuat, partly with United States funds, as capitol of the undivided 'Empire Province' of Cotabato.",
+    "source": "http://habagatcentral.com/2011/06/14/old-cotabato-provincial-capitol-seat-of-the-united-cotabato/"
+   },
+   {
+    "year": "1975",
+    "text": "In January 1975 the building was turned over to the armed forces' Central Mindanao Command as its headquarters.",
+    "source": "http://habagatcentral.com/2011/06/14/old-cotabato-provincial-capitol-seat-of-the-united-cotabato/"
+   },
+   {
+    "year": "2011",
+    "text": "In 2011 the east wing had been renovated while the west wing was run down; entry needed military permission.",
+    "source": "http://habagatcentral.com/2011/06/14/old-cotabato-provincial-capitol-seat-of-the-united-cotabato/"
+   }
+  ],
+  "conflicts": "Only one source, a 2011 heritage blog citing Simeon Millan's 1952 Cotabato Guidebook; OSM also tags start_date 1950. No government or heritage-body page was found. A cave entrance under it is called Provincial Capitol Cave (Wikipedia).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "cotabato-cathedral",
+  "name": "Immaculate Conception Cathedral",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22088,
+  "lon": 124.24655,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/139509588",
+  "line": "The Metropolitan Cathedral of the Immaculate Conception downtown, seat of the Archdiocese of Cotabato.",
+  "history": [
+   {
+    "year": "1950",
+    "text": "The Territorial Prelature of Cotabato and Sulu, from which the archdiocese grew, was formed on 11 August 1950.",
+    "source": "https://en.wikipedia.org/wiki/Archdiocese_of_Cotabato"
+   },
+   {
+    "year": "1976",
+    "text": "In the 17 August 1976 earthquake its tower sank about 15 cm into the soft ground; a loose ornament fell 3 m to the west.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "1979",
+    "text": "On 5 November 1979 the diocese became the Metropolitan Archdiocese of Cotabato, with this church as its cathedral.",
+    "source": "https://en.wikipedia.org/wiki/Archdiocese_of_Cotabato"
+   },
+   {
+    "year": "2009",
+    "text": "On 5 July 2009 a bomb went off in a shop across the street during Sunday Mass, killing 4 people and injuring 32.",
+    "source": "https://mindanews.com/top-stories/2009/07/updated-4-killed-32-others-injured-in-blast-across-cotabato-cathedral/"
+   },
+   {
+    "year": "2019",
+    "text": "On 22 December 2019 a grenade blast on Sinsuat Avenue nearby interrupted the evening Mass, which later resumed.",
+    "source": "https://mindanews.com/top-stories/2019/12/cotabato-city-blast-disrupts-holy-mass/"
+   },
+   {
+    "year": "2025",
+    "text": "Listed as a jubilee church for the Catholic Holy Year 2025.",
+    "source": "https://gcatholic.org/churches/asia/2623.htm"
+   }
+  ],
+  "conflicts": "Build date of the present church not found. EERI (1976) calls it the Immaculate Conception Church, before it was raised to a metropolitan cathedral. The archdiocese dates are from Wikipedia.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kcc-mall-of-cotabato",
+  "name": "KCC Mall of Cotabato",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.21978,
+  "lon": 124.24895,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/988568777",
+  "line": "The city's largest mall, 180,000 square metres, opened in April 2025 as the biggest branch of the Mindanao-grown KCC chain.",
+  "history": [
+   {
+    "year": "1947",
+    "text": "The KCC chain, Koronadal Commercial Corporation, began as a textile shop in Koronadal in 1947.",
+    "source": "https://mindanews.com/business/2025/04/all-set-for-kcc-mall-of-cotabatos-grand-opening-on-april-2/"
+   },
+   {
+    "year": "2022",
+    "text": "In June 2022 the mall was still under construction in Cotabato City.",
+    "source": "https://mindanews.com/photo-of-the-day/2022/06/new-mall/"
+   },
+   {
+    "year": "2025",
+    "text": "Blessed and inaugurated on 1 April 2025 and opened to the public on 2 April as KCC's fourth branch.",
+    "source": "https://mindanews.com/business/2025/04/all-set-for-kcc-mall-of-cotabatos-grand-opening-on-april-2/"
+   },
+   {
+    "year": "2025",
+    "text": "With 180,000 square metres it is the biggest mall in the KCC chain, the Bangsamoro government said at the opening.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/kcc-mall-cotabato-inauguration-to-bolster-barmms-economic-landscape-cm-macacua/"
+   }
+  ],
+  "conflicts": "The groundbreaking year (MindaNews 2025 mentions it under a former mayor) was not pinned down, so it is left out.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "cotabato-regional-and-medical-center",
+  "name": "Cotabato Regional and Medical Center",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.20014,
+  "lon": 124.2367,
+  "precision": "near",
+  "coordSource": "https://en.wikipedia.org/wiki/Cotabato_Regional_and_Medical_Center",
+  "line": "The Department of Health's public hospital in Cotabato City, founded in 1916 and now 600 beds.",
+  "history": [
+   {
+    "year": "1916",
+    "text": "Opened in 1916 as a 12-bed hospital; it moved to PC Hill on 7 October 1917.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   },
+   {
+    "year": "1942",
+    "text": "Closed in 1942 after a series of fires, and in 1944 when American forces began bombing Cotabato.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   },
+   {
+    "year": "1975",
+    "text": "A new 10-hectare site was set aside in 1975; the new hospital was built from 1980 and occupied on 3 November 1983.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   },
+   {
+    "year": "1997",
+    "text": "Republic Act 8316 of 30 June 1997 made it the Cotabato Regional and Medical Center.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   },
+   {
+    "year": "2014",
+    "text": "A new wing, the Ona Wing, was added in 2014.",
+    "source": "https://web.archive.org/web/20170326085409/http://crmc.doh.gov.ph/transparency-seal/about-us"
+   }
+  ],
+  "conflicts": "All dates come from the hospital's own 2017 page (archived). Position is the Wikipedia point, not checked against an OSM outline; 600 beds is from the Wikipedia infobox.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "notre-dame-university",
+  "name": "Notre Dame University",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.21527,
+  "lon": 124.25035,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/987677910",
+  "line": "The Catholic university founded by the Oblates in 1948 with 128 students.",
+  "history": [
+   {
+    "year": "1948",
+    "text": "Founded in 1948 by the Oblates of Mary Immaculate, with 128 students.",
+    "source": "https://www.ndu.edu.ph/history"
+   },
+   {
+    "year": "1959",
+    "text": "The cornerstone of a new building was blessed on 27 February 1959; the Burke Building opened on 19 February 1961.",
+    "source": "https://www.ndu.edu.ph/history"
+   },
+   {
+    "year": "1969",
+    "text": "Given university status on 11 March 1969.",
+    "source": "https://www.ndu.edu.ph/history"
+   },
+   {
+    "year": "1976",
+    "text": "In the 17 August 1976 earthquake its 1969 auditorium and science building collapsed and caught fire.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   }
+  ],
+  "conflicts": "Wikipedia gives 7.21519, 124.24968, about 70 m from the OSM campus centre used here.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "cotabato-state-university",
+  "name": "Cotabato State University",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.21173,
+  "lon": 124.2462,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/981080458",
+  "line": "The city's state university, a 1924 high school that became Cotabato City State Polytechnic College in 1983.",
+  "history": [
+   {
+    "year": "1924",
+    "text": "Started in 1924 as Cotabato High School; it was Cotabato City National High School from 1977 to 1983.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-honors-cotsus-century-of-educational-commitment-excellence/"
+   },
+   {
+    "year": "1983",
+    "text": "Batas Pambansa 484 turned the school into Cotabato City State Polytechnic College.",
+    "source": "https://lawphil.net/statutes/bataspam/bp1983/bp_484_1983.html"
+   },
+   {
+    "year": "2013",
+    "text": "Republic Act 10585, approved 24 May 2013, made the college Cotabato State University.",
+    "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10585_2013.html"
+   },
+   {
+    "year": "2024",
+    "text": "The university marked 100 years in February 2024, honoured by the Bangsamoro government.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-honors-cotsus-century-of-educational-commitment-excellence/"
+   }
+  ],
+  "conflicts": "Wikipedia (citing NDBC) says the university status took full effect only in April 2021, after the 2013 law; not checked against a primary source.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "timako-hill",
+  "name": "Timako Hill",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.21721,
+  "lon": 124.17891,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/332018883",
+  "line": "A 197 m wooded hill on the coast at Kalanganan, near the river mouth, with caves, bats and wild monkeys.",
+  "history": [
+   {
+    "year": "1998",
+    "text": "Historian Thomas McKenna describes it as the lone mesa called Timako Hill at the mouth of the Rio Grande.",
+    "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft0199n64c&chunk.id=d0e482&doc.view=print"
+   },
+   {
+    "year": "2016",
+    "text": "In September 2016 the city government led a trek at its foot, planning it as an ecotourism site.",
+    "source": "https://mindanews.com/top-stories/2017/05/timako-hill-a-welcome-getaway-valerie-ann-lambo/"
+   },
+   {
+    "year": "2017",
+    "text": "The city council moved to declare the hill a protected area for its rare plants and animals.",
+    "source": "https://mindanews.com/top-stories/2017/05/timako-hill-a-welcome-getaway-valerie-ann-lambo/"
+   }
+  ],
+  "conflicts": "Height: 197 m in MindaNews and OSM; the city profile gives 150 feet (about 46 m), which does not fit the 197 m figure. Whether the protected-area move was passed was not found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tamontaka-church",
+  "name": "Immaculate Conception Church of Tamontaka",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.18363,
+  "lon": 124.22216,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1576949429",
+  "line": "The oldest church in Cotabato City, begun by Jesuits in 1872 and a National Historical Landmark since 2004.",
+  "history": [
+   {
+    "year": "1872",
+    "text": "Jesuit missionaries first built the church on the bank of the Tamontaka River, with schools for boys and girls.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   },
+   {
+    "year": "1879",
+    "text": "Moved to its present site, which became the centre of the Jesuit mission in the area.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   },
+   {
+    "year": "1939",
+    "text": "After the Jesuits, the Oblates of Mary Immaculate took over the parish in 1939.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   },
+   {
+    "year": "1976",
+    "text": "Damaged in the 17 August 1976 earthquake and rebuilt in 1978.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   },
+   {
+    "year": "1994",
+    "text": "Hit by fire on 11 May 1994 and repaired the same year.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   },
+   {
+    "year": "2004",
+    "text": "Declared a National Historical Landmark on 19 July 2004 by the National Historical Institute.",
+    "source": "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+   }
+  ],
+  "conflicts": "EERI (1976) says the destroyed church was unreinforced brick 'built 104 years ago', which fits 1872. The tower was grey in a 2009 photo and white in 2018 and 2026.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Parish_Church_of_Tamontaka,_Cotabato_City.jpg",
+   "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_of_Tamontaka_Facade.JPG",
+   "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Church_of_Tamontaka_facade_(Oct_2026).jpg",
+   "https://commons.wikimedia.org/wiki/File:Simbahang_Inmaculada_Concepcion_ng_Tamontaka_NHI_historical_marker.png"
+  ],
+  "model": "Rectangle about 25.4 m long by 18.1 m wide (OSM outline), long axis running NW to SE (bearing about 132 degrees). One storey. Main nave with a gable roof, ridge about 9 m, eaves about 6 m (building-height raster: max 8.4 m, median 5.2 m); lower lean-to side aisles along both long sides. Entrance on the SE short end: a 2026 Commons photo of the facade was taken from SE of the building, and the NHCP marker node (7.18354, 124.22224), which stands beside the door in the photos, lies SE. Facade: grey pebble-wash walls #9a968e with thin white vertical lines, arched door with blue trim #3f7fd0 and light blue panels #9cc4e0, a round rose window above, arched side windows. Roofs red-brown #9b2d22. Bell tower at the front-left corner seen from outside (the SW corner of the SE facade): square about 4 m, three stages with small red hip roofs and a cross, about 14 m tall, white #f0eee8. No domes or minarets."
+ },
+ {
+  "slug": "cotabato-baywalk",
+  "name": "Cotabato City Bai Walk",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.19947,
+  "lon": 124.17289,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/925820805",
+  "line": "A 2 km riverside walk on the Tamontaka River bank at Kalanganan II, a short walk from the Grand Mosque.",
+  "history": [
+   {
+    "year": "2014",
+    "text": "In July 2014 a 40-million-peso riverbank wall along the east bank of the Tamontaka River was being built as a tourist walk.",
+    "source": "https://philstar.com/nation/2014/07/10/1344659/cotabato-tourism-get-boost-riverside-project"
+   },
+   {
+    "year": "2018",
+    "text": "By April 2018 the Bai Walk on the Tamontaka River in Kalanganan II was a new place for visitors.",
+    "source": "https://mindanews.com/photo-of-the-day/2018/04/bai-walk/"
+   },
+   {
+    "year": "2019",
+    "text": "The 2 km riverbank park was opened on 6 March 2019, meant to draw visitors and show Moro heritage.",
+    "source": "https://mb.com.ph/2019/03/11/cotabatos-baiwalk-to-boost-tourism-moro-heritage/"
+   }
+  ],
+  "conflicts": "The 2014 Philstar project is said to be visible from the Tamontaka Bridge, about 5 km east of the Bai Walk, so it may be a different stretch. OSM calls it 'Bai Walk'; the position is the middle of that OSM path.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "bangsamoro-museum",
+  "name": "Bangsamoro Museum (Shariff Kabunsuan Cultural Complex)",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.196351,
+  "lon": 124.246124,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/289487463",
+  "line": "The cultural complex at the Bangsamoro Government Center. The Bangsamoro Museum opened inside it in 2019.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "The ARMM opened the Bangsamoro Museum in the refurbished complex on 4 February 2019.",
+    "source": "https://mb.com.ph/2019/02/06/armm-opens-bangsamoro-museum"
+   },
+   {
+    "year": "2019",
+    "text": "From 2019 the complex's main hall also served as a meeting place of the Bangsamoro Parliament.",
+    "source": "https://en.wikipedia.org/wiki/Shariff_Kabunsuan_Cultural_Complex"
+   },
+   {
+    "year": "2025",
+    "text": "On 24 July 2025 the University of Michigan handed over digitised historical records to the museum.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/digitized-records-at-bangsamoro-museum-reflect-barmms-history-identity/"
+   },
+   {
+    "year": "2026",
+    "text": "The museum marked its 7th anniversary in February 2026 with workshops for indigenous students.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/bangsamoro-museum-marks-7th-anniversary-with-hands-on-cultural-workshops/"
+   }
+  ],
+  "conflicts": "Build year of the complex not found; Philstar (2016) only says it was built in Simeon Datumanong's time as a museum, library and auditorium. Wikipedia gives the hall 490 seats.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:SKCC_BGC.jpg"
+  ],
+  "model": "Irregular stepped outline, about 69 by 57 m overall (long axis NW to SE, about 126 degrees), roughly 2,290 square metres (OSM). Two storeys, flat roofs; building-height raster gives median 6.7 m, max 10.8 m, so about 7 to 11 m. Main volumes: a white or cream block with horizontal bands #ece9e2; a block clad in slate-grey stone #6b6158; dark brown round columns at the corners #4a2a22; maroon panels #7a5050 and a tan panel #c9b38a; a glass curtain-wall entrance with steps, with a 'Bangsamoro Museum' sign on the left wing. Entrance side not established: the one photo does not show its bearing. No domes or minarets.",
+  "map_name": "Shariff Kabunsuan Cultural Complex"
+ },
+ {
+  "slug": "rio-grande-de-mindanao",
+  "name": "Rio Grande de Mindanao",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.22801,
+  "lon": 124.25001,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/211437710",
+  "line": "The great river of central Mindanao, which splits at Cotabato City into a northern arm and a southern arm, the Tamontaka.",
+  "history": [
+   {
+    "year": "Before 1525",
+    "text": "Shariff Kabunsuan, who brought Islam to the area, is said to have arrived by this river more than 500 years ago.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-vows-to-safeguard-bangsamoro-heritage-bolster-regions-cultural-tourism/"
+   },
+   {
+    "year": "1976",
+    "text": "In the 17 August 1976 earthquake, ground cracks up to 25 cm wide opened along both banks in the city.",
+    "source": "https://nehrpsearch.nist.gov/static/files/NSF/PB290351.pdf"
+   },
+   {
+    "year": "2008",
+    "text": "After Typhoon Frank in 2008, floating water hyacinths jammed against the bridges and worsened floods, JICA reported.",
+    "source": "https://openjicareport.jica.go.jp/pdf/12253639_02.pdf"
+   },
+   {
+    "year": "2011",
+    "text": "In June 2011 crews cleared about 20 hectares of water hyacinths piled at the Delta Bridge.",
+    "source": "https://mindanews.com/top-stories/2011/06/delta-bridge-cleared-of-water-hyacinths-sunday-morning-but/"
+   }
+  ],
+  "conflicts": "The Kabunsuan entry is dated only as 'more than 500 years ago' in a 2025 article. McKenna (1998) calls the river the Pulangi and its southern fork the Tamontaka. Basin size 23,169 square km (Wikipedia).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "alnor-complex",
+  "name": "Alnor Complex",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.19956,
+  "lon": 124.23841,
+  "precision": "exact",
+  "coordSource": "Overture Maps building outline named Alnor Complex",
+  "kind": "market",
+  "line": "A privately built hub off Sinsuat Avenue: the Mall of Alnor, the Al-Nor hotel and convention centre, suites, a mosque and a pool.",
+  "history": [
+   {
+    "year": "2015",
+    "text": "The Mall of Alnor opened on 18 September 2015, the city's first mall with digital cinemas.",
+    "source": "https://en.everybodywiki.com/Mall_of_Alnor"
+   },
+   {
+    "year": "2023",
+    "text": "Owner Hadji Kahar Nul, a former overseas worker in Saudi Arabia, was adding 216 hotel rooms and planning a 260-unit condominium.",
+    "source": "https://issuu.com/mindanaocross/docs/mindanao_cross_04-29-23/s/23449559"
+   },
+   {
+    "year": "2023",
+    "text": "The Standard reported a P1 billion resort complex at the hotel and convention centre, about halfway built.",
+    "source": "https://issuu.com/thestandardph/docs/mspdf20230430/s/23546812"
+   }
+  ],
+  "conflicts": [
+   "Opening year of the mall: 18 September 2015 (EverybodyWiki) or 2012 (a 2026 blog, mindanaophrising.blogspot.com)."
+  ]
+ }
+]

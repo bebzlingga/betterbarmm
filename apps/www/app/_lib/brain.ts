@@ -90,6 +90,9 @@ export function brain() {
 	const libPublishers = read<{ publishers: unknown[] }>('library/publishers.json').publishers.length
 	const libMagazines = read<{ magazines: { issues: unknown[] }[] }>('library/magazines.json').magazines
 	const crafts = read<{ generatedAt: string; items: unknown[] }>('crafts/crafts.json')
+	const mapAll = read<{ history?: unknown[]; kind?: string | null }[]>('map/places.json')
+	const mapPlaces = mapAll.filter((p) => p.kind !== 'hall')
+	const mapHalls = mapAll.length - mapPlaces.length
 	const anniversaries = read<{ generatedAt: string; areas: unknown[]; units: { date: string | null }[] }>('travel/anniversaries.json')
 	const exposure = read<{ generatedAt: string; barangays: unknown[] }>('preparedness/exposure.json')
 	const facilitiesFile = read<{ generatedAt: string; facilities: unknown[] }>('preparedness/facilities.json')
@@ -130,6 +133,7 @@ export function brain() {
 		{ id: 'p-plan', project: true, label: 'Plan scorecard', kind: 'workspace', note: 'The regional development plan’s targets beside the latest published figures, area by area.', href: '/development-plan' },
 		{ id: 'p-analytics', project: true, label: 'Analytics', kind: 'workspace', note: 'What is read across the site, counted by BetterBARMM itself: views and visitors by workspace and page, where readers come from, their device, country and city, and the hours they read.', href: '/analytics' },
 		{ id: 'p-data', project: true, label: 'Open data', kind: 'workspace', note: 'The records behind every workspace as tables anyone can download, CSV and JSON, each with its source.', href: '/data' },
+		{ id: 'p-map', project: true, label: 'Map of the Bangsamoro', kind: 'workspace', note: 'One 3D map of all 108 municipalities and cities: hills from satellite heights, every building, the rivers and roads, and the history of each landmark.', href: '/#bangsamoro-map' },
 
 		{ id: 'd-measures', label: 'Acts, bills & resolutions', kind: 'dataset', count: acts + bills + adopted + proposed + first, unit: 'measures', note: `${acts} acts, ${bills} bills, ${adopted} adopted and ${proposed} proposed resolutions of the Transition Authority, and ${first} of the First Parliament's own, with authors and status.` },
 		{ id: 'd-sittings', label: 'Sittings & attendance', kind: 'dataset', count: journals + calendar, unit: 'sittings', note: `${journals} published plenary journals, with who was absent or on leave at each roll call, and the First Parliament’s calendar of ${calendar} sittings for its first regular session.` },
@@ -153,6 +157,7 @@ export function brain() {
 		{ id: 'd-crafts', label: 'Crafts', kind: 'dataset', count: crafts.items.length, unit: 'crafts', date: crafts.generatedAt, note: 'Textiles, mats, brass, wood and gongs, with their makers and where to see them.' },
 		{ id: 'd-anniversaries', label: 'Founding anniversaries', kind: 'dataset', count: anniversaries.areas.length + anniversaries.units.filter((u) => u.date).length, unit: 'provinces, cities and towns', date: anniversaries.generatedAt, note: 'The day each province, city and municipality legally began, from the law, charter or plebiscite that created it, on the travel calendar.' },
 		{ id: 'd-incidents', label: 'Incident reports', kind: 'dataset', count: accidents.incidents.length, unit: 'incidents', date: accidents.generatedAt, note: 'One record per incident since 2019, every report linked, placed on its barangay where named.' },
+		{ id: 'd-map', label: 'Map of the region', kind: 'dataset', count: mapPlaces.length, unit: 'landmarks', note: `Building footprints and heights, the ground and its height, land cover, roads, water and every barangay border of the region, cut into map tiles; and ${mapPlaces.length} landmarks, ${mapPlaces.filter((p) => p.history?.length).length} of them with a dated history, each date with its source; and where ${mapHalls} municipal and city halls stand.` },
 		{ id: 'd-hazards', label: 'Hazard exposure', kind: 'dataset', count: exposure.barangays.length, unit: 'barangays', date: exposure.generatedAt, note: 'Each barangay’s land in each of NOAH’s flood, landslide and storm surge hazard classes, with its 2024 census population.' },
 		{ id: 'd-facilities', label: 'Emergency facilities', kind: 'dataset', count: facilitiesFile.facilities.length, unit: 'facilities', date: facilitiesFile.generatedAt, note: 'Evacuation sites, schools, hospitals, health centres, police, fire and disaster risk reduction offices, each placed in its barangay.' },
 		{ id: 'd-schools', label: 'Schools & learners', kind: 'dataset', count: schoolsFile.schools.length, unit: 'schools', date: schoolsFile.source.retrieved, note: `${n(schoolsFile.listed.schools - schoolsFile.listed.notPlaced.length)} of the ${n(schoolsFile.listed.schools)} schools on DepEd’s list for school year ${sy}, public and private, with its learners in each year from 2023–24 (${n(learners)} in ${sy}) and, for a public school, its teachers and classrooms in 2023–24, placed in its municipality; the madaris and colleges OpenStreetMap and Wikipedia add.` },
@@ -196,6 +201,9 @@ export function brain() {
 		{ id: 's-scholars', label: 'Histories & laws', kind: 'source', note: 'The Organic Law, peace agreements and published histories behind the primer.' },
 	]
 
+		{ id: 's-overture', label: 'Overture Maps', kind: 'source', note: 'Open building outlines, roads, rivers, land use and place names, much of it from OpenStreetMap.' },
+		{ id: 's-copernicus', label: 'Copernicus & ESA', kind: 'source', note: 'The Copernicus 30 m ground height model and ESA WorldCover, which says where there is forest, farmland, mangrove or town.' },
+		{ id: 's-google-buildings', label: 'Google Open Buildings', kind: 'source', note: 'Building heights estimated from satellite images, 2023.' },
 	// Read this week, as of the build: the map is rebuilt with the site.
 	const week = Date.now() - 7 * 86_400_000
 	for (const n of nodes) if (n.date && new Date(n.date).getTime() >= week) n.fresh = true
@@ -204,7 +212,10 @@ export function brain() {
 		['s-parliament', ['d-measures', 'd-code', 'd-appropriations', 'd-sittings']],
 		['s-comelec', ['d-election', 'd-officials']],
 		['s-dilg', ['d-officials', 'd-lgus']],
-		['s-psa', ['d-lgus', 'd-hazards']],
+		['s-psa', ['d-lgus', 'd-hazards', 'd-map']],
+		['s-overture', ['d-map']],
+		['s-copernicus', ['d-map']],
+		['s-google-buildings', ['d-map']],
 		['s-noah', ['d-hazards']],
 		['s-osm', ['d-facilities']],
 		['s-dbm', ['d-finances']],
@@ -264,6 +275,7 @@ export function brain() {
 		['d-magazines', ['w-library']],
 		['d-incidents', ['w-incidents']],
 		['d-hazards', ['w-preparedness']],
+		['d-map', ['p-map', 'w-places']],
 		['d-facilities', ['w-preparedness', 'w-health']],
 		['d-health', ['w-health']],
 		['d-plan', ['w-health', 'p-plan']],

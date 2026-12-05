@@ -25,6 +25,7 @@ import {
 	TreeStructureIcon,
 	UmbrellaIcon,
 	type Icon,
+	MapTrifoldIcon,
 } from '@phosphor-icons/react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { BrainEdge, BrainNode } from '../_lib/brain'
@@ -165,6 +166,7 @@ const GLYPH: Record<string, Icon> = {
 	'w-services': HandshakeIcon,
 	'w-discover': HouseIcon,
 	'p-plan': TargetIcon,
+	'p-map': MapTrifoldIcon,
 	'p-data': DatabaseIcon,
 }
 /** A project, on the workspaces' ring in a colour of its own. */

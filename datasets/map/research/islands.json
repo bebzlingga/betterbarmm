@@ -1,0 +1,1445 @@
+[
+ {
+  "slug": "sheik-makhdum-mosque",
+  "name": "Sheik Karim al-Makhdum Mosque",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.898034,
+  "lon": 119.849249,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/664586002",
+  "line": "The mosque at Tubig Indangan, Simunul, held to stand on the site of the first mosque in the Philippines.",
+  "history": [
+   {
+    "year": "1380",
+    "text": "A law says the mosque at Tubig Indangan was built in 1380 and is one of the oldest mosques in the Philippines.",
+    "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10573_2013.html"
+   },
+   {
+    "year": "17th century",
+    "text": "The National Museum dated 4 old wooden pillars kept inside the present mosque to the 17th century.",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum_Mosque"
+   },
+   {
+    "year": "1941",
+    "text": "Most of the older mosque burned down during the Japanese occupation in World War II.",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum_Mosque"
+   },
+   {
+    "year": "1960s",
+    "text": "The present concrete building, with onion-shaped domes, was built.",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Karimul_Makhdum_Mosque"
+   },
+   {
+    "year": "1980",
+    "text": "The National Historical Institute put up a marker at the mosque on 7 November 1980.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/sheik-makhdum-mosque/"
+   },
+   {
+    "year": "2013",
+    "text": "Republic Act 10573, approved on 24 May 2013, declared the mosque a National Historical Landmark.",
+    "source": "https://lawphil.net/statutes/repacts/ra2013/ra_10573_2013.html"
+   }
+  ],
+  "conflicts": "The 1380 founding rests on tradition; the law and the 1980 marker repeat it, while the National Museum dates the oldest surviving pillars to the 17th century. The 2023 marker says the landmark status was first given by National Historical Institute Board Resolution No. 4 of 13 August 1998, then by RA 10573.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Sheikh_Karimul_Makhdum_Mosque_BIO_file_photo.jpg",
+   "https://commons.wikimedia.org/wiki/File:Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg",
+   "https://commons.wikimedia.org/wiki/File:Sheik_Karimol_Makhdum_Mosque_northern_entrance_with_historical_markers.jpg",
+   "https://commons.wikimedia.org/wiki/File:Sheik_Karimul_Makhdum_Mosque_in_Tubig-Indangan,_Simunul,_Tawi-Tawi_historical_marker_-_NHCP.jpg",
+   "Esri World Imagery and Bing aerial tiles at 4.89804,119.84922"
+  ],
+  "model": "Footprint: one rectangle about 29.7 x 18.7 m (OSM way 664586002; aerial imagery agrees at about 29 x 18 m), long axis running ESE-WNW (bearing about 119/299 degrees). One storey prayer hall, walls about 6 to 7 m to the parapet (estimate from photos), flat roof behind a white parapet. Main facade: the long NE side (faces about 29 degrees), toward the Tungusong-Tubig Indangan road; Commons calls this the eastern facade. It has 5 pointed (ogee) arches on slim white piers, the middle arch holding the main door, with a wide band of green patterned tile above and a row of small panels at the top; a low white wall with green posts and a central gate stands in front, with a straight path from the road. A side door with the 1980 and 2023 historical markers is captioned the northern entrance (so on the NW short end). Domes: 3 in a row parallel to the main facade, set back from it on the roof: a large central dome about 8 to 9 m across rising about 6 m above the roof, and 2 smaller domes about 4 m across on either side; all bulbous, green with a gold diamond/scale pattern and a gold crescent finial. No minaret seen. Colours (approx.): walls #F2F2EE, tile band #7DBF95, arch outlines #D4A72C, domes #2E8B57 with pattern #E0B83A, fence posts #2E7D32, gate #8B5A2B. Note: older Bing imagery shows a single large white dome nearer the WNW end, so the roof may have been rebuilt; the 2021 and 2023 photos show the green-and-gold 3-dome arrangement."
+ },
+ {
+  "slug": "bud-bongao",
+  "name": "Bud Bongao",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.01866,
+  "lon": 119.74774,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/332020708",
+  "line": "The limestone mountain above Bongao, sacred to local Muslims and climbed by a stepped trail to a view deck.",
+  "history": [
+   {
+    "year": "14th century",
+    "text": "Local belief holds that 2 preachers who followed Karim ul-Makhdum, who brought Islam in 1380, are buried at the Tampat Rocks on the mountain.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bongao"
+   },
+   {
+    "year": "2017",
+    "text": "The 250-hectare Bongao Peak Eco-Tourism Park around the mountain was opened on 3 July 2017.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bongao"
+   },
+   {
+    "year": "2021",
+    "text": "The Bangsamoro tourism ministry toured the Bud Bongao Forest Park, with its 3,608 steps, while drawing up a tourism plan for the province.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/"
+   }
+  ],
+  "conflicts": "Heights differ: Wikipedia puts the view deck on Tambisan Peak at 317 m; SunStar (2017) gives 342 m; the Bangsamoro government gives 1,122 ft (about 342 m). The point given is the highest of its 6 peaks (Sibutu Peak in OSM, same as the Wikipedia coordinate); the view deck is on Tambisan Peak at 5.01755,119.74512 (OSM node 332020056).",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bud_bongao.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "panampangan-island",
+  "name": "Panampangan Island",
+  "area": "tawi-tawi",
+  "municipality": "Sapa-Sapa",
+  "lat": 5.06028,
+  "lon": 120.07277,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/485074994",
+  "line": "A small island on Basibuli Shoal whose sandbar runs for over 3 km at low tide.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "A SunStar writer reported the sandbar at 3,128.37 m, the longest in the Philippines.",
+    "source": "https://www.sunstar.com.ph/more-articles/6-interesting-things-places-in-tawi-tawi"
+   }
+  ],
+  "conflicts": "Wikipedia gives 5.06167,120.07333 (about 170 m off); OSM island centre used.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Panampangan_Island.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "sitangkai",
+  "name": "Sitangkai",
+  "area": "tawi-tawi",
+  "municipality": "Sitangkai",
+  "lat": 4.66255,
+  "lon": 119.39389,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/198523399",
+  "line": "A municipality of stilt houses over the shallows near the southern edge of the country, known for seaweed farming.",
+  "history": [
+   {
+    "year": "1916",
+    "text": "Executive Order No. 5 set the territory of the Sitangkai municipal district, with Sitangkai island as its seat.",
+    "source": "https://en.wikipedia.org/wiki/Sitangkai"
+   },
+   {
+    "year": "1958",
+    "text": "Executive Order No. 355 made the municipal district of Sitangkai a municipality, effective 1 July 1958.",
+    "source": "https://lawphil.net/executive/execord/eo1959/eo_355_1959.html"
+   },
+   {
+    "year": "1970s",
+    "text": "The municipal government began promoting the farming of Eucheuma seaweed.",
+    "source": "https://en.wikipedia.org/wiki/Sitangkai"
+   },
+   {
+    "year": "1973",
+    "text": "Presidential Decree No. 302 moved Sitangkai from Sulu to the new Province of Tawi-Tawi.",
+    "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_302_1973.html"
+   },
+   {
+    "year": "2006",
+    "text": "A regional law ratified on 21 October 2006 moved 16 of its 25 barangays, all on Sibutu Island, to the new municipality of Sibutu.",
+    "source": "https://en.wikipedia.org/wiki/Sitangkai"
+   }
+  ],
+  "conflicts": "The provincial site says the seat of the municipal government was once on Sibutu and moved to Sitangkai under a mayor elected in 1988, which differs from the 1916 order naming Sitangkai island the seat.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Sitangkai_stilthouse.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "turtle-islands",
+  "name": "Turtle Islands",
+  "area": "tawi-tawi",
+  "municipality": "Turtle Islands",
+  "lat": 6.07907,
+  "lon": 118.31459,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/4559216",
+  "line": "An island municipality near Sabah whose islands and waters form a green sea turtle sanctuary; the point is Taganak, its largest island.",
+  "history": [
+   {
+    "year": "1878",
+    "text": "The Sultan of Sulu leased the islands to the British North Borneo Company on 22 January 1878.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/turtle-islands/"
+   },
+   {
+    "year": "1947",
+    "text": "Administration of the islands passed to the Republic of the Philippines on 16 October 1947.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/turtle-islands/"
+   },
+   {
+    "year": "1958",
+    "text": "Executive Order No. 355 made the municipal district of Turtle Islands a municipality, effective 1 July 1958.",
+    "source": "https://lawphil.net/executive/execord/eo1959/eo_355_1959.html"
+   },
+   {
+    "year": "1969",
+    "text": "The National Historical Commission put up a marker at the municipal hall on Taganak Island.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/turtle-islands/"
+   },
+   {
+    "year": "1999",
+    "text": "Proclamation No. 171 of 26 August 1999 declared the municipality and the sea 15 km around each island the Turtle Islands Wildlife Sanctuary.",
+    "source": "https://lawphil.net/executive/proc/proc1999/proc_171_1999.html"
+   },
+   {
+    "year": "2018",
+    "text": "Republic Act No. 11038 made the sanctuary a protected area under the expanded national protected areas law.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands_Wildlife_Sanctuary"
+   }
+  ],
+  "conflicts": "The NHCP marker names a 1932 US-British treaty; Wikipedia names the boundary treaty of 1930. Baguan Island, the main nesting island, is at 6.10364,118.44759 (OSM way 43755340).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "balobok-rock-shelter",
+  "name": "Balobok Rock Shelter",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.07848,
+  "lon": 119.75745,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/4893076926",
+  "line": "A limestone rock shelter on Sanga-Sanga where people lived thousands of years ago; an Important Cultural Property.",
+  "history": [
+   {
+    "year": "6810-3190 BCE",
+    "text": "A shell midden in its 3 layers shows people lived here from 6810 to 3190 BCE, or 8,760 to 5,140 years ago.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   },
+   {
+    "year": "1963",
+    "text": "A teacher of Tubig Basag Primary School found the shelter when he took cover from rain while fishing.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   },
+   {
+    "year": "1966",
+    "text": "The National Museum reported the site and dug it for the first time; more digs followed in 1969, 1992 and 2007.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   },
+   {
+    "year": "2008",
+    "text": "The site was developed by the National Museum and local governments, with help from a heritage fund of the United States Ambassador.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   },
+   {
+    "year": "2016",
+    "text": "The National Museum declared it an Important Cultural Property on 16 December 2016.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   }
+  ],
+  "conflicts": "Wikipedia (Bongao) and the provincial site give 8,810 to 5,190 years ago and say it was declared in 2017 (as Important Cultural Treasure or Property); the National Museum gives 8,760 to 5,140 years ago and 16 December 2016, used here. Position is only the Lakit-Lakit barangay point; no source gives the shelter itself.",
+  "photos": [
+   "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+  ],
+  "model": null
+ },
+ {
+  "slug": "sibutu-island",
+  "name": "Sibutu Island",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.778,
+  "lon": 119.476,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7584477",
+  "line": "A long, low island near Sabah, home to boat builders and the municipality of Sibutu.",
+  "history": [
+   {
+    "year": "13th century",
+    "text": "Local history says the island is named after Kampung Butun, the first community, where Sheik Karimul Makdum first landed.",
+    "source": "https://tawi-tawi.gov.ph/sibutu/"
+   },
+   {
+    "year": "1901",
+    "text": "Left out of the 1898 cession by mistake, Sibutu passed from Spain to the United States when the Treaty of Washington took effect on 23 March 1901.",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Washington_(1900)"
+   },
+   {
+    "year": "2006",
+    "text": "Sibutu became a municipality, split from Sitangkai, after a plebiscite on 21 October 2006.",
+    "source": "https://en.wikipedia.org/wiki/Sibutu"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "panguan-island",
+  "name": "Panguan Island",
+  "area": "tawi-tawi",
+  "municipality": "Sitangkai",
+  "lat": 4.7106,
+  "lon": 119.03145,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/496870949",
+  "line": "A tiny island near the Malaysian border with a Sama Dilaut community, a Marine post and a flagpole.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "Philippine Marines took the island from the Abu Sayyaf in April 2017, after 11 of its Tawi-Tawi leaders surrendered.",
+    "source": "https://en.wikipedia.org/wiki/Panguan_Island"
+   },
+   {
+    "year": "2017",
+    "text": "The Philippine flag was raised on the island on 29 April 2017.",
+    "source": "https://en.wikipedia.org/wiki/Panguan_Island"
+   }
+  ],
+  "conflicts": "",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Panguan_Island.jpg",
+   "https://commons.wikimedia.org/wiki/File:Flagpole_PanguanIsland.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "lamitan",
+  "name": "Lamitan City",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.65756,
+  "lon": 122.14497,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/198529319",
+  "line": "The component city that is the seat of the Basilan provincial government and a centre of Yakan weaving.",
+  "history": [
+   {
+    "year": "1886",
+    "text": "In June 1886 Pedro Javier Cuevas, known as Datu Kalun, took over leadership and founded the settlement of Lamitan.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   },
+   {
+    "year": "1937",
+    "text": "Lamitan became part of Zamboanga City.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   },
+   {
+    "year": "1973",
+    "text": "Presidential Decree No. 356 created the Province of Basilan and made the municipal district of Lamitan a regular municipality.",
+    "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_356_1973.html"
+   },
+   {
+    "year": "2007",
+    "text": "Republic Act No. 9393 of 15 March 2007 made Lamitan a component city; voters ratified it on 18 June 2007.",
+    "source": "https://lawphil.net/statutes/repacts/ra2007/ra_9393_2007.html"
+   },
+   {
+    "year": "2011",
+    "text": "The Supreme Court finally upheld its cityhood on 15 February 2011, with 15 other cities.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   }
+  ],
+  "conflicts": "The ratification date (18 June 2007) is from Wikipedia; the law itself is dated 15 March 2007.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Lamitan_Poblacion,_Quezon_Boulevard_rotonda_(Lamitan,_Basilan;_10-07-2023).jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "lamitan-city-hall",
+  "name": "Lamitan City Hall",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.65718,
+  "lon": 122.14488,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/269498012",
+  "line": "The 3-storey city hall in the Lamitan city centre, next to the city grandstand.",
+  "history": [
+   {
+    "year": "2007",
+    "text": "Lamitan became a component city under Republic Act No. 9393, which created the offices housed here.",
+    "source": "https://lawphil.net/statutes/repacts/ra2007/ra_9393_2007.html"
+   }
+  ],
+  "conflicts": "The older city hall stands about 500 m north-east on Rizal Avenue (OSM way 663247394, Old Lamitan City Hall). No source found for when the present hall was built.",
+  "photos": [
+   "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+  ],
+  "model": null
+ },
+ {
+  "slug": "bulingan-falls",
+  "name": "Bulingan Falls",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.58905,
+  "lon": 122.1041,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/6284153793",
+  "line": "A wide, low waterfall over block-shaped rock in Barangay Bulingan, about 11 km south-west of the Lamitan city centre.",
+  "history": [
+   {
+    "year": "2015",
+    "text": "A travel writer described the falls as not more than 10 m high but wide, over rock like stone posts.",
+    "source": "https://langyaw.com/2015/06/16/charming-bulingan-falls-in-lamitan-city/"
+   }
+  ],
+  "conflicts": "Height: the city site says about 21 ft (6.4 m); Tara Lets Anywhere says about 30 ft; Langyaw says under 10 m.",
+  "photos": [
+   "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+  ],
+  "model": null
+ },
+ {
+  "slug": "calugusan-beach",
+  "name": "Calugusan Beach",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.70627,
+  "lon": 122.12636,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/6208378480",
+  "line": "A long white-sand beach on the Basilan Strait in Barangay Calugusan, about 15 km from the Lamitan city centre.",
+  "history": [
+   {
+    "year": "2015",
+    "text": "A travel writer found the public beach deserted, with a cleaner private beach and small wharf further on.",
+    "source": "https://langyaw.com/2015/03/30/white-calugusan-beach-in-lamitan/"
+   }
+  ],
+  "conflicts": "Only the barangay point is known. Another barangay named Calugusan is in Lantawan; this one is in Lamitan.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "basilan-national-park",
+  "name": "Basilan National Park",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.54842,
+  "lon": 122.0731,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/319588238",
+  "line": "The forested centre of Basilan around Basilan Peak (Punu Ulayan), the highest point of the Sulu Archipelago; the point is the peak.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "The first official hike up Punu Ulayan took place on 14 September 2025, after Basilan was declared free of the Abu Sayyaf.",
+    "source": "https://www.pinoymountaineer.com/2025/09/punu-ulayan-basilan-peak-1001m.html"
+   }
+  ],
+  "conflicts": "Height: 971 m on maps and on Wikipedia; the 2025 hikers measured about 1,000 to 1,007 m. The OSM peak node is used; the trail starts in Mahatalang, Sumisip.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Basilan_Peak.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "datu-kalun-shrine",
+  "name": "Datu Kalun Shrine",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.657967,
+  "lon": 122.13717,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/663247392",
+  "line": "A triangular park at the centre of Lamitan City with a bronze statue of Datu Kalun, founder of the settlement.",
+  "history": [
+   {
+    "year": "1845",
+    "text": "Pedro Javier Cuevas, later known as Datu Kalun, a native of Cavite, was born on 6 May 1845.",
+    "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   },
+   {
+    "year": "1872",
+    "text": "He was sentenced to death for the Cavite uprising; the sentence was reduced to life in prison.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   },
+   {
+    "year": "1886",
+    "text": "In June 1886 he took over leadership from the native chiefs and founded the settlement of Lamitan.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   }
+  ],
+  "conflicts": "The city site lists 2 places: this triangular park as a tribute to him, and his resting-place shrine a few metres away in the city centre. places.json joins them with the Museum of Lamitan. The point is the triangle (Datu Calun Triangle in OSM). No source gives when the park was built.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Pedro_Cuevas.jpg",
+   "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+  ],
+  "model": "Site: a triangular traffic island about 39 x 37 x 37 m (OSM way 663247392; sides run at about 223, 343 and 100 degrees), paved and planted, at a road junction in the city centre. Centre: a square raised platform about 10 x 10 m, reached by 3 wide steps, edged by low cream walls about 1 m high with curved ends and square planter boxes holding small conifers at the front corners. On it a many-sided cream stone plinth about 5 m wide and 2.5 to 3 m high, set with 2 brass plaques on its front face, topped by a black square pedestal about 1 m high and a bronze standing statue about 2.5 m tall of Datu Kalun in a cap, one arm raised holding a long object, the other hand holding a blade. Which way the statue faces could not be fixed from the photos. Colours (approx.): stone and walls #E8DFCC, paving #CDBEA4, plaques #B8913A, pedestal #222222, bronze #5A4632."
+ },
+ {
+  "slug": "monte-santo-shrine",
+  "name": "Monte Santo Shrine",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.66871,
+  "lon": 122.09986,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/6208378456",
+  "line": "A Catholic shrine with Stations of the Cross on Mount Ubit, about 4.7 km from the Lamitan city centre.",
+  "history": [],
+  "conflicts": "Only the Barangay Ubit point is known; the city site says Mount Ubit is beside the Ubit highway, 4.7 km from the city proper. No dated history found.",
+  "photos": [
+   "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+  ],
+  "model": null
+ },
+ {
+  "slug": "forever-tulip-garden",
+  "name": "Forever Tulip Garden",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.66833,
+  "lon": 122.1179,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/13797752056",
+  "line": "A garden of 30,000 tulips cut from recycled plastic bottles, at Sitio Panansangan, Barangay Ubit.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "The city government opened the garden on 23 September 2019, with tulips made from 26,877 bottles from 45 villages.",
+    "source": "https://interaksyon.philstar.com/trends-spotlights/2019/09/25/155396/lamitan-city-turns-plastic-trash-into-tulips-to-fight-waste/"
+   }
+  ],
+  "conflicts": "The point is the Panansangan neighbourhood in OSM; the Lamitan City Ecological Park (OSM way 1509394747) lies about 350 m north and may hold the garden.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "ambalang-museum",
+  "name": "Ambalang Museum and GAMABA Weaving Center",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.56401,
+  "lon": 122.17344,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/8172776385",
+  "line": "A weaving school and museum in Barangay Parangbasak honouring the Yakan master weaver Ambalang Ausalin.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "Ambalang Ausalin received the National Living Treasures Award (Gawad sa Manlilikha ng Bayan).",
+    "source": "https://en.wikipedia.org/wiki/Ambalang_Ausalin"
+   },
+   {
+    "year": "2020",
+    "text": "The National Commission for Culture and the Arts built the weaving center in Barangay Parangbasak.",
+    "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   },
+   {
+    "year": "2022",
+    "text": "Ambalang Ausalin died at her home in Parangbasak on 18 February 2022.",
+    "source": "https://en.wikipedia.org/wiki/Ambalang_Ausalin"
+   },
+   {
+    "year": "2024",
+    "text": "In June 2024 her eldest son led the inauguration of the weaving center and the Ambalang Museum.",
+    "source": "https://en.wikipedia.org/wiki/Ambalang_Ausalin"
+   }
+  ],
+  "conflicts": "Only the Parangbasak barangay point is known; the city site puts the center about 10.7 km from the city proper. The 2020 build and the 2024 inauguration may refer to different stages.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "cojangan-lagoon",
+  "name": "Cojangan",
+  "area": "basilan",
+  "municipality": "Hadji Muhtamad",
+  "lat": 6.65272,
+  "lon": 121.53325,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/68081972",
+  "line": "A lagoon-like stretch of sea among the islets of Hadji Muhtamad, west of Basilan Island.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "A photo of Cojangan won the Basilan first prize in the regional tourism photo contest.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+   }
+  ],
+  "conflicts": "Matched to Cujangan Island in OSM by name; the sources name barangay Palahangan, whose OSM point is about 5 km east (6.61844,121.55246).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tawi-tawi-provincial-capitol",
+  "name": "Tawi-Tawi Provincial Capitol",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.024391,
+  "lon": 119.765488,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/665039877",
+  "line": "The white, domed seat of the provincial government on a hill in Barangay Tubig-Boh above central Bongao.",
+  "history": [
+   {
+    "year": "1973",
+    "text": "Presidential Decree No. 302 of 27 September 1973 created the province, with its capital at Bato-Bato, Balimbing.",
+    "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_302_1973.html"
+   },
+   {
+    "year": "1973-1975",
+    "text": "In his first 730 days as governor, Romulo Espaldon led over 100 projects, among them the provincial capitol.",
+    "source": "https://en.wikipedia.org/wiki/Tawi-Tawi"
+   },
+   {
+    "year": "1970s",
+    "text": "Fearing Batu-Batu could be overrun during the armed rebellion, the government moved the capitol to the Taj Mahal-inspired building in Bongao.",
+    "source": "https://tawi-tawi.gov.ph/bongao/"
+   },
+   {
+    "year": "1979",
+    "text": "Batas Pambansa Blg. 24, approved 4 April 1979, made Bongao the legal provincial capital.",
+    "source": "https://lawphil.net/statutes/bataspam/bp1979/bp_24_1979.html"
+   }
+  ],
+  "conflicts": "The provincial site and Wikipedia put the move to Bongao in the early 1970s, during the rebellion; the law moving the capital came only in 1979. Wikipedia gives 11 September 1973 for the province; the decree on Lawphil and the Bangsamoro government give 27 September 1973. No source gives an exact year of construction or an architect.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bongao_by_the_Sea.jpg",
+   "https://commons.wikimedia.org/wiki/File:Tawi-Tawi_at_Dusk.jpg",
+   "Esri World Imagery and Bing aerial tiles at 5.02436,119.76543"
+  ],
+  "model": "Footprint (OSM way 665039877, matches aerial imagery): a V or L shape of 2 wings about 13 to 15 m deep meeting at a right angle at the north tip, open to the south. The west wing runs about 45 m toward the SW (bearing 228); the east wing runs about 45 m toward the SE (bearing 133) with a stepped, deeper block at its north end. Overall about 67 x 60 m. Height: 2 to 3 storeys with flat roofs (photo from the port shows 2 rows of windows plus a parapet). Domes: 1 large white onion dome on a drum over the deeper block next to the north tip, about 8 to 9 m across (circle seen in aerial imagery), rising perhaps 8 m above the roof; 2 slim white towers with small onion cupolas, one at each outer end of the main facade seen from the east (minaret-like, roughly 5 m above the roof). Roof: flat, pale grey. Walls white with dark window openings in horizontal bands. Below the building on the slope stand large red-and-white letters reading TAWI-TAWI. The access road loops up the east side of the hill to the north tip; the entrance side is not confirmed by any photo (probably the outer, north-east face of the tip). Colours (approx.): walls #F4F4F0, domes #E9E9E6, roof #BDBDB5, windows #4A4F55, letters #C0392B."
+ },
+ {
+  "slug": "basilan-provincial-capitol",
+  "name": "Basilan Provincial Capitol (Basilan Government Center)",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.680516,
+  "lon": 122.066051,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1031290385",
+  "line": "The provincial government center in Barangay Santa Clara, Lamitan, built by the ARMM and used as the Basilan capitol.",
+  "history": [
+   {
+    "year": "1973",
+    "text": "Presidential Decree No. 356 created the Province of Basilan with its capital at Isabela.",
+    "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_356_1973.html"
+   },
+   {
+    "year": "2016",
+    "text": "The ARMM set aside a 10-hectare lot inside the former UP Land Grant in Lamitan for a new provincial capitol complex.",
+    "source": "https://www.philstar.com/nation/2016/02/28/1557698/armm-put-new-basilan-capitol"
+   },
+   {
+    "year": "2016",
+    "text": "In July 2016 the provincial government broke ground for the new capitol in Barangay Santa Clara.",
+    "source": "https://en.wikipedia.org/wiki/Lamitan"
+   },
+   {
+    "year": "2019",
+    "text": "The 120-million-peso main building of the complex was reported ready for inauguration in February 2019.",
+    "source": "https://www.philstar.com/nation/2019/02/02/1890265/new-basilan-government-complex-ready-turnover-barmm"
+   },
+   {
+    "year": "2025",
+    "text": "On 30 June 2025 Governor Mujiv Hataman became the first governor of Basilan to hold office at the center.",
+    "source": "https://www.sunstar.com.ph/zamboanga/issuance-of-foi-policy-marks-hatamans-term-of-office-as-basilan-guv"
+   }
+  ],
+  "conflicts": "Wikipedia (Basilan) says Isabela City still hosts the Basilan Provincial Capitol and was the capital until 2017; no law moving the capital to Lamitan was found. Which of the buildings in the complex is the main building is judged from the 2019 Commons photo (2 storeys, dark hip roof) matched to aerial imagery; OSM does not name it.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Basilan_Government_Center_Building,_Santa_Clara,_Lamitan_City.jpg",
+   "Esri World Imagery and Bing aerial tiles at 6.6805,122.0665"
+  ],
+  "model": "Footprint: a rectangle 52.1 x 27.5 m (OSM way 1031290385), long axis running NW-SE (bearing 122/302). It stands at the SW edge of an oval ring road inside the compound; an auditorium about 69 x 49 m (OSM way 1340484941) is about 120 m to the SE and a similar 2-storey block about 48 x 24 m (OSM way 1340484956) is about 60 m to the NE. 2 storeys, about 10 m to the eaves (estimate). Front: the long SW side faces the drive in from the Basilan Circumferential Road (inferred from the site plan; the photo shows the long front with wide steps and ramps). Both floors carry continuous rows of tall, narrow pointed-arch windows (about 20 per floor on the long side) between slim white piers; 2 recessed dark entrance bays near the ends of the front, screened with geometric lattice. Roof: a low hipped roof with wide overhang, dark brown, with a raised crest at the middle of the ridge ending in upswept curved finials, in the manner of a Moro royal house roof. Colours (approx.): walls #F5F3EE, roof #3B2F2F, lattice and entrance bays #3A3A3A, window glass #9FB3C8, steps #D9D4C8."
+ },
+ {
+  "slug": "bongao-chinese-pier",
+  "name": "Bongao Chinese Pier and public market",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03081,
+  "lon": 119.77519,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/6868611128",
+  "line": "The downtown waterfront of Bongao where public boats leave for the outer islands, beside the public market.",
+  "history": [
+   {
+    "year": "1950s",
+    "text": "A public market was set up in Bongao in the early 1950s, along with schools and hospitals.",
+    "source": "https://tawi-tawi.gov.ph/bongao/"
+   },
+   {
+    "year": "1973-1975",
+    "text": "Governor Romulo Espaldon built a public market and piers among his first projects for the new province.",
+    "source": "https://en.wikipedia.org/wiki/Tawi-Tawi"
+   },
+   {
+    "year": "2022",
+    "text": "Public ferries left the Chinese Pier for Simunul, Sibutu, Sitangkai, Sipangkot and Liyaburan.",
+    "source": "https://transitpinas.com/tawi-tawi-travel-guide-2022/"
+   }
+  ],
+  "conflicts": "The point is the ferry landing on the Chinese Pier quay; the market building is about 220 m SW at 5.02921,119.77349 (OSM way 497135625). Which market building the 1950s and 1970s sources mean is not stated.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bongao_Tawi-Tawi_Chinese_Pier.jpg",
+   "https://commons.wikimedia.org/wiki/File:Motorboats_by_the_Chinese_Pier.jpg",
+   "https://commons.wikimedia.org/wiki/File:Busy_Waterways_on_Bongao.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bongao,_Tawi-Tawi_Public_Market_33.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bongao,_Tawi-Tawi_Public_Market_Random_Pics_5.jpg",
+   "Esri World Imagery and Bing aerial tiles at 5.0303,119.7741"
+  ],
+  "model": "Pier: a concrete quay (OSM way 1039738990, Chinese Pier) along the west and south sides of a small enclosed cove off Bongao harbour, about 175 m across; the cove is crowded with wooden passenger launches and pump boats moored bow-on (hulls painted blue, yellow, green and orange). Along the quay runs a road lined with parked tricycles and a row of 2- to 4-storey concrete shophouses, painted yellow, white, teal and pale green, with balconies and signboards; their fronts face the water (east/north-east). Market: OSM maps a 1-storey market building about 24 x 21 m (way 497135625, long sides at 118/298 degrees) with 2 larger blocks beside it (29 x 35 m and 32 x 13 m); aerial imagery shows an orange-tan roof and red metal roofs. Photos show the market floor as an open, column-and-beam concrete structure with an unfinished upper frame, stalls under coloured umbrellas and tarps, and fish laid on tables. Colours (approx.): quay #B8B2A6, shophouse walls #F2D04B / #F4F1E8 / #3FA7A0, market roof #D9944F and #C0392B, concrete #9E9A92, boats #1F5FA8 / #F2C14E."
+ },
+ {
+  "slug": "adlaw-pagtabuh-tabuh",
+  "name": "Adlaw Pagtabuh-tabuh",
+  "area": "tawi-tawi",
+  "municipality": "Panglima Sugala",
+  "lat": 5.07033,
+  "lon": 119.88404,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/497138484",
+  "line": "A Saturday market at the Batu-Batu shore in Panglima Sugala where fishers and farmers still trade by barter.",
+  "history": [
+   {
+    "year": "2026",
+    "text": "The Bangsamoro Information Office reported the market busy by 6 am, with most goods sold or traded before 9 am.",
+    "source": "https://bangsamoro.gov.ph/news/feature-story/keeping-barter-trade-alive-the-adlaw-pagtabuh-tabuh-of-tawi-tawi/"
+   }
+  ],
+  "conflicts": "The point is the Bato-Bato Public Market building in OSM; the trading happens along the port shore beside it (Bato-Bato Fish Port, OSM way 497138483).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sangay-siapo-island",
+  "name": "Sangay Siapo Island",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.95753,
+  "lon": 119.83167,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/node/302026490",
+  "line": "A small privately run resort island near Bongao with overwater cottages on a boardwalk.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "The Bangsamoro tourism ministry visited the Sangay Siapuh Island Resort on 24 March 2021 and called it the little Maldives of the South.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/"
+   }
+  ],
+  "conflicts": "Named Sanguisiapo Island in OSM; geotagged Commons photos taken on the island (4.9575,119.8311) agree. Travel guides place it only near Bongao; Commons places it in Simunul.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Maldives_of_the_South_(13722).jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "bihing-tahik",
+  "name": "Bihing Tahik",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.01836,
+  "lon": 119.73735,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/12856670402",
+  "line": "A beach resort on the west shore of Bongao Island whose buildings follow the curves of the giant clam shell.",
+  "history": [
+   {
+    "year": "2021",
+    "text": "The Bangsamoro tourism ministry listed the Bihing Tahik Resort among the sites it toured on 24 March 2021.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/"
+   },
+   {
+    "year": "2022",
+    "text": "MindaNews called it the newest beach resort in Bongao, with bungalows rented at 3,500 pesos a night.",
+    "source": "https://mindanews.com/photo-of-the-day/2022/04/bihing-tahik/"
+   }
+  ],
+  "conflicts": "MindaNews places it in Barangay Bahod, about 3 km from the airport; the OSM point and geotagged Commons photos (about 5.0156,119.7367) put it on the west shore of Bongao Island, about 4 km from the airport.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bihing_Tahik,_Bongao_Tawi-Tawi.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "silisad-beach",
+  "name": "Silisad Beach",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.02069,
+  "lon": 119.75775,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/10138553",
+  "line": "A beach in Bongao below Bud Bongao where green sea turtles swim over the reef.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "The photo that won the 2021 regional tourism contest for Tawi-Tawi was taken at Silisad on 17 September 2019.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/mtit-announces-winners-for-2021-regional-photography-competition/"
+   }
+  ],
+  "conflicts": "No source gives its position; the point is only the centre of Bongao Island.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sheik-makhdum-shrine-sibutu",
+  "name": "Burial Site of Sheik Karimol Makhdum",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.729,
+  "lon": 119.49912,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/664575328",
+  "line": "The tomb at Tandu Banak, Sibutu, held to be the grave of Sheik Karimul Makhdum; a National Historical Shrine.",
+  "history": [
+   {
+    "year": "1993",
+    "text": "The National Historical Institute declared the site a National Shrine by Resolution No. 6 of 1993.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/sheik-karimul-makhdum-shrine/"
+   },
+   {
+    "year": "2023",
+    "text": "The National Historical Commission unveiled a marker at the burial site on 6 November 2023.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "SunStar (2017) says his remains are buried near the mosque in Simunul; the NHCP and the provincial site place his tomb at Tandu Banak, Sibutu.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Burial_Site_of_Sheik_Karimol_Makhdum_historical_marker_-_NHCP.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "mapun",
+  "name": "Mapun",
+  "area": "tawi-tawi",
+  "municipality": "Mapun",
+  "lat": 7.00816,
+  "lon": 118.47319,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7265591",
+  "line": "An island municipality in the Sulu Sea near Palawan and Sabah, home of the Jama Mapun; formerly Cagayan de Sulu.",
+  "history": [
+   {
+    "year": "1521",
+    "text": "The Magellan-Elcano expedition rested at Cagayan, now Mapun, in May 1521 and described the people as Muslims and brave fighters.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/cagayan-mapun-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/"
+   },
+   {
+    "year": "1901",
+    "text": "Left out of the 1898 cession by mistake, Cagayan de Sulu passed from Spain to the United States under the Treaty of Washington, effective 23 March 1901.",
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Washington_(1900)"
+   },
+   {
+    "year": "1958",
+    "text": "Executive Order No. 355 made the municipal district of Cagayan de Sulu a municipality, effective 1 July 1958.",
+    "source": "https://lawphil.net/executive/execord/eo1959/eo_355_1959.html"
+   },
+   {
+    "year": "1984",
+    "text": "Batas Pambansa Blg. 647, approved 7 March 1984, renamed it Cagayan de Tawi-Tawi.",
+    "source": "https://lawphil.net/statutes/bataspam/bp1984/bp_647_1984.html"
+   },
+   {
+    "year": "1988",
+    "text": "Republic Act No. 6672 of 5 September 1988 renamed it Mapun.",
+    "source": "https://lawphil.net/statutes/repacts/ra1988/ra_6672_1988.html"
+   },
+   {
+    "year": "2021",
+    "text": "The NHCP put up a marker for the expedition route on 6 September 2021.",
+    "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/cagayan-mapun-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/"
+   }
+  ],
+  "conflicts": "The provincial site says the name changed to Cagayan de Tawi-Tawi in 1973 when the province was created; the law making that change is dated 1984.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "saluag-island",
+  "name": "Saluag Island",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.59075,
+  "lon": 119.46826,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/27752467",
+  "line": "The southernmost island of the Philippines, a 1.6 km strip of sand with a lighthouse.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "A travel blogger who visited in 2016 described the lighthouse as the southernmost in the Philippines.",
+    "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   }
+  ],
+  "conflicts": "Wikipedia gives 4.59028,119.46917 (about 100 m off). The lighthouse is at 4.58825,119.46791 (OSM node 7074229392).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sanga-sanga-island",
+  "name": "Sanga-Sanga Island",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.07496,
+  "lon": 119.78006,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/10068973",
+  "line": "The island between Bongao and Tawi-Tawi Island that holds the provincial airport; its 11 barangays belong to Bongao.",
+  "history": [
+   {
+    "year": "1945",
+    "text": "A major stop for the Japanese navy in World War II, it was taken by American forces on 2 April 1945.",
+    "source": "https://en.wikipedia.org/wiki/Sanga-Sanga"
+   },
+   {
+    "year": "2017",
+    "text": "A SunStar writer saw Sama-Bajau craftsmen building large wooden boats by hand on the island.",
+    "source": "https://www.sunstar.com.ph/more-articles/6-interesting-things-places-in-tawi-tawi"
+   }
+  ],
+  "conflicts": "Wikipedia gives 5.0725,119.78528; the OSM island centre is used.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Sanga-Sanga_from_Bud_Bongao.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "tawi-tawi-island",
+  "name": "Tawi-Tawi Island",
+  "area": "tawi-tawi",
+  "municipality": "Languyan, Panglima Sugala, Tandubas and Bongao",
+  "lat": 5.19781,
+  "lon": 120.03307,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/3811053",
+  "line": "The main island of the province, about 55 km long, hilly and wooded, shared by 4 municipalities.",
+  "history": [
+   {
+    "year": "1973",
+    "text": "Presidential Decree No. 302 made Bato-Bato, on this island, the first capital of the new province.",
+    "source": "https://lawphil.net/statutes/presdecs/pd1973/pd_302_1973.html"
+   },
+   {
+    "year": "1979",
+    "text": "Batas Pambansa Blg. 24 moved the provincial capital from Bato-Bato to Bongao.",
+    "source": "https://lawphil.net/statutes/bataspam/bp1979/bp_24_1979.html"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "pahut-dive-site",
+  "name": "Pahut",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.02665,
+  "lon": 119.74023,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/4893076938",
+  "line": "A dive site off Barangay Pahut on Bongao Island, with corals and the wreck of an old war plane.",
+  "history": [
+   {
+    "year": "2023",
+    "text": "A Lakwatsero guide listed the wreck of an old Japanese war plane in the water of Pahut.",
+    "source": "https://www.lakwatsero.com/destinations/travel-guide-tawi-tawi/"
+   }
+  ],
+  "conflicts": "Only the Pahut barangay point is known; no source gives the wreck position.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Pahut_beach.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "bongao-bajau-village",
+  "name": "Bajau village of Bongao",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03081,
+  "lon": 119.76688,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/6284164390",
+  "line": "A Sama Dilaut community of stilt houses and footbridges in Bongao, known for woven mats.",
+  "history": [
+   {
+    "year": "800-1100",
+    "text": "The provincial site says Bajau sea peoples moved to Bongao between about 800 and the 11th century and made it a centre of their culture.",
+    "source": "https://tawi-tawi.gov.ph/bongao/"
+   },
+   {
+    "year": "2023",
+    "text": "The Bangsamoro Chief Minister attended the Lepa Festival in Bongao on 24 September 2023, honouring the houseboats the Sama Dilaut once lived on.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/tawi-tawis-50th-kamahardikaan-signifies-wealth-colorful-history/"
+   }
+  ],
+  "conflicts": "The point is a Bajau Village community centre in OSM; there are several Sama Dilaut stilt communities along the Bongao shore.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tabawan-island",
+  "name": "Tabawan Island",
+  "area": "tawi-tawi",
+  "municipality": "South Ubian",
+  "lat": 5.2112,
+  "lon": 120.59295,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/4308495",
+  "line": "A Sama island in South Ubian that keeps rituals older than Islam, among them the Pagkamboan for the dead.",
+  "history": [
+   {
+    "year": "2020",
+    "text": "A local ordinance listing Tabawan heritage to protect, from the fort to grave-marker carving, passed unanimously on 16 November 2020.",
+    "source": "https://tribune.net.ph/2024/09/09/honoring-the-dead-and-spirits-of-ancestors-in-tabawan"
+   },
+   {
+    "year": "2020",
+    "text": "Photos of Tabawan rituals were shown at the Bangsamoro Museum in Cotabato City on 10 December 2020.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/photo-exhibit-features-samas-traditional-rituals-in-tabawan-island/"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "manuk-mangkaw-island",
+  "name": "Manuk Mangkaw Island",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.79423,
+  "lon": 119.86613,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/360632256",
+  "line": "The smaller of the 2 islands of Simunul, 3.5 km south of Simunul Island, holding 3 of its barangays.",
+  "history": [],
+  "conflicts": "No dated history found in sources opened. OSM spells it Manuk Manka Island.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "andulinang-island",
+  "name": "Andulinang Island",
+  "area": "tawi-tawi",
+  "municipality": "Sitangkai",
+  "lat": 4.77286,
+  "lon": 119.24549,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/501293139",
+  "line": "A 2-hectare island on the Andulinang Reef, one of the last islands before the Malaysian border.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "A photographer mapped the island with Philippine Marines in 2017 and described it as the larger of 2 islands on the reef.",
+    "source": "https://commons.wikimedia.org/wiki/File:Andulinang_Island.jpg"
+   }
+  ],
+  "conflicts": "Wikipedia gives 4.77222,119.24194 (about 400 m west, on the reef); the geotagged Commons photo (4.77278,119.24361) and OSM agree on the island itself.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Andulinang_Island.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "biraddali-falls",
+  "name": "Biraddali Falls",
+  "area": "tawi-tawi",
+  "municipality": "Languyan",
+  "lat": 5.268,
+  "lon": 120.079,
+  "precision": "area",
+  "coordSource": "https://en.wikipedia.org/wiki/Languyan",
+  "line": "A forest waterfall in Languyan on Tawi-Tawi Island.",
+  "history": [],
+  "conflicts": "No source gives its position; the point is the Languyan municipality coordinate on Wikipedia. OSM has a Mount Biladali (5.28240,120.11240) in Languyan, possibly the same name, not confirmed. The JICA 2016 plan cited in places.json was not opened.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Biraddali_Falls,_Languyan,_Tawi-Tawi.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "tangu-beach",
+  "name": "Tangu Beach",
+  "area": "tawi-tawi",
+  "municipality": "Panglima Sugala",
+  "lat": 5.073,
+  "lon": 119.88466,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/13301068460",
+  "line": "An island beach known as the Paradise Beach of Panglima Sugala.",
+  "history": [],
+  "conflicts": "No source gives its position; the point is the Panglima Sugala municipal hall. Its only source (JICA 2016 plan) was not opened.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tai-tai-beach",
+  "name": "Tai-Tai Beach",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.88928,
+  "lon": 119.8215,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7590843",
+  "line": "A sand beach on the west side of Simunul Island.",
+  "history": [],
+  "conflicts": "No source gives its position; the point is the centre of Simunul Island (the beach is on its west side). Its only source (JICA 2016 plan) was not opened.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "marlboro-beach",
+  "name": "Marlboro Beach",
+  "area": "tawi-tawi",
+  "municipality": "Mapun",
+  "lat": 7.00816,
+  "lon": 118.47319,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7265591",
+  "line": "Named as the most popular sandy beach on Mapun.",
+  "history": [],
+  "conflicts": "No source gives its position; the point is the centre of Mapun Island. Its only source (JICA 2016 plan) was not opened.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "papa-bull-simunul",
+  "name": "Papa Bull",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.88928,
+  "lon": 119.8215,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7590843",
+  "line": "A park in the interior of Simunul Island built around a large saltwater crocodile.",
+  "history": [
+   {
+    "year": "2017",
+    "text": "A photographer saw the crocodile in Simunul on 8 September 2017.",
+    "source": "https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_in_Tawi-Tawi.jpg"
+   },
+   {
+    "year": "2018",
+    "text": "A SunStar writer described the park built in his name, busiest at feeding time.",
+    "source": "https://www.sunstar.com.ph/davao/lifestyle/whats-in-simunol-island-tawi-tawi"
+   }
+  ],
+  "conflicts": "No source gives its position; the point is the centre of Simunul Island.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_in_Tawi-Tawi.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "kaban-kaban-cave",
+  "name": "Kaban-Kaban Cave",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.8267,
+  "lon": 119.48356,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/6284164388",
+  "line": "A cave on Sibutu holding a very deep, cold natural pool.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "A travel blogger swam in the cave pool in 2016 and could not see its floor.",
+    "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   }
+  ],
+  "conflicts": "Mapped in OSM as Kabankaban Natural Pool. places.json (citing Trip the Islands, not opened here) also mentions a healing lagoon called Kaban-Kaban near Sicolan Island; the OSM point on Sibutu is used.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sikulan-kallo-sanctuary",
+  "name": "Sikulan Kallo Wildlife Sanctuary",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.59764,
+  "lon": 119.46785,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/302031527",
+  "line": "Small islets off Sibutu that are home to egrets, called sikulan kallo by the Sama.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "A travel blogger who toured Sibutu in 2016 listed the egret islets as a wildlife sanctuary.",
+    "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   }
+  ],
+  "conflicts": "Matched by name to Sicolan Caloh Island in OSM, just north of Saluag; the blogger does not name the islets exactly.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "ungus-tahah-beach",
+  "name": "Ungus Tahah Beach",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.778,
+  "lon": 119.476,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7584477",
+  "line": "A long white-sand beach on Sibutu; ungus tahah means long beach in Sinama.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "A travel blogger found it in 2016 without crowds or commercial building.",
+    "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   }
+  ],
+  "conflicts": "No source gives its position; the point is the centre of Sibutu Island.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tahing-beach",
+  "name": "Tahing Beach",
+  "area": "tawi-tawi",
+  "municipality": "Sibutu",
+  "lat": 4.82892,
+  "lon": 119.47754,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/4893076312",
+  "line": "A beach in Barangay Ambutong Sapal, Sibutu, that is also a boat-building yard.",
+  "history": [
+   {
+    "year": "2016",
+    "text": "A travel blogger described it in 2016 as a beach and a boat-building zone.",
+    "source": "https://www.edmaration.com/2016/10/sibutu-tawi-tawi-tourist-spots-attractions.html"
+   }
+  ],
+  "conflicts": "Only the Ambutong Sapal barangay point is known.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "maluso-river",
+  "name": "Maluso River",
+  "area": "basilan",
+  "municipality": "Maluso",
+  "lat": 6.54625,
+  "lon": 121.87057,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/3056995420",
+  "line": "The river of Maluso on south-western Basilan, locally called Subah Maluso.",
+  "history": [
+   {
+    "year": "2022",
+    "text": "Maluso launched Marayaw Maluso, a peace and eco-tourism programme, on 1 July 2022.",
+    "source": "https://en.wikipedia.org/wiki/Maluso,_Basilan"
+   }
+  ],
+  "conflicts": "No mapped river line found; the point is the centre of Maluso. places.json cites an 1843 sailing directory; the Wikipedia text opened only says European sailors used it for fresh water, without a date.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "kumalarang-river",
+  "name": "Kumalarang River",
+  "area": "basilan",
+  "municipality": "Lantawan",
+  "lat": 6.61872,
+  "lon": 121.93001,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/1497250008",
+  "line": "The main west-flowing river of Basilan, through Lantawan; the point is the Kumalarang Bridge on the circumferential road.",
+  "history": [
+   {
+    "year": "1844-1845",
+    "text": "French archives show the French navy surveyed Basilan for 6 months and etched a mark in stone on the Kumalarang banks in Lantawan.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/french-archives-uncover-new-chapter-in-basilan-history-boost-heritage-preservation-efforts/"
+   },
+   {
+    "year": "2026",
+    "text": "In June 2026 the Basilan office of the Bangsamoro heritage commission led a mission to find the French landing site.",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/french-archives-uncover-new-chapter-in-basilan-history-boost-heritage-preservation-efforts/"
+   }
+  ],
+  "conflicts": "The river runs through Lantawan and Isabela City (not BARMM); the bridge point used should be on the Lantawan side but the boundary was not checked.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "punta-matangal",
+  "name": "Punta Matangal",
+  "area": "basilan",
+  "municipality": "Tuburan",
+  "lat": 6.6301,
+  "lon": 122.32237,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/6215584312",
+  "line": "A point on the east coast of Basilan named in travel guides as a surf spot.",
+  "history": [],
+  "conflicts": "No source gives its position; the point is the Sulutan Matangal barangay node in OSM, matched only by name. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "langgas-island",
+  "name": "Langgas Island",
+  "area": "basilan",
+  "municipality": "Maluso",
+  "lat": 6.53725,
+  "lon": 121.75903,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/4257612",
+  "line": "An island off Maluso with a pinkish shore of crushed red coral, a popular local swim.",
+  "history": [],
+  "conflicts": "Matched by name to Langas Island in OSM, about 12 km west of the Maluso centre; not confirmed by a second source. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "tinuse-island",
+  "name": "Tinuse Island",
+  "area": "basilan",
+  "municipality": "Sumisip",
+  "lat": 6.39507,
+  "lon": 122.03907,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/way/68066303",
+  "line": "An island beach 5 minutes by boat from the Sumisip mainland.",
+  "history": [],
+  "conflicts": "Matched only by a similar name to Bihintinusa Island in OSM, about 2.5 km south of the Sumisip centre; not confirmed. No dated history found.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "msu-tawi-tawi",
+  "name": "Mindanao State University Tawi-Tawi College of Technology and Oceanography",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03908,
+  "lon": 119.74437,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/435002436",
+  "line": "The state university campus in Sanga-Sanga, Bongao, an autonomous campus of the MSU system focused on fisheries and the sea.",
+  "history": [
+   {
+    "year": "1964",
+    "text": "It began as an MSU preparatory high school in Bongao.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University%E2%80%93Tawi-Tawi_College_of_Technology_and_Oceanography"
+   },
+   {
+    "year": "1969",
+    "text": "Republic Act No. 6060 of 4 August 1969 set up the Sulu College of Technology and Oceanography as a unit of MSU.",
+    "source": "https://lawphil.net/statutes/repacts/ra1969/ra_6060_1969.html"
+   },
+   {
+    "year": "1982",
+    "text": "Batas Pambansa Blg. 197, approved 16 March 1982, renamed it the Tawi-Tawi College of Technology and Oceanography.",
+    "source": "https://lawphil.net/statutes/bataspam/bp1982/bp_197_1982.html"
+   },
+   {
+    "year": "2008",
+    "text": "MSU Tawi-Tawi took part in developing the nearby Balobok Rock Shelter site with the National Museum.",
+    "source": "https://www.nationalmuseum.gov.ph/2022/06/28/balobok-rockshelter/"
+   }
+  ],
+  "conflicts": "The OSM campus outline is marked as approximate; Wikipedia gives 5.03889,119.74435, about 20 m away.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sanga-sanga-airport",
+  "name": "Sanga-Sanga Airport",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.04947,
+  "lon": 119.74409,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/397038442",
+  "line": "The main airport of Tawi-Tawi (IATA TWT), on Sanga-Sanga Island about 15 minutes from central Bongao.",
+  "history": [
+   {
+    "year": "1945",
+    "text": "American forces took Sanga-Sanga on 2 April 1945; the island was then used by American and Australian forces.",
+    "source": "https://en.wikipedia.org/wiki/Sanga-Sanga"
+   },
+   {
+    "year": "2005",
+    "text": "The runway was lengthened to 1,860 m and widened to 30 m, with US aid and the national, regional and provincial governments.",
+    "source": "https://en.wikipedia.org/wiki/Sanga-Sanga_Airport"
+   },
+   {
+    "year": "2009",
+    "text": "The new runway was inaugurated on 17 August 2009.",
+    "source": "https://en.wikipedia.org/wiki/Sanga-Sanga_Airport"
+   },
+   {
+    "year": "2011",
+    "text": "Its IATA code changed from SGS to TWT at the end of 2011.",
+    "source": "https://en.wikipedia.org/wiki/Sanga-Sanga_Airport"
+   }
+  ],
+  "conflicts": "Wikipedia gives 5.04694,119.74278; the OSM airport area centre is used. Wikipedia says the runway was extended in 2005 but the work was completed in August 2009.",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "sanga-sanga-bridge",
+  "name": "Sanga-Sanga Bridge",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03572,
+  "lon": 119.741764,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1173550806",
+  "line": "The older 56 m concrete road bridge across the narrow channel between Bongao Island and Sanga-Sanga Island, near the airport.",
+  "history": [],
+  "conflicts": "OSM tags it with a start date of 1992, a length of 56 m and reinforced concrete beams; no other source for the date was found. A second, longer link, the Nalil-Sikkiat Bridge, crosses about 1.7 km east.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bud_Bongao_from_Sanga-Sanga_Bridge.jpg"
+  ],
+  "model": null
+ },
+ {
+  "slug": "nalil-sikkiat-bridge",
+  "name": "Nalil-Sikkiat Bridge",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.035778,
+  "lon": 119.757004,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1391495391",
+  "line": "A 541 m bridge across the Bongao Channel between Bongao Island and Sanga-Sanga Island, built with Asian Development Bank help.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "On 23 May 2025 officials found the bridge 96% complete and set its opening for July 2025; it cost 1.08 billion pesos.",
+    "source": "https://gulfnews.com/world/asia/philippines/philippines-island-hopping-just-got-easier-in-tawi-tawi-with-new-bridge-linking-2-islands-1.500139771"
+   }
+  ],
+  "conflicts": "Length: 541 m with approaches (DPWH, Gulf News); the OSM bridge deck is about 376 m. OSM tags a start date of July 2025; no opening report was found. Cost figures differ between reports (1.08 billion for this bridge, 2.14 billion for a 2-bridge contract).",
+  "photos": [],
+  "model": null
+ },
+ {
+  "slug": "bongao-port",
+  "name": "Port of Bongao",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03415,
+  "lon": 119.774,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/relation/13918289",
+  "line": "The main seaport of Tawi-Tawi in downtown Bongao, run by the BARMM Regional Ports Management Authority.",
+  "history": [
+   {
+    "year": "1990s",
+    "text": "The wharves were expanded so they could take more commercial boats from Zamboanga.",
+    "source": "https://tawi-tawi.gov.ph/bongao/"
+   },
+   {
+    "year": "2000s-2010s",
+    "text": "The seaport and airport were expanded and improved again between 2000 and 2020.",
+    "source": "https://tawi-tawi.gov.ph/bongao/"
+   }
+  ],
+  "conflicts": "The point is the centre of the OSM port area; the port lighthouse is at 5.03481,119.77524 (OSM node 6224800953). The provincial site also mentions an old Spanish port in Bongao, without a date or place.",
+  "photos": [
+   "https://commons.wikimedia.org/wiki/File:Bud_Bongao_from_Bongao_Port.jpg"
+  ],
+  "model": null
+ }
+]

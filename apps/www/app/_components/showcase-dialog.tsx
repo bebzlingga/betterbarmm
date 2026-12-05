@@ -28,6 +28,7 @@ import {
 	SquaresFourIcon,
 	TargetIcon,
 	XIcon,
+	MapTrifoldIcon,
 } from '@phosphor-icons/react'
 import { useEffect, useState } from 'react'
 import type { BuiltEntry } from '../built.json/route'
@@ -64,6 +65,7 @@ const ICON: Record<string, Icon> = {
 	'w-preparedness': ShieldWarningIcon,
 	'p-plan': TargetIcon,
 	'w-crafts': SpiralIcon,
+	'p-map': MapTrifoldIcon,
 	'p-data': DatabaseIcon,
 	'p-analytics': ChartLineIcon,
 	'w-directory': AddressBookIcon,

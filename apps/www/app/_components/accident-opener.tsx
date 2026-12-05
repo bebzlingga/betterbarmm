@@ -1,6 +1,6 @@
 import { accidents } from '../_lib/accidents'
 import { PhotoHero } from './photo-hero'
-import { RegionMapCard } from './region-map-card'
+import { RegionMapCard } from '@betterbarmm/editorial/region-map-card'
 
 /* ============================================================
    The way into the map, as the page's header

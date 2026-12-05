@@ -1,0 +1,799 @@
+[
+ {
+  "slug": "dansalan-bato-ali-mosque",
+  "name": "Dansalan Bato Ali Mosque",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99765,
+  "lon": 124.29287,
+  "precision": "exact",
+  "coordSource": "https://www.wikidata.org/wiki/Q97495177",
+  "line": "A mosque in central Marawi, rebuilt after the 2017 siege and run by the Marawi Sultanate League.",
+  "history": [
+   {
+    "year": "1950s",
+    "text": "The first mosque, then called the Bato Ali Mosque, was built.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   },
+   {
+    "year": "1980",
+    "text": "After the first building was burned during the martial law years, a rebuilt mosque was finished.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   },
+   {
+    "year": "2017",
+    "text": "Militants took the mosque during the siege of Marawi; it was left heavily damaged and later judged unsafe.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   },
+   {
+    "year": "2020",
+    "text": "Task Force Bangon Marawi set demolition of the old building to begin on 20 July, to rebuild it with Maranao architects.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   },
+   {
+    "year": "2023",
+    "text": "The new mosque was opened on 17 May.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "kind": "mosque",
+  "model": null
+ },
+ {
+  "slug": "st-marys-cathedral-marawi",
+  "name": "St. Mary's Cathedral (Cathedral of Maria Auxiliadora)",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99697,
+  "lon": 124.29448,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/289070131",
+  "line": "Marawi's 1934 Catholic cathedral, in ruins since the 2017 siege; its seat moved to a temporary cathedral in Baloi.",
+  "history": [
+   {
+    "year": "1934",
+    "text": "The church was built and dedicated to Mary Help of Christians.",
+    "source": "https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral_(Marawi)"
+   },
+   {
+    "year": "2017",
+    "text": "During the siege of Marawi militants seized the cathedral, broke its images and set it on fire.",
+    "source": "https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral_(Marawi)"
+   },
+   {
+    "year": "2017",
+    "text": "The military retook the cathedral on 25 August, and the first Sunday Mass after the fighting was held there on 1 October.",
+    "source": "https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral_(Marawi)"
+   }
+  ],
+  "conflicts": "A 2018 demolition plan was reported (Manila Bulletin); later reports (UCA News, Inquirer) describe it as still in ruins, with rebuilding waiting until Marawi's mosques are rebuilt. Wikipedia says the cathedral was to be demolished as structurally unsound; whether it has been demolished or rebuilt is not confirmed. Wikidata Q34344521 puts it at 7.99700, 124.29452, 5 m from the OSM building.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "bantayog-ng-kalayaan-tawi-tawi",
+  "name": "Bantayog ng Kalayaan sa Tawi-Tawi (Tawi-Tawi Freedom Monument)",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.03008,
+  "lon": 119.77099,
+  "precision": "exact",
+  "coordSource": "https://www.wikidata.org/wiki/Q142065661",
+  "line": "A three-figure monument in Bongao honouring the Sama people's part in the Philippines' fight for freedom.",
+  "history": [
+   {
+    "year": "1998",
+    "text": "The monument was built by the national historical body for the centennial of Philippine independence, designed by National Artist Abdulmari Asia Imao with Samuel K. Tan.",
+    "source": "https://www.wikidata.org/wiki/Q142065560"
+   },
+   {
+    "year": "1998",
+    "text": "Its 3 figures show a Sama fisherman, a Sama guerrilla of the Second World War and an archer.",
+    "source": "https://www.wikidata.org/wiki/Q142065560"
+   },
+   {
+    "year": "2026",
+    "text": "The National Historical Commission of the Philippines installed a historical marker at the monument on 3 November.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "notre-dame-archdiocesan-seminary",
+  "name": "Notre Dame Archdiocesan Seminary (Nuling Seminary)",
+  "area": "maguindanao-del-norte",
+  "municipality": "Sultan Kudarat",
+  "lat": 7.2585,
+  "lon": 124.2772,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/1576954360",
+  "line": "A Catholic seminary in Rebuken, listed among Bangsamoro's cultural properties and marked by the national historical commission.",
+  "history": [
+   {
+    "year": "1960",
+    "text": "Archbishop Gerard Mongeau founded the seminary in Kidapawan; Fr. William McGrath was its first rector.",
+    "source": "https://www.wikidata.org/wiki/Q28937549"
+   },
+   {
+    "year": "1963",
+    "text": "The seminary moved to Rebuken in Sultan Kudarat, and became known as the Nuling Seminary.",
+    "source": "https://www.wikidata.org/wiki/Q28937549"
+   },
+   {
+    "year": "1964",
+    "text": "Rufino Cardinal Santos blessed the seminary.",
+    "source": "https://www.wikidata.org/wiki/Q28937549"
+   },
+   {
+    "year": "2010",
+    "text": "The National Historical Commission of the Philippines unveiled a historical marker on 12 December.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Wikidata places it at 7.25867, 124.27848, about 140 m east of the OSM campus outline; the Wikipedia cultural property list gives 7.25845, 124.277397, matching OSM.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "takumi-butai-memorial-shrine",
+  "name": "Takumi Butai Memorial Shrine",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.202016,
+  "lon": 124.232435,
+  "precision": "near",
+  "coordSource": "https://en.wikivoyage.org/wiki/Cotabato_City",
+  "line": "A small stone memorial to Takumi, a Japanese wartime commander, and the Japanese soldiers who died in Cotabato City.",
+  "history": [
+   {
+    "year": "1940s",
+    "text": "During the Second World War, Takumi was the provincial commander of the Japanese forces in Cotabato City; before he died he asked that some of his ashes be buried there.",
+    "source": "https://www.liquisearch.com/cotabato_city/tourist_attractions"
+   },
+   {
+    "year": "1975",
+    "text": "A plaque on the shrine stone reads 'peace' in Japanese above '1975 15 August, City Kotabato, Takumi Butai'.",
+    "source": "https://laruylaruysinta.blogspot.com/2010/11/takumi-butais-shrine-japanese-hero.html"
+   },
+   {
+    "year": "1975",
+    "text": "The shrine was put up by the Lions Club of Kyoto, Japan, together with the city government of Cotabato.",
+    "source": "https://www.liquisearch.com/cotabato_city/tourist_attractions"
+   }
+  ],
+  "conflicts": "Only Wikivoyage gives a position. A 2010 blog places the shrine in the Varga Compound on San Sebastian Street, at the Cotabato Regional Hospital; the Wikivoyage point is about 90 m from an OSM 'Sebastian Compound' but about 500 m from the hospital pin already on the map. The 1975 date is read from the plaque, not stated as the building year.",
+  "photos": [
+   "https://laruylaruysinta.blogspot.com/2010/11/takumi-butais-shrine-japanese-hero.html"
+  ],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "datu-dizal-cultural-center",
+  "name": "Datu Dizal Cultural Center",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.66212,
+  "lon": 122.13551,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/269498492",
+  "line": "Lamitan's multipurpose hall, home of the Lami-Lamihan Festival and set up to house the city's Yakan weaving industry.",
+  "history": [
+   {
+    "year": "2013",
+    "text": "A 2013 report said the city government had set up the centre to house the Yakan weaving industry, Lamitan's One Town, One Product.",
+    "source": "https://www.pinasmuna.com/2013/08/yakan-weaving-in-lamitan-yakan-homeland.html"
+   },
+   {
+    "year": "2020s",
+    "text": "The city lists it as a multipurpose centre built in memory of Jose C. Pamaran (Datu Dizal), hosting the Lami-Lamihan Festival, seminars and graduations.",
+    "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   }
+  ],
+  "conflicts": "The city page puts it in Barangay Matibay; the OSM outline falls in Barangay Malakas in the PSA boundaries used here. No construction date found. Whether weaving still happens there is unconfirmed.",
+  "photos": [],
+  "kind": "craft",
+  "model": null
+ },
+ {
+  "slug": "lamitan-city-museum",
+  "name": "Lamitan City Museum (Wee Siu Tuy Memorial Hall)",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.65902,
+  "lon": 122.13667,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/663247391",
+  "line": "Lamitan's library and museum of local history and Yakan culture, beside the Datu Kalun park downtown.",
+  "history": [
+   {
+    "year": "1989",
+    "text": "The library-museum was built with funds from Lepeng Wee, and keeps historical and cultural objects and a public library.",
+    "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   }
+  ],
+  "conflicts": "The city page puts it in Barangay Malinis; the OSM outline falls in Barangay Matatag in the PSA boundaries used here.",
+  "photos": [],
+  "kind": "museum",
+  "model": null
+ },
+ {
+  "slug": "st-peter-church-lamitan",
+  "name": "St. Peter's Church, Lamitan",
+  "area": "basilan",
+  "municipality": "Lamitan",
+  "lat": 6.66067,
+  "lon": 122.14194,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/269496872",
+  "line": "The oldest Catholic church in Lamitan, with a grotto, renovated after the 2001 siege of the city.",
+  "history": [
+   {
+    "year": "18th century",
+    "text": "The church was set up by the Pamaran clan, which makes it the oldest Catholic church in the city.",
+    "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   },
+   {
+    "year": "2001",
+    "text": "On 2 June the Abu Sayyaf group entered Lamitan with hostages and took over the St. Peter's Church compound and a nearby hospital.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Lamitan"
+   },
+   {
+    "year": "2001",
+    "text": "After nightfall the group escaped the army cordon with hostages; the church was later renovated.",
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Lamitan"
+   }
+  ],
+  "conflicts": "The city page puts the church in Barangay Maganda; the OSM outline falls in Barangay Matibay in the PSA boundaries used here.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "malamawi-island",
+  "name": "Malamawi Island",
+  "area": "basilan",
+  "municipality": "Isabela City (Region IX, outside BARMM)",
+  "lat": 6.73213,
+  "lon": 121.9613,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/9223031",
+  "line": "The island across the narrow channel from Isabela City, with a white-sand beach a short boat ride away.",
+  "history": [
+   {
+    "year": "1845",
+    "text": "Spanish fortifications were built at Isabela because Malamawi Island shielded the channel from direct attack by sea.",
+    "source": "https://en.wikipedia.org/wiki/Isabela,_Basilan"
+   },
+   {
+    "year": "American period",
+    "text": "The first Filipino-owned plantation on Basilan was set up on Malamawi by Juan S. Alano.",
+    "source": "https://en.wikipedia.org/wiki/Isabela,_Basilan"
+   },
+   {
+    "year": "1945",
+    "text": "Allied forces retook Malamawi along with Basilan, meeting little Japanese resistance; the operation was complete by early April.",
+    "source": "https://en.wikipedia.org/wiki/Isabela,_Basilan"
+   }
+  ],
+  "conflicts": "Malamawi belongs to Isabela City, which is not part of BARMM; it is included only because the travel guide lists it. Drop it if the map keeps to the region. Wikidata item Q31826853.",
+  "photos": [],
+  "kind": "island",
+  "model": null
+ },
+ {
+  "slug": "baguan-island",
+  "name": "Baguan Island",
+  "area": "tawi-tawi",
+  "municipality": "Turtle Islands",
+  "lat": 6.1036,
+  "lon": 118.44728,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/43755340",
+  "line": "An uninhabited forested volcanic islet, the main green sea turtle nesting beach of the Turtle Islands Wildlife Sanctuary.",
+  "history": [
+   {
+    "year": "1930",
+    "text": "A treaty between the United States and the United Kingdom listed Banguan among the Turtle Islands belonging to the Philippine archipelago.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+   },
+   {
+    "year": "1996",
+    "text": "The Philippines and Malaysia declared the islands the Turtle Islands Heritage Protected Area to protect green sea turtle nesting grounds.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands_Wildlife_Sanctuary"
+   },
+   {
+    "year": "2018",
+    "text": "The sanctuary was made a protected area under Republic Act No. 11038, the Expanded NIPAS Act, in July.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands_Wildlife_Sanctuary"
+   }
+  ],
+  "conflicts": "Wikipedia gives its area as 29.1 ha and says it holds about 63% of all turtle nestings in the sanctuary; visits need clearance from the protected-area office. Wikidata Q31475780.",
+  "photos": [],
+  "kind": "island",
+  "model": null
+ },
+ {
+  "slug": "lihiman-island",
+  "name": "Lihiman Island",
+  "area": "tawi-tawi",
+  "municipality": "Turtle Islands",
+  "lat": 6.23195,
+  "lon": 118.06931,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/43755338",
+  "line": "An inhabited mud-and-coral island of the Turtle Islands with active mud volcanoes, one with a 20 m crater.",
+  "history": [
+   {
+    "year": "1930",
+    "text": "A treaty between the United States and the United Kingdom listed Lihiman among the Turtle Islands belonging to the Philippine archipelago.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+   },
+   {
+    "year": "1947",
+    "text": "The British North Borneo government handed Lihiman and other Turtle Islands to the Philippines on 16 October.",
+    "source": "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+   }
+  ],
+  "conflicts": "Wikipedia says mud volcanoes in the Philippines are known only on the Turtle Islands, and Lihiman's are the most violent. Wikidata Q31826188.",
+  "photos": [],
+  "kind": "island",
+  "model": null
+ },
+ {
+  "slug": "simunul-island",
+  "name": "Simunul Island",
+  "area": "tawi-tawi",
+  "municipality": "Simunul",
+  "lat": 4.88932,
+  "lon": 119.82203,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/7590843",
+  "line": "A low Sama island south of Bongao where Islam is said to have first reached the Philippines; it has six beaches.",
+  "history": [
+   {
+    "year": "14th century",
+    "text": "Muslim missionaries from Arabia reached the Bongao area and built the first mosque in the Philippines, on Simunul.",
+    "source": "https://en.wikipedia.org/wiki/Bongao"
+   },
+   {
+    "year": "1380",
+    "text": "The Sheikh Karimul Makhdum Mosque was founded at Tubig Indangan on the island.",
+    "source": "https://simunul.gov.ph/tourism/"
+   }
+  ],
+  "conflicts": "The 1380 date is the municipality's; Wikipedia says only 14th century.",
+  "photos": [],
+  "kind": "island",
+  "model": null
+ },
+ {
+  "slug": "batu-batu-old-capital",
+  "name": "Batu-Batu (Bato-Bato), the old provincial capital",
+  "area": "tawi-tawi",
+  "municipality": "Panglima Sugala",
+  "lat": 5.07365,
+  "lon": 119.88596,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/4893076709",
+  "line": "A seaside village in a deep-water cove on Tawi-Tawi Island, the provincial capital until 1979, with a lighthouse and fish port.",
+  "history": [
+   {
+    "year": "before 1979",
+    "text": "Batu-Batu, in a deep cove where Philippine Navy ships could anchor, was the capital of Tawi-Tawi province.",
+    "source": "https://en.wikipedia.org/wiki/Bongao"
+   },
+   {
+    "year": "1970s",
+    "text": "During the MNLF armed rebellion, the government feared the capital at Batu-Batu could be overrun and decided to move it to Bongao.",
+    "source": "https://en.wikipedia.org/wiki/Bongao"
+   },
+   {
+    "year": "1979",
+    "text": "The provincial capital moved from Batu-Batu to Bongao in 1979.",
+    "source": "https://en.wikipedia.org/wiki/Panglima_Sugala"
+   },
+   {
+    "year": "1991",
+    "text": "The municipality was renamed from Balimbing to Panglima Sugala under Muslim Mindanao Autonomy Act No. 7.",
+    "source": "https://en.wikipedia.org/wiki/Panglima_Sugala"
+   }
+  ],
+  "conflicts": "The provincial government's Bongao page says the capital moved in the early 1970s; Wikipedia's Panglima Sugala article says 1979 (used here). Bato-Bato Lighthouse is in OSM at 5.06930, 119.88405 (node 7076565728). The Saturday barter market already on the map (adlaw-pagtabuh-tabuh) is about 400 m away.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "mother-kalanganan-brassware",
+  "name": "Brassmiths of Mother Kalanganan",
+  "area": "cotabato-city",
+  "municipality": "Cotabato City",
+  "lat": 7.25006,
+  "lon": 124.20634,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/node/6085685409",
+  "line": "A barangay of Cotabato City where Maguindanaon brassware is still cast by the lost-wax method.",
+  "history": [
+   {
+    "year": "2025",
+    "text": "The regional heritage commission's book BARMM Pusaka described brass casting in Barangay Mother Kalanganan as a long-standing Maguindanaon tradition with only a few skilled craftsmen left.",
+    "source": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=21"
+   },
+   {
+    "year": "2025",
+    "text": "Artisans carve designs in wax, coat the wax in clay, then pour molten brass into the mould.",
+    "source": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf#page=21"
+   }
+  ],
+  "conflicts": "Only the barangay is known, not a workshop. The point is the OSM village node for Kalanganan (Kalanganan Mother), which sits inside the 16 km2 PSA barangay outline.",
+  "photos": [],
+  "kind": "craft",
+  "model": null
+ },
+ {
+  "slug": "mamasapano-clash-site",
+  "name": "Mamasapano encounter site, Tukanalipao",
+  "area": "maguindanao-del-sur",
+  "municipality": "Mamasapano",
+  "lat": 6.924885,
+  "lon": 124.520466,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/3342624144",
+  "line": "The riverside field in Barangay Tukanalipao where the January 2015 Mamasapano clash took place; a peace bridge now crosses there.",
+  "history": [
+   {
+    "year": "2015",
+    "text": "On 25 January a Special Action Force police operation to capture Zulkifli Abdhir led to a clash in Tukanalipao that left 44 SAF, 18 MILF and 5 BIFF members dead.",
+    "source": "https://en.wikipedia.org/wiki/Mamasapano_clash"
+   },
+   {
+    "year": "2015",
+    "text": "One fact-finding report said at least 7 civilians were also killed.",
+    "source": "https://en.wikipedia.org/wiki/Mamasapano_clash"
+   },
+   {
+    "year": "2015",
+    "text": "To mend relations with villagers, the government began building the 'Bridge of Peace' over the river by the field where the policemen died.",
+    "source": "https://en.wikipedia.org/wiki/Mamasapano_clash"
+   },
+   {
+    "year": "2017",
+    "text": "President Rodrigo Duterte declared 25 January a yearly National Day of Remembrance for the SAF 44.",
+    "source": "https://en.wikipedia.org/wiki/Mamasapano_clash"
+   }
+  ],
+  "conflicts": "OSM node (tagged in 2015 as the confirmed encounter site) and Wikidata Q18916791 (6.92489, 124.52) agree to within 50 m; the bridge itself is not mapped in OSM.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "camp-salipada-pendatun",
+  "name": "Camp Brigadier General Salipada K. Pendatun",
+  "area": "maguindanao-del-norte",
+  "municipality": "Parang",
+  "lat": 7.38543,
+  "lon": 124.25708,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/1101040466",
+  "line": "The former Camp Parang, a listed cultural property with a monument and markers to the guerrilla leader Salipada K. Pendatun.",
+  "history": [
+   {
+    "year": "1940s",
+    "text": "The marker says Pendatun, with Datu Udtog Matalam, founded a guerrilla force against the Japanese in Cotabato during the Second World War.",
+    "source": "https://www.wikidata.org/wiki/Q28942505"
+   },
+   {
+    "year": "1992",
+    "text": "The national historical body marked the camp on 29 January, noting it was formerly Camp Parang and renamed for Salipada K. Pendatun.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   },
+   {
+    "year": "2014",
+    "text": "The National Historical Commission unveiled a Pendatun monument and marker at the camp on 2 April.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Wikidata Q28942488 puts the camp at 7.384471, 124.257088, about 100 m from the OSM outline centre. OSM maps the PNP Police Regional Office of BARMM inside the camp, so entry is likely restricted.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "tampat-rocks-bud-bongao",
+  "name": "Tampat Rocks",
+  "area": "tawi-tawi",
+  "municipality": "Bongao",
+  "lat": 5.01819,
+  "lon": 119.74561,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/497109771",
+  "line": "Sacred rocks near the top of Bud Bongao, held to cover the graves of two early Muslim preachers.",
+  "history": [
+   {
+    "year": "before Islam",
+    "text": "The site was already held sacred before Islam arrived.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bongao"
+   },
+   {
+    "year": "1380",
+    "text": "Karim ul-Makhdum brought Islam to the Philippines; two preachers said to be his direct followers are believed buried under the Tampat Rocks.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bongao"
+   },
+   {
+    "year": "2017",
+    "text": "The rocks lie inside the 250 ha Bongao Peak Eco-Tourism Park, opened on 3 July.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Bongao"
+   }
+  ],
+  "conflicts": "OSM maps two 'Tampat Rock' outlines about 120 m apart (ways 497109771 at 304 m and 497109772, 5.01812, 119.74670); the point is the first. The burials are tradition, not confirmed by archaeology. About 235 m from the Bud Bongao pin.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "nalapaan-space-for-peace",
+  "name": "Nalapaan, the Space for Peace",
+  "area": "special-geographic-area",
+  "municipality": "Malidegao",
+  "lat": 7.11015,
+  "lon": 124.62384,
+  "precision": "area",
+  "coordSource": "https://www.openstreetmap.org/relation/21765379",
+  "line": "A highway barangay of Muslim, Christian and Indigenous families that declared itself a Space for Peace in 2001.",
+  "history": [
+   {
+    "year": "1997",
+    "text": "In June fighting between the army and the MILF reached Nalapaan, and residents fled to the local high school.",
+    "source": "https://www.cdacollaborative.org/wp-content/uploads/2016/01/Peace-Zones-of-Mindanao-Philippines-Civil-Society-Efforts-to-End-Violence.pdf"
+   },
+   {
+    "year": "2000",
+    "text": "On 2 May the barangay was again caught in fighting; residents went to evacuation centres and returned on 29 July.",
+    "source": "https://www.cdacollaborative.org/wp-content/uploads/2016/01/Peace-Zones-of-Mindanao-Philippines-Civil-Society-Efforts-to-End-Violence.pdf"
+   },
+   {
+    "year": "2001",
+    "text": "On 1 February Nalapaan was declared a Space for Peace, after talks with the army, the MILF and municipal officials led by the Pikit parish.",
+    "source": "https://www.cdacollaborative.org/wp-content/uploads/2016/01/Peace-Zones-of-Mindanao-Philippines-Civil-Society-Efforts-to-End-Violence.pdf"
+   }
+  ],
+  "conflicts": "This is a whole barangay (about 3 km2), not a single site; the point is the centre of the OSM barangay outline. In 2004 the barangay belonged to Pikit, Cotabato; it is now part of Malidegao in the Special Geographic Area.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "great-bakkungaan-island",
+  "name": "Great Bakkungaan Island",
+  "area": "tawi-tawi",
+  "municipality": "Turtle Islands",
+  "lat": 6.18708,
+  "lon": 118.11952,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/43755337",
+  "line": "A small Turtle Islands island with a quietly flowing mud volcano, the Philippine land closest to Malaysia.",
+  "history": [
+   {
+    "year": "1930",
+    "text": "A US–UK border treaty drew the international line between Great Bakkungaan and Little Bakkungaan, less than 2 km apart.",
+    "source": "https://en.wikipedia.org/wiki/Great_Bakkungaan_Island"
+   },
+   {
+    "year": "1947",
+    "text": "The Philippines took over the island's administration from British North Borneo on 16 October.",
+    "source": "https://en.wikipedia.org/wiki/Great_Bakkungaan_Island"
+   },
+   {
+    "year": "1999",
+    "text": "The island became part of the Turtle Islands Wildlife Sanctuary, set up on 12 August by Presidential Proclamation 171.",
+    "source": "https://en.wikipedia.org/wiki/Great_Bakkungaan_Island"
+   }
+  ],
+  "conflicts": "Wikidata Q29026405 gives 6.187, 118.12 (3-decimal precision), matching OSM. The mud volcano in the line is from the Turtle Islands article, not this island's article.",
+  "photos": [],
+  "kind": "island",
+  "model": null
+ },
+ {
+  "slug": "dansalan-college",
+  "name": "Dansalan College",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99638,
+  "lon": 124.29738,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/547712483",
+  "line": "A Protestant college in Marawi founded by the literacy missionary Frank Laubach, burned and occupied during the 2017 siege.",
+  "history": [
+   {
+    "year": "1950",
+    "text": "Missionary Frank Laubach founded the college.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_College"
+   },
+   {
+    "year": "2017",
+    "text": "On 23 May its main building, Laubach Hall, was reportedly set on fire by Maute group militants, whose snipers then occupied the college.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_College"
+   },
+   {
+    "year": "2017",
+    "text": "Government forces announced on 4 July that the college had been secured.",
+    "source": "https://en.wikipedia.org/wiki/Dansalan_College"
+   }
+  ],
+  "conflicts": "Wikidata Q39054105 gives 7.99633, 124.29734, matching the OSM campus outline.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "cotabato-sanitarium",
+  "name": "Cotabato Sanitarium and General Hospital",
+  "area": "maguindanao-del-norte",
+  "municipality": "Sultan Kudarat",
+  "lat": 7.23581,
+  "lon": 124.26926,
+  "precision": "exact",
+  "coordSource": "https://www.openstreetmap.org/way/643557962",
+  "line": "A government hospital in Barangay Ungap that began in 1936 as a leprosy sanitarium.",
+  "history": [
+   {
+    "year": "1936",
+    "text": "The Cotabato Sanitarium was set up to care for people with leprosy.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_Sanitarium_and_General_Hospital"
+   },
+   {
+    "year": "1960s",
+    "text": "About three decades later it was turned into a public hospital.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_Sanitarium_and_General_Hospital"
+   },
+   {
+    "year": "2022",
+    "text": "Republic Act No. 11715 made it a general hospital with 250 beds and gave it its current name.",
+    "source": "https://en.wikipedia.org/wiki/Cotabato_Sanitarium_and_General_Hospital"
+   }
+  ],
+  "conflicts": "Wikidata Q118868567 gives 7.23589, 124.26917, within 15 m of the OSM outline. A working hospital, not a visitor site. Wikipedia places it in Barangay Ungap; the OSM outline falls in Barangay Salimbao in the PSA boundaries used here.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "fuerte-reina-regente",
+  "name": "Fuerte de Reina Regente (Spanish fort site)",
+  "area": "maguindanao-del-sur",
+  "municipality": "Datu Piang",
+  "lat": 7.02083,
+  "lon": 124.51222,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q16624758",
+  "line": "The site of a Spanish fort at Tinungkup on the Rio Grande de Mindanao, which gave Barangay Reina Regente its name.",
+  "history": [
+   {
+    "year": "19th century",
+    "text": "The fort stood on the left bank of the Rio Grande de Mindanao, 36 nautical miles from Cotabato, and was a military command under a Spanish army captain.",
+    "source": "https://es.wikipedia.org/wiki/Fuerte_de_Reina_Regente"
+   },
+   {
+    "year": "1887",
+    "text": "Buayan signed a capitulation treaty with Spain on 10 March, becoming a Spanish vassal; Spain set up forts in its land, among them Fort Reina Regente at Tinungkup.",
+    "source": "https://en.wikipedia.org/wiki/Sultanate_of_Buayan"
+   },
+   {
+    "year": "today",
+    "text": "Reina Regente is one of the barangays of Datu Piang.",
+    "source": "https://es.wikipedia.org/wiki/Fuerte_de_Reina_Regente"
+   }
+  ],
+  "conflicts": "The position comes only from Wikidata (5-decimal precision); OSM maps nothing at the spot. Whether any remains of the fort survive is not confirmed.",
+  "photos": [],
+  "kind": "heritage",
+  "model": null
+ },
+ {
+  "slug": "jamiatu-muslim-mindanao",
+  "name": "Jamiatu Muslim Mindanao and its masjid",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.01203,
+  "lon": 124.2852,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/way/497997050",
+  "line": "One of the oldest and largest madrasa schools in the Philippines, with a campus mosque at Darussalam, Matampay.",
+  "history": [
+   {
+    "year": "1956",
+    "text": "Sheikh Ahmad Bashir founded the school with backing from the Agama Islam Society, first as a madrasa of 7 classrooms with 150 pupils in Dansalan.",
+    "source": "https://en.wikipedia.org/wiki/Jamiatu_Muslim_Mindanao"
+   },
+   {
+    "year": "1972",
+    "text": "The secondary school moved to its present main campus at Darussalam, Matampay, on land excluded from the military reservation.",
+    "source": "https://en.wikipedia.org/wiki/Jamiatu_Muslim_Mindanao"
+   },
+   {
+    "year": "1987",
+    "text": "The school took the name Jamiatu Muslim Mindanao and opened an English department.",
+    "source": "https://en.wikipedia.org/wiki/Jamiatu_Muslim_Mindanao"
+   }
+  ],
+  "conflicts": "The point is the campus mosque, 'JMM Matampay Masjid' in OSM; Wikidata Q6146485 puts the school at 8.01154, 124.28488, about 65 m away.",
+  "photos": [],
+  "kind": "mosque",
+  "model": null
+ },
+ {
+  "slug": "msu-dimaporo-gymnasium",
+  "name": "Dimaporo Gymnasium, Mindanao State University",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 7.99493,
+  "lon": 124.25687,
+  "precision": "near",
+  "coordSource": "https://www.openstreetmap.org/node/13897975807",
+  "line": "The MSU campus gymnasium, used for Sunday Mass, where a bomb killed 4 people in December 2023.",
+  "history": [
+   {
+    "year": "2023",
+    "text": "The campus chapel was too small for Sunday Mass, so Catholic Masses were held in the gymnasium.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University_bombing"
+   },
+   {
+    "year": "2023",
+    "text": "On 3 December a bomb exploded during Mass, killing 2 professors and 2 students and injuring at least 50 people.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University_bombing"
+   },
+   {
+    "year": "2023",
+    "text": "Classes at the university were suspended from 4 December and students were sent home.",
+    "source": "https://en.wikipedia.org/wiki/Mindanao_State_University_bombing"
+   }
+  ],
+  "conflicts": "Wikidata Q123684783 (the bombing) gives 7.99472, 124.25689, about 25 m from the OSM node. Inside the MSU main campus already on the map.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "mapun-magellan-elcano-marker",
+  "name": "Cagayan (Mapun) Magellan–Elcano expedition marker",
+  "area": "tawi-tawi",
+  "municipality": "Mapun",
+  "lat": 6.98938,
+  "lon": 118.43646,
+  "precision": "near",
+  "coordSource": "https://www.wikidata.org/wiki/Q108434545",
+  "line": "A national historical marker at Isla Keana, Barangay Iruk-Iruk, recalling the Magellan–Elcano expedition's 1521 stop at Mapun.",
+  "history": [
+   {
+    "year": "1521",
+    "text": "In May the expedition rested at Cagayan, now Mapun, while crossing the Sulu Sea to look for the Maluku spice islands.",
+    "source": "https://www.wikidata.org/wiki/Q108434545"
+   },
+   {
+    "year": "1521",
+    "text": "The marker says the expedition described the people as Muslims and brave fighters, who advised them to go to Palawan to trade.",
+    "source": "https://www.wikidata.org/wiki/Q108434545"
+   },
+   {
+    "year": "2021",
+    "text": "The marker was unveiled for the 500th anniversary of the first trip around the world.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "Wikipedia's marker list gives the unveiling as 6 September 2021; Wikidata gives 7 September 2021. Only Wikidata gives a position; OSM maps nothing at the spot. About 4.5 km west of the Mapun pin already on the map.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ }
+]

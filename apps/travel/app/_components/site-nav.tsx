@@ -118,6 +118,9 @@ export function SiteNav() {
 
 	const isGuideActive = guide.some((item) => pathname.startsWith(item.href))
 
+	// the map inside betterbarmm.com's dialog stands alone
+	if (pathname === '/map/embed') return null
+
 	return (
 		<>
 			{/* The estate's strip, above the workspace's own bar. Not sticky:
@@ -210,6 +213,10 @@ export function SiteNav() {
 								</>
 							)}
 						</Menu>
+						{/* a plain link: a hash set by <Link> fires no hashchange, and the map dialog listens for one */}
+						<a href='#map' className='nav-item'>
+							Map
+						</a>
 						<Link href='/calendar' data-active={pathname === '/calendar'} className='nav-item'>
 							Calendar
 						</Link>
@@ -308,6 +315,9 @@ export function SiteNav() {
 										Travel guide: {area.name}
 									</Link>
 								))}
+								<a href='#map' onClick={closeMenu} className='border-b border-[var(--rule-soft)] py-2.5 font-semibold text-[var(--ink)]'>
+									Map
+								</a>
 								<Link href='/calendar' onClick={closeMenu} className='border-b border-[var(--rule-soft)] py-2.5 font-semibold text-[var(--ink)]'>
 									Calendar
 								</Link>

@@ -6,13 +6,15 @@
 	"exports": {
 		".": "./src/index.ts",
 		"./styles.css": "./src/styles.css",
-		"./csv": "./src/csv.ts"
+		"./csv": "./src/csv.ts",
+		"./region-map-card": "./src/region-map-card.tsx"
 	},
 	"peerDependencies": {
 		"motion": "^13.1.1",
 		"react": "^19.0.0"
 	},
 	"dependencies": {
+		"@betterbarmm/lgu-data": "workspace:*",
 		"@phosphor-icons/react": "^2.1.10",
 		"react-loading-skeleton": "^3.5.0"
 	}
