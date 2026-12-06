@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-05T21:21:50.996Z",
+ "generatedAt": "2026-12-06T01:21:33.699Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -402,8 +402,6 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Malaya: Malaya: HTTP 403",
-  "Google News: Google News: HTTP 429",
-  "Google News: Google News: HTTP 429"
+  "Malaya: Malaya: HTTP 403"
  ]
 }
