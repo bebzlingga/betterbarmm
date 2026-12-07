@@ -5,6 +5,8 @@ rest. load() hands a script the whole record as one dict, and save() splits it a
 
     python3 -I datasets/news/scripts/store.py               # the self-check
     python3 -I datasets/news/scripts/store.py add <folder>  # bring in what a copy of datasets/news has and this has not
+
+The national pages (national.json, a rolling week of what is not about the region) are fetch_news.ts's own file.
 """
 import json, os, sys
 from datetime import datetime, timedelta, timezone
@@ -92,6 +94,9 @@ if __name__ == '__main__' and sys.argv[1:2] == ['add']:
     data = load()
     before = len(data['items'])
     add(data, load(sys.argv[2])); save(data)
+    # The national pages are the fetch's alone (no editor strikes them): the newest fetch's copy stands.
+    fetched = os.path.join(sys.argv[2], 'national.json')
+    if os.path.exists(fetched): _write(os.path.join(ROOT, 'national.json'), open(fetched).read())
     print(f"{len(data['items']) - before} new stories")
 elif __name__ == '__main__':
     # Self-check: what load() reads, save() writes back unchanged, and every story sits in its own week's file.

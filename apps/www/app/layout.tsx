@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { BangsamoroMapDialog } from './_components/bangsamoro-map-dialog'
+import { NewsDialog } from './_components/news-dialog'
 import { BrainDialog } from './_components/brain-dialog'
 import { ShowcaseDialog } from './_components/showcase-dialog'
 import { DM_Sans, Outfit } from 'next/font/google'
@@ -136,6 +137,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <BrainDialog />
         <ShowcaseDialog />
         <BangsamoroMapDialog />
+        <NewsDialog />
       </body>
     </html>
   )

@@ -104,8 +104,10 @@ for (const page of FACEBOOK_PAGES) {
 }
 // Inquirer's own feeds stamp Manila's clock as UTC ("15:24 +0000" for 3:24 pm in Manila), which put its stories
 // eight hours late, some after the fetch itself. Its stories through Google News carry Google's dates, which are right.
+// Cebu Daily News, on Inquirer's servers, does the same.
+const INQUIRER = new Set(NEWS_FEEDS.filter((f) => f.url.includes('inquirer.net')).map((f) => f.name))
 for (const item of read)
-	if (item.feed.startsWith('Inquirer') && item.published_at) item.published_at = new Date(new Date(item.published_at).getTime() - 8 * 3600_000).toISOString()
+	if (INQUIRER.has(item.feed) && item.published_at) item.published_at = new Date(new Date(item.published_at).getTime() - 8 * 3600_000).toISOString()
 
 // Manila's day, so a story posted at 1 am on Monday is Monday's.
 const day = (iso: string | null) => (iso ? manila(new Date(iso)).toISOString().slice(0, 10) : null)
@@ -115,7 +117,33 @@ const haveUrls = new Set([...data.items, ...struck].flatMap((i) => [i.url, i.via
 const haveTitles = new Set([...data.items, ...struck].map((i) => key(i.title)))
 let added = 0
 let ruledOut = 0
+// The national pages (user decision, 7 December 2026: "Bangsamoro first, then national"): what the outlets' own feeds
+// carry that is not about the region, kept a rolling week in national.json. Unlike the Bangsamoro's news it is not
+// archived: it is the day's paper around the region's, not a record.
+// ponytail: a week of national stories only, no archive; keep weeks of it like weeks/ if anyone asks for past national news.
+const NATIONAL = new URL('../national.json', import.meta.url)
+type National = { generatedAt: string; note: string; items: (Item & { section: string })[] }
+const national: National = (await Bun.file(NATIONAL).exists()) ? await Bun.file(NATIONAL).json() : { generatedAt: '', note: '', items: [] }
+const nationalHave = new Set(national.items.flatMap((i) => [i.url, key(i.title)]))
+const nationalBefore = new Set(national.items.map((i) => i.url))
 for (const item of read) {
+	if (!item.section) continue
+	if (!item.published_at || nationalHave.has(item.url) || nationalHave.has(key(item.title))) continue
+	nationalHave.add(item.url)
+	nationalHave.add(key(item.title))
+	national.items.push(item as National['items'][number])
+}
+const nationalNewest = Math.max(...national.items.map((i) => Date.parse(i.published_at!)))
+national.items = national.items
+	.filter((i) => Date.parse(i.published_at!) > nationalNewest - 7 * 86_400_000 && Date.parse(i.published_at!) <= Date.now() + 3600_000)
+	.sort((a, b) => b.published_at!.localeCompare(a.published_at!))
+const nationalAdded = national.items.filter((i) => !nationalBefore.has(i.url)).length
+national.generatedAt = new Date().toISOString()
+national.note = 'The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.'
+await Bun.write(NATIONAL, JSON.stringify(national, null, 1) + '\n')
+
+for (const item of read) {
+	if (item.section) continue
 	const d = day(item.published_at)
 	if (!d || d < since) continue
 	if (haveUrls.has(item.url) || haveTitles.has(key(item.title))) continue
@@ -134,4 +162,5 @@ data.items.sort((a, b) => (b.published_at ?? '').localeCompare(a.published_at ??
 data.generatedAt = new Date().toISOString()
 data.feedErrors = errors
 await save(data)
+console.log(`national: ${nationalAdded} new, ${national.items.length} in the past week`)
 console.log(`news: ${added} new of ${read.length} read, ${ruledOut} struck by the rules, since ${since}; ${data.items.length} in all${errors.length ? `\n  feed errors: ${errors.join(' | ')}` : ''}`)

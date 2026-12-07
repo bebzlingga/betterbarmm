@@ -180,7 +180,7 @@ export function brain() {
 		{ id: 's-dti', label: 'DTI', kind: 'source', note: 'Town profiles in the competitiveness index, including official emails.' },
 		{ id: 's-bio', label: 'Bangsamoro Information Office', kind: 'source', note: 'News releases: often the newest dated record of who holds a post.' },
 		{ id: 's-ministries', label: 'Ministry & town sites', kind: 'source', note: 'Officials lists, hotlines and Citizen’s Charters.' },
-		{ id: 's-news', label: 'News outlets', kind: 'source', note: 'For incidents, which no office keeps a register of.' },
+		{ id: 's-news', label: 'News outlets', kind: 'source', note: 'Some 50 Philippine and international outlets’ own feeds, the list drawn in part from biasd.news: the Latest news, the region’s by desk and the nation’s by section, and the incidents, which no office keeps a register of.' },
 		{ id: 's-bcpch', label: 'BCPCH', kind: 'source', note: 'The Bangsamoro Commission for the Preservation of Cultural Heritage: its Pusaka registry of crafts and makers, and heritage site validations.' },
 		{ id: 's-mtit', label: 'MTIT', kind: 'source', note: 'The Ministry of Trade, Investments and Tourism: tourism sites, travel fairs and the regional photo competition.' },
 		{ id: 's-mfbm', label: 'MFBM', kind: 'source', note: 'The Ministry of Finance, and Budget and Management, which prepares the budget Parliament enacts.' },

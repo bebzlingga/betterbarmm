@@ -25,9 +25,16 @@ export type FetchedItem = {
 	image?: string | null
 	/** Why the rules strike it, where they do (`offTopic`). */
 	reason?: string
+	/** A story not about the region, from an outlet's own feed: the national paper's section it goes to. */
+	section?: Section
 }
 
-type Feed = { name: string; url: string; source?: string; regional?: boolean }
+/** The national pages of the news, after the Bangsamoro's own (user decision, 7 December 2026: "Bangsamoro first, then national"). */
+export const SECTIONS = ['Nation', 'Business', 'World', 'Sports', 'Regions'] as const
+export type Section = (typeof SECTIONS)[number]
+
+/** `section`: an outlet's own feed, whose stories that are not about the region go to that section of the national pages. */
+type Feed = { name: string; url: string; source?: string; regional?: boolean; section?: Section }
 
 const google = (query: string, edition: 'PH' | 'US' = 'PH') =>
 	`https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=en-${edition}&gl=${edition}&ceid=${edition}:en`
@@ -43,22 +50,55 @@ export const NEWS_FEEDS: Feed[] = [
 	// The region's own offices: everything they post is about the region.
 	{ name: 'Bangsamoro Government', url: 'https://bangsamoro.gov.ph/feed/', source: 'Bangsamoro Government', regional: true },
 	{ name: 'Bangsamoro Parliament', url: 'https://parliament.bangsamoro.gov.ph/feed/', source: 'Bangsamoro Parliament', regional: true },
-	// Philippine outlets with feeds of their own.
-	{ name: 'Rappler', url: 'https://www.rappler.com/feed/', source: 'Rappler' },
-	{ name: 'Inquirer', url: 'https://newsinfo.inquirer.net/feed', source: 'Inquirer' },
-	{ name: 'Inquirer Regions', url: 'https://newsinfo.inquirer.net/category/inquirer-headlines/regions/feed', source: 'Inquirer' },
-	{ name: 'Philstar', url: 'https://www.philstar.com/rss/nation', source: 'Philstar' },
-	{ name: 'Philstar Headlines', url: 'https://www.philstar.com/rss/headlines', source: 'Philstar' },
-	{ name: 'GMA Regions', url: 'https://data.gmanetwork.com/gno/rss/news/regions/feed.xml', source: 'GMA News' },
-	{ name: 'Manila Times', url: 'https://www.manilatimes.net/news/regions/feed', source: 'The Manila Times' },
-	{ name: 'BusinessWorld', url: 'https://www.bworldonline.com/feed/', source: 'BusinessWorld' },
-	{ name: 'Malaya', url: 'https://malaya.com.ph/feed/', source: 'Malaya Business Insight' },
+	// Philippine outlets with feeds of their own. Each feeds the Bangsamoro's pages with what is about the region and
+	// its national section with the rest.
+	{ name: 'Rappler', url: 'https://www.rappler.com/feed/', source: 'Rappler', section: 'Nation' },
+	{ name: 'Rappler Business', url: 'https://www.rappler.com/business/feed/', source: 'Rappler', section: 'Business' },
+	{ name: 'Rappler World', url: 'https://www.rappler.com/world/feed/', source: 'Rappler', section: 'World' },
+	{ name: 'Rappler Sports', url: 'https://www.rappler.com/sports/feed/', source: 'Rappler', section: 'Sports' },
+	{ name: 'Inquirer', url: 'https://newsinfo.inquirer.net/feed', source: 'Inquirer', section: 'Nation' },
+	{ name: 'Inquirer Regions', url: 'https://newsinfo.inquirer.net/category/inquirer-headlines/regions/feed', source: 'Inquirer', section: 'Regions' },
+	{ name: 'Inquirer Business', url: 'https://business.inquirer.net/feed', source: 'Inquirer', section: 'Business' },
+	{ name: 'Inquirer Global Nation', url: 'https://globalnation.inquirer.net/feed', source: 'Inquirer', section: 'World' },
+	{ name: 'Inquirer Sports', url: 'https://sports.inquirer.net/feed', source: 'Inquirer', section: 'Sports' },
+	{ name: 'Cebu Daily News', url: 'https://cebudailynews.inquirer.net/feed', source: 'Cebu Daily News', section: 'Regions' },
+	{ name: 'Philstar', url: 'https://www.philstar.com/rss/nation', source: 'Philstar', section: 'Nation' },
+	{ name: 'Philstar Headlines', url: 'https://www.philstar.com/rss/headlines', source: 'Philstar', section: 'Nation' },
+	{ name: 'Philstar Business', url: 'https://www.philstar.com/rss/business', source: 'Philstar', section: 'Business' },
+	{ name: 'Philstar World', url: 'https://www.philstar.com/rss/world', source: 'Philstar', section: 'World' },
+	{ name: 'Philstar Sports', url: 'https://www.philstar.com/rss/sports', source: 'Philstar', section: 'Sports' },
+	{ name: 'GMA Nation', url: 'https://data.gmanetwork.com/gno/rss/news/nation/feed.xml', source: 'GMA News', section: 'Nation' },
+	{ name: 'GMA Regions', url: 'https://data.gmanetwork.com/gno/rss/news/regions/feed.xml', source: 'GMA News', section: 'Regions' },
+	{ name: 'GMA Money', url: 'https://data.gmanetwork.com/gno/rss/money/feed.xml', source: 'GMA News', section: 'Business' },
+	{ name: 'GMA World', url: 'https://data.gmanetwork.com/gno/rss/news/world/feed.xml', source: 'GMA News', section: 'World' },
+	{ name: 'GMA Sports', url: 'https://data.gmanetwork.com/gno/rss/sports/feed.xml', source: 'GMA News', section: 'Sports' },
+	{ name: 'Manila Times', url: 'https://www.manilatimes.net/news/regions/feed', source: 'The Manila Times', section: 'Regions' },
+	{ name: 'Manila Times National', url: 'https://www.manilatimes.net/news/national/feed', source: 'The Manila Times', section: 'Nation' },
+	{ name: 'Manila Times Business', url: 'https://www.manilatimes.net/business/feed', source: 'The Manila Times', section: 'Business' },
+	{ name: 'Manila Times World', url: 'https://www.manilatimes.net/world/feed', source: 'The Manila Times', section: 'World' },
+	{ name: 'Manila Times Sports', url: 'https://www.manilatimes.net/sports/feed', source: 'The Manila Times', section: 'Sports' },
+	{ name: 'BusinessWorld', url: 'https://www.bworldonline.com/feed/', source: 'BusinessWorld', section: 'Business' },
+	{ name: 'Malaya', url: 'https://malaya.com.ph/feed/', source: 'Malaya Business Insight', section: 'Business' },
+	// From biasd.news's roster of Philippine outlets (biasd.news/outlet), those whose own feeds answer.
+	{ name: 'PTV News', url: 'https://ptvnews.ph/feed/', source: 'PTV News', section: 'Nation' },
+	{ name: 'Radyo Pilipinas', url: 'https://radyopilipinas.ph/feed/', source: 'Radyo Pilipinas', section: 'Nation' },
+	{ name: 'RMN Networks', url: 'https://rmn.ph/feed/', source: 'RMN Networks', section: 'Nation' },
+	{ name: 'PCIJ', url: 'https://pcij.org/feed/', source: 'PCIJ', section: 'Nation' },
+	{ name: 'Bulatlat', url: 'https://www.bulatlat.com/feed/', source: 'Bulatlat', section: 'Nation' },
+	{ name: 'BusinessWeek Mindanao', url: 'https://www.businessweekmindanao.com/feed/', source: 'BusinessWeek Mindanao', section: 'Business' },
+	{ name: 'The Monitor Mindanao Today', url: 'https://themindanaotoday.com/feed/', source: 'The Monitor Mindanao Today', section: 'Regions' },
+	{ name: 'Davao Today', url: 'https://davaotoday.com/feed/', source: 'Davao Today', section: 'Regions' },
+	{ name: 'Edge Davao', url: 'https://edgedavao.net/feed/', source: 'Edge Davao', section: 'Regions' },
+	{ name: 'Mindanao Times', url: 'https://www.mindanaotimes.com.ph/feed/', source: 'Mindanao Times', section: 'Regions' },
+	{ name: 'Mindanao Daily News', url: 'https://mindanaodailynews.com/feed/', source: 'Mindanao Daily News', section: 'Regions' },
+	{ name: 'Iligan News', url: 'https://iligannews.com/feed/', source: 'Iligan News', section: 'Regions' },
+	{ name: 'GenSan News Online', url: 'https://gensantos.com/feed/', source: 'GenSan News Online', section: 'Regions' },
 	// Mindanao's own.
-	{ name: 'MindaNews', url: 'https://mindanews.com/feed/', source: 'MindaNews' },
-	{ name: 'NewsLine Philippines', url: 'https://newsline.ph/feed/', source: 'NewsLine Philippines' },
-	{ name: 'The Mindanao Sentinel', url: 'https://themindanaosentinel.com/feed/', source: 'The Mindanao Sentinel' },
-	{ name: 'The Chronicle PH', url: 'https://thechronicle.com.ph/feed/', source: 'The Chronicle PH' },
-	{ name: 'Brigada News', url: 'https://brigadanews.ph/feed/', source: 'Brigada News' },
+	{ name: 'MindaNews', url: 'https://mindanews.com/feed/', source: 'MindaNews', section: 'Regions' },
+	{ name: 'NewsLine Philippines', url: 'https://newsline.ph/feed/', source: 'NewsLine Philippines', section: 'Regions' },
+	{ name: 'The Mindanao Sentinel', url: 'https://themindanaosentinel.com/feed/', source: 'The Mindanao Sentinel', section: 'Regions' },
+	{ name: 'The Chronicle PH', url: 'https://thechronicle.com.ph/feed/', source: 'The Chronicle PH', section: 'Nation' },
+	{ name: 'Brigada News', url: 'https://brigadanews.ph/feed/', source: 'Brigada News', section: 'Regions' },
 	// Bing's index, past 7 days, 12 stories a search. It gives each outlet's own link and teaser, so it goes before
 	// Google's, whose links have to be decoded one by one and whose index carries neither.
 	...['BARMM', 'Bangsamoro', '"Cotabato City"', 'Maguindanao', 'Marawi', '"Lanao del Sur"', 'Basilan', 'Tawi-Tawi', 'MILF Bangsamoro'].map(bing),
@@ -72,10 +112,10 @@ export const NEWS_FEEDS: Feed[] = [
 	},
 	{ name: 'Google News', url: google('BARMM OR Bangsamoro') },
 	// International coverage.
-	{ name: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml', source: 'Al Jazeera' },
-	{ name: 'BBC Asia', url: 'https://feeds.bbci.co.uk/news/world/asia/rss.xml', source: 'BBC News' },
-	{ name: 'The Diplomat', url: 'https://thediplomat.com/feed/', source: 'The Diplomat' },
-	{ name: 'UCA News', url: 'https://www.ucanews.com/rss/news', source: 'UCA News' },
+	{ name: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml', source: 'Al Jazeera', section: 'World' },
+	{ name: 'BBC Asia', url: 'https://feeds.bbci.co.uk/news/world/asia/rss.xml', source: 'BBC News', section: 'World' },
+	{ name: 'The Diplomat', url: 'https://thediplomat.com/feed/', source: 'The Diplomat', section: 'World' },
+	{ name: 'UCA News', url: 'https://www.ucanews.com/rss/news', source: 'UCA News', section: 'World' },
 	{ name: 'Google News (international)', url: google('Bangsamoro OR BARMM OR "Mindanao autonomy"', 'US') },
 ]
 
@@ -166,10 +206,12 @@ function feedImage(item: string) {
 		attr(/<enclosure[^>]*\burl="([^"]+)"[^>]*type="image\//i) ??
 		attr(/<img[^>]+src="([^"]+)"/i) ??
 		attr(/&lt;img[^&]+src=&quot;([^&]+)&quot;/i)
-	return url && /^https?:\/\//.test(url) && !/\.(svg|gif)(\?|$)/i.test(url) ? url : null
+	// The Manila Times writes its host twice ("https://www.manilatimes.nethttps://www.manilatimes.net/…"): the last address stands.
+	const last = url?.slice(url.lastIndexOf('http'))
+	return last && /^https?:\/\//.test(last) && !/\.(svg|gif)(\?|$)/i.test(last) ? last : null
 }
 
-/** One feed's items about the region. */
+/** One feed's items about the region, and from an outlet's own feed the rest too, marked with its national section. */
 export async function readFeed(feed: Feed): Promise<FetchedItem[]> {
 	const res = await fetch(feed.url, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; BetterBARMM news reader)' }, signal: AbortSignal.timeout(30_000) })
 	if (!res.ok) throw new Error(`${feed.name}: HTTP ${res.status}`)
@@ -189,10 +231,14 @@ export async function readFeed(feed: Feed): Promise<FetchedItem[]> {
 		if (named && title.endsWith(` - ${named}`)) title = title.slice(0, -(named.length + 3))
 		const description = feed.name.startsWith('Google News') ? '' : unwrap(text(tag(item, 'description')))
 		const summary = teaser(description)
-		if (!feed.regional && !aboutTheRegion(`${title} ${summary}`)) continue
-		const reason = feed.regional ? null : offTopic(title, description)
 		const date = new Date(text(tag(item, 'pubDate')) || text(tag(item, 'dc:date')))
-		out.push({ url, title, source, summary, feed: feed.name, published_at: Number.isNaN(date.getTime()) ? null : date.toISOString(), image: feedImage(item), ...(reason ? { reason } : {}) })
+		const story = { url, title, source, summary, feed: feed.name, published_at: Number.isNaN(date.getTime()) ? null : date.toISOString(), image: feedImage(item) }
+		if (!feed.regional && !aboutTheRegion(`${title} ${summary}`)) {
+			if (feed.section) out.push({ ...story, section: feed.section })
+			continue
+		}
+		const reason = feed.regional ? null : offTopic(title, description)
+		out.push({ ...story, ...(reason ? { reason } : {}) })
 	}
 	return out
 }

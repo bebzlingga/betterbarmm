@@ -157,14 +157,14 @@ export default function ProcessPage() {
 						<li key={phase.phase}>
 							<a
 								href={`#${slug(phase.phase)}`}
-								className='group flex h-full flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)]'
+								className='group flex h-full flex-col overflow-hidden rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--accent)]'
 							>
 								<span className='flex flex-1 flex-col p-5 sm:p-6'>
 									<span className='num text-[2.25rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--accent)]'>{String(index + 1).padStart(2, '0')}</span>
 									<span className='mt-4 text-[1.125rem] font-extrabold tracking-[-0.02em] text-[var(--ink)] group-hover:text-[var(--accent)]'>{phase.phase}</span>
 									<span className='mt-1.5 text-[0.8125rem] leading-[1.5] text-[var(--ink-3)]'>{phase.who}</span>
 								</span>
-								<span className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:bg-[var(--accent-fill)] group-hover:text-white sm:px-6'>
+								<span className='flex items-center justify-between border-t border-[var(--rule)] px-5 py-3 text-[0.8125rem] font-semibold text-[var(--ink-2)] transition-colors group-hover:border-[var(--accent-fill)] group-hover:bg-[var(--accent-fill)] group-hover:text-white sm:px-6'>
 									{phase.steps.length} steps
 									<span aria-hidden='true'>↓</span>
 								</span>

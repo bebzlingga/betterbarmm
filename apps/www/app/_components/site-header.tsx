@@ -29,7 +29,8 @@ const discoverSections = [
 const secondaryLinks = [
 	// This week is hidden for now; the page still builds at /this-week.
 	// { key: 'this-week', href: '/this-week', label: 'This week' },
-	{ key: 'news', href: '/news', label: 'Latest news' },
+	// Opens the news as a newspaper over the page (news-dialog.tsx); /news is the same paper as a page.
+	{ key: 'news', href: '#news', label: 'Latest news' },
 	// Incident Watch and Crafts are reached through the strip's Projects switch, not the bar; phones get a row each in the menu below.
 	{ key: 'directory', href: '/directory', label: 'Directory' },
 	// Its two halves open from the bar (user decision: a dropdown here, not tabs on the page).
