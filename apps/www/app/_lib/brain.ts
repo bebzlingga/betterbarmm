@@ -198,12 +198,12 @@ export function brain() {
 		{ id: 's-mbhte', label: 'MBHTE', kind: 'source', note: 'The Ministry of Basic, Higher and Technical Education: its releases on its official Facebook page, and the scholarships it runs.' },
 		{ id: 's-doh', label: 'Department of Health', kind: 'source', note: 'The National Health Facility Registry: how many facilities of each type every town has.' },
 		{ id: 's-bpda', label: 'BPDA', kind: 'source', note: 'The Bangsamoro Planning and Development Authority: the development plan, its midterm update and the yearly development reports.' },
-		{ id: 's-scholars', label: 'Histories & laws', kind: 'source', note: 'The Organic Law, peace agreements and published histories behind the primer.' },
-	]
-
 		{ id: 's-overture', label: 'Overture Maps', kind: 'source', note: 'Open building outlines, roads, rivers, land use and place names, much of it from OpenStreetMap.' },
 		{ id: 's-copernicus', label: 'Copernicus & ESA', kind: 'source', note: 'The Copernicus 30 m ground height model and ESA WorldCover, which says where there is forest, farmland, mangrove or town.' },
 		{ id: 's-google-buildings', label: 'Google Open Buildings', kind: 'source', note: 'Building heights estimated from satellite images, 2023.' },
+		{ id: 's-scholars', label: 'Histories & laws', kind: 'source', note: 'The Organic Law, peace agreements and published histories behind the primer.' },
+	]
+
 	// Read this week, as of the build: the map is rebuilt with the site.
 	const week = Date.now() - 7 * 86_400_000
 	for (const n of nodes) if (n.date && new Date(n.date).getTime() >= week) n.fresh = true
