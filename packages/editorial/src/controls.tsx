@@ -1,7 +1,7 @@
 'use client'
 
 import { CaretDownIcon, CheckIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
-import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react'
+import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from 'react'
 
 /* The estate's filter controls — a labelled select and a search field —
    so every explorer, in whichever workspace, filters with the same two
@@ -30,13 +30,17 @@ export function Select({
 	options,
 	onChange,
 	plain = false,
+	pill,
 }: {
 	label: string
 	value: string
-	options: [string, string][]
+	/** value, words, and an optional icon shown before the words */
+	options: [string, string, ReactNode?][]
 	onChange: (value: string) => void
 	/** No box, no padding, the label beside the words rather than over them, the words semibold — a row of controls in a header rather than a form. */
 	plain?: boolean
+	/** The maps' look: a white rounded pill floating over the map, its label for screen readers only, a rounded list; the value is the pill's width class. */
+	pill?: string
 }) {
 	const id = useId()
 	const button = useRef<HTMLButtonElement>(null)
@@ -44,7 +48,8 @@ export function Select({
 	const [open, setOpen] = useState(false)
 	const [active, setActive] = useState(0)
 	const [place, setPlace] = useState<CSSProperties>({})
-	const chosen = options.find(([key]) => key === value)?.[1] ?? ''
+	const picked = options.find(([key]) => key === value)
+	const chosen = picked?.[1] ?? ''
 	const current = Math.max(0, options.findIndex(([key]) => key === value))
 
 	// Placed under the trigger as it opens — or over it, when the screen has more room above.
@@ -126,8 +131,8 @@ export function Select({
 	// A div rather than a label: a label forwards every click inside it to its
 	// control, so a click on an option would land on the trigger and reopen the list.
 	return (
-		<div className={plain ? 'flex min-w-0 items-center gap-2' : 'flex min-w-0 flex-col gap-1'}>
-			<span id={`${id}-label`} className={`whitespace-nowrap text-[var(--ink-3)] ${plain ? 'text-[0.875rem]' : 'text-[0.75rem]'}`}>
+		<div className={pill ? 'relative shrink-0' : plain ? 'flex min-w-0 items-center gap-2' : 'flex min-w-0 flex-col gap-1'}>
+			<span id={`${id}-label`} className={pill ? 'sr-only' : `whitespace-nowrap text-[var(--ink-3)] ${plain ? 'text-[0.875rem]' : 'text-[0.75rem]'}`}>
 				{label}
 			</span>
 			<button
@@ -141,10 +146,15 @@ export function Select({
 				aria-activedescendant={open ? `${id}-${active}` : undefined}
 				popoverTarget={`${id}-list`}
 				onKeyDown={onKey}
-				className={`relative flex h-10 min-w-0 cursor-pointer items-center text-left text-[0.875rem] text-[var(--ink)] outline-none transition focus-visible:underline focus-visible:decoration-[var(--accent)] focus-visible:underline-offset-4 ${
-					plain ? 'gap-2 whitespace-nowrap font-semibold' : 'w-full pl-3 pr-9'
-				} ${box(plain)}`}
+				className={
+					pill
+						? `relative flex h-10 cursor-pointer items-center rounded-full border border-[#d8d8d3] bg-white/95 pl-3.5 pr-8 text-left text-[0.8125rem] font-semibold text-[#15171a] shadow-[0_6px_24px_-14px_rgba(0,0,0,.35)] outline-none transition hover:bg-white focus-visible:border-[#15171a] ${pill}`
+						: `relative flex h-10 min-w-0 cursor-pointer items-center text-left text-[0.875rem] text-[var(--ink)] outline-none transition focus-visible:underline focus-visible:decoration-[var(--accent)] focus-visible:underline-offset-4 ${
+								plain ? 'gap-2 whitespace-nowrap font-semibold' : 'w-full pl-3 pr-9'
+							} ${box(plain)}`
+				}
 			>
+				{picked?.[2] ? <span aria-hidden='true' className='mr-1.5 flex shrink-0'>{picked[2]}</span> : null}
 				<span id={`${id}-value`} className='truncate'>
 					{chosen}
 				</span>
@@ -153,7 +163,7 @@ export function Select({
 					size={11}
 					weight='bold'
 					aria-hidden='true'
-					className={`shrink-0 text-[var(--ink-3)] transition-transform ${open ? 'rotate-180' : ''} ${plain ? '' : 'absolute right-3 top-1/2 -mt-[5.5px]'}`}
+					className={`shrink-0 transition-transform ${pill ? 'text-[#4d525a]' : 'text-[var(--ink-3)]'} ${open ? 'rotate-180' : ''} ${plain ? '' : 'absolute right-3 top-1/2 -mt-[5.5px]'}`}
 				/>
 			</button>
 			<ul
@@ -163,9 +173,13 @@ export function Select({
 				aria-labelledby={`${id}-label`}
 				popover='auto'
 				style={place}
-				className='fixed inset-auto m-0 overflow-y-auto border border-[var(--rule)] bg-[var(--paper)] p-1 text-[0.875rem] text-[var(--ink)] shadow-[0_16px_40px_rgba(0,0,0,0.28)] [scrollbar-width:thin]'
+				className={
+					pill
+						? 'fixed inset-auto m-0 overflow-y-auto rounded-2xl border border-[#d8d8d3] bg-white p-1 text-[0.875rem] text-[#15171a] shadow-[0_18px_40px_-20px_rgba(0,0,0,.4)] [scrollbar-width:thin]'
+						: 'fixed inset-auto m-0 overflow-y-auto border border-[var(--rule)] bg-[var(--paper)] p-1 text-[0.875rem] text-[var(--ink)] shadow-[0_16px_40px_rgba(0,0,0,0.28)] [scrollbar-width:thin]'
+				}
 			>
-				{options.map(([key, text], i) => (
+				{options.map(([key, text, icon], i) => (
 					<li
 						key={key}
 						id={`${id}-${i}`}
@@ -173,10 +187,13 @@ export function Select({
 						aria-selected={key === value}
 						onClick={() => pick(i)}
 						onPointerMove={() => i !== active && setActive(i)}
-						className={`flex cursor-pointer items-center justify-between gap-6 whitespace-nowrap px-3 py-2 ${i === active ? 'bg-[var(--paper-3)]' : ''} ${key === value ? 'font-semibold' : 'text-[var(--ink-2)]'}`}
+						className={`flex cursor-pointer items-center justify-between gap-6 whitespace-nowrap px-3 py-2 ${pill ? `rounded-xl ${i === active ? 'bg-[#f3f3ef]' : ''} ${key === value ? 'font-semibold' : 'text-[#33373d]'}` : `${i === active ? 'bg-[var(--paper-3)]' : ''} ${key === value ? 'font-semibold' : 'text-[var(--ink-2)]'}`}`}
 					>
-						{text}
-						{key === value ? <CheckIcon size={13} weight='bold' aria-hidden='true' className='shrink-0 text-[var(--accent)]' /> : null}
+						<span className='flex items-center gap-2.5'>
+							{icon ? <span aria-hidden='true' className='flex shrink-0'>{icon}</span> : null}
+							{text}
+						</span>
+						{key === value ? <CheckIcon size={13} weight='bold' aria-hidden='true' className={`shrink-0 ${pill ? 'text-[#e84c3d]' : 'text-[var(--accent)]'}`} /> : null}
 					</li>
 				))}
 			</ul>
