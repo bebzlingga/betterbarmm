@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-07T04:27:13.931Z",
+ "generatedAt": "2026-12-07T07:26:35.512Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -397,6 +397,16 @@
    "summary": "House prosecution panel spokesperson and Lanao del Sur Rep. Zia Alonto Adiong said Vice President Sara Duterte’s testimony was self-serving, saying she merely blamed others instead of addressing ...",
    "feed": "Bing News",
    "published_at": "2026-12-05T18:25:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/late-saln-corrections-weaken-public-accountability-alonto-adiong/",
+   "title": "Late SALN corrections weaken public accountability – Alonto Adiong",
+   "source": "POLITIKO",
+   "summary": "House prosecution panel spokesperson and Lanao del Sur Rep. Zia Alonto Adiong said allowing public officials to amend their Statements of Assets, Liabilities and Net Worth (SALN) outside the ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-06T16:16:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
   }
