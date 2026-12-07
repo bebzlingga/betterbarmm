@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
 		'@betterbarmm/ai',
 		'@betterbarmm/budget-data',
 		'@betterbarmm/schemas',
+		'@betterbarmm/map',
 	],
 	experimental: {
 		externalDir: true,

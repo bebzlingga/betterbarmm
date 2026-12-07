@@ -19,7 +19,7 @@ export const lift = (s) => {
 }
 
 export class MapScene {
-	constructor(canvas, { url, landmarks = [], trusses = [], onframe, fade }) {
+	constructor(canvas, { url, landmarks = [], trusses = [], onframe, fade, overlay }) {
 		this.canvas = canvas
 		this.onframe = onframe
 		this.landmarks = landmarks
@@ -35,6 +35,8 @@ export class MapScene {
 		this.scene = new THREE.Scene()
 		this.store = new Store(url, () => this.dirty())
 		this.ground = new Ground(gl, fade)
+		this.ground.overlay = overlay ?? null
+		this.gen = 0 // which paint the pieces should have; repaint() moves it on
 		const sh = this.ground.shared
 		this.solidU = { uEz: sh.uEz, uBz: { value: BZ }, uLine: { value: 0.7 }, uWin: { value: 0 }, uHot: { value: 0 }, uThin: { value: 1 }, uInk: { value: new THREE.Color(0.68, 0.7, 0.73) } }
 		this.markU = { ...this.solidU, uInk: { value: new THREE.Color(0.17, 0.18, 0.2) }, uLine: { value: 0.75 } }
@@ -53,6 +55,9 @@ export class MapScene {
 
 	async start() {
 		await this.store.init()
+		// disposed while the index was loading (React mounts twice in development, or the map was closed): a second loop
+		// on the same canvas would share its WebGL context with the scene that replaced this one, and the two corrupt each other
+		if (this.disposed) return
 		const ro = new ResizeObserver(() => this.resize())
 		ro.observe(this.canvas)
 		this.ro = ro
@@ -61,6 +66,7 @@ export class MapScene {
 	}
 
 	dispose() {
+		this.disposed = true
 		cancelAnimationFrame(this.raf)
 		this.ro?.disconnect()
 		for (const n of this.nodes.values()) n.dispose()
@@ -78,6 +84,12 @@ export class MapScene {
 
 	dirty() {
 		this._dirty = true
+	}
+
+	/** Paints every piece again (the overlay changed): each is rebuilt in turn and dissolves into its new paint. */
+	repaint() {
+		this.gen++
+		this.dirty()
 	}
 
 	/* ---- the view ---- */
@@ -260,6 +272,10 @@ export class MapScene {
 			const m = (now - t) / FADE
 			if (m >= 1 || n.gone) {
 				this.dying.delete(n)
+				if (n.retired && !n.gone) {
+					n.dispose()
+					n.gone = true
+				}
 				continue
 			}
 			const u = n.mesh.material.uniforms
@@ -327,7 +343,8 @@ export class MapScene {
 			kids.forEach(([l, a, b], k) => quad[k] || this.cover(l, a, b, 8))
 			if (!quad.some(Boolean)) return
 		}
-		const n = known ?? this.request(L, i, j, wide)
+		// a piece painted before the last repaint stays up until its new paint is built
+		const n = known?.gen === this.gen ? known : (this.request(L, i, j, wide) ?? known)
 		if (!n) return
 		n.used = performance.now()
 		n.mesh.position.set(n.x - this.view.x, n.y - this.view.y, 0)
@@ -359,7 +376,8 @@ export class MapScene {
 
 	request(L, i, j, prio) {
 		const key = `${L}/${i}_${j}`
-		if (this.nodes.has(key)) return this.nodes.get(key)
+		const have = this.nodes.get(key)
+		if (have?.gen === this.gen) return have
 		const t = this.store.get(this.store.source(L, i, j))
 		if (!t) return null
 		if (!this.queue.some((q) => q.key === key)) this.queue.push({ key, L, i, j, t, prio })
@@ -372,10 +390,17 @@ export class MapScene {
 		this.queue.sort((a, b) => a.prio - b.prio)
 		while (this.queue.length && performance.now() < end) {
 			const q = this.queue.pop()
-			if (this.nodes.has(q.key)) continue
+			const old = this.nodes.get(q.key)
+			if (old?.gen === this.gen) continue
 			const n = this.ground.make(q.t, q.L, q.i, q.j)
 			n.used = now
+			n.gen = this.gen
 			this.nodes.set(q.key, n)
+			if (old) {
+				// out of the pieces, dissolving out under the new one, then let go (dissolve())
+				old.retired = true
+				this.dying?.set(old, this.t0 ?? now)
+			}
 			this._dirty = true
 		}
 		while (this.solidQueue?.length && performance.now() < end + 4) {
@@ -546,3 +571,5 @@ function occupancy(t) {
 	for (let i = 0; i < o.length; i++) o[i] = d[4 * i + 3] > 40 ? 1 : 0
 	return o
 }
+
+export { controls } from './controls.js'

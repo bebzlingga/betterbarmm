@@ -198,6 +198,7 @@
         "@betterbarmm/ai": "workspace:*",
         "@betterbarmm/editorial": "workspace:*",
         "@betterbarmm/lgu-data": "workspace:*",
+        "@betterbarmm/map": "workspace:*",
         "@betterbarmm/travel-data": "workspace:*",
         "@betterbarmm/ui": "workspace:*",
         "@phosphor-icons/react": "^2.1.10",
@@ -206,6 +207,10 @@
         "next": "16.2.6",
         "react": "19.2.4",
         "react-dom": "19.2.4",
+        "three": "^0.186.1",
+      },
+      "devDependencies": {
+        "@types/three": "^0.186.0",
       },
     },
     "apps/www": {
@@ -223,10 +228,6 @@
         "@vercel/analytics": "^2.0.1",
         "lucide-react": "^1.16.0",
         "maplibre-gl": "^6",
-        "three": "^0.186.1",
-      },
-      "devDependencies": {
-        "@types/three": "^0.186.0",
         "motion": "^13.1.1",
         "next": "16.2.6",
         "pmtiles": "4.3.0",
@@ -278,6 +279,7 @@
       "name": "@betterbarmm/editorial",
       "version": "0.0.1",
       "dependencies": {
+        "@betterbarmm/lgu-data": "workspace:*",
         "@phosphor-icons/react": "^2.1.10",
         "react-loading-skeleton": "^3.5.0",
       },
@@ -290,12 +292,18 @@
       "name": "@betterbarmm/lgu-data",
       "version": "0.0.1",
     },
+    "packages/map": {
+      "name": "@betterbarmm/map",
+      "version": "0.0.1",
+      "dependencies": {
+        "three": "^0.186.1",
+      },
+    },
     "packages/pdf-tools": {
       "name": "@betterbarmm/pdf-tools",
       "version": "0.0.1",
     },
     "packages/primer-data": {
-        "@betterbarmm/lgu-data": "workspace:*",
       "name": "@betterbarmm/primer-data",
       "version": "0.0.1",
     },
@@ -392,6 +400,8 @@
     "@betterbarmm/lgu-data": ["@betterbarmm/lgu-data@workspace:packages/lgu-data"],
 
     "@betterbarmm/library": ["@betterbarmm/library@workspace:apps/library"],
+
+    "@betterbarmm/map": ["@betterbarmm/map@workspace:packages/map"],
 
     "@betterbarmm/pdf-tools": ["@betterbarmm/pdf-tools@workspace:packages/pdf-tools"],
 

@@ -1,0 +1,13 @@
+{
+	"name": "@betterbarmm/map",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/scene.js"
+	},
+	"types": "./src/scene.d.ts",
+	"dependencies": {
+		"three": "^0.186.1"
+	}
+}

@@ -11,6 +11,7 @@
 		"@betterbarmm/ai": "workspace:*",
 		"@betterbarmm/editorial": "workspace:*",
 		"@betterbarmm/lgu-data": "workspace:*",
+		"@betterbarmm/map": "workspace:*",
 		"@betterbarmm/travel-data": "workspace:*",
 		"@betterbarmm/ui": "workspace:*",
 		"@phosphor-icons/react": "^2.1.10",

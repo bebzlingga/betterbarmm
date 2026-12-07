@@ -1,9 +1,11 @@
 'use client'
 
-import { ArrowCounterClockwiseIcon, CompassIcon, CornersOutIcon, InfoIcon, MagnifyingGlassIcon, MinusIcon, PlusIcon, XIcon, CaretLeftIcon, CaretRightIcon, CaretDownIcon, ArrowSquareOutIcon } from '@phosphor-icons/react'
+import { ArrowCounterClockwiseIcon, CompassIcon, CornersOutIcon, GpsFixIcon, InfoIcon, LinkSimpleIcon, MagnifyingGlassIcon, MinusIcon, PauseIcon, PlayIcon, PlusIcon, XIcon, CaretLeftIcon, CaretRightIcon, ArrowSquareOutIcon } from '@phosphor-icons/react'
 import Link from 'next/link'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { MapScene, lift, type Solid } from './_engine/scene'
+import { Select } from '@betterbarmm/editorial'
+import { MapScene, controls, lift, type Solid } from '@betterbarmm/map'
+import { toUtm } from './utm'
 
 /* ============================================================
    The map of the Bangsamoro
@@ -35,6 +37,9 @@ export type MapPlace = {
 
 type Label = [string, number, number, 'prov' | 'lgu' | 'brgy' | 'peak' | 'island' | 'water', number, string]
 type Lgu = { slug: string; name: string; prov: string; provName: string; at: [number, number]; box: [number, number, number, number]; pop: number | null; area: number }
+
+/** The region's extent in metres: a reading outside it is not on this map. */
+const BOUNDS = [100000, 480000, 800000, 960000]
 
 const AREAS: { slug: string; name: string }[] = [
 	{ slug: 'cotabato-city', name: 'Cotabato City' },
@@ -70,13 +75,60 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 	const [query, setQuery] = useState('')
 	const [about, setAbout] = useState(false)
 	const [az, setAz] = useState(0)
+	const [me, setMe] = useState<[number, number] | null>(null)
+	const [hot, setHot] = useState<string | null>(null) // the place under the pointer in the row of round views
+	const [peek, setPeek] = useState<{ p?: MapPlace; l?: Lgu; x: number; y: number } | null>(null)
+	const [tour, setTour] = useState(false)
+	const [note, setNote] = useState('')
+	const [pick, setPick] = useState(0) // the search result the arrow keys are on
 	const bySlug = useMemo(() => new Map(places.map((p) => [p.slug, p])), [places])
+	const meEl = useRef<HTMLDivElement>(null)
+	const search = useRef<HTMLInputElement>(null)
+	const noteTimer = useRef(0)
+	const say = (t: string) => {
+		setNote(t)
+		clearTimeout(noteTimer.current)
+		if (t) noteTimer.current = window.setTimeout(() => setNote(''), 4000)
+	}
 
 	/* ---- names and pins over the canvas, placed every frame, the larger first and none over another ---- */
 	const draw = useRef<(s: MapScene) => void>(() => {})
 	const pool = useRef<HTMLElement[]>([])
 	const hashTimer = useRef<number>(0)
+	const busy = useRef(false) // a tool is out, so Escape puts it away rather than closing the map
+	const outlines = useRef<Record<string, number[][]> | null>(null)
+	const paint = useRef<(g: CanvasRenderingContext2D, x: number, y: number, size: number, px: number) => void>(() => {})
 	useEffect(() => {
+	/* the open municipality, painted onto the ground so it lies on the hills: the land around it washed out, it
+	   tinted, its border drawn in red over a white casing */
+	paint.current = (g, x0, y0, size, px) => {
+		const rings = lgu && outlines.current?.[lgu.slug]
+		if (!rings) return
+		const k = px / size
+		const shape = new Path2D()
+		for (const r of rings) {
+			shape.moveTo((r[0]! - x0) * k, px - (r[1]! - y0) * k)
+			for (let i = 2; i < r.length; i += 2) shape.lineTo((r[i]! - x0) * k, px - (r[i + 1]! - y0) * k)
+			shape.closePath()
+		}
+		const around = new Path2D()
+		around.rect(-2, -2, px + 4, px + 4)
+		around.addPath(shape)
+		g.save()
+		g.fillStyle = 'rgba(249,249,246,.55)'
+		g.fill(around, 'evenodd')
+		g.fillStyle = 'rgba(232,76,61,.07)'
+		g.fill(shape, 'evenodd')
+		g.lineJoin = 'round'
+		g.strokeStyle = 'rgba(255,255,255,.9)'
+		g.lineWidth = 6
+		g.stroke(shape)
+		g.strokeStyle = '#e84c3d'
+		g.lineWidth = 2.5
+		g.stroke(shape)
+		g.restore()
+	}
+	busy.current = tour
 	draw.current = (m: MapScene) => {
 		const el = layer.current
 		if (!el) return
@@ -104,19 +156,20 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		const pins: [MapPlace, number, number][] = []
 		if (s > 0.004)
 			for (const p of places) {
-				if (p.kind === 'hall' && s < 0.05 && p.slug !== open?.slug) continue // halls from the municipality's scale in
+				if (p.kind === 'hall' && s < 0.05 && p.slug !== open?.slug && p.slug !== hot) continue // halls from the municipality's scale in
 				const [x, y] = m.project(p.at[0], p.at[1], m.store.elev(p.at[0], p.at[1]) * ez)
 				if (x < -50 || y < -50 || x > m.w + 50 || y > m.h + 50) continue
 				pins.push([p, x, y])
 			}
 		const sel = open?.slug
-		pins.sort((a, b) => Number(b[0].slug === sel) - Number(a[0].slug === sel) || b[0].history.length - a[0].history.length)
+		const lit = (p: MapPlace) => p.slug === sel || p.slug === hot
+		pins.sort((a, b) => Number(lit(b[0])) - Number(lit(a[0])) || b[0].history.length - a[0].history.length)
 		for (const [p, x, y] of pins) {
-			const named = s > 0.02 || p.slug === sel
+			const named = s > 0.02 || lit(p)
 			const w = named ? p.name.length * 6.6 + 22 : 12
-			if (!free(x - 6, y - 6, x - 6 + w, y + 8) && p.slug !== sel) continue
+			if (!free(x - 6, y - 6, x - 6 + w, y + 8) && !lit(p)) continue
 			const n = node()
-			n.className = `mp-pin${p.kind === 'hall' ? ' mp-hall' : ''}${p.slug === sel ? ' is-open' : ''}`
+			n.className = `mp-pin${p.kind === 'hall' ? ' mp-hall' : ''}${lit(p) ? ' is-open' : ''}`
 			n.dataset.slug = p.slug
 			n.textContent = named ? p.name : ''
 			n.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`
@@ -137,6 +190,13 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 			n.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-50%)`
 		}
 		for (let i = used; i < pool.current.length; i++) pool.current[i]!.style.transform = 'translate(-9999px,0)'
+		// you ride on the ground
+		const put = (el: HTMLElement | null, at: [number, number] | null) => {
+			if (!el || !at) return
+			const [x, y] = m.project(at[0], at[1], m.store.elev(at[0], at[1]) * ez)
+			el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`
+		}
+		put(meEl.current, me)
 		clearTimeout(hashTimer.current)
 		hashTimer.current = window.setTimeout(() => {
 			const v = m.view
@@ -157,6 +217,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 				trusses: trusses as never,
 				fade: [-120000, 420000, 820000, 990000],
 				onframe: (s) => draw.current(s),
+				overlay: (g, x, y, size, px) => paint.current(g, x, y, size, px),
 			})
 		} catch {
 			queueMicrotask(() => setFailed(true))
@@ -202,122 +263,76 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 	useEffect(() => {
 		const cv = canvas.current
 		if (!cv) return
-		const pts = new Map<number, { x: number; y: number }>()
-		let grab: [number, number, number] | null = null
-		let spin: { a: number; x: number } | null = null
-		let two: { d: number; a: number; s: number; az: number; c: [number, number, number] } | null = null
-		const at = (e: { clientX: number; clientY: number }) => {
-			const r = cv.getBoundingClientRect()
-			return { x: e.clientX - r.left, y: e.clientY - r.top }
+		const off = controls(cv, () => scene.current, { dblZoom: false }) // a click on the map never zooms; only a place or a search goes somewhere
+		const hold = () => {
+			setTour(false)
+			setPeek(null)
 		}
-		const down = (e: PointerEvent) => {
-			const m = scene.current
-			if (!m) return
-			cv.setPointerCapture(e.pointerId)
-			const p = at(e)
-			pts.set(e.pointerId, p)
-			m.fly(m.view.x, m.view.y, m.view.s, m.view.az, 0)
-			if (e.button === 2 || e.shiftKey) spin = { a: m.view.az, x: p.x }
-			else if (pts.size === 1) grab = m.pick(p.x, p.y)
-			if (pts.size === 2) {
-				const [a, b] = [...pts.values()] as [{ x: number; y: number }, { x: number; y: number }]
-				grab = null
-				two = { d: Math.hypot(b.x - a.x, b.y - a.y), a: Math.atan2(b.y - a.y, b.x - a.x), s: m.view.s, az: m.view.az, c: m.pick((a.x + b.x) / 2, (a.y + b.y) / 2) }
-			}
-		}
-		const move = (e: PointerEvent) => {
-			const m = scene.current
-			if (!m || !pts.has(e.pointerId)) return
-			const p = at(e)
-			pts.set(e.pointerId, p)
-			if (spin) m.rotate(-(p.x - spin.x) * 0.006 - (m.view.az - spin.a))
-			else if (two && pts.size === 2) {
-				const [a, b] = [...pts.values()] as [{ x: number; y: number }, { x: number; y: number }]
-				const d = Math.hypot(b.x - a.x, b.y - a.y)
-				const ang = Math.atan2(b.y - a.y, b.x - a.x)
-				m.place(two.c[0], two.c[1], two.c[2], (a.x + b.x) / 2, (a.y + b.y) / 2, Math.min(4.5, Math.max(0.0011, (two.s * d) / two.d)), two.az - (ang - two.a))
-			} else if (grab) m.place(grab[0], grab[1], grab[2], p.x, p.y, m.view.s)
-		}
-		const up = (e: PointerEvent) => {
-			pts.delete(e.pointerId)
-			if (pts.size < 2) two = null
-			if (!pts.size) {
-				grab = null
-				spin = null
-			} else if (pts.size === 1 && scene.current) {
-				const p = [...pts.values()][0]!
-				grab = scene.current.pick(p.x, p.y)
-			}
-		}
-		const wheel = (e: WheelEvent) => {
-			e.preventDefault()
-			const m = scene.current
-			if (!m) return
-			const p = at(e)
-			const k = e.deltaMode === 1 ? 0.05 : 0.0022
-			m.zoomAt(p.x, p.y, Math.exp(-e.deltaY * k * (e.ctrlKey ? 3 : 1)))
-		}
-		const dbl = (e: MouseEvent) => {
-			const m = scene.current
-			if (!m) return
-			const p = at(e)
-			const [x, y] = m.pick(p.x, p.y)
-			m.fly(x, y, Math.min(4.5, m.view.s * (e.shiftKey ? 0.4 : 2.5)), m.view.az, 500)
-		}
-		const key = (e: KeyboardEvent) => {
-			const m = scene.current
-			if (!m || (e.target as HTMLElement).closest('input')) return
-			const step = 140
-			const mv: Record<string, [number, number]> = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }
-			if (mv[e.key]) {
-				e.preventDefault()
-				const [x, y, h] = m.pick(m.w / 2 + mv[e.key]![0], m.h / 2 + mv[e.key]![1])
-				m.place(x, y, h, m.w / 2, m.h / 2, m.view.s)
-			} else if (e.key === '+' || e.key === '=') m.zoomAt(m.w / 2, m.h / 2, 1.6)
-			else if (e.key === '-') m.zoomAt(m.w / 2, m.h / 2, 1 / 1.6)
-			else if (e.key === 'q') m.rotate(0.15)
-			else if (e.key === 'e') m.rotate(-0.15)
-		}
-		const menu = (e: Event) => e.preventDefault()
-		cv.addEventListener('pointerdown', down)
-		cv.addEventListener('pointermove', move)
-		cv.addEventListener('pointerup', up)
-		cv.addEventListener('pointercancel', up)
-		cv.addEventListener('wheel', wheel, { passive: false })
-		cv.addEventListener('dblclick', dbl)
-		cv.addEventListener('contextmenu', menu)
-		cv.addEventListener('keydown', key)
+		cv.addEventListener('pointerdown', hold)
 		return () => {
-			cv.removeEventListener('pointerdown', down)
-			cv.removeEventListener('pointermove', move)
-			cv.removeEventListener('pointerup', up)
-			cv.removeEventListener('pointercancel', up)
-			cv.removeEventListener('wheel', wheel)
-			cv.removeEventListener('dblclick', dbl)
-			cv.removeEventListener('contextmenu', menu)
-			cv.removeEventListener('keydown', key)
+			off()
+			cv.removeEventListener('pointerdown', hold)
 		}
+	}, [])
+	// a municipality opened or closed: its outline (fetched the first time) painted onto the ground, or taken off
+	const painted = useRef(false)
+	useEffect(() => {
+		if (!lgu) {
+			if (painted.current) scene.current?.repaint()
+			painted.current = false
+			return
+		}
+		let live = true
+		const ready = outlines.current ? Promise.resolve() : fetch(`${TILES}/outlines.json`).then((r) => r.json()).then((d) => void (outlines.current = d))
+		ready.then(() => {
+			if (!live) return
+			painted.current = true
+			scene.current?.repaint()
+		}, () => {})
+		return () => {
+			live = false
+		}
+	}, [lgu])
+	// what rides on the map changed: draw it again
+	useEffect(() => scene.current?.dirty(), [me, hot, open, lgu])
+	// "/" finds, Escape puts the tools away
+	useEffect(() => {
+		const k = (e: KeyboardEvent) => {
+			if (e.key === '/' && !(e.target as HTMLElement).closest('input, textarea')) {
+				e.preventDefault()
+				search.current?.focus()
+			} else if (e.key === 'Escape' && busy.current) {
+				e.preventDefault() // the dialog the map sits in would close too
+				setTour(false)
+			}
+		}
+		window.addEventListener('keydown', k)
+		return () => window.removeEventListener('keydown', k)
 	}, [])
 
 	/* ---- going places ---- */
 	const go = useCallback((p: MapPlace) => {
 		setOpen(p)
 		setLgu(null)
+		setPeek(null)
 		if (scene.current) flyTo(scene.current, p)
 		const u = new URL(location.href)
 		u.searchParams.set('place', p.slug)
 		history.replaceState(null, '', u)
 	}, [])
-	const goLgu = useCallback((l: Lgu) => {
+	/** Opens a municipality's card; from the search it also flies there, from its name on the map it stays put. */
+	const goLgu = useCallback((l: Lgu, fly = true) => {
 		setLgu(l)
 		setOpen(null)
+		setPeek(null)
 		const m = scene.current
-		if (!m) return
+		if (!m || !fly) return
 		const [x0, y0, x1, y1] = l.box
 		m.fly((x0 + x1) / 2, (y0 + y1) / 2, Math.min(0.12, (m.w * 0.8) / (x1 - x0), (m.h * 0.8) / ((y1 - y0) * 0.62)))
 	}, [])
 	const close = () => {
 		setOpen(null)
+		setTour(false)
 		const u = new URL(location.href)
 		u.searchParams.delete('place')
 		history.replaceState(null, '', u)
@@ -330,13 +345,51 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		if (p) go(p)
 		else {
 			const l = lgus.find((q) => q.slug === slug)
-			if (l) goLgu(l)
+			if (l) goLgu(l, false)
 		}
+	}
+
+	/* a press on a name or pin that moves is a drag of the map, and a wheel over one zooms it: both handed to the canvas,
+	   so the map moves wherever the hand starts; a press that does not move stays a click on the name */
+	const press = useRef<{ id: number; x: number; y: number; init: PointerEvent } | null>(null)
+	const onPress = (e: React.PointerEvent) => {
+		press.current = { id: e.pointerId, x: e.clientX, y: e.clientY, init: e.nativeEvent }
+	}
+	const onDrag = (e: React.PointerEvent) => {
+		const p = press.current
+		if (!p || p.id !== e.pointerId || Math.hypot(e.clientX - p.x, e.clientY - p.y) < 4) return
+		press.current = null
+		setPeek(null)
+		canvas.current?.dispatchEvent(new PointerEvent('pointerdown', p.init))
+	}
+	const onLayerWheel = (e: React.WheelEvent) => canvas.current?.dispatchEvent(new WheelEvent('wheel', e.nativeEvent))
+	const onOver = (e: React.MouseEvent) => {
+		const t = (e.target as HTMLElement).closest<HTMLElement>('[data-slug]')
+		const slug = t?.dataset.slug
+		if (!t || !slug) return
+		const r = t.getBoundingClientRect()
+		const root = (e.currentTarget as HTMLElement).getBoundingClientRect()
+		const p = bySlug.get(slug)
+		const l = p ? undefined : lgus.find((q) => q.slug === slug)
+		if (p || l) setPeek({ p, l, x: r.left - root.left, y: r.bottom - root.top })
 	}
 
 	// the round views are for the sights; the halls are pins and in the search
 	const sights = places.filter((p) => p.kind !== 'hall')
 	const shown = area === 'all' ? sights : sights.filter((p) => p.area === area)
+	/** The next (or previous) sight in the row, from the open one. */
+	const step = (k: number) => {
+		const i = shown.findIndex((p) => p.slug === open?.slug)
+		const n = i < 0 ? shown[k > 0 ? 0 : shown.length - 1] : shown[(i + k + shown.length) % shown.length]
+		if (n) go(n)
+	}
+	// the tour: every sight in the row in turn, 8 seconds each, until a hand touches the map
+	useEffect(() => {
+		if (!tour) return
+		const t = window.setTimeout(() => step(1), open ? 8000 : 0)
+		return () => clearTimeout(t)
+		// eslint-disable-next-line react-hooks/exhaustive-deps
+	}, [tour, open])
 	const found = useMemo(() => {
 		const q = query.trim().toLowerCase()
 		if (q.length < 2) return []
@@ -364,7 +417,29 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		else if (k === 'out') zoom(0.5)
 		else if (k === 'north') m.fly(m.view.x, m.view.y, m.view.s, 0, 500)
 		else if (k === 'region') m.fly(REGION.x, REGION.y, Math.min(m.w / 760000, m.h / 300000), 0)
+		else if (k === 'me') locate()
+		else if (k === 'tour') setTour(!tour)
+		else if (k === 'link')
+			navigator.clipboard.writeText(location.href).then(
+				() => say('A link to this view is copied.'),
+				() => say('The link could not be copied.'),
+			)
 		else setAbout(true)
+	}
+	const locate = () => {
+		if (!navigator.geolocation) return say('This browser cannot tell where you are.')
+		say('Finding where you are…')
+		navigator.geolocation.getCurrentPosition(
+			({ coords }) => {
+				const [x, y] = toUtm(coords.latitude, coords.longitude)
+				if (x < BOUNDS[0]! || y < BOUNDS[1]! || x > BOUNDS[2]! || y > BOUNDS[3]!) return say('You are outside the Bangsamoro, so the map stays where it is.')
+				setMe([x, y])
+				say('')
+				scene.current?.fly(x, y, 0.35, scene.current.view.az)
+			},
+			() => say('Your location is not available. The browser may have been told not to share it.'),
+			{ enableHighAccuracy: true, timeout: 12000 },
+		)
 	}
 
 	const zoom = (k: number) => {
@@ -381,7 +456,13 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 			) : (
 				<>
 					<canvas ref={canvas} tabIndex={0} aria-label='Map of the Bangsamoro. Drag to move, scroll or pinch to zoom, right-drag or two fingers to turn.' className='absolute inset-0 h-full w-full touch-none outline-none' />
-					<div ref={layer} onClick={onLayer} className='mp-layer pointer-events-none absolute inset-0' />
+					<div ref={layer} onClick={onLayer} onMouseOver={onOver} onMouseOut={() => setPeek(null)} onPointerDown={onPress} onPointerMove={onDrag} onPointerUp={() => (press.current = null)} onWheel={onLayerWheel} className='mp-layer pointer-events-none absolute inset-0 touch-none' />
+					{/* you, on the ground */}
+					{me ? (
+						<div ref={meEl} style={{ transform: 'translate(-9999px,0)' }} className='pointer-events-none absolute left-0 top-0'>
+							<span role='img' aria-label='You are here' className='absolute -left-2 -top-2 block size-4 rounded-full border-[3px] border-white bg-[#2f6fde] shadow-[0_0_0_6px_rgba(47,111,222,.22)]' />
+						</div>
+					) : null}
 				</>
 			)}
 
@@ -391,7 +472,21 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 					<label className='flex h-10 items-center gap-2 rounded-full border border-[#d8d8d3] bg-white/95 px-3.5 shadow-[0_6px_24px_-14px_rgba(0,0,0,.35)]'>
 						<MagnifyingGlassIcon size={16} aria-hidden='true' className='shrink-0 text-[#4d525a]' />
 						<span className='sr-only'>Find a place, municipality or barangay</span>
-						<input value={query} onChange={(e) => setQuery(e.target.value)} placeholder='Search the map' className='w-full bg-transparent text-[0.875rem] text-[#15171a] outline-none placeholder:text-[#5f646b]' />
+						<input
+								ref={search}
+								value={query}
+								onChange={(e) => {
+									setQuery(e.target.value)
+									setPick(0)
+								}}
+								onKeyDown={(e) => {
+									if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && found.length) {
+										e.preventDefault()
+										setPick((i) => (i + (e.key === 'ArrowDown' ? 1 : found.length - 1)) % found.length)
+									} else if (e.key === 'Enter' && found.length) choose(found[pick] ?? found[0]!)
+									else if (e.key === 'Escape') setQuery('')
+								}}
+								placeholder='Search the map  ( / )' className='w-full bg-transparent text-[0.875rem] text-[#15171a] outline-none placeholder:text-[#5f646b]' />
 						{query ? (
 							<button type='button' onClick={() => setQuery('')} aria-label='Clear' className='cursor-pointer text-[#4d525a]'>
 								<XIcon size={14} />
@@ -400,9 +495,9 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 					</label>
 					{found.length ? (
 						<ul className='absolute left-0 right-0 top-12 z-20 max-h-[50vh] overflow-auto rounded-2xl border border-[#d8d8d3] bg-white p-1 shadow-[0_18px_40px_-20px_rgba(0,0,0,.4)]'>
-							{found.map((f) => (
-								<li key={f.key}>
-									<button type='button' onClick={() => choose(f)} className='flex w-full cursor-pointer flex-col items-start rounded-xl px-3 py-2 text-left hover:bg-[#f3f3ef]'>
+							{found.map((f, i) => (
+									<li key={f.key}>
+										<button type='button' onClick={() => choose(f)} onMouseEnter={() => setPick(i)} className={`flex w-full cursor-pointer flex-col items-start rounded-xl px-3 py-2 text-left ${i === pick ? 'bg-[#f3f3ef]' : ''}`}>
 										<span className='text-[0.875rem] font-semibold'>{f.label}</span>
 										<span className='text-[0.75rem] text-[#5a5f66]'>{f.note}</span>
 									</button>
@@ -412,17 +507,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 					) : null}
 				</div>
 				{/* which area's places the round views show */}
-				<label className='relative shrink-0'>
-					<span className='sr-only'>Show places in</span>
-					<select value={area} onChange={(e) => setArea(e.target.value)} className='h-10 w-[7.25rem] cursor-pointer appearance-none truncate sm:w-[8.5rem] rounded-full border border-[#d8d8d3] bg-white/95 pl-3.5 pr-8 text-[0.8125rem] font-semibold text-[#15171a] shadow-[0_6px_24px_-14px_rgba(0,0,0,.35)] outline-none focus-visible:border-[#15171a]'>
-						{[{ slug: 'all', name: 'All areas' }, ...AREAS].map((a) => (
-							<option key={a.slug} value={a.slug}>
-								{a.name}
-							</option>
-						))}
-					</select>
-					<CaretDownIcon size={13} weight='bold' aria-hidden='true' className='pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#4d525a]' />
-				</label>
+				<Select pill='w-[7.25rem] sm:w-[8.5rem]' label='Show places in' value={area} onChange={setArea} options={[['all', 'All areas'], ...AREAS.map((a): [string, string] => [a.slug, a.name])]} />
 				</div>
 
 			{/* the way out, then zoom, north and the whole region */}
@@ -443,9 +528,12 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 					{ k: 'out', label: 'Zoom out', icon: <MinusIcon size={16} weight='bold' /> },
 					{ k: 'north', label: 'Face north', icon: <CompassIcon size={18} style={{ transform: `rotate(${(az * 180) / Math.PI}deg)` }} /> },
 					{ k: 'region', label: 'The whole region', icon: <CornersOutIcon size={16} /> },
+					{ k: 'me', label: 'Where I am', icon: <GpsFixIcon size={17} />, on: !!me },
+					{ k: 'tour', label: tour ? 'Pause the tour' : 'Tour the places', icon: tour ? <PauseIcon size={16} weight='fill' /> : <PlayIcon size={16} weight='fill' />, on: tour },
+					{ k: 'link', label: 'Copy a link to this view', icon: <LinkSimpleIcon size={17} /> },
 					{ k: 'about', label: 'About this map', icon: <InfoIcon size={17} /> },
 				].map((b) => (
-					<button key={b.label} type='button' onClick={() => act(b.k)} aria-label={b.label} title={b.label} className='grid size-10 cursor-pointer place-items-center rounded-full border border-[#d8d8d3] bg-white/95 text-[#15171a] shadow-[0_6px_24px_-14px_rgba(0,0,0,.35)] transition hover:bg-white'>
+					<button key={b.k} type='button' onClick={() => act(b.k)} aria-label={b.label} aria-pressed={'on' in b ? b.on : undefined} title={b.label} className={`grid size-10 cursor-pointer place-items-center rounded-full border shadow-[0_6px_24px_-14px_rgba(0,0,0,.35)] transition ${'on' in b && b.on ? 'border-[#15171a] bg-[#15171a] text-white hover:bg-[#2c2f34]' : 'border-[#d8d8d3] bg-white/95 text-[#15171a] hover:bg-white'}`}>
 						{b.icon}
 					</button>
 				))}
@@ -453,10 +541,39 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 
 			{/* the round views: every place on the map, by area, in a row that scrolls sideways */}
 			<div className='absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#f9f9f6] via-[#f9f9f6]/85 to-transparent pb-3 pt-10'>
-				<Strip places={shown} open={open?.slug} onPick={go} />
+				<Strip places={shown} open={open?.slug} onPick={go} onHot={setHot} />
 			</div>
 
-			{open ? <PlaceCard p={open} onClose={close} /> : null}
+			{/* a look at a pin or a municipality's name before clicking it */}
+			{peek && peek.p?.slug !== open?.slug ? (
+				<div style={{ left: `min(${peek.x}px, calc(100% - 15.5rem))`, top: peek.y + 6 }} className='pointer-events-none absolute z-30 w-[14.5rem] overflow-hidden rounded-2xl border border-[#d8d8d3] bg-white shadow-[0_18px_40px_-20px_rgba(0,0,0,.45)]'>
+					{peek.p ? (
+						<>
+							{/* eslint-disable-next-line @next/next/no-img-element */}
+							<img src={peek.p.photo?.url ?? `${TILES}/views/${peek.p.slug}.webp`} alt='' className='aspect-[16/9] w-full bg-[#eceae2] object-cover' onError={(e) => (e.currentTarget.style.display = 'none')} />
+							<div className='p-3'>
+								<p className='text-[0.875rem] font-extrabold leading-tight'>{peek.p.name}</p>
+								<p className='mt-0.5 text-[0.6875rem] font-semibold uppercase tracking-[0.1em] text-[#b0322a]'>{peek.p.municipality ?? AREA_NAME[peek.p.area ?? '']}</p>
+								<p className='mt-1 line-clamp-3 text-[0.75rem] leading-snug text-[#33373d]'>{peek.p.line || peek.p.summary}</p>
+							</div>
+						</>
+					) : peek.l ? (
+						<div className='p-3'>
+							<p className='text-[0.875rem] font-extrabold leading-tight'>{peek.l.name}</p>
+							<p className='mt-0.5 text-[0.75rem] text-[#5a5f66]'>
+								{peek.l.provName}
+								{peek.l.pop ? ` · ${peek.l.pop.toLocaleString('en-PH')} people` : ''} · {peek.l.area.toLocaleString('en-PH')} km²
+							</p>
+						</div>
+					) : null}
+				</div>
+			) : null}
+
+			<p role='status' className='pointer-events-none absolute bottom-[10.5rem] left-1/2 z-40 -translate-x-1/2 rounded-full bg-[#15171a] px-4 py-2 text-center text-[0.8125rem] font-medium text-white shadow-lg empty:hidden sm:bottom-[12.5rem]'>
+				{note}
+			</p>
+
+			{open ? <PlaceCard p={open} onClose={close} onLeave={onClose} /> : null}
 			{lgu ? <LguCard l={lgu} onClose={() => setLgu(null)} /> : null}
 			{about ? <About onClose={() => setAbout(false)} /> : null}
 		</div>
@@ -471,14 +588,14 @@ const zoomFor = (p: MapPlace) => (p.precision === 'area' ? (WIDE[p.kind ?? ''] ?
 /** Fly to a place, landing it in the open part of the map beside the card (right on wide screens, bottom sheet on phones). */
 const flyTo = (m: MapScene, p: MapPlace) => (m.w >= 640 ? m.fly(p.at[0], p.at[1], zoomFor(p), m.view.az, undefined, Math.max(m.w * 0.3, (m.w - 448) / 2), m.h * 0.45) : m.fly(p.at[0], p.at[1], zoomFor(p), m.view.az, undefined, m.w / 2, m.h * 0.29))
 
-function Strip({ places, open, onPick }: { places: MapPlace[]; open?: string; onPick: (p: MapPlace) => void }) {
+function Strip({ places, open, onPick, onHot }: { places: MapPlace[]; open?: string; onPick: (p: MapPlace) => void; onHot: (slug: string | null) => void }) {
 	const row = useRef<HTMLDivElement>(null)
 	const by = (k: number) => row.current?.scrollBy({ left: k * row.current.clientWidth * 0.8, behavior: 'smooth' })
 	return (
 		<div className='relative'>
 			<div ref={row} data-drag-scroll className='flex snap-x gap-3 overflow-x-auto scroll-smooth px-4 pb-1 sm:gap-5 sm:px-6 [scrollbar-width:none]'>
 				{places.map((p) => (
-					<button key={p.slug} type='button' onClick={() => onPick(p)} className='group flex w-[5.5rem] shrink-0 snap-start cursor-pointer flex-col items-center text-center sm:w-[7.25rem]'>
+					<button key={p.slug} type='button' onClick={() => onPick(p)} onMouseEnter={() => onHot(p.slug)} onMouseLeave={() => onHot(null)} onFocus={() => onHot(p.slug)} onBlur={() => onHot(null)} className='group flex w-[5.5rem] shrink-0 snap-start cursor-pointer flex-col items-center text-center sm:w-[7.25rem]'>
 						<span className={`relative block size-[4.75rem] overflow-hidden rounded-full border-2 bg-[#eceae2] transition sm:size-[6.25rem] ${open === p.slug ? 'border-[#e84c3d]' : 'border-white group-hover:border-[#e84c3d]'}`}>
 							{/* eslint-disable-next-line @next/next/no-img-element */}
 							<img src={`${TILES}/views/${p.slug}.webp`} alt='' loading='lazy' className='size-full object-cover' onError={(e) => { const i = e.currentTarget; if (p.photo && i.src !== p.photo.url) i.src = p.photo.url; else i.style.visibility = 'hidden' }} />
@@ -499,7 +616,11 @@ function Strip({ places, open, onPick }: { places: MapPlace[]; open?: string; on
 
 function Card({ children, onClose, label }: { children: React.ReactNode; onClose: () => void; label: string }) {
 	useEffect(() => {
-		const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+		const k = (e: KeyboardEvent) => {
+			if (e.key !== 'Escape') return
+			e.preventDefault() // the card closes, not the dialog the map sits in
+			onClose()
+		}
 		window.addEventListener('keydown', k)
 		return () => window.removeEventListener('keydown', k)
 	}, [onClose])
@@ -513,7 +634,7 @@ function Card({ children, onClose, label }: { children: React.ReactNode; onClose
 	)
 }
 
-function PlaceCard({ p, onClose }: { p: MapPlace; onClose: () => void }) {
+function PlaceCard({ p, onClose, onLeave }: { p: MapPlace; onClose: () => void; onLeave?: () => void }) {
 	return (
 		<Card label={p.name} onClose={onClose}>
 			{p.photo ? (
@@ -551,7 +672,7 @@ function PlaceCard({ p, onClose }: { p: MapPlace; onClose: () => void }) {
 				</>
 			) : null}
 			{p.travel ? (
-				<Link href={`/places/${p.slug}`} className='mt-5 flex w-full items-center justify-center rounded-full bg-[#15171a] px-4 py-3 text-[0.875rem] font-semibold text-white transition hover:bg-[#2c2f34]'>
+				<Link href={`/places/${p.slug}`} onClick={onLeave} className='mt-5 flex w-full items-center justify-center rounded-full bg-[#15171a] px-4 py-3 text-[0.875rem] font-semibold text-white transition hover:bg-[#2c2f34]'>
 					Open the place
 				</Link>
 			) : null}
@@ -610,7 +731,7 @@ function About({ onClose }: { onClose: () => void }) {
 					Each place’s history lists the page every line comes from. See something wrong? <a href='https://betterbarmm.com/contact' className='underline'>Tell us</a>.
 				</p>
 				<p className='text-[0.75rem] text-[#5a5f66]'>
-					Drag to move · scroll or pinch to zoom · right-drag, Shift-drag or two fingers to turn · double-click to zoom in · Q and E turn, arrows move.
+					Drag to move · scroll or pinch to zoom · right-drag, Shift-drag or two fingers to turn · Q and E turn, arrows move, / searches, Escape puts the tools away. Where you are is read from your device and never leaves it.
 				</p>
 			</div>
 			<button type='button' onClick={onClose} className='mt-4 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#15171a] px-4 py-2 text-[0.8125rem] font-semibold'>

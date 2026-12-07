@@ -306,6 +306,8 @@ export class Ground {
 			uFade: { value: new THREE.Vector4(...fade) },
 		}
 		this.index = new Map()
+		/** Something of the page's own painted over every piece: overlay(g, x, y, size, px), the piece's south-west corner in world metres. */
+		this.overlay = null
 		this.aniso = Math.min(4, gl.capabilities.getMaxAnisotropy())
 	}
 
@@ -356,7 +358,9 @@ export class Ground {
 
 		const cv = document.createElement('canvas')
 		cv.width = cv.height = PX
-		paint(cv.getContext('2d'), t, ox, oy, size)
+		const g = cv.getContext('2d')
+		paint(g, t, ox, oy, size)
+		this.overlay?.(g, i * size, j * size, size, PX)
 		const tex = new THREE.CanvasTexture(cv)
 		tex.premultiplyAlpha = true
 		tex.anisotropy = this.aniso
