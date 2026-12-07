@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-07T07:26:35.512Z",
+ "generatedAt": "2026-12-07T13:06:28.625Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -409,6 +409,19 @@
    "published_at": "2026-12-06T16:16:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://www.365scores.com/en-uk/football/match/premier-league-5481/ahli-marawi-al-rabita-al-saleem-dongla-51278-99104-5481",
+   "title": "Al Rabita Al Saleem Dongla 0 - 1 Ahli Marawi (05/12) - Match Report",
+   "source": "365Scores",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-06T23:22:57.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1cweVUyNEtRVnJEeUFWY1pWaTV5N3NUa1NCd2tJVVN3YUZCU0FEUVBsVFJVWk1IWlI2REh0ek9GWU9hTENqcVRMNlAwZThaZWhLQU9nMEFJamNzZVNwdUtBZnZqTXFBcVlWZHVoc29XWmxKRGpqTHVUc2ZkNFc3MWVuNHI4a2JwRkxyV2p2bnA5ZGVfS21PRnlKYWhVc1YwdkRHLTVfdFVQOHFwTW1WM1dmaG5CVjdLVU42dTVhOA?oc=5",
+   "checked": "2026-12-07",
+   "pictured": true,
+   "reason": "not about the region: Ahli Marawi is a football club in Sudan"
   }
  ],
  "weeks": [
@@ -422,8 +435,5 @@
   "2026-10-19",
   "2026-10-12"
  ],
- "feedErrors": [
-  "Malaya: Malaya: HTTP 403",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
- ]
+ "feedErrors": []
 }

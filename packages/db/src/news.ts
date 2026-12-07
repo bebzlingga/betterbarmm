@@ -97,9 +97,10 @@ const OUTLET_NAMES: Record<string, string> = {
 	'The Diplomat – Asia-Pacific Current Affairs Magazine': 'The Diplomat',
 }
 
-/** The region named in a headline or teaser. Sulu left the region in 2024 and is not on the list; Al-Marawi'ah is in Yemen. */
+/** The region named in a headline or teaser. Sulu left the region in 2024 and is not on the list; Al-Marawi'ah is in Yemen,
+    and Ahli Marawi is a football club in Sudan. */
 const ABOUT_THE_REGION =
-	/\b(BARMM|Bangsamoro|Cotabato City|Maguindanao|Lanao del Sur|Marawi(?!['’]ah)|Basilan|Lamitan|Tawi-?Tawi|Special Geographic Area|MNLF)\b/i
+	/\b(BARMM|Bangsamoro|Cotabato City|Maguindanao|Lanao del Sur|(?<!Ahli )Marawi(?!['’]ah)|Basilan|Lamitan|Tawi-?Tawi|Special Geographic Area|MNLF)\b/i
 /* "MILF" alone also names a genre of spam, and Google News indexes it: a bare MILF counts only beside a word of the
    peace process. */
 const MILF = /\bMILF\b/
@@ -212,6 +213,7 @@ if (import.meta.main) {
 		['BARMM to open 2027 on a reenacted budget', 'COTABATO CITY – The Parliament has 2 session days left.'],
 	]
 	if (aboutTheRegion('Tribal rallies in Al-Marawi’ah, Hodeidah')) throw new Error('kept: Yemen')
+	if (aboutTheRegion('Al Rabita Al Saleem Dongla 0 - 1 Ahli Marawi (05/12) - Match Report')) throw new Error('kept: Sudan')
 	for (const [t, d] of strike) if (!offTopic(t, d)) throw new Error(`kept: ${t}`)
 	for (const [t, d] of keep) if (offTopic(t, d)) throw new Error(`struck: ${t}`)
 	console.log('ok: the rules')

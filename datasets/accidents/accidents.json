@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-04",
+ "generatedAt": "2026-12-07",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,162 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-06",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Rival armed families trade fire in Bualan and Lagundi, Tugunan; 1,070 people flee",
+   "summary": "Gunfire broke out at about 3 p.m. on Sunday, 6 December 2026, in Barangays Bualan and Lagundi, Tugunan, Special Geographic Area, between armed groups in a long-running rido, or family feud, whom Tugunan's police chief said belonged to the MILF's Bangsamoro Islamic Armed Forces. Sporadic gunfire was still heard on Monday morning. At least 214 families, or 1,070 people, fled to schools and the covered court in Barangay Panicupan, an evacuation centre in Barangay Nalapaan, Malidegao, and relatives' homes; police and soldiers were sent in. No deaths or injuries were reported.",
+   "province": "Special Geographic Area",
+   "municipality": "Tugunan",
+   "barangay": "Bualan",
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.068,
+   "lon": 124.5992,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cqH6WVv78iwCHjDLci2rcDbghKPnBmrbdQX5yPjBcBWKCtb1RMJQ7D9CqZfLEDxVl&id=100068735708353",
+     "title": "LOOK: Sitwasyon ng mga bakwit sa Brgy. Nalapaan kasunod ng bakbakan ng dalawang grupo sa Tugunan, SGA, BARMM.",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "PNA",
+     "url": "https://www.pna.gov.ph/article/1k-civilians-flee-clashes-between-rival-families-in-sga-barmm",
+     "title": "1K civilians flee clashes between rival families in SGA-BARMM",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2353272/infighting-erupts-among-milf-members-in-sga-barmm",
+     "title": "Infighting erupts among MILF members in SGA-BARMM",
+     "date": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-06-tugunan-shooting"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "water",
+   "kind": "Boat mishap",
+   "title": "Passengers of the MV Krisma rescued at sea at night on the way from Mapun to Bongao",
+   "summary": "The passengers of the MV Krisma, travelling from Mapun to Bongao, Tawi-Tawi, on Sunday, 6 December 2026, were rescued at sea that night by the Philippine Coast Guard's Central Tawi-Tawi station with the Philippine Navy, the provincial and Mapun disaster offices, the police and BARMM's READI, according to the MBHTE-TESD Tawi-Tawi office, some of whose staff were aboard. All were brought home safely. What happened to the vessel was not reported.",
+   "province": "Tawi-Tawi",
+   "municipality": null,
+   "barangay": null,
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [
+    "boat"
+   ],
+   "lat": 5.029,
+   "lon": 119.7713,
+   "placed": "province",
+   "sources": [
+    {
+     "outlet": "The Mindanao Sentinel",
+     "url": "https://themindanaosentinel.com/2026/12/mbhte-tesd-tawi-tawi-thanks-coast-guard-military-and-responders-after-successful-sea-rescue-of-mv-krisma-passengers/",
+     "title": "MBHTE-TESD Tawi-Tawi Thanks Coast Guard, Military, and Responders After Successful Sea Rescue of MV Krisma Passengers",
+     "date": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-06-tawi-tawi-water"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Man shot dead by a drinking neighbour in Purok Tahimik, Nituan, Parang; suspect surrenders",
+   "summary": "James Casamayor was shot in Purok Tahimik, Barangay Nituan, Parang, Maguindanao del Norte, at about 7:53 p.m. on Sunday, 6 December 2026, and died after being taken to Iranun District Hospital. Police said the suspect, Roy Alamo Ariego, 42, a construction worker from the same place, had been drinking and told him not to pass through his yard; when he did not stop, the suspect got a hidden .38-calibre revolver to frighten him and it went off. The suspect surrendered and was taken to the Parang police station.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Parang",
+   "barangay": "Nituan",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.3686,
+   "lon": 124.2773,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02bCozMCozW5mfFkCQWgPCyMxeasqTjYUGNcmdsstjVw1WjYWjBmfrHt4aJmxJjhGil&id=100068735708353",
+     "title": "LOOK: Nasawi ang isang lalaki matapos mabaril ng 42-anyos na suspek sa Purok Tahimik, Barangay Nituan, Parang, Maguindanao del Norte, dakong alas-7:53 ng gabi, December 6, 2026.",
+     "date": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-06-parang-shooting"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "BASELCO lineman shot dead and a colleague wounded in Malinis, Lamitan City",
+   "summary": "Two unidentified armed men opened fire on two employees of the Basilan Electric Cooperative (BASELCO) in Barangay Malinis, Lamitan City, Basilan, at about 3 p.m. on Saturday, 5 December 2026, and fled. Lineman Kadir H. Anggih, 32, of Barangay Colonia, was hit several times and declared dead at the scene; his colleague Harabon H. Iting, 47, of Barangay Ubit, was wounded and taken to Lamitan District Hospital. Lamitan's police chief said Anggih appeared to be the target and that a personal revenge motive was among the leads; BASELCO condemned the killing.",
+   "province": "Basilan",
+   "municipality": "Lamitan",
+   "barangay": "Malinis",
+   "deaths": 1,
+   "injured": 1,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.6576,
+   "lon": 122.145,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "The Mindanao Sentinel",
+     "url": "https://themindanaosentinel.com/2026/12/baselco-lineman-killed-colleague-wounded-in-shooting-in-lamitan-city-police-probe-possible-revenge-motive/",
+     "title": "BASELCO Lineman Killed, Colleague Wounded in Shooting in Lamitan City; Police Probe Possible Revenge Motive",
+     "date": "2026-12-06"
+    }
+   ],
+   "id": "2026-12-05-lamitan-shooting"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Three men wounded by a gunman near the public market at Crossing Simuay, Sultan Kudarat",
+   "summary": "A gunman opened fire on three men near the public market at Crossing Simuay Junction, Sultan Kudarat, Maguindanao del Norte, on the evening of Saturday, 5 December 2026 (police accounts put it at 6:17 or 7:15 p.m.), and escaped in a white minivan with no plate towards Cotabato City. The Mindanao Sentinel said the men were standing by the road; Philstar, citing local officials, said they were in a vehicle. All 3 were wounded; two were named as Datu Puti Gumaga Kapenda, 24, of Crossing Simuay, and Basit Sandigan Untago, 36, a farmer from Barangay Darapanan. Police recovered 5 spent .45-calibre cases; the motive was not known.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Sultan Kudarat",
+   "barangay": "Crossing Simuay",
+   "deaths": 0,
+   "injured": 3,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.281,
+   "lon": 124.3051,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02WhuYXKq777igZ7xWkKG3qiN4mrkURUJ3kzbLUJ9hdDbc8hZqbN2MsG48evnnPNKMl&id=100068735708353",
+     "title": "LOOK: Tatlo katao, biktima ng pamamaril ngayong gabi sa public market, Simuay, Sultan Kudarat  Maguindanao del Norte.",
+     "date": "2026-12-05"
+    },
+    {
+     "outlet": "The Mindanao Sentinel",
+     "url": "https://themindanaosentinel.com/2026/12/three-men-wounded-in-shooting-at-sultan-kudarat-public-market-gunman-escapes-in-unplated-van/",
+     "title": "Three Men Wounded in Shooting at Sultan Kudarat Public Market; Gunman Escapes in Unplated Van",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/06/2574990/3-wounded-ambush-explosion-damages-vehicle-maguindanao-del-norte",
+     "title": "3 wounded in ambush, explosion damages vehicle in Maguindanao del Norte",
+     "date": "2026-12-06"
+    }
+   ],
+   "id": "2026-12-05-sultan-kudarat-shooting"
+  },
   {
    "date": "2026-12-02",
    "type": "shooting",
@@ -346,13 +502,13 @@
    "date": "2026-11-30",
    "type": "shooting",
    "kind": "Shooting",
-   "title": "Ustadz wounded by 2 gunmen on Gonzalo Javier Street, Rosary Heights 7, Cotabato City",
-   "summary": "A 41-year-old ustadz from Madia, Datu Saudi Ampatuan, Maguindanao del Sur, identified by police only by an alias, was wounded in the left side of the neck when 2 men on a red Honda ADV motorcycle fired on the minivan he was riding with his wife on Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City, shortly after 1 p.m. on Monday, 30 November 2026, as the couple went home from a wedding at the Cotabato City Hall. The gunmen fled towards Kakar, Poblacion 8; police recovered a .45-calibre shell and are looking into a personal dispute. It came 2 days after a nurse was shot along Oblate Drive in the same barangay.",
+   "title": "Ustadz shot by 2 gunmen on Gonzalo Javier Street, Rosary Heights 7, Cotabato City, dies a week later",
+   "summary": "A 41-year-old ustadz from Madia, Datu Saudi Ampatuan, Maguindanao del Sur, identified by police only by an alias, was wounded in the left side of the neck when 2 men on a red Honda ADV motorcycle fired on the minivan he was riding with his wife on Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City, shortly after 1 p.m. on Monday, 30 November 2026, as the couple went home from a wedding at the Cotabato City Hall. The gunmen fled towards Kakar, Poblacion 8; police recovered a .45-calibre shell and are looking into a personal dispute. It came 2 days after a nurse was shot along Oblate Drive in the same barangay. He died in hospital on Sunday, 6 December 2026, DXMS Radyo Bida reported.",
    "province": "Cotabato City",
    "municipality": "Cotabato City",
    "barangay": "Rosary Heights 7",
-   "deaths": 0,
-   "injured": 1,
+   "deaths": 1,
+   "injured": 0,
    "missing": 0,
    "vehicles": [],
    "lat": 7.1977,
@@ -376,6 +532,12 @@
      "outlet": "GMA News",
      "title": "Lalaking Islamic leader, samdan human gipusil sa Cotabato City I One Mindanao",
      "url": "https://www.gmanetwork.com/regionaltv/onemindanao/162637/lalaking-islamic-leader-samdan-human-gipusil-sa-cotabato-city-i-one-mindanao/video/"
+    },
+    {
+     "date": "2026-12-07",
+     "outlet": "DXMS Radyo Bida",
+     "title": "PUMANAW na kahapon sa ospital ang isang Islamic preacher o Ustadz na binaril sa Gonzalo Javier Street, Barangay Rosary Heights 7, Cotabato City.",
+     "url": "https://www.facebook.com/reel/1482943944018819/"
     }
    ],
    "id": "2026-11-30-cotabato-shooting"

@@ -693,6 +693,16 @@
    "lon": 124.4941,
    "matched": "Buayan, Datu Piang, Maguindanao del Sur, Bangsamoro, 9607, Philippines"
   },
-  "Magsaysay|Parang|Maguindanao del Norte": null
+  "Magsaysay|Parang|Maguindanao del Norte": null,
+  "Bualan|Tugunan|Special Geographic Area": {
+   "lat": 7.068,
+   "lon": 124.5992,
+   "matched": "Bualan, Tugunan, Special Geographic Area, Bangsamoro, 9409, Philippines"
+  },
+  "Nituan|Parang|Maguindanao del Norte": {
+   "lat": 7.3686,
+   "lon": 124.2773,
+   "matched": "Nituan, Parang, Maguindanao del Norte, Bangsamoro, 9604, Philippines"
+  }
  }
 }
