@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-07T21:22:36.020Z",
+ "generatedAt": "2026-12-08T01:14:04.288Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -422,6 +422,28 @@
    "checked": "2026-12-07",
    "pictured": true,
    "reason": "not about the region: Ahli Marawi is a football club in Sudan"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDl3S2xZUl81ZjFJZV82R0NtZFVjbEJMTFExTVFyc3lUS21fSzFpM1Y5SkVNN0pJMEtzM1lSZXFBdkVFREpsWXNHa3k2TER5bnNuT01CMEl4T1FFVnNIVE5OREZ4YXB1dU84QlI2U3BmcVhKMUhFY1d6M3M1RFVuc0xBMGRPYlU2U2o5UTRxT1VmcWs3dGVVT3hrNjRPMlVPeGI2MEo1S1JoTE1mYkRSc29NeGJCSUZjWk5ESDBweHotcWctZHc?oc=5",
+   "title": "Nartatez urges 117 ex-MILF, MNLF men to sustain peace as new BARMM cops | Manila Bulletin - newspaper",
+   "source": "Magzter",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-07T16:32:55.000Z",
+   "image": null,
+   "reason": "a copy of the newspaper’s own story"
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031DnZTU6Th8mz3BTtWGKEyFqtUsrQNERD1fAg4g5nQV1uhX5sXyuNpHoJZNtGJkhRl&id=100068735708353",
+   "title": "Happy 77th Patronal Fiesta, Immaculate Conception Cathedral, Cotabato City.",
+   "source": "DXMS Radyo Bida",
+   "summary": "",
+   "feed": "Facebook: DXMS Radyo Bida",
+   "published_at": "2026-12-07T23:21:00.000Z",
+   "image": null,
+   "checked": "2026-12-08",
+   "pictured": true,
+   "reason": "not news: the station greeting its listeners"
   }
  ],
  "weeks": [
@@ -435,19 +457,5 @@
   "2026-10-19",
   "2026-10-12"
  ],
- "feedErrors": [
-  "Malaya: Malaya: HTTP 403",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
-  "Google News (PH outlets): Google News (PH outlets): HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News (international): Google News (international): HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503",
-  "Google News: Google News: HTTP 503"
- ]
+ "feedErrors": []
 }

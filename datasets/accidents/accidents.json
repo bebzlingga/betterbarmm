@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,58 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-07",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Vendor, 57, shot dead inside the Dalican Public Market, Datu Odin Sinsuat",
+   "summary": "A 57-year-old vendor, Datun Mama Gunda, a resident of the area, was shot by an unidentified gunman inside the Dalican Public Market in Poblacion Dalican, Datu Odin Sinsuat, Maguindanao del Norte, on the evening of Monday, 7 December 2026, and was declared dead.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Datu Odin Sinsuat",
+   "barangay": "Dalican",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.0248,
+   "lon": 124.3153,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/1516954467014055/",
+     "title": "WATCH: Vendor patay sa pamamaril sa Dalican Public Market",
+     "date": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-07-datu-odin-sinsuat-shooting"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Boy, 15, wounded in a shooting in Poblacion, Buluan; one suspect killed and another wounded in a shootout with pursuing police",
+   "summary": "A 15-year-old boy, identified only as alias Dats, was wounded in a shooting in Barangay Poblacion, Buluan, Maguindanao del Sur, on the night of Monday, 7 December 2026 (police put the incident at about 9:45 p.m.). Officers gave chase, and the suspects fired at them; in the exchange of gunfire suspect Norhan Amino Kabalo was killed, and a second suspect, a 17-year-old known as Cardo, was wounded and arrested. The police report did not say how the first shooting happened.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Buluan",
+   "barangay": "Poblacion",
+   "deaths": 1,
+   "injured": 2,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.7192,
+   "lon": 124.793,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "Brigada News",
+     "url": "https://www.brigadanews.ph/teenager-wounded-one-suspect-killed-in-police-shootout-in-maguindanao-del-sur/",
+     "title": "Teenager wounded, one suspect killed in police shootout in Maguindanao del Sur",
+     "date": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-07-buluan-shooting"
+  },
   {
    "date": "2026-12-06",
    "type": "shooting",

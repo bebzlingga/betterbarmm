@@ -16,8 +16,9 @@ type Post = { head: string; text: string; links: string[] }
 
 /* The station talking to its listeners rather than reporting: "MALAKAS ang buhos ng ulan ngayong gabi sa Cotabato
    City. Kumusta diyan sa inyo mga Ka-Bida? Ingat po tayo!". A short post that greets, asks after, or signs off to
-   the audience ("Ka-Bida" is the station's name for them) is not news (user decision), whatever place it names. */
-const TO_LISTENERS = /\bka-?bida\b|\bkumusta\b|\bingat\s+po\b|^(magandang|good)\s+(umaga|tanghali|hapon|gabi|araw|morning|afternoon|evening)\b|\bstay\s+safe\b/i
+   the audience ("Ka-Bida" is the station's name for them) is not news (user decision), whatever place it names. So is
+   a greeting for a day or a feast ("Happy 77th Patronal Fiesta, Immaculate Conception Cathedral, Cotabato City."). */
+const TO_LISTENERS = /\bka-?bida\b|\bkumusta\b|\bingat\s+po\b|^(magandang|good)\s+(umaga|tanghali|hapon|gabi|araw|morning|afternoon|evening)\b|\bstay\s+safe\b|^(happy|maligayang)\s/i
 export const chatter = (text: string) => text.length < 220 && TO_LISTENERS.test(text)
 
 /* Runs in the page: scroll down the posts, opening every "See more" and reading each post on the way. Without an
@@ -143,7 +144,7 @@ export async function readFacebookPage(page: { name: string; url: string }, scro
 
 if (import.meta.main && process.argv[2] === 'check') {
 	// `bun datasets/news/scripts/facebook.ts check`: the chatter rule on the post that prompted it, and on reports it must keep.
-	const yes = ['MALAKAS ang buhos ng ulan ngayong gabi sa Cotabato City. Kumusta diyan sa inyo mga Ka-Bida? Ingat po tayo!', 'Magandang umaga, Cotabato City! Ingat po sa biyahe.']
+	const yes = ['MALAKAS ang buhos ng ulan ngayong gabi sa Cotabato City. Kumusta diyan sa inyo mga Ka-Bida? Ingat po tayo!', 'Magandang umaga, Cotabato City! Ingat po sa biyahe.', 'Happy 77th Patronal Fiesta, Immaculate Conception Cathedral, Cotabato City.']
 	const no = ['LOOK: Isang bahay sa Mother Tamontaka, Cotabato City, nasunog ngayong tanghali.', 'PINAKAMATAAS na inflation rate sa bansa, naitala ng Bangsamoro Region, ayon sa Phil. Statistics Authority',
 		'UPDATE: Dalawang sundalo, biktima ng pamamaril kahapon sa Sultan Kudarat, Maguindanao del Norte; Isa patay, isa kritikal. ' + 'Ang mga biktima ay sakay ng isang motorsiklo nang pagbabarilin sa Brgy. Crossing Simuay. '.repeat(3) + 'Ingat po tayo mga Ka-Bida.']
 	for (const t of yes) if (!chatter(t)) throw new Error(`kept as news: ${t}`)
