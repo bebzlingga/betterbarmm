@@ -15,7 +15,7 @@
    "type": "shooting",
    "kind": "Shooting",
    "title": "Vendor, 57, shot dead inside the Dalican Public Market, Datu Odin Sinsuat",
-   "summary": "A 57-year-old vendor, Datun Mama Gunda, a resident of the area, was shot by an unidentified gunman inside the Dalican Public Market in Poblacion Dalican, Datu Odin Sinsuat, Maguindanao del Norte, on the evening of Monday, 7 December 2026, and was declared dead.",
+   "summary": "A 57-year-old vendor, Datun Mama Gunda of Sitio Psig, Poblacion Dalican, was shot several times at close range by an unidentified gunman while cleaning and arranging his goods inside the Dalican Public Market in Poblacion Dalican, Datu Odin Sinsuat, Maguindanao del Norte, on the evening of Monday, 7 December 2026. He was declared dead on arrival at the Datu Odin Sinsuat District Hospital. The gunman fled; police launched a pursuit and asked the regional Scene of the Crime Operatives to process the scene. The motive was not known.",
    "province": "Maguindanao del Norte",
    "municipality": "Datu Odin Sinsuat",
    "barangay": "Dalican",
@@ -32,6 +32,12 @@
      "url": "https://www.facebook.com/reel/1516954467014055/",
      "title": "WATCH: Vendor patay sa pamamaril sa Dalican Public Market",
      "date": "2026-12-08"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "The Mindanao Sentinel",
+     "title": "Vendor Killed in Shooting Inside Dalican Public Market; Police Launch Manhunt for Suspect",
+     "url": "https://themindanaosentinel.com/2026/12/vendor-killed-in-shooting-inside-dalican-public-market-police-launch-manhunt-for-suspect/"
     }
    ],
    "id": "2026-12-07-datu-odin-sinsuat-shooting"
@@ -41,7 +47,7 @@
    "type": "shooting",
    "kind": "Shooting",
    "title": "Boy, 15, wounded in a shooting in Poblacion, Buluan; one suspect killed and another wounded in a shootout with pursuing police",
-   "summary": "A 15-year-old boy, identified only as alias Dats, was wounded in a shooting in Barangay Poblacion, Buluan, Maguindanao del Sur, on the night of Monday, 7 December 2026 (police put the incident at about 9:45 p.m.). Officers gave chase, and the suspects fired at them; in the exchange of gunfire suspect Norhan Amino Kabalo was killed, and a second suspect, a 17-year-old known as Cardo, was wounded and arrested. The police report did not say how the first shooting happened.",
+   "summary": "A 15-year-old boy, identified only as alias Dats, was wounded in a shooting in Barangay Poblacion, Buluan, Maguindanao del Sur, on the night of Monday, 7 December 2026 (police put the incident at about 9 to 9:45 p.m.); one of 2 suspects fired and both fled on a motorcycle. Officers gave chase, and the suspects fired at them; in the exchange of gunfire suspect Norhan Amino Kabalo was killed, and a second suspect, a 17-year-old known as Cardo, was wounded and arrested. A .45-calibre pistol was recovered. The boy was in stable condition. It came 2 hours after a 14-year-old was shot in Datu Paglas.",
    "province": "Maguindanao del Sur",
    "municipality": "Buluan",
    "barangay": "Poblacion",
@@ -58,16 +64,60 @@
      "url": "https://www.brigadanews.ph/teenager-wounded-one-suspect-killed-in-police-shootout-in-maguindanao-del-sur/",
      "title": "Teenager wounded, one suspect killed in police shootout in Maguindanao del Sur",
      "date": "2026-12-08"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "Philippine News Agency",
+     "title": "Swift police response solves two Maguindanao Sur shootings",
+     "url": "https://www.pna.gov.ph/article/swift-police-response-solves-two-maguindanao-sur-shootings"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "The Chronicle",
+     "title": "Swift police action leads to resolution of two shooting cases in Maguindanao del Sur",
+     "url": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/"
     }
    ],
    "id": "2026-12-07-buluan-shooting"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Boy, 14, shot in Poblacion, Datu Paglas; a Barangay Peace Action Team member arrested",
+   "summary": "A 14-year-old was shot and wounded in Barangay Poblacion, Datu Paglas, Maguindanao del Sur, at about 7 p.m. on Monday, 7 December 2026, and was taken to Buluan District Hospital. Police arrested the suspect, a member of the Barangay Peace Action Team known only as alias Don, in a pursuit, and recovered a .45-calibre pistol, a magazine and 2 live rounds; he was held at the Datu Paglas police station pending charges. It was the first of 2 shootings that wounded minors in the province that night; the other was in Buluan.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Datu Paglas",
+   "barangay": "Poblacion",
+   "deaths": 0,
+   "injured": 1,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.7446,
+   "lon": 124.8704,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "Philippine News Agency",
+     "url": "https://www.pna.gov.ph/article/swift-police-response-solves-two-maguindanao-sur-shootings",
+     "title": "Swift police response solves two Maguindanao Sur shootings",
+     "date": "2026-12-08"
+    },
+    {
+     "outlet": "The Chronicle",
+     "url": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/",
+     "title": "Swift police action leads to resolution of two shooting cases in Maguindanao del Sur",
+     "date": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-07-datu-paglas-shooting"
   },
   {
    "date": "2026-12-06",
    "type": "shooting",
    "kind": "Shooting",
    "title": "Rival armed families trade fire in Bualan and Lagundi, Tugunan; 1,070 people flee",
-   "summary": "Gunfire broke out at about 3 p.m. on Sunday, 6 December 2026, in Barangays Bualan and Lagundi, Tugunan, Special Geographic Area, between armed groups in a long-running rido, or family feud, whom Tugunan's police chief said belonged to the MILF's Bangsamoro Islamic Armed Forces. Sporadic gunfire was still heard on Monday morning. At least 214 families, or 1,070 people, fled to schools and the covered court in Barangay Panicupan, an evacuation centre in Barangay Nalapaan, Malidegao, and relatives' homes; police and soldiers were sent in. No deaths or injuries were reported.",
+   "summary": "Gunfire broke out at about 3 p.m. on Sunday, 6 December 2026, in Barangays Bualan and Lagundi (Lagunde), Tugunan, Special Geographic Area, between armed groups whom Tugunan's police chief said belonged to different units of the MILF's Bangsamoro Islamic Armed Forces, with rifle grenades heard among the shots; sporadic gunfire was still heard on Monday morning. Evacuees told Philstar the clash in Sitio Kadingilan, Lagunde, began when relatives of Moro journalist Murshid Guiaman, mauled by followers of barangay chairman Rasul Karim over his posts and radio reports on alleged irregularities, retaliated against Karim's followers. At least 214 families, or 1,070 people, by the count of MP Elaysa Enalang's office, and 389 families by that of the police and the Army, fled to schools, covered courts, an evacuation centre in Barangay Nalapaan, Malidegao, and relatives' homes, taking their livestock; police and soldiers were sent in. No deaths or injuries from the gunfire were reported.",
    "province": "Special Geographic Area",
    "municipality": "Tugunan",
    "barangay": "Bualan",
@@ -96,6 +146,30 @@
      "url": "https://newsinfo.inquirer.net/2353272/infighting-erupts-among-milf-members-in-sga-barmm",
      "title": "Infighting erupts among MILF members in SGA-BARMM",
      "date": "2026-12-07"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "Inquirer",
+     "title": "200 families displaced due to warring MILF groups",
+     "url": "https://newsinfo.inquirer.net/2353756/200-families-displaced-due-to-warring-milf-groups"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "The Manila Times",
+     "title": "Armed clash displaces 1,000 in SGA-BARMM",
+     "url": "https://www.manilatimes.net/2026/12/08/regions/armed-clash-displaces-1000-in-sga-barmm/2485163"
+    },
+    {
+     "date": "2026-12-07",
+     "outlet": "Philstar",
+     "title": "Hundreds displaced by clashes due to mauling of Moro journalist",
+     "url": "https://www.philstar.com/nation/2026/12/07/2575413/hundreds-displaced-clashes-due-mauling-moro-journalist"
+    },
+    {
+     "date": "2026-12-07",
+     "outlet": "DXMS Radyo Bida",
+     "title": "LOOK: MP Elaysa Enalang, agad na nagsagawa ng monitoring para sa mahigit 200 pamilyang lumikas mula sa Tugunan SGA BARMM, dahil sa armadong engkwentro",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031GdFQjibq6tGMip7sqy5AhMvFecmHQxtpzTKoAzpgUf19RNMzcrX1cTXRC1RCn92l&id=100068735708353"
     }
    ],
    "id": "2026-12-06-tugunan-shooting"
@@ -402,6 +476,12 @@
      "outlet": "NewsLine Philippines",
      "title": "Bullying, loose gun access collide as student fires shots inside Maguindanao school",
      "url": "https://newsline.ph/bullying-loose-gun-access-collide-as-student-fires-shots-inside-maguindanao-school/"
+    },
+    {
+     "date": "2026-12-07",
+     "outlet": "DXMS Radyo Bida",
+     "title": "LOOK: Mga mag-aaral at guro, isinailalim sa Psychological First Aid, kasunod nang pagpapaputok ng baril nang isang grade-11 student sa loob ng paaralan",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid09KW1qb1TURpbpL15s1sCjs4aZeAuxa6qtyNpZavKiSiYgVprWtao8dveMkNtBkLml&id=100068735708353"
     }
    ],
    "id": "2026-12-02-datu-piang-shooting"

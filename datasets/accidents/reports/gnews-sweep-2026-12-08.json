@@ -40,5 +40,32 @@
     "url": "https://www.brigadanews.ph/teenager-wounded-one-suspect-killed-in-police-shootout-in-maguindanao-del-sur/"
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "type": "shooting",
+  "province": "Maguindanao del Sur",
+  "municipality": "Datu Paglas",
+  "barangay": "Poblacion",
+  "title": "Boy, 14, shot in Poblacion, Datu Paglas; a Barangay Peace Action Team member arrested",
+  "summary": "A 14-year-old was shot and wounded in Barangay Poblacion, Datu Paglas, Maguindanao del Sur, at about 7 p.m. on Monday, 7 December 2026, and was taken to Buluan District Hospital. Police arrested the suspect, a member of the Barangay Peace Action Team known only as alias Don, in a pursuit, and recovered a .45-calibre pistol, a magazine and 2 live rounds; he was held at the Datu Paglas police station pending charges. It was the first of 2 shootings that wounded minors in the province that night; the other was in Buluan.",
+  "deaths": 0,
+  "injured": 1,
+  "missing": 0,
+  "vehicles": [],
+  "sources": [
+   {
+    "date": "2026-12-08",
+    "outlet": "Philippine News Agency",
+    "title": "Swift police response solves two Maguindanao Sur shootings",
+    "url": "https://www.pna.gov.ph/article/swift-police-response-solves-two-maguindanao-sur-shootings"
+   },
+   {
+    "date": "2026-12-08",
+    "outlet": "The Chronicle",
+    "title": "Swift police action leads to resolution of two shooting cases in Maguindanao del Sur",
+    "url": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/"
+   }
+  ]
  }
 ]
