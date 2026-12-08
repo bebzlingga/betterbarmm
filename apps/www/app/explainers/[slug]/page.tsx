@@ -6,12 +6,14 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { categoryLabel } from '@betterbarmm/db'
 import { Markdown } from '@betterbarmm/ui'
+import { PhotoHero } from '../../_components/photo-hero'
 import { SiteHeader } from '../../_components/site-header'
 import { getExplainer } from '../../_lib/explainers'
 import { AI_READINESS_FIGURES } from '../figures/ai-readiness'
 import { DATA_PLANNING_FIGURES } from '../figures/data-planning'
 import { CADENA_FIGURES } from '../figures/cadena'
 import { HOW_FIGURES } from '../figures/how-betterbarmm'
+import { NO_BUDGET_FIGURES } from '../figures/no-budget'
 import { REVENUE_CODE_FIGURES } from '../figures/revenue-code'
 
 export const revalidate = 60
@@ -25,6 +27,7 @@ const FIGURES: Record<string, Record<string, React.ReactNode>> = {
 	'bangsamoro-priority-codes': REVENUE_CODE_FIGURES,
 	'how-barmm-can-use-ai-in-service-delivery': AI_READINESS_FIGURES,
 	'why-data-matters-for-planning': DATA_PLANNING_FIGURES,
+	'if-no-budget-is-passed': NO_BUDGET_FIGURES,
 }
 
 const longDate = (iso: string) => new Date(iso).toLocaleDateString('en-PH', { day: 'numeric', month: 'long', year: 'numeric' })
@@ -43,32 +46,31 @@ export default async function ExplainerPage({ params }: Props) {
 		<main className='min-h-screen bg-[var(--paper)] text-[var(--ink)]'>
 			<SiteHeader activeItem='explainers' />
 
-			{/* The head on the brand ground, centred, as the site's mastheads are. */}
-			<header className='brand-bg bb-lattice relative overflow-hidden'>
-				<div className='bb-container relative py-[clamp(3.75rem,7vw,6.5rem)] text-center'>
-					<Link href={`/explainers?category=${explainer.category}`} className='bb-label justify-center hover:underline'>
+			{/* The head every page opens on (PhotoHero, the pattern without photographs), centred, so the strip and the
+			    masthead run clear over the crimson as they do on the rest of the site. */}
+			<PhotoHero
+				photos={[]}
+				center
+				kicker={
+					<Link href={`/explainers?category=${explainer.category}`} className='hover:underline'>
 						Explainer · {categoryLabel(explainer.category)}
 					</Link>
-					<h1 className='mx-auto mt-6 max-w-[32ch] text-[clamp(2.2rem,5vw,3.6rem)] font-extrabold leading-[1.02] tracking-[-0.04em] text-[var(--ink)]'>
-						{explainer.title}
-					</h1>
-					{explainer.summary ? (
-						<p className='mx-auto mt-6 max-w-[54em] text-[1.05rem] leading-[1.6] text-[var(--ink-2)]'>{explainer.summary}</p>
-					) : null}
-					{explainer.published_at ? (
-						<p className='mt-6 text-[0.8125rem] text-[var(--ink-3)]'>
-							{[longDate(explainer.published_at), explainer.author ? `@${explainer.author}` : null].filter(Boolean).join(' · ')}
-						</p>
-					) : null}
-				</div>
-				<div className='bb-weave' aria-hidden='true' />
-			</header>
+				}
+				title={explainer.title}
+				lede={explainer.summary || undefined}
+			>
+				{explainer.published_at ? (
+					<p className='mt-6 text-[0.8125rem] text-white/70'>
+						{[longDate(explainer.published_at), explainer.author ? `@${explainer.author}` : null].filter(Boolean).join(' · ')}
+					</p>
+				) : null}
+			</PhotoHero>
 
 			<article className='bb-container bb-section !pt-[clamp(2.5rem,5vw,4rem)]'>
-				{/* Wider than prose's usual measure: the graphics and tables need the room. */}
-				<Markdown source={explainer.body} figures={FIGURES[explainer.slug]} className='bb-prose bb-article mx-auto !max-w-[54rem] !leading-[1.7]' />
+				{/* Graphics and tables take the full 60rem; text keeps a reading measure inside it (.bb-article in globals.css). */}
+				<Markdown source={explainer.body} figures={FIGURES[explainer.slug]} className='bb-prose bb-article mx-auto !max-w-[60rem]' />
 
-				<footer className='mx-auto mt-14 max-w-[54rem] border-t border-[var(--rule)] pt-6'>
+				<footer className='mx-auto mt-16 max-w-[40rem] border-t border-[var(--rule)] pt-6'>
 					{explainer.tags.length ? (
 						<div className='flex flex-wrap gap-2'>
 							{explainer.tags.map((t) => (

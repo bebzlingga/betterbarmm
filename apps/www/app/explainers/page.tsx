@@ -1,4 +1,4 @@
-import { ArrowUpRightIcon, BuildingsIcon, CoinsIcon, ScrollIcon, ShoppingCartIcon } from '@phosphor-icons/react/ssr'
+import { ArrowUpRightIcon, BuildingsIcon, CoinsIcon, ScrollIcon, ShoppingCartIcon, XIcon } from '@phosphor-icons/react/ssr'
 import { HonestBand } from '../_components/honest-band'
 import type { Metadata } from 'next'
 import { pageMeta } from '../_lib/seo'
@@ -32,9 +32,15 @@ export default async function ExplainersPage({
 		(e) => (!category || e.category === category) && (!tag || e.tags.includes(tag)),
 	)
 
-	// Only the categories and tags that actually have something under them.
+	// Only the categories and tags that actually have something under them; tags most-used first.
 	const categories = EXPLAINER_CATEGORIES.filter((c) => all.some((e) => e.category === c.value))
-	const tags = [...new Set(all.flatMap((e) => e.tags))].sort()
+	const tagCount = new Map<string, number>()
+	for (const t of all.flatMap((e) => e.tags)) tagCount.set(t, (tagCount.get(t) ?? 0) + 1)
+	const tags = [...tagCount].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([t]) => t)
+	// The first dozen in the row; the rest fold under "more", opened already when the chosen tag is among them.
+	const lead = tags.slice(0, 12)
+	const rest = tags.slice(12)
+	const inCategory = (c?: string) => all.filter((e) => !c || e.category === c).length
 
 	const href = (next: { category?: string; tag?: string }) => {
 		const params = new URLSearchParams(
@@ -57,33 +63,46 @@ export default async function ExplainersPage({
 
 			{all.length ? (
 			<section className='bb-container dv-section'>
-				{/* Topics left, tags right; stacked on a phone. */}
-				<nav aria-label='Filter explainers' className='flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between'>
-					<div className='flex flex-wrap gap-2'>
-						<FilterLink href={href({ tag })} active={!category}>
-							All topics
-						</FilterLink>
-						{categories.map((c) => (
-							<FilterLink key={c.value} href={href({ category: c.value, tag })} active={category === c.value}>
-								{c.label}
-							</FilterLink>
-						))}
+				{/* The topics as the site's pill group (.seg), the count of what is shown on the right; the tags under them as
+				    one quiet row, most-used first, the rest folded away. */}
+				<nav aria-label='Filter explainers'>
+					<div className='flex flex-wrap items-center justify-between gap-4'>
+						<div className='seg'>
+							<Link href={href({ tag })} aria-current={!category ? 'page' : undefined} className='seg-tab'>
+								All topics <span className='seg-count'>{inCategory()}</span>
+							</Link>
+							{categories.map((c) => (
+								<Link key={c.value} href={href({ category: c.value, tag })} aria-current={category === c.value ? 'page' : undefined} className='seg-tab'>
+									{c.label} <span className='seg-count'>{inCategory(c.value)}</span>
+								</Link>
+							))}
+						</div>
+						<p className='flex items-center gap-2 text-[0.8125rem] text-[var(--ink-3)]'>
+							{shown.length} {shown.length === 1 ? 'explainer' : 'explainers'}
+							{tag ? (
+								<Link href={href({ category })} className='inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-fill)] py-1 pl-3 pr-2 text-[0.75rem] font-semibold text-white'>
+									#{tag} <XIcon size={11} weight='bold' aria-label='Clear tag' />
+								</Link>
+							) : null}
+						</p>
 					</div>
 					{tags.length ? (
-						<div className='flex flex-wrap items-center gap-2 lg:justify-end'>
-							<span className='font-mono text-[0.625rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink-3)]'>
-								Tags
-							</span>
-							{tags.map((t) => (
-								<FilterLink
-									key={t}
-									href={href({ category, tag: tag === t ? undefined : t })}
-									active={tag === t}
-									small
-								>
-									#{t}
-								</FilterLink>
+						<div className='mt-5 flex flex-wrap items-center gap-1.5 border-t border-[var(--rule)] pt-5'>
+							<span className='mr-2 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-3)]'>Tags</span>
+							{lead.map((t) => (
+								<TagLink key={t} t={t} n={tagCount.get(t)!} href={href({ category, tag: tag === t ? undefined : t })} active={tag === t} />
 							))}
+							{rest.length ? (
+								<details className='group contents' open={tag ? rest.includes(tag) : undefined}>
+									<summary className='inline-flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-1 text-[0.75rem] font-semibold text-[var(--accent)] hover:bg-[var(--paper-2)] [&::-webkit-details-marker]:hidden'>
+										<span className='group-open:hidden'>+{rest.length} more</span>
+										<span className='hidden group-open:inline'>Fewer</span>
+									</summary>
+									{rest.map((t) => (
+										<TagLink key={t} t={t} n={tagCount.get(t)!} href={href({ category, tag: tag === t ? undefined : t })} active={tag === t} />
+									))}
+								</details>
+							) : null}
 						</div>
 					) : null}
 				</nav>
@@ -194,28 +213,18 @@ function Guides() {
 	)
 }
 
-function FilterLink({
-	href,
-	active,
-	small,
-	children,
-}: {
-	href: string
-	active: boolean
-	small?: boolean
-	children: React.ReactNode
-}) {
+/** A tag in the filter row: quiet text on a tint, crimson when chosen; its count beside it when more than one share it. */
+function TagLink({ t, n, href, active }: { t: string; n: number; href: string; active: boolean }) {
 	return (
 		<Link
 			href={href}
 			aria-current={active ? 'page' : undefined}
-			className={`rounded-full border px-3.5 ${small ? 'py-1 text-xs' : 'py-1.5 text-sm'} font-semibold transition ${
-				active
-					? 'border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)]'
-					: 'border-[var(--rule)] text-[var(--ink-2)] hover:border-[var(--ink)]'
+			className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[0.75rem] font-semibold transition ${
+				active ? 'bg-[var(--accent-fill)] text-white' : 'bg-[var(--paper-2)] text-[var(--ink-2)] hover:text-[var(--accent)]'
 			}`}
 		>
-			{children}
+			#{t}
+			{n > 1 ? <span className={`tabular-nums ${active ? 'text-white/70' : 'text-[var(--ink-mute)]'}`}>{n}</span> : null}
 		</Link>
 	)
 }

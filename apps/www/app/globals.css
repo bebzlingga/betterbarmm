@@ -835,11 +835,24 @@
 
 /* ---- Explainer article body ----
    `.bb-prose` sets the measure and paragraph rhythm; explainers also carry
-   headings, lists and quotes written in the admin's Markdown. */
+   headings, lists and quotes written in the admin's Markdown. Text keeps a
+   40rem measure, about 65 characters, centred; graphics and tables take the
+   article's full width. */
+.bb-article {
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+.bb-article > :not(.bb-graphic, .md-table) {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+.bb-article > :first-child {
+  margin-top: 0;
+}
 .bb-article h2 {
-  margin: 2.6rem 0 0.9rem;
+  margin-block: 4rem 1rem;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: 1.75rem;
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -0.025em;
@@ -847,7 +860,7 @@
 }
 .bb-article h3,
 .bb-article h4 {
-  margin: 2rem 0 0.6rem;
+  margin-block: 2.5rem 0.75rem;
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 800;
@@ -871,7 +884,7 @@
   padding-left: 1.3rem;
 }
 .bb-article li + li {
-  margin-top: 0.4rem;
+  margin-top: 0.75rem;
 }
 .bb-article blockquote {
   border-left: 2px solid var(--brass);
