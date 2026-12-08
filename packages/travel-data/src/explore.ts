@@ -3,6 +3,7 @@ import staysFile from '../../../datasets/places/stays.json'
 import eatsFile from '../../../datasets/places/eats.json'
 import centresFile from '../../../datasets/accidents/municipality-centres.json'
 import craftsFile from '../../../datasets/crafts/crafts.json'
+import mapPhotosFile from '../../../datasets/map/photos.json'
 import { placePoints } from './geo'
 import { travelAreas } from './areas'
 import { towns, type Town } from './towns'
@@ -120,9 +121,11 @@ function pointFor(slug: string, municipality: string): ExplorePlace['point'] {
 
 type RawPlace = Omit<ExplorePlace, 'point'>
 
-/** Photos the landing site hosts itself ("/places/…__1.jpg", Department of Tourism files) are served from there:
-    a bare path would resolve against this workspace's own domain, where they are not. */
-const hosted = (img: ExploreImage): ExploreImage => (img.url.startsWith('/') ? { ...img, url: `https://betterbarmm.com${img.url}` } : img)
+/** Photos the landing site hosts itself ("/places/…__1.jpg", "/crafts/…", Department of Tourism files) are served from there:
+    a bare path would resolve against this workspace's own domain, where they are not. The map's own photos
+    ("/photos/…", datasets/map/photos.json) are this workspace's, and stay as they are. */
+const hosted = (img: ExploreImage): ExploreImage => (img.url.startsWith('/') && !img.url.startsWith('/photos/') ? { ...img, url: `https://betterbarmm.com${img.url}` } : img)
+const MAP_PHOTOS = mapPhotosFile as Record<string, ExploreImage>
 
 /* ---- Craft places (user decision: weaving centres and the like, as a category) ----
    Built from the crafts dataset's own entries — the centre, cooperative or workshop it names, its note and its source —
@@ -164,7 +167,7 @@ function craftCentre(c: (typeof CRAFT_CENTRES)[number]): RawPlace | null {
 		best_time: festival ? `${festival.month}, during the ${festival.name}` : null,
 		colors: made[0]?.colors ?? [],
 		sources: [entry.source],
-		images: [],
+		images: MAP_PHOTOS[c.slug] ? [MAP_PHOTOS[c.slug]!] : [],
 		from_guide: false,
 	}
 }

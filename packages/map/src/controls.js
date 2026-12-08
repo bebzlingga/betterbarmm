@@ -36,6 +36,8 @@ export function controls(cv, get, { onTap, onHover, dblZoom = true } = {}) {
 			return
 		}
 		if (!m) return
+		// a mouse moving with no button held has let go somewhere the release never reached: end the drag, don't follow it
+		if (e.pointerType === 'mouse' && !e.buttons) return up(e)
 		pts.set(e.pointerId, p)
 		if (press && Math.hypot(p.x - press.x, p.y - press.y) > 5) press = null
 		if (spin) m.rotate(-(p.x - spin.x) * 0.006 - (m.view.az - spin.a))

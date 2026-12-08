@@ -77,7 +77,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 	const [az, setAz] = useState(0)
 	const [me, setMe] = useState<[number, number] | null>(null)
 	const [hot, setHot] = useState<string | null>(null) // the place under the pointer in the row of round views
-	const [peek, setPeek] = useState<{ p?: MapPlace; l?: Lgu; x: number; y: number } | null>(null)
+	const [peek, setPeek] = useState<{ p?: MapPlace; l?: Lgu; x: number; y: number; up?: number } | null>(null)
 	const [tour, setTour] = useState(false)
 	const [note, setNote] = useState('')
 	const [pick, setPick] = useState(0) // the search result the arrow keys are on
@@ -320,7 +320,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		u.searchParams.set('place', p.slug)
 		history.replaceState(null, '', u)
 	}, [])
-	/** Opens a municipality's card; from the search it also flies there, from its name on the map it stays put. */
+	/** Opens a municipality's card and flies there, from the search or from its name on the map. */
 	const goLgu = useCallback((l: Lgu, fly = true) => {
 		setLgu(l)
 		setOpen(null)
@@ -345,7 +345,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		if (p) go(p)
 		else {
 			const l = lgus.find((q) => q.slug === slug)
-			if (l) goLgu(l, false)
+			if (l) goLgu(l)
 		}
 	}
 
@@ -357,7 +357,9 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 	}
 	const onDrag = (e: React.PointerEvent) => {
 		const p = press.current
-		if (!p || p.id !== e.pointerId || Math.hypot(e.clientX - p.x, e.clientY - p.y) < 4) return
+		// no button held: the press ended off the pins (the pin slid away under it), so it is over, not a drag to hand on
+		if (p && !e.buttons) press.current = null
+		if (!p || !e.buttons || p.id !== e.pointerId || Math.hypot(e.clientX - p.x, e.clientY - p.y) < 4) return
 		press.current = null
 		setPeek(null)
 		canvas.current?.dispatchEvent(new PointerEvent('pointerdown', p.init))
@@ -371,7 +373,8 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		const root = (e.currentTarget as HTMLElement).getBoundingClientRect()
 		const p = bySlug.get(slug)
 		const l = p ? undefined : lgus.find((q) => q.slug === slug)
-		if (p || l) setPeek({ p, l, x: r.left - root.left, y: r.bottom - root.top })
+		// in the lower half of the map the card opens above the pin, so it is never cut off at the foot
+		if (p || l) setPeek({ p, l, x: r.left - root.left, y: r.bottom - root.top, up: r.top - root.top > root.height * 0.5 ? root.bottom - r.top + 6 : undefined })
 	}
 
 	// the round views are for the sights; the halls are pins and in the search
@@ -546,21 +549,22 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 
 			{/* a look at a pin or a municipality's name before clicking it */}
 			{peek && peek.p?.slug !== open?.slug ? (
-				<div style={{ left: `min(${peek.x}px, calc(100% - 15.5rem))`, top: peek.y + 6 }} className='pointer-events-none absolute z-30 w-[14.5rem] overflow-hidden rounded-2xl border border-[#d8d8d3] bg-white shadow-[0_18px_40px_-20px_rgba(0,0,0,.45)]'>
+				<div style={{ left: `min(${peek.x}px, calc(100% - 21rem))`, ...(peek.up ? { bottom: peek.up } : { top: peek.y + 6 }) }} className='pointer-events-none absolute z-30 w-[20rem] overflow-hidden rounded-[1.25rem] border border-[#d8d8d3] bg-white shadow-[0_18px_40px_-20px_rgba(0,0,0,.45)]'>
 					{peek.p ? (
 						<>
 							{/* eslint-disable-next-line @next/next/no-img-element */}
 							<img src={peek.p.photo?.url ?? `${TILES}/views/${peek.p.slug}.webp`} alt='' className='aspect-[16/9] w-full bg-[#eceae2] object-cover' onError={(e) => (e.currentTarget.style.display = 'none')} />
-							<div className='p-3'>
-								<p className='text-[0.875rem] font-extrabold leading-tight'>{peek.p.name}</p>
-								<p className='mt-0.5 text-[0.6875rem] font-semibold uppercase tracking-[0.1em] text-[#b0322a]'>{peek.p.municipality ?? AREA_NAME[peek.p.area ?? '']}</p>
-								<p className='mt-1 line-clamp-3 text-[0.75rem] leading-snug text-[#33373d]'>{peek.p.line || peek.p.summary}</p>
+							<div className='p-4'>
+								<p className='text-[1.0625rem] font-extrabold leading-tight'>{peek.p.name}</p>
+								<p className='mt-1 text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#b0322a]'>{peek.p.municipality ?? AREA_NAME[peek.p.area ?? '']}</p>
+								<p className='mt-1.5 line-clamp-3 text-[0.875rem] leading-snug text-[#33373d]'>{peek.p.line || peek.p.summary}</p>
+								<p className='mt-2 text-[0.75rem] font-semibold text-[#5a5f66]'>Click to zoom in</p>
 							</div>
 						</>
 					) : peek.l ? (
-						<div className='p-3'>
-							<p className='text-[0.875rem] font-extrabold leading-tight'>{peek.l.name}</p>
-							<p className='mt-0.5 text-[0.75rem] text-[#5a5f66]'>
+						<div className='p-4'>
+							<p className='text-[1.0625rem] font-extrabold leading-tight'>{peek.l.name}</p>
+							<p className='mt-1 text-[0.875rem] text-[#5a5f66]'>
 								{peek.l.provName}
 								{peek.l.pop ? ` · ${peek.l.pop.toLocaleString('en-PH')} people` : ''} · {peek.l.area.toLocaleString('en-PH')} km²
 							</p>
@@ -573,7 +577,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 				{note}
 			</p>
 
-			{open ? <PlaceCard p={open} onClose={close} onLeave={onClose} /> : null}
+			{open ? <PlaceCard p={open} onClose={close} onLeave={onClose} embed={embed} /> : null}
 			{lgu ? <LguCard l={lgu} onClose={() => setLgu(null)} /> : null}
 			{about ? <About onClose={() => setAbout(false)} /> : null}
 		</div>
@@ -586,7 +590,10 @@ const NEAR: Record<string, number> = { mountain: 0.03, lake: 0.05, island: 0.15,
 const WIDE: Record<string, number> = { mountain: 0.02, lake: 0.006, island: 0.04 }
 const zoomFor = (p: MapPlace) => (p.precision === 'area' ? (WIDE[p.kind ?? ''] ?? 0.06) : (NEAR[p.kind ?? ''] ?? 2.2))
 /** Fly to a place, landing it in the open part of the map beside the card (right on wide screens, bottom sheet on phones). */
-const flyTo = (m: MapScene, p: MapPlace) => (m.w >= 640 ? m.fly(p.at[0], p.at[1], zoomFor(p), m.view.az, undefined, Math.max(m.w * 0.3, (m.w - 448) / 2), m.h * 0.45) : m.fly(p.at[0], p.at[1], zoomFor(p), m.view.az, undefined, m.w / 2, m.h * 0.29))
+const flyTo = (m: MapScene, p: MapPlace) => {
+	const s = Math.max(zoomFor(p), m.view.s) // a click goes in, never back out
+	return m.w >= 640 ? m.fly(p.at[0], p.at[1], s, m.view.az, undefined, Math.max(m.w * 0.3, (m.w - 448) / 2), m.h * 0.45) : m.fly(p.at[0], p.at[1], s, m.view.az, undefined, m.w / 2, m.h * 0.29)
+}
 
 function Strip({ places, open, onPick, onHot }: { places: MapPlace[]; open?: string; onPick: (p: MapPlace) => void; onHot: (slug: string | null) => void }) {
 	const row = useRef<HTMLDivElement>(null)
@@ -634,7 +641,7 @@ function Card({ children, onClose, label }: { children: React.ReactNode; onClose
 	)
 }
 
-function PlaceCard({ p, onClose, onLeave }: { p: MapPlace; onClose: () => void; onLeave?: () => void }) {
+function PlaceCard({ p, onClose, onLeave, embed }: { p: MapPlace; onClose: () => void; onLeave?: () => void; embed?: boolean }) {
 	return (
 		<Card label={p.name} onClose={onClose}>
 			{p.photo ? (
@@ -671,11 +678,11 @@ function PlaceCard({ p, onClose, onLeave }: { p: MapPlace; onClose: () => void; 
 					</ol>
 				</>
 			) : null}
-			{p.travel ? (
-				<Link href={`/places/${p.slug}`} onClick={onLeave} className='mt-5 flex w-full items-center justify-center rounded-full bg-[#15171a] px-4 py-3 text-[0.875rem] font-semibold text-white transition hover:bg-[#2c2f34]'>
-					Open the place
-				</Link>
-			) : null}
+			{/* every place has its page; the map closes as it opens, and from betterbarmm.com's frame the page opens in the
+			    window, not in the frame (Link does not read the embed's <base target>) */}
+			<Link href={`/places/${p.slug}`} onClick={onLeave} target={embed ? '_top' : undefined} className='mt-5 flex w-full items-center justify-center rounded-full bg-[#15171a] px-4 py-3 text-[0.875rem] font-semibold text-white transition hover:bg-[#2c2f34]'>
+				Open the place
+			</Link>
 		</Card>
 	)
 }

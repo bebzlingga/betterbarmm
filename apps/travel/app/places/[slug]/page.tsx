@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -11,10 +13,14 @@ import {
 	staysInArea,
 	townFor,
 	type ExploreImage,
+	type ExploreKind,
+	type ExplorePlace,
 } from '@betterbarmm/travel-data/explore'
 import {
 	ArrowSquareOutIcon,
+	BankIcon,
 	BedIcon,
+	MapTrifoldIcon,
 	CompassIcon,
 	CaretRightIcon,
 	CheckIcon,
@@ -33,6 +39,17 @@ import { StayCard } from '../../_components/stay-card'
 import { TOWN_PAGES } from '../../_lib/guide'
 import { findDestination } from '../../_lib/discover'
 import { commonsSrcSet, commonsThumb, cropStyle } from '../../_lib/commons'
+import { PageHero } from '../../_components/page-hero'
+import { fromUtm } from '../../map/utm'
+import mapPlacesFile from '../../../../../datasets/map/places.json'
+import mapPhotosFile from '../../../../../datasets/map/photos.json'
+
+/* The map's places the guide has no listing for (municipal halls, capitols, memorials, sights not yet written up): each
+   still has a page (user decision: every place on the map opens one), built from the map's own record. */
+type MapPlace = { slug: string; name: string; area: string | null; municipality: string | null; at: number[]; precision: string; line: string; history: { year: string; text: string; source: string }[]; kind: string | null }
+type MapPhoto = { url: string; page: string; author: string; license: string; caption: string }
+const mapOnly = (mapPlacesFile as MapPlace[]).filter((p) => !findExplorePlace(p.slug))
+const mapPhotos = mapPhotosFile as Record<string, MapPhoto>
 
 /* ============================================================
    One place, laid out as a travel app's listing (user decision: the Discover look, a page rather than a dialog,
@@ -49,11 +66,14 @@ import { commonsSrcSet, commonsThumb, cropStyle } from '../../_lib/commons'
    ============================================================ */
 
 export function generateStaticParams() {
-	return explorePlaces.map((p) => ({ slug: p.slug }))
+	return [...explorePlaces, ...mapOnly].map((p) => ({ slug: p.slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-	const place = findExplorePlace((await params).slug)
+	const slug = (await params).slug
+	const place = findExplorePlace(slug)
+	const only = place ? null : mapOnly.find((p) => p.slug === slug)
+	if (only) return { title: `${only.name} · ${AREA_NAME[only.area ?? ''] ?? 'Bangsamoro'}`, description: only.line, alternates: { canonical: `/places/${only.slug}` } }
 	if (!place) return { title: 'Place not found' }
 	const image = place.images[0]
 	return {
@@ -99,8 +119,13 @@ function Note({ n, title, detail, source, icon: Glyph }: { n: number; title: str
 }
 
 export default async function PlacePage({ params }: { params: Promise<{ slug: string }> }) {
-	const place = findExplorePlace((await params).slug)
-	if (!place) notFound()
+	const slug = (await params).slug
+	const place = findExplorePlace(slug)
+	if (!place) {
+		const only = mapOnly.find((p) => p.slug === slug)
+		if (only) return <MapPlacePage p={only} />
+		notFound()
+	}
 
 	const town = townFor(place)
 	const stays = staysInArea(place.area)
@@ -349,6 +374,130 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
 						<PlaceCard key={p.slug} place={p} />
 					))}
 					<SeeAllCard href={`/?area=${place.area}`} title={`Everything in ${AREA_NAME[place.area]}`} note='On the map and in the list' places={explorePlaces.filter((p) => p.area === place.area && p.slug !== place.slug && !nearby.includes(p))} />
+				</Rail>
+			</div>
+		</div>
+	)
+}
+
+/** A place on the map that the guide has not written up: its photograph or a dark header, what the map knows of it (the
+ * line, its dated history and sources), a view of it on the 3D map, directions to its exact point, and the guide's
+ * places nearest it. */
+function MapPlacePage({ p }: { p: MapPlace }) {
+	const [lat, lon] = fromUtm(p.at[0]!, p.at[1]!)
+	const area = AREA_NAME[p.area ?? ''] ?? 'Bangsamoro'
+	const where = [p.municipality, area].filter((v, i, a) => v && a.indexOf(v) === i).join(', ')
+	const KindGlyph = KIND_ICON[p.kind as ExploreKind] ?? BankIcon
+	const kind = EXPLORE_KIND_ONE[p.kind as ExploreKind] ?? (p.kind === 'hall' ? 'Seat of government' : 'Landmark')
+	const photo = mapPhotos[p.slug]
+	// the square drawing of it from the 3D map (datasets/map/scripts/views.py), where one has been made
+	const view = existsSync(join(process.cwd(), 'public/map/v1/views', `${p.slug}.webp`)) ? `/map/v1/views/${p.slug}.webp` : null
+	const near = (q: ExplorePlace) => (q.point ? (q.point.lat - lat) ** 2 + ((q.point.lon - lon) * Math.cos((lat * Math.PI) / 180)) ** 2 : 99)
+	const nearby = explorePlaces.filter((q) => q.point).sort((a, b) => near(a) - near(b)).slice(0, 8)
+	const directions = `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(6)},${lon.toFixed(6)}`
+	const sources = [...new Set(p.history.map((h) => h.source))]
+
+	return (
+		<div className='dv'>
+			<PageHero
+				photos={photo ? [{ src: photo.url, alt: photo.caption, label: p.name, credit: `${photo.author} · ${photo.license}`, page: photo.page }] : []}
+				kicker={kind}
+				title={p.name.length > 40 ? <span className='text-[clamp(2.25rem,4.5vw,3.75rem)]'>{p.name}</span> : p.name}
+				lede={where}
+			>
+				<div className='mt-7 flex flex-wrap gap-3'>
+					{/* a full load with ?place= opens the map over this page, at the place, its card open */}
+					<a href={`?place=${p.slug}`} className='dv-btn dv-btn-light'>
+						<MapTrifoldIcon size={17} weight='fill' aria-hidden='true' />
+						See it on the map
+					</a>
+					<a href={directions} target='_blank' rel='noreferrer' className='dv-btn dv-btn-glass'>
+						<NavigationArrowIcon size={17} weight='fill' aria-hidden='true' />
+						Get directions
+					</a>
+					<ShareButton name={p.name} className='dv-btn dv-btn-glass cursor-pointer' />
+				</div>
+			</PageHero>
+
+			<div className='bb-container grid gap-x-16 gap-y-12 pb-16 pt-16 lg:grid-cols-[minmax(0,1fr)_22rem] lg:pb-28 lg:pt-28'>
+				<div className='min-w-0'>
+					<h2 className='dv-title'>About this place</h2>
+					<p className='mt-5 text-[1.0625rem] leading-[1.75] text-[var(--ink-2)]'>{p.line}</p>
+					{p.precision !== 'exact' ? (
+						<p className='mt-3 text-[0.875rem] text-[var(--ink-3)]'>{p.precision === 'near' ? 'The pin on the map is within about 300 m of it.' : 'Only its area is known, so the pin on the map is approximate.'}</p>
+					) : null}
+
+					{p.history.length ? (
+						<div className='mt-16'>
+							<h2 className='dv-title'>History</h2>
+							<ol className='mt-6 border-l border-[var(--rule)]'>
+								{p.history.map((h) => (
+									<li key={h.year + h.text} className='relative pb-6 pl-6'>
+										<span aria-hidden='true' className='absolute -left-[5px] top-2 size-2.5 rounded-full bg-[var(--accent-fill)]' />
+										<p className='font-[family-name:var(--font-display)] text-[1.125rem] font-bold text-[var(--ink)]'>{h.year}</p>
+										<p className='mt-1 text-[0.9375rem] leading-[1.65] text-[var(--ink-2)]'>{h.text}</p>
+									</li>
+								))}
+							</ol>
+						</div>
+					) : null}
+
+					{sources.length || photo ? (
+						<div className='mt-14'>
+							<h2 className='text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink-3)]'>Sources</h2>
+							<ul className='mt-3 flex flex-wrap gap-2'>
+								{[...sources, ...(photo && !sources.includes(photo.page) ? [photo.page] : [])].map((url) => (
+									<li key={url}>
+										<a href={url} target='_blank' rel='noreferrer' className='dv-pill !py-1.5 !text-[0.8125rem]'>
+											{host(url)}
+											<ArrowSquareOutIcon size={12} aria-hidden='true' />
+										</a>
+									</li>
+								))}
+							</ul>
+						</div>
+					) : null}
+				</div>
+
+				<aside>
+					<div className='dv-panel sticky top-[calc(var(--sticky-top,0px)+1.5rem)] !p-6 transition-[top] duration-300'>
+						{view ? (
+							<a href={`?place=${p.slug}`} className='-mx-6 -mt-6 mb-5 block overflow-hidden rounded-t-[inherit]'>
+								{/* eslint-disable-next-line @next/next/no-img-element */}
+								<img src={view} alt={`${p.name} on the 3D map`} className='aspect-[16/10] w-full bg-[#eceae2] object-cover' />
+							</a>
+						) : null}
+						<p className='flex items-center gap-2 font-[family-name:var(--font-display)] text-[1.25rem] font-bold tracking-[-0.02em] text-[var(--ink)]'>
+							<KindGlyph size={20} weight='duotone' className='text-[var(--accent)]' aria-hidden='true' />
+							{kind}
+						</p>
+						<dl className='mt-4 space-y-4 text-[0.875rem]'>
+							<div>
+								<dt className='text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-[var(--ink-3)]'>Where</dt>
+								<dd className='mt-1 leading-snug text-[var(--ink)]'>{where}</dd>
+							</div>
+						</dl>
+						<a href={directions} target='_blank' rel='noreferrer' className='dv-btn mt-6 w-full justify-center bg-[var(--ink)] text-[var(--paper)]'>
+							<NavigationArrowIcon size={16} weight='fill' aria-hidden='true' />
+							Get directions
+						</a>
+						<a href={`?place=${p.slug}`} className='dv-next mt-3 !py-3 text-[0.875rem] font-semibold text-[var(--ink)]'>
+							<span className='flex items-center gap-2.5'>
+								<MapTrifoldIcon size={17} aria-hidden='true' />
+								See it on the map
+							</span>
+							<CaretRightIcon size={13} aria-hidden='true' />
+						</a>
+					</div>
+				</aside>
+			</div>
+
+			<div className='tv-wash'>
+				<Rail title='More to see nearby' lede={`The guide's closest places, and everything else in ${area}.`}>
+					{nearby.map((q) => (
+						<PlaceCard key={q.slug} place={q} />
+					))}
+					{p.area ? <SeeAllCard href={`/?area=${p.area}`} title={`Everything in ${area}`} note='On the map and in the list' places={explorePlaces.filter((q) => q.area === p.area && !nearby.includes(q))} /> : null}
 				</Rail>
 			</div>
 		</div>
