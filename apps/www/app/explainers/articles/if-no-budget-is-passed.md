@@ -13,55 +13,71 @@ author: betterbarmm
 
 ## One budget, one year
 
-Every peso the Bangsamoro Government spends must be in its budget, the General Appropriations Act of the Bangsamoro (GAAB). Each budget lasts a single year.
+Every peso the Bangsamoro Government spends must be in its budget, the General Appropriations Act of the Bangsamoro (GAAB). The budget is a law. Parliament passes one every year, and it lists how much each ministry and office may spend, and on what.
+
+Each budget covers one year, 1 January to 31 December, and the next year needs its own. So every year has the same deadline: the new budget should be law before the old one runs out.
 
 {{figure:year}}
 
+The Chief Minister proposes the budget, and the finance ministry publishes the proposal online the same day. Parliament studies it in committee, debates it and can change it, but it cannot make the total bigger than the Chief Minister proposed.
+
 ## If the deadline is missed
 
-The Bangsamoro Budget System Act answers it in one sentence.
+What if 31 December comes and Parliament has not passed the new budget? The Bangsamoro Budget System Act answers it in one sentence.
 
 {{figure:law}}
 
-In plain words, last year's budget carries over. But trimmed.
+In plain words, last year's budget carries over and stays in force until the new one passes. This is called a re-enacted budget. It is not a new budget, and it is not last year's budget in full: the law trims it so the government can keep running without starting anything new.
 
 {{figure:covered}}
 
+The idea is simple. What is already running, and what people depend on every day, keeps going. Anything new, from a road to a program, waits until Parliament approves it in the new budget. And nothing can grow: each item gets at most what it had last year.
+
 ## Three ways the year can end
 
-The law sets no last day. A late budget can pass in any month, or not for months.
+There is no single outcome; it depends on when Parliament passes the new budget. The law sets no last day, so a late budget can pass in January, in March or months later.
 
 {{figure:paths}}
 
+In every case the government keeps working. What changes is how long it runs on the narrower budget, and so how long new projects wait.
+
 ## An example: the budget passes in March
 
-Here is how January to March would go. The amounts are only examples.
+Say Parliament passes the new budget in March. Here is how January to March would go for different kinds of spending. The items and amounts are only examples.
 
 {{figure:quarter}}
 
 ### And the money spent from January to March?
 
-Nothing is undone and nothing is paid back. Once the new budget passes, what was released before it is "charged against" it: it counts as spent from the new budget.
+A common worry is that money spent before the new budget passes is lost, has to be returned, or is counted twice. It is none of these. Once the new budget passes, everything released under the re-enacted budget is "charged against" the new one: it is recorded as spent from the new budget.
 
 {{figure:march}}
 
-A quarter of the year is gone by then, so the new school building starts that much later.
+From April the new budget is in charge. The new scholarship can start and the school building's contract can be awarded. But a quarter of the year is gone by then, so the building starts that much later than it would have.
 
 ## Quick questions
+
+Tap a question to see its answer.
 
 {{figure:faq}}
 
 ## How long Parliament can take
 
-Section 26 gives each step of the budget bill a time limit. Taken at the limit, the steps run past 31 December, so a budget can be late even when every rule is followed.
+A budget is a long bill, and the law gives Parliament time to study it. Section 26 tells Parliament to put the budget bill ahead of other business, and sets a time limit for each step.
 
 {{figure:steps}}
 
+Taken one after another at their limits, the steps run past 31 December. So a budget can be late even when every rule is followed, which is exactly why the re-enacted budget exists.
+
 ## Local governments
+
+Provinces, cities and municipalities pass their own budgets, by ordinance of their councils, with the same 31 December deadline. Their rule is in a different law, the Bangsamoro Local Governance Code, and it works differently.
 
 {{figure:local}}
 
 ## What to watch
+
+If the year ends without a new budget, these are the things that will show how it plays out.
 
 {{figure:watch}}
 

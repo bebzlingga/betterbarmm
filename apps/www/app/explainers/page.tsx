@@ -62,7 +62,7 @@ export default async function ExplainersPage({
 			/>
 
 			{all.length ? (
-			<section className='bb-container dv-section'>
+			<section className='bb-container dv-section !pt-[clamp(2.5rem,5vw,4rem)]'>
 				{/* The topics as the site's pill group (.seg), the count of what is shown on the right; the tags under them as
 				    one quiet row, most-used first, the rest folded away. */}
 				<nav aria-label='Filter explainers'>
@@ -108,7 +108,7 @@ export default async function ExplainersPage({
 				</nav>
 
 				{shown.length ? (
-					<div className='mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3'>
+					<div className='mt-12 grid gap-6 sm:grid-cols-2'>
 						{shown.map((e) => (
 							<ExplainerCard key={e.id} e={e} />
 						))}

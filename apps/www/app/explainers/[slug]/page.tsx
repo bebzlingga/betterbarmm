@@ -70,7 +70,7 @@ export default async function ExplainerPage({ params }: Props) {
 				{/* Graphics and tables take the full 60rem; text keeps a reading measure inside it (.bb-article in globals.css). */}
 				<Markdown source={explainer.body} figures={FIGURES[explainer.slug]} className='bb-prose bb-article mx-auto !max-w-[60rem]' />
 
-				<footer className='mx-auto mt-16 max-w-[40rem] border-t border-[var(--rule)] pt-6'>
+				<footer className='mx-auto mt-16 max-w-[60rem] border-t border-[var(--rule)] pt-6'>
 					{explainer.tags.length ? (
 						<div className='flex flex-wrap gap-2'>
 							{explainer.tags.map((t) => (
