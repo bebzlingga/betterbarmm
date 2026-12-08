@@ -835,16 +835,11 @@
 
 /* ---- Explainer article body ----
    `.bb-prose` sets the measure and paragraph rhythm; explainers also carry
-   headings, lists and quotes written in the admin's Markdown. Text keeps a
-   40rem measure, about 65 characters, on the left edge the graphics share;
-   graphics and tables take the article's full width. */
+   headings, lists and quotes written in the admin's Markdown. Text runs the
+   article's full width, as the graphics and tables do. */
 .bb-article {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   line-height: 1.8;
-}
-.bb-article > :not(.bb-graphic, .md-table) {
-  max-width: 40rem;
-  margin-inline: 0;
 }
 .bb-article > :first-child {
   margin-top: 0;

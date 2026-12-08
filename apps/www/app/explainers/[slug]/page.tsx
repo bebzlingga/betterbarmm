@@ -67,7 +67,7 @@ export default async function ExplainerPage({ params }: Props) {
 			</PhotoHero>
 
 			<article className='bb-container bb-section !pt-[clamp(2.5rem,5vw,4rem)]'>
-				{/* Graphics and tables take the full 60rem; text keeps a reading measure inside it (.bb-article in globals.css). */}
+				{/* Text, graphics and tables share the full 60rem (.bb-article in globals.css). */}
 				<Markdown source={explainer.body} figures={FIGURES[explainer.slug]} className='bb-prose bb-article mx-auto !max-w-[60rem]' />
 
 				<footer className='mx-auto mt-16 max-w-[60rem] border-t border-[var(--rule)] pt-6'>

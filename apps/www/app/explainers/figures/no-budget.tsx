@@ -174,7 +174,7 @@ export function Year() {
 
 export function Law() {
 	return (
-		<figure className='bb-graphic my-12 max-w-[40rem] border-l-[3px] border-[var(--accent-fill)] pl-6 sm:pl-8'>
+		<figure className='bb-graphic my-12 border-l-[3px] border-[var(--accent-fill)] pl-6 sm:pl-8'>
 			<blockquote className='!m-0 !border-0 !p-0 !font-[family-name:var(--font-display)] text-[1.375rem] font-bold leading-[1.3] tracking-[-0.015em] text-[var(--ink)] sm:text-[1.5rem]'>
 				“The GAAB for the preceding fiscal year shall be deemed re-enacted and shall remain in force and effect until the Parliament passes” the new one.
 			</blockquote>
