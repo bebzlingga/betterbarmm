@@ -3,6 +3,7 @@
 import dynamic from 'next/dynamic'
 import { useEffect, useRef, useState } from 'react'
 import type { MapView as MapViewType } from './map-view'
+import { MapLoader } from './map-loader'
 
 /* ============================================================
    The map, full screen over whatever page is open (user decision: no
@@ -17,7 +18,7 @@ import type { MapView as MapViewType } from './map-view'
 
 type Data = Pick<React.ComponentProps<typeof MapViewType>, 'places' | 'landmarks' | 'trusses'>
 
-const MapView = dynamic(() => import('./map-view').then((m) => m.MapView), { ssr: false })
+const MapView = dynamic(() => import('./map-view').then((m) => m.MapView), { ssr: false, loading: () => <MapLoader /> }) // the opening holds while the engine's code arrives
 
 let pending: Promise<Data> | null = null
 const load = () => (pending ??= fetch('/map/data').then((r) => (r.ok ? (r.json() as Promise<Data>) : Promise.reject(r.status))))
@@ -29,6 +30,7 @@ export function MapDialog() {
 	const [open, setOpen] = useState(false)
 	const [data, setData] = useState<Data | null>(null)
 	const [failed, setFailed] = useState(false)
+	const leaving = useRef(false)
 
 	useEffect(() => {
 		const check = () => {
@@ -69,6 +71,9 @@ export function MapDialog() {
 			onClose={() => {
 				setOpen(false)
 				setFailed(false)
+				// closed on the way to a place's page: Next is navigating there, and resetting the address now would cancel it,
+				// back to the page the map was opened over
+				if (leaving.current) return void (leaving.current = false)
 				// the address back to the page it was opened over, so the next click on Map opens it again
 				const u = new URL(location.href)
 				u.searchParams.delete('place')
@@ -77,14 +82,16 @@ export function MapDialog() {
 			className='m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-[#f9f9f6] p-0 backdrop:bg-black/40 open:flex open:flex-col'
 		>
 			{!open ? null : data ? (
-				<MapView {...data} onClose={() => ref.current?.close()} />
+				<MapView
+					{...data}
+					onClose={() => ref.current?.close()}
+					onLeave={() => {
+						leaving.current = true
+						ref.current?.close()
+					}}
+				/>
 			) : (
-				<div className='flex h-full flex-col items-center justify-center gap-4 text-[0.875rem] text-[#5a5f66]'>
-					<p role='status'>{failed ? 'The map could not be loaded. Close this and try again.' : 'Loading the map…'}</p>
-					<button type='button' onClick={() => ref.current?.close()} className='cursor-pointer rounded-full border border-[#d8d8d3] px-4 py-2 font-semibold text-[#15171a] hover:border-[#15171a]'>
-						Close
-					</button>
-				</div>
+				<MapLoader note={failed ? 'The map could not be loaded. Close this and try again.' : undefined} onClose={() => ref.current?.close()} />
 			)}
 		</dialog>
 	)

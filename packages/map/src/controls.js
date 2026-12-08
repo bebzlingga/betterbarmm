@@ -19,7 +19,7 @@ export function controls(cv, get, { onTap, onHover, dblZoom = true } = {}) {
 		const p = at(e)
 		pts.set(e.pointerId, p)
 		press = pts.size === 1 && e.button === 0 && !e.shiftKey ? p : null
-		m.fly(m.view.x, m.view.y, m.view.s, m.view.az, 0)
+		m.anim = null // a hand on the map stops a flight where it is (flying to view.x/y would lift the camera onto the ground's height and jump on hills)
 		if (e.button === 2 || e.shiftKey) spin = { a: m.view.az, x: p.x }
 		else if (pts.size === 1) grab = m.pick(p.x, p.y)
 		if (pts.size === 2) {

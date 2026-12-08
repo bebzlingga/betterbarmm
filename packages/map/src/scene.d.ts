@@ -18,6 +18,10 @@ export class MapScene {
 	h: number
 	store: { elev(x: number, y: number): number }
 	start(): Promise<void>
+	/** Nothing waiting to load or build, and some ground drawn. */
+	readonly idle: boolean
+	/** A flight under way, if any; set to null to stop it where it is. */
+	anim: unknown
 	dispose(): void
 	dirty(): void
 	repaint(): void

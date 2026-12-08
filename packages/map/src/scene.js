@@ -86,6 +86,11 @@ export class MapScene {
 		this._dirty = true
 	}
 
+	/** Nothing waiting to load or build, and some ground drawn: the view in front of the camera is up. */
+	get idle() {
+		return !this.queue.length && !this.store.active && this.nodes.size > 0
+	}
+
 	/** Paints every piece again (the overlay changed): each is rebuilt in turn and dissolves into its new paint. */
 	repaint() {
 		this.gen++

@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Select } from '@betterbarmm/editorial'
 import { MapScene, controls, lift, type Solid } from '@betterbarmm/map'
 import { toUtm } from './utm'
+import { MapLoader } from './map-loader'
 
 /* ============================================================
    The map of the Bangsamoro
@@ -62,11 +63,12 @@ const SHOW: Record<Label[3], (rank: number) => [number, number]> = {
 	water: (r) => (r <= 1 ? [0.0016, 0.2] : [0.018, 0.4]),
 }
 
-export function MapView({ places, landmarks, trusses, embed = false, onClose }: { places: MapPlace[]; landmarks: unknown[]; trusses: { n: string; at: number[]; h: number; c: string }[]; embed?: boolean; onClose?: () => void }) {
+export function MapView({ places, landmarks, trusses, embed = false, onClose, onLeave }: { places: MapPlace[]; landmarks: unknown[]; trusses: { n: string; at: number[]; h: number; c: string }[]; embed?: boolean; onClose?: () => void; /** Closes the map on the way to a place's page, leaving the address to the navigation. */ onLeave?: () => void }) {
 	const canvas = useRef<HTMLCanvasElement>(null)
 	const layer = useRef<HTMLDivElement>(null)
 	const scene = useRef<MapScene | null>(null)
 	const [failed, setFailed] = useState(false)
+	const [ready, setReady] = useState(false) // the first ground is in: the opening lifts away
 	const [labels, setLabels] = useState<Label[]>([])
 	const [lgus, setLgus] = useState<Lgu[]>([])
 	const [open, setOpen] = useState<MapPlace | null>(null)
@@ -229,6 +231,10 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		const hashes = hashTimer
 		m.start().then(() => {
 			if (!alive) return
+			// up once nothing is loading (or after 8 s whatever is still coming), for the opening to lift
+			const t = performance.now()
+			const settle = () => alive && (m.idle || performance.now() - t > 8000 ? setReady(true) : window.setTimeout(settle, 150))
+			window.setTimeout(settle, 400)
 			const q = new URLSearchParams(location.search)
 			const h = location.hash.match(/^#([\d.]+)\/(-?[\d.]+)\/(-?[\d.]+)(?:\/(-?[\d.]+))?/)
 			const p = q.get('place') && bySlug.get(q.get('place')!)
@@ -418,7 +424,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 		if (!m) return
 		if (k === 'in') zoom(2)
 		else if (k === 'out') zoom(0.5)
-		else if (k === 'north') m.fly(m.view.x, m.view.y, m.view.s, 0, 500)
+		else if (k === 'north') m.fly(...centre(m), m.view.s, 0, 500)
 		else if (k === 'region') m.fly(REGION.x, REGION.y, Math.min(m.w / 760000, m.h / 300000), 0)
 		else if (k === 'me') locate()
 		else if (k === 'tour') setTour(!tour)
@@ -447,11 +453,12 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 
 	const zoom = (k: number) => {
 		const m = scene.current
-		if (m) m.fly(m.view.x, m.view.y, Math.min(4.5, Math.max(0.0011, m.view.s * k)), m.view.az, 350)
+		if (m) m.fly(...centre(m), Math.min(4.5, Math.max(0.0011, m.view.s * k)), m.view.az, 350)
 	}
 
 	return (
 		<div data-embed={embed || undefined} className='mp-root relative h-full w-full overflow-hidden bg-[#f9f9f6] text-[#15171a]'>
+			<MapLoader done={ready || failed} onClose={onClose ?? (embed ? () => window.parent.postMessage({ type: 'bb-map-close' }, '*') : undefined)} />
 			{failed ? (
 				<div className='grid h-full place-items-center p-8 text-center'>
 					<p className='max-w-md text-[0.9375rem]'>This map needs WebGL, which this browser has turned off or does not have. It works in current Chrome, Safari, Firefox and Edge.</p>
@@ -577,7 +584,7 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
 				{note}
 			</p>
 
-			{open ? <PlaceCard p={open} onClose={close} onLeave={onClose} embed={embed} /> : null}
+			{open ? <PlaceCard p={open} onClose={close} onLeave={onLeave ?? onClose} embed={embed} /> : null}
 			{lgu ? <LguCard l={lgu} onClose={() => setLgu(null)} /> : null}
 			{about ? <About onClose={() => setAbout(false)} /> : null}
 		</div>
@@ -588,6 +595,8 @@ export function MapView({ places, landmarks, trusses, embed = false, onClose }: 
  * the whole of it. A place known only to its area is seen wider still (Lake Lanao is 30 km across). Mirrored in scripts/views.py. */
 const NEAR: Record<string, number> = { mountain: 0.03, lake: 0.05, island: 0.15, city: 0.08, nature: 0.25, coast: 0.25, beach: 0.3, falls: 0.4 }
 const WIDE: Record<string, number> = { mountain: 0.02, lake: 0.006, island: 0.04 }
+/** The ground point in the middle of the screen: view.x/y is the camera, which on high ground is not the point under the middle. */
+const centre = (m: MapScene) => m.pick(m.w / 2, m.h / 2).slice(0, 2) as [number, number]
 const zoomFor = (p: MapPlace) => (p.precision === 'area' ? (WIDE[p.kind ?? ''] ?? 0.06) : (NEAR[p.kind ?? ''] ?? 2.2))
 /** Fly to a place, landing it in the open part of the map beside the card (right on wide screens, bottom sheet on phones). */
 const flyTo = (m: MapScene, p: MapPlace) => {
