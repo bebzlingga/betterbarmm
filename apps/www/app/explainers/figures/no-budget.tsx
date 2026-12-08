@@ -89,7 +89,7 @@ function Status({ go }: { go: boolean }) {
 
 const GLANCE: { icon: Icon; head: string; text: string }[] = [
 	{ icon: SealCheckIcon, head: 'No shutdown', text: 'The law always leaves a budget in force.' },
-	{ icon: WalletIcon, head: 'Pay goes on', text: 'Salaries, pensions and programs already running continue.' },
+	{ icon: WalletIcon, head: 'Pay goes on', text: 'Salaries, pensions and the running costs of ongoing programs continue.' },
 	{ icon: PauseCircleIcon, head: 'New things wait', text: 'New roads, buildings and programs start only with the new budget.' },
 	{ icon: CalendarCheckIcon, head: 'It can still pass late', text: 'What was spent in the meantime counts as part of it.' },
 ]
@@ -117,7 +117,7 @@ export function Glance() {
 const TERMS: { icon: Icon; term: string; text: string }[] = [
 	{ icon: ScrollIcon, term: 'Re-enacted budget', text: 'Last year’s budget, kept in force in a trimmed form until the new one is law.' },
 	{ icon: CraneIcon, term: 'Capital outlay', text: 'Money for things that last: roads, buildings, vehicles, equipment.' },
-	{ icon: SignatureIcon, term: 'Award', text: 'Picking the winning bidder for a contract. Building starts after it.' },
+	{ icon: SignatureIcon, term: 'Notice of Award', text: 'The notice that names a contract’s winning bidder. Building starts after it.' },
 ]
 
 export function Terms() {
@@ -188,7 +188,7 @@ export function Law() {
 /* ---- What a re-enacted budget keeps, and what it holds back ---- */
 
 const KEEPS: { icon: Icon; text: string }[] = [
-	{ icon: PathIcon, text: 'Programs and projects already under way' },
+	{ icon: PathIcon, text: 'Programs and projects already under way, except their capital outlays' },
 	{ icon: WalletIcon, text: 'Salaries, benefits, pensions and terminal leave' },
 	{ icon: HandCoinsIcon, text: 'Local governments’ shares, the Contingent Fund and other special funds' },
 	{ icon: BankIcon, text: 'Support to government corporations' },
@@ -196,9 +196,9 @@ const KEEPS: { icon: Icon; text: string }[] = [
 ]
 
 const WAITS: { icon: Icon; text: string }[] = [
-	{ icon: CraneIcon, text: 'Capital outlays: new roads, buildings, vehicles, equipment' },
-	{ icon: FileTextIcon, text: 'New programs' },
-	{ icon: SignatureIcon, text: 'Contract awards. Bidding can go as far as recommending a winner.' },
+	{ icon: CraneIcon, text: 'Capital outlays: roads, buildings, vehicles, equipment. None is paid from the re-enacted budget.' },
+	{ icon: FileTextIcon, text: 'New programs, except newly approved foreign-assisted projects' },
+	{ icon: SignatureIcon, text: 'Notices of Award. Bidding can go as far as recommending a winner.' },
 	{ icon: LockIcon, text: 'Shifting unused items to other uses as savings' },
 ]
 
@@ -297,8 +297,8 @@ export function Paths() {
 const QUARTER: { icon: Icon; head: string; go: boolean; text: string }[] = [
 	{ icon: ChalkboardTeacherIcon, head: 'Salaries and pensions', go: true, text: 'A teacher’s or a nurse’s pay arrives as usual.' },
 	{ icon: BriefcaseIcon, head: 'A program already running', go: true, text: 'At last year’s level at most. Say it spends ₱3 million by March.' },
-	{ icon: PathIcon, head: 'A road already under contract', go: true, text: 'Paid from last year’s budget, which stays available a second year.' },
-	{ icon: BuildingsIcon, head: 'A new school building', go: false, text: 'It can be bid out and the bids evaluated, but the contract is not awarded.' },
+	{ icon: PathIcon, head: 'A road already under contract', go: true, text: 'Not from the re-enacted budget: it cannot pay for capital outlays. If last year’s budget funded the contract, that money stays valid a second year, under the usual procurement and audit rules.' },
+	{ icon: BuildingsIcon, head: 'A new school building', go: false, text: 'It can be bid out and the bids evaluated, but no Notice of Award is issued.' },
 	{ icon: StudentIcon, head: 'A new scholarship', go: false, text: 'It cannot start. There is no money for it yet.' },
 ]
 
@@ -339,7 +339,7 @@ export function March() {
 		<Fig
 			kicker='The money spent January to March'
 			title='It counts as part of the new budget, not on top of it.'
-			caption='Example amounts. Once the new budget passes, everything released under the re-enacted budget is “charged against” it. BAA 84, Section 33.'
+			caption='Example amounts, assuming the ₱3 million was spent on that same item within the re-enacted budget’s rules. Releases that follow those rules are “charged against” the new budget once it passes. BAA 84, Sections 33 and 34.'
 		>
 			<div className='grid items-stretch gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr]'>
 				{SUM.map((s) => (
@@ -380,8 +380,8 @@ export function March() {
 const FAQ = [
 	['Can a ministry spend its bigger new amount in January?', 'No. Until the new budget passes, it spends at last year’s level at most. Had ₱10 million and asked for ₱14 million? The extra ₱4 million waits.'],
 	['What if the new proposal is lower than last year?', 'Then the lower amount is the limit. ₱10 million last year and ₱8 million proposed means ₱8 million at most.'],
-	['A bid was evaluated in December. When is it awarded?', 'Once the new budget takes effect. Under a re-enacted budget, the time for awarding contracts is suspended from 1 January.'],
-	['Will salaries be delayed?', 'The law keeps salaries and benefits in the re-enacted budget, so there is money for pay.'],
+	['A bid was evaluated in December. When is it awarded?', 'Once the new budget takes effect. Under a re-enacted budget, no Notice of Award is issued: the time for awarding contracts is suspended from 1 January.'],
+	['Will salaries be delayed?', 'The law keeps salaries and benefits in the re-enacted budget, so pay is provided for. Releases still follow the finance ministry’s guidelines and the cash on hand.'],
 	['Will my municipality still get its share?', 'Yes. The shares the law gives local governments are among the items kept.'],
 	['What about a project finished last year?', 'Its money is not repeated. Completed projects drop out of the re-enacted budget.'],
 ]
@@ -493,7 +493,7 @@ export function Local() {
 				</div>
 				<div>
 					<div className='text-[0.9375rem] leading-[1.65] text-[var(--ink-2)]'>
-						A council that misses 31 December keeps sitting, with no extra pay and no other business, until it passes a budget. After 90 days, last year’s ordinance is deemed reenacted, but only for:
+						A council that misses 31 December keeps sitting, with no extra pay and no other business, until it passes a budget. After 90 days, last year’s ordinance is deemed reenacted, but only for the items below. The 90 days are for local budgets only: the regional budget is re-enacted at once, on 1 January.
 					</div>
 					<ul className='!mt-4 grid gap-2 sm:grid-cols-3'>
 						{LOCAL.map((l) => (

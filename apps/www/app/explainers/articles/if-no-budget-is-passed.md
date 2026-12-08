@@ -31,7 +31,9 @@ In plain words, last year's budget carries over and stays in force until the new
 
 {{figure:covered}}
 
-The idea is simple. What is already running, and what people depend on every day, keeps going. Anything new, from a road to a program, waits until Parliament approves it in the new budget. And nothing can grow: each item gets at most what it had last year.
+The idea is simple. What is already running, and what people depend on every day, keeps going. Generally, anything new, from a road to a program, waits until Parliament approves it in the new budget; the law makes a few exceptions, among them newly approved foreign-assisted projects. Capital outlays are held back entirely: the re-enacted budget cannot pay for a road, a building or equipment, even one already under way. And nothing can grow: each item gets at most what it had last year.
+
+A re-enacted budget is permission to spend, not cash in hand. No ministry simply receives last year's amounts again: releases follow the finance ministry's guidelines, the money actually available and the usual rules for carrying out a budget.
 
 ## Three ways the year can end
 
@@ -39,7 +41,7 @@ There is no single outcome; it depends on when Parliament passes the new budget.
 
 {{figure:paths}}
 
-In every case the government keeps working. What changes is how long it runs on the narrower budget, and so how long new projects wait.
+In every case the government keeps working, though not as usual: the re-enacted budget limits what offices can fund, commit and pay. What changes is how long it runs on that narrower budget. For most people the difference is delay: new roads and buildings start later, new vehicles and equipment are bought later, new scholarships and programs open later, and offices may adjust how they work to fit the limits.
 
 ## An example: the budget passes in March
 
@@ -49,7 +51,7 @@ Say Parliament passes the new budget in March. Here is how January to March woul
 
 ### And the money spent from January to March?
 
-A common worry is that money spent before the new budget passes is lost, has to be returned, or is counted twice. It is none of these. Once the new budget passes, everything released under the re-enacted budget is "charged against" the new one: it is recorded as spent from the new budget.
+A common worry is that money spent before the new budget passes is lost, has to be returned, or is counted twice. It is none of these. Once the new budget passes, what was released under the re-enacted budget, following its rules, is "charged against" the new one: it is recorded as spent from the new budget. That does not make every expense valid after the fact; spending still has to be for the item's purpose and within the law.
 
 {{figure:march}}
 
@@ -67,7 +69,7 @@ A budget is a long bill, and the law gives Parliament time to study it. Section 
 
 {{figure:steps}}
 
-Taken one after another at their limits, the steps run past 31 December. So a budget can be late even when every rule is followed, which is exactly why the re-enacted budget exists.
+These are the longest each step may take, not waiting periods: Parliament can move faster, especially on a bill certified as urgent. Taken one after another at their limits, though, the steps run past 31 December. So a budget can be late even when every rule is followed, which is exactly why the re-enacted budget exists.
 
 ## Local governments
 
@@ -81,8 +83,10 @@ If the year ends without a new budget, these are the things that will show how i
 
 {{figure:watch}}
 
+This explainer is based on the laws and budget provisions below. How a re-enacted budget is actually carried out also depends on the guidelines of the Ministry of Finance, and Budget and Management (MFBM), and on accounting, auditing and procurement rules.
+
 ## Sources
 
-- [Bangsamoro Autonomy Act No. 84](https://legislation.betterbarmm.com/acts/84), the Bangsamoro Budget System Act of 2025, Sections 23, 25, 26, 31, 33 and 45
+- [Bangsamoro Autonomy Act No. 84](https://legislation.betterbarmm.com/acts/84), the Bangsamoro Budget System Act of 2025, Sections 23, 25, 26, 31, 33, 34 and 45
 - [Bangsamoro Autonomy Act No. 85](https://legislation.betterbarmm.com/acts/85), the General Appropriations Act of the Bangsamoro for fiscal year 2026, Section 58
 - [Bangsamoro Autonomy Act No. 49](https://legislation.betterbarmm.com/acts/49), the Bangsamoro Local Governance Code, Section 347
