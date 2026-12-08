@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-08T07:23:25.635Z",
+ "generatedAt": "2026-12-08T13:22:49.964Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -444,6 +444,36 @@
    "checked": "2026-12-08",
    "pictured": true,
    "reason": "not news: the station greeting its listeners"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354326/midwife-slain-2-others-hurt-in-north-cotabato-gun-attack",
+   "title": "Midwife slain, 2 others hurt in North Cotabato gun attack",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY – A midwife was killed while another midwife and a minor were wounded after they were shot by still unidentified gunmen in Kabacan, North Cotabato at around 11:30 a.m. Tuesday. Lt. Col. April Lou Palma, Kabacan police chief,…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T11:53:35.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/08/crimescene-stockimage-26August2026-scaled.png",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/without-fear-or-favor-senator-judges-urged-to-base-sara-duterte-verdict-on-evidence/",
+   "title": "‘Without fear or favor’: Senator-judges urged to base Sara Duterte verdict on evidence",
+   "source": "POLITIKO",
+   "summary": "House prosecution spokesperson and Lanao del Sur Rep. Zia Alonto Adiong urged senator-judges to decide Vice President Sara Duterte’s impeachment case “without fear or favor” based strictly on evidence ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-07T22:23:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/sara-dutertes-palusot-failed-to-hold-up-under-chel-dioknos-cross-examination-alonto-adiong/",
+   "title": "Sara Duterte’s ‘palusot’ failed to hold up under Chel Diokno’s cross-examination – Alonto Adiong",
+   "source": "POLITIKO",
+   "summary": "House prosecution panel spokesperson and Lanao del Sur Rep. Zia Alonto Adiong said Vice President Sara Duterte’s explanations regarding her alleged unexplained wealth failed to hold up under ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-07T19:50:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
