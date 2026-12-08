@@ -1,7 +1,217 @@
 {
- "generatedAt": "2026-12-08T21:21:58.184Z",
+ "generatedAt": "2026-12-08T22:13:15.671Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://radyopilipinas.ph/2026/12/09/da-at-dti-nakikita-ang-matatag-na-presyo-ng-pagkain-bago-ang-pasko/",
+   "title": "DA at DTI, nakikita ang matatag na presyo ng pagkain bago ang Pasko",
+   "source": "Radyo Pilipinas",
+   "summary": "Nananatiling matatag ang presyo at sapat ang suplay ng mga pangunahing pagkain sa mga pamilihan sa kabila ng",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-08T22:07:27.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012064/nba-planning-preliminary-tournament-for-european-project-next-season/story/",
+   "title": "NBA planning preliminary tournament for European project next season",
+   "source": "GMA News",
+   "summary": "NEW YORK - The NBA is aiming to launch its European expansion league with a preliminary tournament as early as next season, Commissioner Adam Silver said on Tuesday, eyeing new arena infrastructure in the potentially lucrative market.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-08T22:06:17.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/11/2026-11-11T004116Z_1323690395_MT1USATODAY30329161_RTRMADP_3_NBA-MILWAUKEE-BUCKS-AT-NEW-YORK-KNICKS_2026_11_11_12_35_49.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/09/world/americas-emea/feisty-mourinho-takes-swipe-at-man-city-over-economical-corruption/2486375",
+   "title": "Feisty Mourinho takes swipe at Man City over 'economical corruption'",
+   "source": "The Manila Times",
+   "summary": "LONDON, United Kingdom — Jose Mourinho accused Manchester City of \"economical corruption\" over their Premier League charges and joked that Real Madrid star Bernardo Silva should \"give me his medal\" from the 2018 title race. In London for…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-08T22:04:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1341843.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/792363/daily-gospel-dec-9-2026",
+   "title": "Daily Gospel, Dec. 9, 2026",
+   "source": "Cebu Daily News",
+   "summary": "This is the Daily Gospel of Dec. 9, 2026, which is the Wednesday of the Second week of Advent. READ MORE Daily Gospel, Dec. 8, 2026 Daily Gospel, Dec. 7, 2026 This is the Holy Gospel of Jesus Christ, according to Saint Matthew 11, 28-30.…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-08T22:00:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2024/10/gospel2-2-2-1024x576.png",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/09/sports/barcelona-beat-manchester-city-2-1-in-champions-league/2486376",
+   "title": "Barcelona beat Manchester City 2-1 in Champions League",
+   "source": "The Manila Times",
+   "summary": "BARCELONA, Spain — Raphinha netted a late winner as Barcelona edged Manchester City 2-1 at the Camp Nou in the Champions League on Tuesday. City's Erling Haaland had cancelled out Ferm&iacute;n Lopez's first half goal but Raphinha had the…",
+   "feed": "Manila Times Sports",
+   "published_at": "2026-12-08T21:52:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1341844.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://rmn.ph/education-at-health-sector-makakatanggap-ng-dagdag-na-pondo-sa-2027/",
+   "title": "Education at Health Sector, makakatanggap ng dagdag na pondo sa 2027",
+   "source": "RMN Networks",
+   "summary": "Education at Health Sector, makakatanggap ng dagdag na pondo sa 2027 Makakatanggap ng dagdag na pondo sa 2027 ang mga proyekto at programa sa edukasyon at kalusugan. Ayon kay Finance Committee Chairman JV Ejercito, nasa P20.55 billion ang…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-08T21:51:40.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/kamara-mariing-itinanggi-ang-p1-trilyong-insertions-sa-proposed-2027-national-budget/",
+   "title": "Kamara, mariing itinanggi ang P1-trilyong insertions sa proposed 2027 national budget",
+   "source": "RMN Networks",
+   "summary": "Mariing itinanggi ng House of Representatives ang alegasyon na mayroon itong 1-trilyong piso na insertions sa inaprubahang panukalang 2027 national budget. Pagtiyak ni House Committee on Appropriations Chairperson at Nueva Ecija Rep.…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-08T21:50:29.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/09/world/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt/2486363",
+   "title": "Netanyahu calls for protests as Eisenkot nears vote on new govt",
+   "source": "The Manila Times",
+   "summary": "JERUSALEM — Israeli caretaker prime minister Benjamin Netanyahu called for protests on Wednesday against his rival Gadi Eisenkot, who is approaching a crucial vote in parliament on forming a new government despite divisions within his camp.…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-08T21:48:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1341830.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354570/trillanes-to-sue-padilla-over-bribery-allegation",
+   "title": "Trillanes to sue Padilla over bribery allegation",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Former Sen. Antonio “Sonny” Trillanes IV said he would file an ethics complaint against Sen. Robinhood Padilla, over his insinuation that senator-judges in the 2012 impeachment trial of then Chief Justice Renato Corona…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:46:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/trillanes-padilla-8dec2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354558/marcos-naia-ready-for-christmas-rush-with-more-e-gates",
+   "title": "Marcos: Naia ‘ready’ for Christmas rush with more e-gates",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — President Marcos on Tuesday said Ninoy Aquino International Airport (Naia) is ready for the surge of Filipino passengers this Christmas season with the opening of more immigration e-gates. Terminal 3 now operates with…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:44:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/naia-egates.jpeg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354557/pal-fined-p2m-over-6-hour-deplaning-delay",
+   "title": "PAL fined P2M over 6-hour deplaning delay",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The Civil Aeronautics Board (CAB) on Tuesday slapped the maximum fine of P2 million on Philippine Airlines (PAL) for keeping the passengers of a diverted flight onboard for over six hours in violation of regulations…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:42:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2024/07/PAL-Philippine-Airlines-18July2024.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354554/congress-to-open-bicam-budget-talks-to-public",
+   "title": "Congress to open bicam budget talks to public",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Congress is willing to open the bicameral conference committee (bicam) meetings on the proposed P7.2 trillion national budget for 2027 to observers as part of government efforts to promote transparency in the budget…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:40:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/08/mikaela-suansong-25aug2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/351894/oysters-get-french-police-protection-for-christmas",
+   "title": "Oysters get French police protection for Christmas",
+   "source": "Inquirer",
+   "summary": "LARMOR-BADEN, France — A policeman on a boat trains his binoculars across oyster parks along the French coastline, while a helicopter scans the waters for any mollusk thieves in the run-up to Christmas. Oyster grower Pierre-Henri Aubry says…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-08T21:38:00.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/News1347279.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354555/basti-kin-frat-men-with-info-on-slay-eyeing-ph-exit",
+   "title": "‘Basti’ kin: Frat men with info on slay eyeing PH exit",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The police are looking at persons of interest with possible links to the death of University of the Philippines (UP) sophomore Nico Sebastian “Basti” Roque, who died last week due to injuries sustained from suspected…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:36:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/Nico-Sebastian-Basti-Roque-07december2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/351890/drug-war-orphan-hopes-duterte-stays-healthy-for-prison-life",
+   "title": "Drug war orphan hopes Duterte stays ‘healthy’ – for prison life",
+   "source": "Inquirer",
+   "summary": "THE HAGUE, the Netherlands — A teenager who once hid behind a sofa as armed men shot his father dead is now sitting in an international courtroom, watching former President Rodrigo Duterte face trial for crimes against humanity. For years,…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-08T21:34:00.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/drug-war-witness-08dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2354553/mother-recalls-drug-war-cops-laughing-after-killing-son",
+   "title": "Mother recalls drug war cops laughing after killing son",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Even after almost a decade, the image of police officers laughing about how they made money from killing her son remains vivid in Sarah Celiz’s memory. It was August of 2017, during the height of former President…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-08T21:32:00.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2025/03/CRIME-AGAINST-HUMANITY-FILEPHOTO-07112024-2.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://sports.inquirer.net/710494/chot-pushes-unwanted-memory-off-his-mind-as-tnt-goes-for-jugular-vs-ginebra",
+   "title": "Chot pushes aside unwanted memory as TNT goes for jugular vs Ginebra",
+   "source": "Inquirer",
+   "summary": "SCHEDULE: 2026 PBA Governors’ Cup semifinals TNT coach Chot Reyes would rather have a selective memory than recall that one time he failed to capitalize on a similar opportunity he has now. “Don’t remind me,” Reyes said with a smile when…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-08T21:30:03.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/1347944.png",
+   "section": "Sports"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/351885/duterte-defense-assails-profs-data-on-killings",
+   "title": "Duterte defense assails prof’s data on killings",
+   "source": "Inquirer",
+   "summary": "THE HAGUE, the Netherlands — The defense of former President Rodrigo Duterte on Tuesday challenged the reliability of drug war killings data presented by a prosecution witness, citing cases where a man listed as killed in a drug-war…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-08T21:30:00.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/UP-Professor-Sol-Dorotea-Iglesias-7December2026_3.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+   "source": "Al Jazeera",
+   "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-08T21:27:41.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://sports.inquirer.net/710493/alex-eala-janice-tjen-exhibition-match-leaves-lasting-mark",
+   "title": "Alex Eala-Janice Tjen match leaves mark despite missing world record",
+   "source": "Inquirer",
+   "summary": "BOCAUE–Much has been said about Alex Eala’s impact on Philippine tennis after a breakthrough year on the WTA Tour. But on Tuesday, as Eala faced Filipino fans at a packed Philippine Arena, the impact of her rise at home was magnified. “So…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-08T21:25:02.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/dcfc86bd-5e9b-4128-8359-c7d249bcf617.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/792366/alex-eala-wins-exhibition-match-against-janice-tjen-at-philippine-arena",
+   "title": "Alex Eala wins exhibition match against Janice Tjen at Philippine Arena",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines – Filipino tennis star Alexandra Eala beat Indonesian Janice Tjen in the “Alex Eala Live: Game. Set. Celebrate” event at the Philippine Arena in Bulacan on Tuesday. Eala won, 17-15 points in the three-set (6-3, 7-6, 3-6)…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-08T21:24:45.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/6v3nr9U0PoUBmcSJyjKxNp6d5ncxf0MrCgx7jJ3t-1-1024x642.jpg",
+   "section": "Regions"
+  },
   {
    "url": "https://sports.inquirer.net/710489/hataws-east-asia-cup-defense-off-on-right-foot",
    "title": "Hataw’s East Asia Cup defense off on right foot",
@@ -33,6 +243,16 @@
    "section": "Sports"
   },
   {
+   "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+   "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+   "source": "Al Jazeera",
+   "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-08T21:09:23.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
    "url": "https://newsinfo.inquirer.net/2354531/7-killed-as-family-homes-torched-in-pampanga",
    "title": "7 killed as family homes torched in Pampanga",
    "source": "Inquirer",
@@ -41,6 +261,16 @@
    "published_at": "2026-12-08T21:08:00.000Z",
    "image": "https://newsinfo.inquirer.net/files/2026/12/mabalacat-fire2-8dec2026-scaled.jpg",
    "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+   "title": "French government faces no-confidence vote over budget provision",
+   "source": "Al Jazeera",
+   "summary": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-08T21:03:36.000Z",
+   "image": null,
+   "section": "World"
   },
   {
    "url": "https://newsinfo.inquirer.net/2354528/bacolod-hospital-on-code-white-for-batang-pinoy-holidays",
@@ -1623,6 +1853,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://malaya.com.ph/news/national-news/pieta-photographer-tells-icc-public-showed-little-empathy-for-drug-war-victims/",
+   "title": "‘Pieta’ photographer tells ICC: Public showed little empathy for drug war victims",
+   "source": "Malaya Business Insight",
+   "summary": "Photojournalist Raffy Lerma on Tuesday told the International Criminal Court (ICC) Trial Chamber III that he observed a disturbing lack of empathy from the public toward victims of the controversial anti-drug campaign of former president…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T15:41:28.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/Lerma-ICC.jpg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
    "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
    "source": "Al Jazeera",
@@ -1723,6 +1963,26 @@
    "section": "World"
   },
   {
+   "url": "https://malaya.com.ph/news/national-news/duterte-defense-grills-up-expert-on-marcos-bloodless-drug-war/",
+   "title": "Duterte defense grills UP expert on Marcos’ ‘bloodless’ drug war",
+   "source": "Malaya Business Insight",
+   "summary": "The defense team of detained former president Rodrigo Duterte questioned prosecution witness Sol Dorotea Iglesias, a political science professor at the University of the Philippines, about the supposedly “bloodless” anti-drug campaign of…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T15:01:42.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/Haynes-Iglesias.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/business/marketing-board/sm-supermalls-water-infrastructure-optimizes-water-resources-for-daily-operations/",
+   "title": "SM Supermalls water infrastructure optimizes water resources for daily operations",
+   "source": "Malaya Business Insight",
+   "summary": "The mall operator has been advancing water conservation efforts since the 1990s MANILA, Philippines — Water is a vital resource for SM Supermalls, supporting daily operations, landscape irrigation, facility sanitation and maintenance, while…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T15:00:00.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/image-49.jpeg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.gmanetwork.com/news/topstories/nation/1012052/not-the-filipinos-i-knew-icc-witness-lerma-recalls-1st-crime-scene-coverage-under-duterte-admin/story/",
    "title": "Not the Filipinos I knew: ICC witness Lerma recalls 1st crime scene coverage under Duterte admin",
    "source": "GMA News",
@@ -1731,6 +1991,16 @@
    "published_at": "2026-12-08T14:58:18.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/12/raffy_lerma_icc_witness_stand_b_120826_2026_12_08_22_53_07.jpg",
    "section": "Nation"
+  },
+  {
+   "url": "https://malaya.com.ph/business/marketing-board/your-holiday-shopping-era-starts-here-discover-local-gems-at-sm/",
+   "title": "Your Holiday Shopping Era Starts Here: Discover Local Gems at SM!",
+   "source": "Malaya Business Insight",
+   "summary": "From personalized anik-anik and handcrafted accessories to local delicacies, beauty finds, and festive bazaars, here are some holiday markets worth adding to your Christmas shopping plans. Still wondering what to give your officemates? Need…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:57:11.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/image-54.png",
+   "section": "Business"
   },
   {
    "url": "https://businessweekmindanao.com/beacon-of-hope-bjmp-10-lights-up-the-christmas-season/",
@@ -1743,6 +2013,66 @@
    "section": "Business"
   },
   {
+   "url": "https://malaya.com.ph/news/national-news/pieta-in-pasay-photographer-takes-witness-stand-at-icc/",
+   "title": "‘Pieta in Pasay’ photographer takes witness stand at ICC",
+   "source": "Malaya Business Insight",
+   "summary": "Photojournalist Raffy Lerma on Tuesday became the fourth prosecution witness in the crimes against humanity case against detained former president Rodrigo Duterte before the International Criminal Court (ICC). Lerma is known for taking the…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:54:27.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/Lerma-ICC.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/business/marketing-board/apex-mining-makes-forbes-asias-best-under-a-billion-list-again/",
+   "title": "Apex Mining Makes Forbes Asia’s Best Under a Billion List Again",
+   "source": "Malaya Business Insight",
+   "summary": "Gold producer Apex Mining Co. Inc. has been named to Forbes Asia’s Best Under a Billion list for the second straight year, one of seven Philippine companies on this year’s roster. The annual list covers 200 publicly listed Asia-Pacific…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:52:29.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/Apex.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/08/world/americas-emea/lawsuit-chatgpt-helped-canada-school-shooter-avoid-detection/2486364",
+   "title": "Lawsuit: ChatGPT Helped Canada School Shooter Avoid Detection",
+   "source": "The Manila Times",
+   "summary": "CHAT logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada's history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-08T14:52:18.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/08/1341831.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://malaya.com.ph/business/marketing-board/philhealth-sss-pag-ibig-to-link-member-records/",
+   "title": "PhilHealth, SSS, Pag-IBIG to Link Member Records",
+   "source": "Malaya Business Insight",
+   "summary": "The Philippine Health Insurance Corp. (PhilHealth), the Social Security System (SSS) and the Home Development Mutual Fund (Pag-IBIG Fund) signed a memorandum of understanding on Dec. 7 in Pasig City to look into aligning and synchronizing…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:49:16.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/ph.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/business/marketing-board/nustar-cebu-hosts-new-orleans-style-new-years-eve-party/",
+   "title": "NUSTAR Cebu Hosts New Orleans-Style New Year’s Eve Party",
+   "source": "Malaya Business Insight",
+   "summary": "NUSTAR Resort Cebu will welcome 2027 with “Beads & Beats,” a New Orleans-themed street festival on its boardwalk on Dec. 31. From 9 p.m., the boardwalk will be set up as a series of entertainment zones with street acts, roaming brass bands,…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:47:41.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/news/national-news/remulla-sets-thursday-surrender-deadline-for-up-students-killers/",
+   "title": "Remulla sets Thursday surrender deadline for UP student’s killers",
+   "source": "Malaya Business Insight",
+   "summary": "Interior Secretary Juanito Victor “Jonvic” Remulla on Tuesday said he is giving people behind the death of University of the Philippines student Nico Sebastian “Basti” Roque until Thursday to surrender. In an interview after visiting…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:46:33.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/09/Jonvic-DILG.jpg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.gmanetwork.com/news/sports/basketball/1012050/ncaa-mvp-frontrunner-lawrence-mangubat-focused-on-bigger-prize-as-jru-goes-for-kill-in-game-2/story/",
    "title": "NCAA: MVP frontrunner Lawrence Mangubat focused on bigger prize as JRU goes for kill in Game 2",
    "source": "GMA News",
@@ -1751,6 +2081,16 @@
    "published_at": "2026-12-08T14:44:50.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/11/VYN_2525_2026_11_24_20_02_57.jpg",
    "section": "Sports"
+  },
+  {
+   "url": "https://malaya.com.ph/business/market/us-yields-muted-as-fed-inflation-data-awaited/",
+   "title": "US yields muted as Fed, inflation data awaited",
+   "source": "Malaya Business Insight",
+   "summary": "NEW YORK- US Treasury yields were muted on Monday, with the benchmark 10-year note coming off its second straight weekly gain as markets awaited a policy announcement from the Federal Reserve and inflation data later in the week. Yields…",
+   "feed": "Malaya",
+   "published_at": "2026-12-08T14:44:27.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/us-yield-fc.jpg",
+   "section": "Business"
   },
   {
    "url": "https://thediplomat.com/2026/12/can-pakistan-and-russia-turn-political-goodwill-into-an-economic-partnership/",

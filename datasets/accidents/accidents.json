@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,32 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-08",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Woman, 23, shot twice in the leg while buying fruit on TV Juliano Street, Rosary Heights, Cotabato City",
+   "summary": "A 23-year-old woman, identified only as alias Manisan, a resident of Cotabato City, was shot several times by an unidentified suspect while buying fruit at a store on TV Juliano Street, Barangay Rosary Heights Mother, Cotabato City, on the night of Tuesday, 8 December 2026. She was hit twice in the left leg and taken to the Cotabato Regional and Medical Center. Police recovered 2 empty shells believed to be from a 9mm pistol; they said a love triangle was a possible motive but had not confirmed it.",
+   "province": "Cotabato City",
+   "municipality": "Cotabato City",
+   "barangay": "Rosary Heights",
+   "deaths": 0,
+   "injured": 1,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.2104,
+   "lon": 124.2437,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0sDRfEwruhakjtrNzejRsc8p3WuA4cCdyztDZR522JKLrQn4rVQnzKntiZU7dYgE1l&id=100068735708353",
+     "title": "Babae, sugatan sa pamamaril sa Cotabato City, love triangle, posibleng motibo ayon sa PNP",
+     "date": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-08-cotabato-shooting"
+  },
   {
    "date": "2026-12-07",
    "type": "shooting",
@@ -76,6 +102,12 @@
      "outlet": "The Chronicle",
      "title": "Swift police action leads to resolution of two shooting cases in Maguindanao del Sur",
      "url": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "DXMS Radyo Bida",
+     "title": "BPAT member, huli sa pagbaril sa 14-anyos sa Datu Paglas; 15-anyos, biktima rin ng pamamaril sa Buluan; suspek, nasawi sa engkuwentro",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021dA8r4WPoF3JAPw5ZV8NsEZYpMnhNqmituDKwLMWJAKekuaEmaRvSAg2WU4KWEUUl&id=100068735708353"
     }
    ],
    "id": "2026-12-07-buluan-shooting"
@@ -108,6 +140,12 @@
      "url": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/",
      "title": "Swift police action leads to resolution of two shooting cases in Maguindanao del Sur",
      "date": "2026-12-08"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "DXMS Radyo Bida",
+     "title": "BPAT member, huli sa pagbaril sa 14-anyos sa Datu Paglas; 15-anyos, biktima rin ng pamamaril sa Buluan; suspek, nasawi sa engkuwentro",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021dA8r4WPoF3JAPw5ZV8NsEZYpMnhNqmituDKwLMWJAKekuaEmaRvSAg2WU4KWEUUl&id=100068735708353"
     }
    ],
    "id": "2026-12-07-datu-paglas-shooting"
@@ -170,6 +208,12 @@
      "outlet": "DXMS Radyo Bida",
      "title": "LOOK: MP Elaysa Enalang, agad na nagsagawa ng monitoring para sa mahigit 200 pamilyang lumikas mula sa Tugunan SGA BARMM, dahil sa armadong engkwentro",
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031GdFQjibq6tGMip7sqy5AhMvFecmHQxtpzTKoAzpgUf19RNMzcrX1cTXRC1RCn92l&id=100068735708353"
+    },
+    {
+     "date": "2026-12-08",
+     "outlet": "Manila Standard",
+     "title": "More than 1,000 flee family clashes in SGA-BARMM",
+     "url": "https://manilastandard.net/news/314828024/more-than-1000-flee-family-clashes-in-sga-barmm.html"
     }
    ],
    "id": "2026-12-06-tugunan-shooting"

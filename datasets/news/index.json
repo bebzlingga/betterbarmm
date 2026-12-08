@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-08T21:21:58.192Z",
+ "generatedAt": "2026-12-08T22:13:15.675Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -474,6 +474,17 @@
    "published_at": "2026-12-07T19:50:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://explained.ph/barmm-national-agencies-ink-education-pact-to-fix-coordination-gaps/",
+   "title": "BARMM, national agencies ink education pact to fix coordination gaps",
+   "source": "Explained PH",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-08T13:17:12.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYm1ROV9GemV6NUhQY1JYUUhfMVVHTVUxbXA1M3JXZVNwdXJsaDJHZVZkYWxVMVUzY0x3aktHSW94TFNsMHlBaXRZemhaZEprSVNuWmRLdm80ajh6eWkyM1NFUC1iUnphbmh0Uk56aWFheTN3OVNPb3lzM3o1YXNsR2diV1BWeE5sZDBsbWk2dzFkTWM?oc=5",
+   "reason": "published 2026-08-04"
   }
  ],
  "weeks": [
@@ -489,9 +500,6 @@
  ],
  "feedErrors": [
   "BusinessWorld: BusinessWorld: HTTP 503",
-  "Malaya: Malaya: HTTP 403",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
-  "Google News (PH outlets): Google News (PH outlets): HTTP 429",
-  "Google News: Google News: HTTP 429"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
