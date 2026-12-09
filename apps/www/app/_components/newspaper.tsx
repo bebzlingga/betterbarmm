@@ -215,7 +215,7 @@ function Front({ paper, go }: { paper: Paper; go: (tab: string) => void }) {
 	if (!lead) return <p className='py-16 text-[var(--ink-3)]'>No news yet this week.</p>
 	return (
 		<>
-			<div className='grid gap-10 pt-8 lg:grid-cols-[17rem_minmax(0,1fr)_19rem] lg:gap-12 xl:gap-14 xl:grid-cols-[20rem_minmax(0,1fr)_22rem]'>
+			<div className='grid gap-10 pt-12 lg:grid-cols-[17rem_minmax(0,1fr)_19rem] lg:gap-12 xl:gap-14 xl:grid-cols-[20rem_minmax(0,1fr)_22rem]'>
 				{/* The lead and the three under it. */}
 				<div className='lg:col-start-2 lg:row-start-1'>
 					<article>
@@ -293,7 +293,7 @@ function Front({ paper, go }: { paper: Paper; go: (tab: string) => void }) {
 			</div>
 
 			{/* The region's desks. */}
-			<div className='mt-16 grid gap-x-14 gap-y-16 border-t border-[var(--rule)] pt-12 md:grid-cols-2 lg:grid-cols-3'>
+			<div className='mt-12 grid gap-x-14 gap-y-16 border-t border-[var(--rule)] pt-12 md:grid-cols-2 lg:grid-cols-3'>
 				{DESKS.map((d) => (
 					<Block key={d} label={d} list={b.filter((s) => s.desk === d)} more={() => go(d)} shown={shown} />
 				))}
