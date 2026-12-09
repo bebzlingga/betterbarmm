@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-09T04:28:42.054Z",
+ "generatedAt": "2026-12-09T07:27:35.115Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -485,6 +485,16 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYm1ROV9GemV6NUhQY1JYUUhfMVVHTVUxbXA1M3JXZVNwdXJsaDJHZVZkYWxVMVUzY0x3aktHSW94TFNsMHlBaXRZemhaZEprSVNuWmRLdm80ajh6eWkyM1NFUC1iUnphbmh0Uk56aWFheTN3OVNPb3lzM3o1YXNsR2diV1BWeE5sZDBsbWk2dzFkTWM?oc=5",
    "reason": "published 2026-08-04"
+  },
+  {
+   "url": "https://www.pna.gov.ph/article/police-hunt-suspects-in-midwifes-ambush-slay-wounding-2-others-in-n-cotabato",
+   "title": "Police hunt suspects in midwife's ambush-slay, wounding 2 others in N. Cotabato",
+   "source": "PNA",
+   "summary": "COTABATO CITY – North Cotabato police are pursuing several “persons of interest” in Tuesday’s ambush that killed a midwife and wounded two others, including ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-08T14:21:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
