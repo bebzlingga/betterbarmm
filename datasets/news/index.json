@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-08T22:13:15.675Z",
+ "generatedAt": "2026-12-09T00:46:51.150Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -499,7 +499,7 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "BusinessWorld: BusinessWorld: HTTP 503",
+  "Malaya: ZlibError fetching \"https://malaya.com.ph/feed/\". For more information, pass `verbose: true` in the second argument to fetch()",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
