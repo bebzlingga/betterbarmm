@@ -1,7 +1,17 @@
 {
- "generatedAt": "2026-12-09T21:23:44.132Z",
+ "generatedAt": "2026-12-09T21:26:49.726Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://sports.inquirer.net/710627/tnt-applies-broom-on-ginebra-earns-shot-at-a-special-christmas",
+   "title": "TNT applies broom on Ginebra, earns shot at a special Christmas",
+   "source": "Inquirer",
+   "summary": "ANTIPOLO—TNT celebrated another PBA Finals appearance with words appropriate for the season of giving. “Merry Christmas! Merry Christmas!” the Tropang 5G players, coaches and staff chanted after completing a three-game sweep of crowd…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-09T21:25:26.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/Sports1348416.jpg",
+   "section": "Sports"
+  },
   {
    "url": "https://sports.inquirer.net/710631/as-tougher-foes-loom-filipinos-flex-might",
    "title": "As tougher foes loom, Filipinos flex might",
@@ -723,6 +733,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://malaya.com.ph/weekly-features/infotech/so-were-switching-off-3g/",
+   "title": "SO WE’RE SWITCHING OFF 3G",
+   "source": "Malaya Business Insight",
+   "summary": "The Philippines is retiring 3G before the older 2G network, and the order shows who carries the cost when mobile technology moves on. The Philippines is switching off 3G before 2G. The newer of the two mobile technologies is scheduled to…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:33:47.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/Iphone3g3gs.jpg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
    "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
    "source": "Al Jazeera",
@@ -731,6 +751,36 @@
    "published_at": "2026-12-09T16:30:45.000Z",
    "image": null,
    "section": "World"
+  },
+  {
+   "url": "https://malaya.com.ph/weekly-features/infotech/japanese-refinishing-technology-comes-to-pampanga/",
+   "title": "Japanese refinishing technology comes to Pampanga",
+   "source": "Malaya Business Insight",
+   "summary": "ANEST IWATA and Kurumaya open the first of a planned 10-location automotive service network offering one-day paint refinishing for eligible vehicles Japanese coating equipment manufacturer ANEST IWATA and Philippine automotive service…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:29:49.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/story-1-scaled.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/weekly-features/infotech/putting-ai-agents-on-a-budget-and-a-leash/",
+   "title": "Putting AI agents on a budget and a leash",
+   "source": "Malaya Business Insight",
+   "summary": "Microsoft expands its AI spending management tools as US banks tighten restrictions on what autonomous systems can access and do. Microsoft is expanding its Agent 365 platform to help companies track artificial intelligence spending, set…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:26:58.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/weekly-features/infotech/npc-streamlines-privacy-assessments-tightens-accountability/",
+   "title": "NPC streamlines privacy assessments, tightens accountability",
+   "source": "Malaya Business Insight",
+   "summary": "New guidelines narrow the scope of mandatory privacy impact assessments but impose stricter requirements on businesses engaged in high-risk data processing. Businesses will no longer be required to conduct privacy impact assessments (PIAs)…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:25:31.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
   },
   {
    "url": "https://www.manilatimes.net/2026/12/10/business/top-business/jobless-rate-hits-three-month-high/2487027",
@@ -753,6 +803,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://malaya.com.ph/business/world-business/global-debt-hits-record-372t-as-ai-sovereigns-compete-for-cash/",
+   "title": "Global debt hits record $372T as AI, sovereigns compete for cash",
+   "source": "Malaya Business Insight",
+   "summary": "NEW YORK — Global debt rose by more than $6 trillion in the third quarter to a record $372 trillion, data from a banking trade group showed on Tuesday, as governments and AI-related companies compete for capital while interest rates remain…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:18:14.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.manilatimes.net/2026/12/10/news/national/trillanes-files-ethics-complaint-vs-padilla-over-p50m-bribery-claim/2486452",
    "title": "Trillanes files ethics complaint vs Padilla over P50M bribery claim",
    "source": "The Manila Times",
@@ -770,6 +830,16 @@
    "feed": "Manila Times Business",
    "published_at": "2026-12-09T16:18:00.000Z",
    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1343526.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/business/world-business/yens-quiet-unraveling-set-to-test-tokyos-nerve/",
+   "title": "Yen’s quiet unraveling set to test Tokyo’s nerve",
+   "source": "Malaya Business Insight",
+   "summary": "TOKYO — Forget the yen’s summer fireworks – the currency’s much quieter demise this quarter could present a bigger challenge for Japanese policymakers who will have a harder time justifying FX intervention given the selloff is no longer a…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:17:09.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
    "section": "Business"
   },
   {
@@ -811,6 +881,16 @@
    "published_at": "2026-12-09T16:16:21.000Z",
    "image": "https://sports.inquirer.net/files/2026/12/IMG_0134_East-Asia-Baseball-Cup-Philippines-vs-Vietnam_Raymond-Nerosa-scaled.jpg",
    "section": "Sports"
+  },
+  {
+   "url": "https://malaya.com.ph/business/world-business/wall-street-sees-the-fed-walking-a-tight-rope-on-rates-after-hikes/",
+   "title": "Wall Street sees the Fed walking a tight rope on rates after hikes",
+   "source": "Malaya Business Insight",
+   "summary": "NEW YORK — Traders are betting the Federal Reserve will raise interest rates several more times after Wednesday’s widely expected quarter-point increase. After that, it gets complicated. Fed funds futures show short-term rates peaking near…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:16:16.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
   },
   {
    "url": "https://www.manilatimes.net/2026/12/10/business/top-business/doe-lays-out-5-year-energy-infrastructure-expansion-plan/2487184",
@@ -883,6 +963,16 @@
    "section": "Business"
   },
   {
+   "url": "https://malaya.com.ph/business/shipping-transportation/indonesia-tames-nickel-output-but-fails-to-lift-prices/",
+   "title": "Indonesia tames nickel output but fails to lift prices",
+   "source": "Malaya Business Insight",
+   "summary": "LONDON — Indonesia has hit the brakes on its unruly nickel sector, but the world’s largest producer has not cut output enough to lift prices for the battery metal. London Metal Exchange (LME) three-month nickel has surrendered its…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:12:51.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
+   "section": "Business"
+  },
+  {
    "url": "https://www.manilatimes.net/2026/12/10/news/national/11-filipinos-rescued-from-cyber-scammers/2486433",
    "title": "11 Filipinos rescued from cyber-scammers",
    "source": "The Manila Times",
@@ -910,6 +1000,16 @@
    "feed": "Manila Times Business",
    "published_at": "2026-12-09T16:11:00.000Z",
    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1343504.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://malaya.com.ph/business/shipping-transportation/oil-prices-little-changed-amid-us-crude-stocks-rise-shipping-risks/",
+   "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
+   "source": "Malaya Business Insight",
+   "summary": "Oil prices barely moved on Wednesday as investors weighed industry data showing bigger builds than expected in US crude and fuel stocks against continued shipping risks through the Strait of Hormuz. Brent crude futures fell 3 cents, or 0.03…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:10:24.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/03/default-featured-image-new.jpg",
    "section": "Business"
   },
   {
@@ -1111,6 +1211,16 @@
    "published_at": "2026-12-09T16:06:00.000Z",
    "image": null,
    "section": "Sports"
+  },
+  {
+   "url": "https://malaya.com.ph/business/business-news/dole-dep-dev-push-quality-jobs/",
+   "title": "DOLE, DEP Dev push quality jobs",
+   "source": "Malaya Business Insight",
+   "summary": "LABOR and economic officials pressed for faster job creation and sharper skills matching Wednesday, December 9, after October 2026 unemployment climbed to 5.7 percent and left 3.02 million Filipinos out of work. In separate statements, the…",
+   "feed": "Malaya",
+   "published_at": "2026-12-09T16:05:10.000Z",
+   "image": "https://malaya.com.ph/wp-content/uploads/2026/12/DOLE.jpg",
+   "section": "Business"
   },
   {
    "url": "https://www.manilatimes.net/2026/12/10/news/national/lawmaker-assails-alleged-political-favoritism-in-congressional-district-funding/2486431",

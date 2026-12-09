@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-09",
+ "generatedAt": "2026-12-10",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,32 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-09",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Village councilor shot dead by motorcycle-riding gunmen in Lagunde, Tugunan",
+   "summary": "2 unidentified gunmen on a white Honda XRM motorcycle shot dead Councilor Joharto Alang of Barangay Lagunde, Tugunan, Special Geographic Area, in front of his constituents at about 6:45 p.m. on Wednesday, 9 December 2026, then fled. He was hit several times and died at the scene; his family carried him to their house beside it. Police recovered 9 spent shells of undetermined caliber for ballistic examination, and police and soldiers began a manhunt. The motive was not yet known.",
+   "province": "Special Geographic Area",
+   "municipality": "Tugunan",
+   "barangay": "Lagunde",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.0521,
+   "lon": 124.6235,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2355130/barmm-village-councilman-slain-in-gun-attack",
+     "title": "BARMM village councilman slain in gun attack",
+     "date": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-09-tugunan-shooting"
+  },
   {
    "date": "2026-12-08",
    "type": "shooting",
@@ -226,6 +252,12 @@
      "outlet": "Manila Standard",
      "title": "More than 1,000 flee family clashes in SGA-BARMM",
      "url": "https://manilastandard.net/news/314828024/more-than-1000-flee-family-clashes-in-sga-barmm.html"
+    },
+    {
+     "date": "2026-12-09",
+     "outlet": "NewsLine Philippines",
+     "title": "1,000 flee homes as MILF factions clash in SGA-BARMM",
+     "url": "https://newsline.ph/1000-flee-homes-as-milf-factions-clash-in-sga-barmm/"
     }
    ],
    "id": "2026-12-06-tugunan-shooting"
