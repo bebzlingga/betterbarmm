@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-09T07:27:35.115Z",
+ "generatedAt": "2026-12-09T13:26:44.543Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -495,6 +495,16 @@
    "published_at": "2026-12-08T14:21:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/09/mga-senator-judges-hinimok-na-ibatay-lamang-sa-ebidensya-ang-kanilang-magiging-hatol-sa-impeachment-trial-ni-vice-president-sara-duterte/",
+   "title": "Mga senator-judge hinimok na ibatay lang sa ebidensya ang kanilang hatol sa impeachment trial ni VP Sara Duterte",
+   "source": "Radyo Pilipinas",
+   "summary": "Nanawagan si House prosecution spokesperson at Lanao del Sur Representative Zia Alonto Adiong sa mga senator-judges na timbangin",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-09T11:12:09.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -511,6 +521,8 @@
  "feedErrors": [
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
+  "Google News (PH outlets): Google News (PH outlets): HTTP 429",
+  "Google News: Google News: HTTP 429"
  ]
 }
