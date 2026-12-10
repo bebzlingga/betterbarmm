@@ -316,6 +316,10 @@ export function sessionLabel(value: string): string {
 
 	const lower = raw.toLowerCase()
 
+	// The First Parliament's: "first-regular-session-first-parliament".
+	const firstParliament = lower.match(/^([a-z]+)-regular-session-first-parliament$/)
+	if (firstParliament && SESSION_ORDINALS[firstParliament[1]!]) return `${SESSION_ORDINALS[firstParliament[1]!]} Regular Session, First Parliament`
+
 	// The first Transition Authority's sessions are slugged without years — "first-regular" — and would otherwise be
 	// read as the second sitting's sessions of the same ordinal.
 	const firstSeries = lower.match(/^([a-z]+)-regular$/)

@@ -331,6 +331,7 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 	 * title as published, and how to take part.
 	 */
 	const hasReading = Boolean(record.reading)
+	const firstParliament = record.id.startsWith('first-bills-')
 
 	// The most specific way back to the source: the measure's own page where
 	// one was captured, its category's index otherwise. A captured PDF is the
@@ -407,12 +408,16 @@ export function RecordArticle({ record, memberSlugs = {}, memberPhotos = {} }: R
 						{record.reading ? (
 							<Reading
 								reading={record.reading}
-								floor={floorRecordFor(recordHref(record))}
+								// The journals and committee reports go by the Transition Authority's numbers, which a First
+								// Parliament bill shares; none are published for the First Parliament yet.
+								floor={firstParliament ? [] : floorRecordFor(recordHref(record))}
 								named={record.category === 'acts' ? namedVotesForAct(record.number) : []}
 								reports={
-									record.category === 'acts'
-										? committeeReportsFor('bills', getOfficialBillForAct(record.number)?.number ?? -1)
-										: committeeReportsFor(record.category, record.number)
+									firstParliament
+										? []
+										: record.category === 'acts'
+											? committeeReportsFor('bills', getOfficialBillForAct(record.number)?.number ?? -1)
+											: committeeReportsFor(record.category, record.number)
 								}
 							/>
 						) : null}

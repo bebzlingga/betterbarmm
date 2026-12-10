@@ -390,6 +390,8 @@ export type FirstParliamentMeasure = {
 	status: string
 	history: string[]
 	principalAuthors: string[]
+	coAuthors: string[]
+	session: string
 }
 
 export function getFirstParliamentMeasures(): FirstParliamentMeasure[] {
@@ -402,6 +404,8 @@ export function getFirstParliamentMeasures(): FirstParliamentMeasure[] {
 			status: toStringValue(raw.status),
 			history: toStringArray(raw.history),
 			principalAuthors: toStringArray(raw.principal_authors),
+			coAuthors: toStringArray(raw.co_authors),
+			session: toStringValue(raw.session),
 		}))
 	return [
 		...read('bangsamoro_registry/bills/first_parliament_index.json', 'bills', 'Bill'),

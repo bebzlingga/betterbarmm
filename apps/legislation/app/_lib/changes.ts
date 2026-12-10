@@ -52,7 +52,7 @@ export function getChanges(): Change[] {
 			})
 		}
 	}
-	// The First Parliament's measures (from 24 November 2026), numbered from 1 again and linked to Parliament's own page.
+	// The First Parliament's measures (from 24 November 2026), numbered from 1 again.
 	for (const measure of getFirstParliamentMeasures()) {
 		for (const line of measure.history) {
 			const m = LINE.exec(line.trim())
@@ -65,7 +65,8 @@ export function getChanges(): Change[] {
 				note: note || undefined,
 				label: `First Parliament ${measure.kind} ${measure.number}`,
 				title: toDisplayTitle(measure.title),
-				href: measure.url || undefined,
+				// Bills have a page of their own here; resolutions still link to Parliament's.
+				href: measure.kind === 'Bill' ? `/bills/first-parliament/${measure.number}` : measure.url || undefined,
 			})
 		}
 	}

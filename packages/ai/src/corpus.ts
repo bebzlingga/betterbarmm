@@ -242,8 +242,8 @@ function measures(): Entry[] {
 		{ rows: (billIndex as { bills: Measure[] }).bills, category: 'bills', kind: 'Bill', path: '/bills', label: 'Parliament Bill' },
 		{ rows: (adoptedIndex as { measures: Measure[] }).measures, category: 'adopted-resolutions', kind: 'Resolution', path: '/resolutions/adopted', label: 'Resolution' },
 		{ rows: (proposedIndex as { measures: Measure[] }).measures, category: 'proposed-resolutions', kind: 'Proposed resolution', path: '/resolutions/proposed', label: 'Proposed Resolution' },
-		// The First Parliament's own (from 24 November 2026), numbered from 1 again: no registry page yet, so Parliament's.
-		{ rows: (firstBillIndex as { bills: Measure[] }).bills, category: 'first-bills', kind: 'Bill', path: '', label: 'First Parliament Bill', official: true },
+		// The First Parliament's own (from 24 November 2026), numbered from 1 again. Bills have a page; resolutions link to Parliament's.
+		{ rows: (firstBillIndex as { bills: Measure[] }).bills, category: 'first-bills', kind: 'Bill', path: '/bills/first-parliament', label: 'First Parliament Bill' },
 		{ rows: (firstProposedIndex as { measures: Measure[] }).measures, category: 'first-resolutions', kind: 'Resolution', path: '', label: 'First Parliament Resolution', official: true },
 	]
 

@@ -14,6 +14,7 @@ import {
 } from './labels'
 import {
 	getActForBill,
+	getFirstParliamentMeasures,
 	getOfficialBill,
 	getOfficialBillForAct,
 	getOfficialMeasure,
@@ -1129,6 +1130,62 @@ function loadIndexedBills(
 			})
 		})
 }
+
+/* The First Parliament's bills (from 24 November 2026), numbered from 1 again, at /bills/first-parliament/<n>. Kept out
+   of `allRecords` on purpose: First Parliament Bill 7 is not the Transition Authority's Bill 7, and every lookup there
+   goes by number. Their readings are filed as "first-bills" in readings.json. */
+const firstParliamentBills: LegislationRecord[] = getFirstParliamentMeasures()
+	.filter((measure) => measure.kind === 'Bill')
+	.map((measure) => {
+		const status = describeStatus(measure.status)
+		const officialTitle = clean(measure.title)
+		const authors = [...measure.principalAuthors, ...measure.coAuthors]
+		// Parliament lists these stages newest first; the journey reads oldest first.
+		const dateOf = (line = '') => {
+			const m = line.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/)
+			return m ? `${m[3]}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}` : ''
+		}
+		const history = dateOf(measure.history[0]) > dateOf(measure.history.at(-1)) ? [...measure.history].reverse() : measure.history
+		const dateIso = dateOf(history.at(-1)) || undefined
+
+		return withSearchText({
+			id: `first-bills-${measure.number}`,
+			category: 'bills',
+			number: measure.number,
+			numberLabel: `First Parliament Bill ${measure.number}`,
+			display: `First Parliament Bill No. ${measure.number}`,
+			title: fullTitle('', officialTitle),
+			titleOfficial: officialTitle || 'Title not recorded',
+			status: status.label,
+			statusShort: status.short,
+			statusTone: status.tone,
+			statusMeaning: status.meaning,
+			journey: toHistoryJourney(history),
+			reading: readings.get(`first-bills-${measure.number}`),
+			dateIso,
+			dateDisplay: dateIso ? formatDate(dateIso) : '',
+			dateLabel: 'Status as of',
+			year: dateIso ? dateIso.slice(0, 4) : 'Undated',
+			session: sessionLabel(measure.session) || undefined,
+			sectors: [],
+			types: [],
+			authors,
+			principalAuthors: measure.principalAuthors,
+			coAuthors: measure.coAuthors,
+			isCabinetMeasure: isCabinetAuthor(authors),
+			amendsBaa: [],
+			amendedByBaa: [],
+			keyEffects: [],
+			researchLeads: [],
+			watchpoints: [],
+			// The page shows `sourceUrl` as "Official page" already; the same link in `sourceLinks` would print it twice.
+			sourceUrl: measure.url || 'https://parliament.bangsamoro.gov.ph/bills_1st_parl/',
+			sourceLinks: [],
+		})
+	})
+
+export const getFirstParliamentBill = (number: number) => firstParliamentBills.find((record) => record.number === number)
+export const getFirstParliamentBillNumbers = () => firstParliamentBills.map((record) => record.number)
 
 /** Sectors for each resolution (datasets/bills/resolution-subjects.json), tagged from its title and reading in the
     bills' own vocabulary, so the sector filter works on resolutions too. Keyed "proposed-12", "adopted-34". */

@@ -59,12 +59,14 @@ const measureEvents: MeasureEvent[] = (() => {
 	}
 	add('Bill', bills.bills as Raw[], '/bills')
 	add('Resolution', proposed.measures as Raw[], '/resolutions/proposed')
-	// The First Parliament's own (from 24 November 2026), numbered from 1 again: each links to Parliament's own page.
+	// The First Parliament's own (from 24 November 2026), numbered from 1 again: bills have a page in the legislation
+	// workspace, resolutions link to Parliament's own.
 	for (const [kind, list] of [['Bill', firstBills.bills], ['Resolution', firstProposed.measures]] as const)
 		for (const m of list as (Raw & { url?: string })[])
 			for (const h of m.history ?? []) {
 				const l = line(h)
-				if (l && m.url) out.push({ kind, number: m.number, title: sentence(m.title), stage: l.stage, date: l.date, href: m.url })
+				const href = kind === 'Bill' ? `${LEG}/bills/first-parliament/${m.number}` : m.url
+				if (l && href) out.push({ kind, number: m.number, title: sentence(m.title), stage: l.stage, date: l.date, href })
 			}
 	// Acts and adopted resolutions carry one date: the day they became law or were adopted.
 	for (const a of acts.acts as Raw[]) {

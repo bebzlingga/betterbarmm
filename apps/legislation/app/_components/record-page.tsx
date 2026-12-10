@@ -2,7 +2,7 @@ import { RssIcon } from '@phosphor-icons/react/ssr'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import type { CategorySlug } from '../_lib/categories'
-import { getRecord } from '../_lib/legislation-data'
+import { getFirstParliamentBill, getRecord } from '../_lib/legislation-data'
 import { getMembersDataset } from '../_lib/members-data'
 import { RecordArticle } from './record-article'
 
@@ -25,8 +25,14 @@ export function parseRecordNumber(raw: string): number {
  * since that is the sentence worth showing in a search result or a link
  * preview, and falls back to the official title where there is not.
  */
-export function recordMetadata(category: CategorySlug, raw: string): Metadata {
-	const record = getRecord(category, parseRecordNumber(raw))
+/** A roll with record pages: one of the registry's, or the First Parliament's bills (`/bills/first-parliament/7`). */
+type Roll = CategorySlug | 'first-bills'
+
+const lookup = (roll: Roll, raw: string) =>
+	roll === 'first-bills' ? getFirstParliamentBill(parseRecordNumber(raw)) : getRecord(roll, parseRecordNumber(raw))
+
+export function recordMetadata(category: Roll, raw: string): Metadata {
+	const record = lookup(category, raw)
 
 	if (!record) return { title: 'Measure not found' }
 
@@ -63,8 +69,8 @@ export function FollowFeed({ href, what }: { href: string; what: string }) {
 	)
 }
 
-export function RecordPage({ category, number }: { category: CategorySlug; number: string }) {
-	const record = getRecord(category, parseRecordNumber(number))
+export function RecordPage({ category, number }: { category: Roll; number: string }) {
+	const record = lookup(category, number)
 
 	if (!record) notFound()
 
