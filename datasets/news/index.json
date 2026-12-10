@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-10T04:29:34.129Z",
+ "generatedAt": "2026-12-10T07:28:20.644Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -505,6 +505,16 @@
    "published_at": "2026-12-09T11:12:09.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352136/polish-national-partner-arrested-for-alleged-illegal-recruitment",
+   "title": "Polish national, partner arrested for alleged illegal recruitment",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY – Authorities arrested a Polish national and his Filipina partner who allegedly engaged in illegal recruitment activities targeting locals seeking teaching jobs in Thailand. The Department of Migrant Workers Region 12…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-10T05:33:07.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/POLISH.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -520,6 +530,7 @@
  ],
  "feedErrors": [
   "Malaya: Malaya: HTTP 403",
+  "Mindanao Times: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
   "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
