@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-10T07:28:20.644Z",
+ "generatedAt": "2026-12-10T13:27:01.014Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -514,6 +514,16 @@
    "feed": "Inquirer Global Nation",
    "published_at": "2026-12-10T05:33:07.000Z",
    "image": "https://globalnation.inquirer.net/files/2026/12/POLISH.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/no-resignation-call-house-prosecution-wants-sara-duterte-to-face-impeachment-accountability/",
+   "title": "No resignation call: House prosecution wants Sara Duterte to face impeachment accountability",
+   "source": "POLITIKO",
+   "summary": "House prosecution spokesperson Lanao del Sur Rep. Zia Alonto Adiong said the panel has never sought Vice President Sara Duterte’s resignation, urging her to respect constitutional due process and ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-09T20:23:00.000Z",
+   "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
