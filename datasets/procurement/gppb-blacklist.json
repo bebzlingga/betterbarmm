@@ -1,6 +1,6 @@
 {
  "name": "GPPB blacklisted entities",
- "generatedAt": "2026-11-07",
+ "generatedAt": "2026-12-11",
  "source": [
   {
    "label": "GPPB Online Blacklisting Portal",
@@ -162,34 +162,34 @@
    ]
   },
   {
-   "blacklisted_entity": "WAWAO Builders",
+   "blacklisted_entity": "Jakka Service Center Corporation",
    "bo_issued": "4",
-   "min_date": "2026-04-08",
-   "max_date": "2027-06-11",
+   "min_date": "2024-02-20",
+   "max_date": "2025-02-19",
    "orders": [
     {
-     "procuring_entity": "National Irrigation Administration - Region 8",
-     "start_date": "2026-04-08",
-     "end_date": "2027-04-07",
-     "project": "RO8CW-BNLSL-2024-37-Improvement of Service Road (Concreting) of Tibak RIS, Palo, Leyte"
+     "procuring_entity": "Philippine Army (Land Forces)",
+     "start_date": "2024-02-20",
+     "end_date": "2025-02-19",
+     "project": "Supply and Delivery of Lot 3: Spare Parts of 2 1/2 Ton, Troop Carrier/Cargo M35"
     },
     {
-     "procuring_entity": "National Irrigation Administration - Region 8",
-     "start_date": "2026-04-08",
-     "end_date": "2027-04-07",
-     "project": "RO8CW-BNLSL-2024-38-Improvement of Service Road (Concreting) of Tibak RIS, Sta. Fe, Leyte"
+     "procuring_entity": "Philippine Army (Land Forces)",
+     "start_date": "2024-02-20",
+     "end_date": "2025-02-19",
+     "project": "Supply and Delivery of Lot 1: Spare Parts of Truck, Troop Carrier 1 1/4 Ton, KM450"
     },
     {
-     "procuring_entity": "National Irrigation Administration - Region 8",
-     "start_date": "2026-04-08",
-     "end_date": "2027-04-07",
-     "project": "RO8CW-BNLSL-2024-39-Improvement of Service Road (Concreting) of  Binahaan North RIS, Sta. Fe Leyte"
+     "procuring_entity": "Philippine Army (Land Forces)",
+     "start_date": "2024-02-20",
+     "end_date": "2025-02-19",
+     "project": "Supply and Delivery of Lot 2: Spare Parts of 2 1/2 Ton, Troop Carrier/Cargo, KM250"
     },
     {
-     "procuring_entity": "National Irrigation Administration - Region 8",
-     "start_date": "2026-06-11",
-     "end_date": "2027-06-11",
-     "project": "ROBCW-BNLSL-2024-31 - Repair/Improvement of Diversion Works and Construction of Canal and Road System of Burabod CIS"
+     "procuring_entity": "Philippine Army (Land Forces)",
+     "start_date": "2024-02-20",
+     "end_date": "2025-02-19",
+     "project": "Supply and Delivery of Lot 4: Spare Parts of 5 Ton, Troop Carrier/Cargo, M923A1"
     }
    ]
   },
@@ -226,34 +226,86 @@
    ]
   },
   {
-   "blacklisted_entity": "Jakka Service Center Corporation",
+   "blacklisted_entity": "WAWAO Builders",
    "bo_issued": "4",
-   "min_date": "2024-02-20",
-   "max_date": "2025-02-19",
+   "min_date": "2026-04-08",
+   "max_date": "2027-06-11",
    "orders": [
     {
-     "procuring_entity": "Philippine Army (Land Forces)",
-     "start_date": "2024-02-20",
-     "end_date": "2025-02-19",
-     "project": "Supply and Delivery of Lot 3: Spare Parts of 2 1/2 Ton, Troop Carrier/Cargo M35"
+     "procuring_entity": "National Irrigation Administration - Region 8",
+     "start_date": "2026-04-08",
+     "end_date": "2027-04-07",
+     "project": "RO8CW-BNLSL-2024-37-Improvement of Service Road (Concreting) of Tibak RIS, Palo, Leyte"
     },
     {
-     "procuring_entity": "Philippine Army (Land Forces)",
-     "start_date": "2024-02-20",
-     "end_date": "2025-02-19",
-     "project": "Supply and Delivery of Lot 1: Spare Parts of Truck, Troop Carrier 1 1/4 Ton, KM450"
+     "procuring_entity": "National Irrigation Administration - Region 8",
+     "start_date": "2026-04-08",
+     "end_date": "2027-04-07",
+     "project": "RO8CW-BNLSL-2024-38-Improvement of Service Road (Concreting) of Tibak RIS, Sta. Fe, Leyte"
     },
     {
-     "procuring_entity": "Philippine Army (Land Forces)",
-     "start_date": "2024-02-20",
-     "end_date": "2025-02-19",
-     "project": "Supply and Delivery of Lot 2: Spare Parts of 2 1/2 Ton, Troop Carrier/Cargo, KM250"
+     "procuring_entity": "National Irrigation Administration - Region 8",
+     "start_date": "2026-04-08",
+     "end_date": "2027-04-07",
+     "project": "RO8CW-BNLSL-2024-39-Improvement of Service Road (Concreting) of  Binahaan North RIS, Sta. Fe Leyte"
     },
     {
-     "procuring_entity": "Philippine Army (Land Forces)",
-     "start_date": "2024-02-20",
-     "end_date": "2025-02-19",
-     "project": "Supply and Delivery of Lot 4: Spare Parts of 5 Ton, Troop Carrier/Cargo, M923A1"
+     "procuring_entity": "National Irrigation Administration - Region 8",
+     "start_date": "2026-06-11",
+     "end_date": "2027-06-11",
+     "project": "ROBCW-BNLSL-2024-31 - Repair/Improvement of Diversion Works and Construction of Canal and Road System of Burabod CIS"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "D-THREE PEST MANAGEMENT SERVICES",
+   "bo_issued": "3",
+   "min_date": "2020-10-12",
+   "max_date": "2024-01-15",
+   "orders": [
+    {
+     "procuring_entity": "Department of Justice - Central Office",
+     "start_date": "2020-10-12",
+     "end_date": "2021-01-11",
+     "project": "INVITATION TO BID - Termites and Pest Control Program for the Department of Justice "
+    },
+    {
+     "procuring_entity": "Department of Justice - Central Office",
+     "start_date": "2020-10-12",
+     "end_date": "2021-10-12",
+     "project": "INVITATION TO BID - Termites and Pest Control Program for the Department of Justice"
+    },
+    {
+     "procuring_entity": "Philippine Amusement and Gaming Corporation",
+     "start_date": "2023-01-16",
+     "end_date": "2024-01-15",
+     "project": "PROCUREMENT OF THREE (3) YEARS PEST CONTROL AND DISINFECTION SERVICES OF SOG 4 FOR CITYSTATE AND MADISON SATELLITE OFFICES UNDER INVITATION TO BID NUMBER CB22-00-002CORa"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "J-R3 CONSTRUCTION AND SUPPLY",
+   "bo_issued": "3",
+   "min_date": "2026-01-06",
+   "max_date": "PERMANENT",
+   "orders": [
+    {
+     "procuring_entity": "Bureau of Fire Protection - NCR",
+     "start_date": "2026-01-06",
+     "end_date": "2027-01-05",
+     "project": "Reconstruction of Sta. Mesa Fire Station, Fire District I, BFP-NCR"
+    },
+    {
+     "procuring_entity": "Bureau of Fire Protection - Region 4B",
+     "start_date": "2026-04-28",
+     "end_date": "2028-04-27",
+     "project": "Early Procurement Activity for the Construction of Mamburao Fire Station"
+    },
+    {
+     "procuring_entity": "Bureau of Fire Protection - Region 4B",
+     "start_date": "2026-05-20",
+     "end_date": "PERMANENT",
+     "project": "Early Procurement Activity for the Construction of Busuanga Fire Station, Palawan"
     }
    ]
   },
@@ -310,6 +362,58 @@
    ]
   },
   {
+   "blacklisted_entity": "MLTP Enterprises",
+   "bo_issued": "3",
+   "min_date": "2023-11-15",
+   "max_date": "2027-03-19",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Marine Corps",
+     "start_date": "2023-11-15",
+     "end_date": "2025-11-15",
+     "project": "Supply and Delivery of OPTAR Requirements of PMC, Lot-3 Other Supplies and Materials Expenses"
+    },
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2024-04-15",
+     "end_date": "2026-04-14",
+     "project": "Acquisition of Force Protection Equipment for NCEBde"
+    },
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2025-03-20",
+     "end_date": "2027-03-19",
+     "project": "Supply and Delivery of Spare Parts for Carry on Board Spares (COBS) of NCEBde Watercrafts"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "L.M.G. CONSTRUCTION INCORPORATED",
+   "bo_issued": "3",
+   "min_date": "2026-02-04",
+   "max_date": "2027-02-04",
+   "orders": [
+    {
+     "procuring_entity": "Bureau of Fire Protection - Region 3",
+     "start_date": "2026-02-04",
+     "end_date": "2027-02-04",
+     "project": "Construction of Balagtas Fire Station, Bulacan"
+    },
+    {
+     "procuring_entity": "Bureau of Fire Protection - Region 3",
+     "start_date": "2026-02-04",
+     "end_date": "2027-02-04",
+     "project": "Construction of Lupao Fire Station, Nueva Ecija"
+    },
+    {
+     "procuring_entity": "Bureau of Fire Protection - Region 3",
+     "start_date": "2026-02-04",
+     "end_date": "2027-02-04",
+     "project": "Construction of Peñaranda Fire Station, Nueva Ecija"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "BDA JR CONSTRUCTION",
    "bo_issued": "3",
    "min_date": "2024-05-31",
@@ -358,136 +462,6 @@
      "start_date": "2026-10-09",
      "end_date": "PERMANENT",
      "project": "Construction of Multi-Purpose Building at Barangay 598, Zone 59, Sta. Mesa, Manila (CID No. 24OE0084)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "J-R3 CONSTRUCTION AND SUPPLY",
-   "bo_issued": "3",
-   "min_date": "2026-01-06",
-   "max_date": "PERMANENT",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - NCR",
-     "start_date": "2026-01-06",
-     "end_date": "2027-01-05",
-     "project": "Reconstruction of Sta. Mesa Fire Station, Fire District I, BFP-NCR"
-    },
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 4B",
-     "start_date": "2026-04-28",
-     "end_date": "2028-04-27",
-     "project": "Early Procurement Activity for the Construction of Mamburao Fire Station"
-    },
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 4B",
-     "start_date": "2026-05-20",
-     "end_date": "PERMANENT",
-     "project": "Early Procurement Activity for the Construction of Busuanga Fire Station, Palawan"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "L.M.G. CONSTRUCTION INCORPORATED",
-   "bo_issued": "3",
-   "min_date": "2026-02-04",
-   "max_date": "2027-02-04",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 3",
-     "start_date": "2026-02-04",
-     "end_date": "2027-02-04",
-     "project": "Construction of Balagtas Fire Station, Bulacan"
-    },
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 3",
-     "start_date": "2026-02-04",
-     "end_date": "2027-02-04",
-     "project": "Construction of Lupao Fire Station, Nueva Ecija"
-    },
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 3",
-     "start_date": "2026-02-04",
-     "end_date": "2027-02-04",
-     "project": "Construction of Peñaranda Fire Station, Nueva Ecija"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "D-THREE PEST MANAGEMENT SERVICES",
-   "bo_issued": "3",
-   "min_date": "2020-10-12",
-   "max_date": "2024-01-15",
-   "orders": [
-    {
-     "procuring_entity": "Department of Justice - Central Office",
-     "start_date": "2020-10-12",
-     "end_date": "2021-01-11",
-     "project": "INVITATION TO BID - Termites and Pest Control Program for the Department of Justice "
-    },
-    {
-     "procuring_entity": "Department of Justice - Central Office",
-     "start_date": "2020-10-12",
-     "end_date": "2021-10-12",
-     "project": "INVITATION TO BID - Termites and Pest Control Program for the Department of Justice"
-    },
-    {
-     "procuring_entity": "Philippine Amusement and Gaming Corporation",
-     "start_date": "2023-01-16",
-     "end_date": "2024-01-15",
-     "project": "PROCUREMENT OF THREE (3) YEARS PEST CONTROL AND DISINFECTION SERVICES OF SOG 4 FOR CITYSTATE AND MADISON SATELLITE OFFICES UNDER INVITATION TO BID NUMBER CB22-00-002CORa"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "JV of Gensan Shipyard and Machine Works Inc. and Tropicana Worldwide Corp.",
-   "bo_issued": "3",
-   "min_date": "2025-09-23",
-   "max_date": "2028-02-08",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2025-09-23",
-     "end_date": "2026-09-22",
-     "project": "Drydocking and Other Related Repairs (DDORR) of BRP IVATAN (LC298)"
-    },
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-02-09",
-     "end_date": "2028-02-08",
-     "project": "Drydocking and Other Related Repairs (DDORR) of BRP BATAK (LC299)"
-    },
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-02-09",
-     "end_date": "2028-02-08",
-     "project": "Drydocking and Other Related Repairs (DDORR) of BRP CONRADO YAP (PS39)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "ACS Development and Property Managers, Inc.",
-   "bo_issued": "3",
-   "min_date": "2025-01-01",
-   "max_date": "2027-05-19",
-   "orders": [
-    {
-     "procuring_entity": "National Museum",
-     "start_date": "2025-01-01",
-     "end_date": "2025-12-31",
-     "project": "IMPROVEMENT OF RESTROOMS AT NMFA BUILDING"
-    },
-    {
-     "procuring_entity": "Philippine Children’s Medical Center (PCMC)",
-     "start_date": "2025-10-02",
-     "end_date": "2026-10-01",
-     "project": "One (1) Lot Construction of Three (3) Storey Watcher's Dormitory (Phase 1)"
-    },
-    {
-     "procuring_entity": "Department of National Defense",
-     "start_date": "2026-05-20",
-     "end_date": "2027-05-19",
-     "project": "Construction of Two-Storey Hospice Dormitory Building (Design and Build Scheme) Project of the VMMC"
     }
    ]
   },
@@ -570,7 +544,33 @@
    ]
   },
   {
-   "blacklisted_entity": "ELITE GENERAL CONTRACTOR AND DEVELOPMENT CORP.",
+   "blacklisted_entity": "JV of Gensan Shipyard and Machine Works Inc. and Tropicana Worldwide Corp.",
+   "bo_issued": "3",
+   "min_date": "2025-09-23",
+   "max_date": "2028-02-08",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2025-09-23",
+     "end_date": "2026-09-22",
+     "project": "Drydocking and Other Related Repairs (DDORR) of BRP IVATAN (LC298)"
+    },
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2026-02-09",
+     "end_date": "2028-02-08",
+     "project": "Drydocking and Other Related Repairs (DDORR) of BRP BATAK (LC299)"
+    },
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2026-02-09",
+     "end_date": "2028-02-08",
+     "project": "Drydocking and Other Related Repairs (DDORR) of BRP CONRADO YAP (PS39)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "ST. TIMOTHY CONSTRUCTION CORPORATION",
    "bo_issued": "3",
    "min_date": "2026-10-09",
    "max_date": "PERMANENT",
@@ -579,45 +579,71 @@
      "procuring_entity": "Department of Public Works and Highways - Central Office",
      "start_date": "2026-10-09",
      "end_date": "2027-10-08",
-     "project": "Construction of National Tobacco Administration Building, Quezon City (Phase 3) (Re-Advertisement)"
+     "project": "25OB0120 - Construction of Drainage System along C-6 (Bike Lane), Taguig City"
     },
     {
      "procuring_entity": "Department of Public Works and Highways - Central Office",
      "start_date": "2026-10-09",
      "end_date": "2028-10-08",
-     "project": "Contract ID No. 24GA0249 - Construction of Flood Mitigation Structures Along Aklan River (Package 2-A), Kalibo, Aklan"
+     "project": "Construction of Flood Control Structures along Aklan River, Barangay Camanci Norte, Numacia, Aklan (CID No. 25GA0133)"
     },
     {
      "procuring_entity": "Department of Public Works and Highways - Central Office",
      "start_date": "2026-10-09",
      "end_date": "PERMANENT",
-     "project": "Construction of National Tobacco Administration Building, Quezon City (Phase 4) (Contract ID: 25O00105)"
+     "project": "Contract ID No. 25OA0073 - Construction (Completion) of Bridge, Barangay North Bay Blvd. South, Navotas City"
     }
    ]
   },
   {
-   "blacklisted_entity": "J-R3 CONSTRUCTION AND SUPPLY",
+   "blacklisted_entity": "MERCEDES LOPEZ RAMOS GARMENTS & MILITARY SUPPLIES",
    "bo_issued": "3",
-   "min_date": "2026-01-06",
-   "max_date": "PERMANENT",
+   "min_date": "2025-05-14",
+   "max_date": "2027-05-14",
    "orders": [
     {
-     "procuring_entity": "Bureau of Fire Protection - NCR",
-     "start_date": "2026-01-06",
-     "end_date": "2027-01-05",
-     "project": "Reconstruction of Sta. Mesa Fire Station, Fire District I, BFP-NCR"
+     "procuring_entity": "Philippine National Police - NCR",
+     "start_date": "2025-05-14",
+     "end_date": "2026-05-14",
+     "project": "Procurement of Raincoats (April 2024)\r\nProcurement of Raincoats (May 2024)\r\nProcurement of Raincoats (June 2024)"
     },
     {
-     "procuring_entity": "Bureau of Fire Protection - Region 4B",
-     "start_date": "2026-04-28",
-     "end_date": "2028-04-27",
-     "project": "Early Procurement Activity for the Construction of Mamburao Fire Station"
+     "procuring_entity": "Philippine National Police - NCR",
+     "start_date": "2025-05-14",
+     "end_date": "2026-05-14",
+     "project": "PROCUREMENT OF RAINCOATS (APRIL 2024)\r\nPROCUREMENT OF RAINCOATS (MAY 2024)\r\nPROCUREMENT OF RAINCOATS (JUNE 2024)"
     },
     {
-     "procuring_entity": "Bureau of Fire Protection - Region 4B",
-     "start_date": "2026-05-20",
-     "end_date": "PERMANENT",
-     "project": "Early Procurement Activity for the Construction of Busuanga Fire Station, Palawan"
+     "procuring_entity": "Philippine National Police - NCR",
+     "start_date": "2025-05-14",
+     "end_date": "2027-05-14",
+     "project": "PROCUREMENT OF RAINCOATS (APRIL 2024)\r\nPROCUREMENT OF RAINCOATS (MAY 2024)\r\nPROCUREMENT OF RAINCOATS (JUNE 2024)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "E. LLANA MARKETING & INDUSTRIAL ENTERPRISES",
+   "bo_issued": "3",
+   "min_date": "2026-03-16",
+   "max_date": "2028-07-19",
+   "orders": [
+    {
+     "procuring_entity": "City of Pasig, NCR",
+     "start_date": "2026-03-16",
+     "end_date": "2027-03-15",
+     "project": "SUPPLY AND DELIVERY OF VARIOUS TOOLS AND SUPPLIES FOR THE MAINTENANCE OF VARIOUS AIR CONDITIONING UNITS -OFFICE OF GENERAL SERVICES"
+    },
+    {
+     "procuring_entity": "City of Pasig, NCR",
+     "start_date": "2026-07-20",
+     "end_date": "2027-07-19",
+     "project": "SUPPLY AND DELIVERY OF VARIOUS HARDWARE AND PLUMBING SUPPLIES FOR THE REPAIR AND MAINTENANCE OF VARIOUS PUBLIC BUILDINGS - CITY ENGINEERING OFFICE"
+    },
+    {
+     "procuring_entity": "City of Pasig, NCR",
+     "start_date": "2026-07-20",
+     "end_date": "2028-07-19",
+     "project": "SUPPLY AND DELIVERY OF VARIOUS HARDWARE AND PLUMBING SUPPLIES FOR THE REPAIR AND MAINTENANCE OF VARIOUS PUBLIC BUILDINGS - CITY ENGINEERING OFFICE"
     }
    ]
   },
@@ -644,6 +670,32 @@
      "start_date": "2026-10-09",
      "end_date": "PERMANENT",
      "project": "25CC0243 - Construction of Flood Control Structure along Barangay Matimbo-Barangay Mambog, City of Malolos Bulacan"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "ELITE GENERAL CONTRACTOR AND DEVELOPMENT CORP.",
+   "bo_issued": "3",
+   "min_date": "2026-10-09",
+   "max_date": "PERMANENT",
+   "orders": [
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "2027-10-08",
+     "project": "Construction of National Tobacco Administration Building, Quezon City (Phase 3) (Re-Advertisement)"
+    },
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "2028-10-08",
+     "project": "Contract ID No. 24GA0249 - Construction of Flood Mitigation Structures Along Aklan River (Package 2-A), Kalibo, Aklan"
+    },
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "PERMANENT",
+     "project": "Construction of National Tobacco Administration Building, Quezon City (Phase 4) (Contract ID: 25O00105)"
     }
    ]
   },
@@ -700,32 +752,6 @@
    ]
   },
   {
-   "blacklisted_entity": "ABEMASU MARINE PARTS AND SHIP REPAIR CONTRACTOR",
-   "bo_issued": "3",
-   "min_date": "2026-02-02",
-   "max_date": "2028-04-13",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-02-18",
-     "end_date": "2027-02-17",
-     "project": "Supplies and Materials/Spares for the PMS/COBS of Various PF Vessels: NIIGATA Diesel Engines (ACS25)"
-    },
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-02-02",
-     "end_date": "2028-02-02",
-     "project": "Supply and Materials/Spares for the PMS/COBS of Various PF Vessels: EMD Engines (LS550, LS551)"
-    },
-    {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-04-14",
-     "end_date": "2028-04-13",
-     "project": "Supply and Materials/Spares for the PMS/COBS of PF Vessels for PIELSTICK Engines"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "B.C. Cuerpo Construction Corporation",
    "bo_issued": "2",
    "min_date": "2020-12-01",
@@ -742,6 +768,26 @@
      "start_date": "2020-12-01",
      "end_date": "2021-11-30",
      "project": "Refitting of Garments and Textile Shop Laboratory Classrooms"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "DUBC CONST CORP.",
+   "bo_issued": "2",
+   "min_date": "2021-08-17",
+   "max_date": "2022-08-16",
+   "orders": [
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
+    },
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
     }
    ]
   },
@@ -786,42 +832,22 @@
    ]
   },
   {
-   "blacklisted_entity": "FFJJ Construction",
+   "blacklisted_entity": "MC Taguba Construction",
    "bo_issued": "2",
-   "min_date": "2026-05-26",
-   "max_date": "2027-05-25",
+   "min_date": "2025-03-31",
+   "max_date": "2027-03-27",
    "orders": [
     {
-     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
-     "start_date": "2026-05-26",
-     "end_date": "2027-05-25",
-     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+     "procuring_entity": "Bureau of Fire Protection - Region 2",
+     "start_date": "2025-03-31",
+     "end_date": "2026-03-30",
+     "project": "Construction of Tuao FS"
     },
     {
-     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
-     "start_date": "2026-05-26",
-     "end_date": "2027-05-25",
-     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "DUBC CONST CORP.",
-   "bo_issued": "2",
-   "min_date": "2021-08-17",
-   "max_date": "2022-08-16",
-   "orders": [
-    {
-     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
-     "start_date": "2021-08-17",
-     "end_date": "2022-08-16",
-     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
-    },
-    {
-     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
-     "start_date": "2021-08-17",
-     "end_date": "2022-08-16",
-     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
+     "procuring_entity": "Development Bank of the Philippines",
+     "start_date": "2026-03-27",
+     "end_date": "2027-03-27",
+     "project": "Grounds-Up Construction of the Tuguegarao Branch of the Development Bank of the Philippines under Reference No. I-2022-07"
     }
    ]
   },
@@ -846,22 +872,42 @@
    ]
   },
   {
-   "blacklisted_entity": "DCCJ TRADING",
+   "blacklisted_entity": "ISOMETRIC ENTERPRISES, INC.",
    "bo_issued": "2",
-   "min_date": "2025-05-22",
-   "max_date": "2026-09-01",
+   "min_date": "2025-11-11",
+   "max_date": "2027-12-04",
    "orders": [
     {
-     "procuring_entity": "Philippine National Police Academy",
-     "start_date": "2025-05-22",
-     "end_date": "2026-05-21",
-     "project": "Procurement of Bunks for PNPA Class of 2028"
+     "procuring_entity": "Philippine International Convention Center",
+     "start_date": "2025-11-11",
+     "end_date": "2026-11-10",
+     "project": "Supply and installation of two (2) passenger elevators and one (1) freight elevator as replacement of the old/existing units serving the Delegation and Secretariat Buildings"
     },
     {
-     "procuring_entity": "Philippine Merchant Marine Academy",
-     "start_date": "2025-09-02",
-     "end_date": "2026-09-01",
-     "project": "BUNK BEDS FOR PMMA CDO"
+     "procuring_entity": "Philippine International Convention Center",
+     "start_date": "2025-12-05",
+     "end_date": "2027-12-04",
+     "project": "Supply, Delivery, and Installation of New Escalators at the 3rd Floor to 4th Floor Delegation Building"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "FFJJ Construction",
+   "bo_issued": "2",
+   "min_date": "2026-05-26",
+   "max_date": "2027-05-25",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+    },
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
     }
    ]
   },
@@ -886,6 +932,106 @@
    ]
   },
   {
+   "blacklisted_entity": "DCCJ TRADING",
+   "bo_issued": "2",
+   "min_date": "2025-05-22",
+   "max_date": "2026-09-01",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Police Academy",
+     "start_date": "2025-05-22",
+     "end_date": "2026-05-21",
+     "project": "Procurement of Bunks for PNPA Class of 2028"
+    },
+    {
+     "procuring_entity": "Philippine Merchant Marine Academy",
+     "start_date": "2025-09-02",
+     "end_date": "2026-09-01",
+     "project": "BUNK BEDS FOR PMMA CDO"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Jeros Construction and Supply",
+   "bo_issued": "2",
+   "min_date": "2024-02-12",
+   "max_date": "2025-02-20",
+   "orders": [
+    {
+     "procuring_entity": "City of Baguio, Benguet",
+     "start_date": "2024-02-12",
+     "end_date": "2025-02-11",
+     "project": "Rehabilitation/Improvement of Child Development Center at Purok Magsaysay, Loakan Proper, Baguio City"
+    },
+    {
+     "procuring_entity": "City of Baguio, Benguet",
+     "start_date": "2024-02-21",
+     "end_date": "2025-02-20",
+     "project": "Sidewalk Recovery and Improvement and Rehabilitation of Drainage"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Fatin Enterprise",
+   "bo_issued": "2",
+   "min_date": "2021-10-05",
+   "max_date": "2022-10-06",
+   "orders": [
+    {
+     "procuring_entity": "Department of Environment and Natural Resources - NCR",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-06",
+     "project": "Procurement of Office Furniture and Portable Generator Set"
+    },
+    {
+     "procuring_entity": "Department of Environment and Natural Resources - NCR",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-06",
+     "project": "Procurement of Office Furniture and Portable Generator Set"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Houston Hydrotech Products and Systems, Inc.",
+   "bo_issued": "2",
+   "min_date": "2025-03-07",
+   "max_date": "2026-03-06",
+   "orders": [
+    {
+     "procuring_entity": "National Irrigation Administration - Agusan del Norte, Surigao del Norte and Dinagat Island Irrigation Management Office",
+     "start_date": "2025-03-07",
+     "end_date": "2026-03-06",
+     "project": "Construction of Solar Powered Pump"
+    },
+    {
+     "procuring_entity": "National Irrigation Administration - Agusan del Norte, Surigao del Norte and Dinagat Island Irrigation Management Office",
+     "start_date": "2025-03-07",
+     "end_date": "2026-03-06",
+     "project": "Construction of Solar Powered Pump in Brgy. Aupagan, Butuan City, Agusan del Norte"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "MMEEN Construction ",
+   "bo_issued": "2",
+   "min_date": "2021-03-10",
+   "max_date": "2023-03-23",
+   "orders": [
+    {
+     "procuring_entity": "Department of Budget and Management - Central Office",
+     "start_date": "2021-03-10",
+     "end_date": "2023-03-10",
+     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget Information Training Service Office"
+    },
+    {
+     "procuring_entity": "Department of Budget and Management - Central Office",
+     "start_date": "2021-03-24",
+     "end_date": "2023-03-23",
+     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget and Management Bureau-B Office"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "ISOMETRIC ENTERPRISES, INC.",
    "bo_issued": "2",
    "min_date": "2025-11-11",
@@ -906,22 +1052,102 @@
    ]
   },
   {
-   "blacklisted_entity": "MC Taguba Construction",
+   "blacklisted_entity": "MECEL CONSTRUCTION AND ELECTRICAL, INC.",
    "bo_issued": "2",
-   "min_date": "2025-03-31",
-   "max_date": "2027-03-27",
+   "min_date": "2024-05-03",
+   "max_date": "2026-05-20",
    "orders": [
     {
-     "procuring_entity": "Bureau of Fire Protection - Region 2",
-     "start_date": "2025-03-31",
-     "end_date": "2026-03-30",
-     "project": "Construction of Tuao FS"
+     "procuring_entity": "Philippine National Police- NHQ",
+     "start_date": "2024-05-03",
+     "end_date": "2026-05-03",
+     "project": "INSTALLATION OF OTHER ELECTRICAL FACILITIES FOR PNP MEDICAL PLAZA"
     },
     {
-     "procuring_entity": "Development Bank of the Philippines",
-     "start_date": "2026-03-27",
-     "end_date": "2027-03-27",
-     "project": "Grounds-Up Construction of the Tuguegarao Branch of the Development Bank of the Philippines under Reference No. I-2022-07"
+     "procuring_entity": "Philippine National Police- NHQ",
+     "start_date": "2024-05-20",
+     "end_date": "2026-05-20",
+     "project": "THE CONSTRUCTION OF MEDICAL PLAZA (PHASE 2)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Blackwater Philippines Security Solutions Inc. ",
+   "bo_issued": "2",
+   "min_date": "2021-04-05",
+   "max_date": "2022-04-05",
+   "orders": [
+    {
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2021-04-05",
+     "end_date": "2022-04-04",
+     "project": "Security Services for AORs I -V"
+    },
+    {
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2021-04-05",
+     "end_date": "2022-04-05",
+     "project": "Security Services for AORs I -V"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "ST. GERRARD CONSTRUCTION GEN. CONTRACTOR & DEVELOPMENT CORP.",
+   "bo_issued": "2",
+   "min_date": "2026-10-09",
+   "max_date": "PERMANENT",
+   "orders": [
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "2028-10-08",
+     "project": "REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS ALONG AKLAN WEST RD (KALIBO-NABAS), K0234 + 736 - K0235+205, K0239+153 - K0239+991, K0244+044 - K0244+174, K0244+298 - K0244+326, K0245+220 - K0245+316"
+    },
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "PERMANENT",
+     "project": "23O00014 - Construction of 10-Storey Multi-Purpose Army Transient Facility, FBMM, Taguig City, Phase II"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "FFJJ Construction",
+   "bo_issued": "2",
+   "min_date": "2026-05-26",
+   "max_date": "2027-05-25",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+    },
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "DCCJ TRADING",
+   "bo_issued": "2",
+   "min_date": "2025-05-22",
+   "max_date": "2026-09-01",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Police Academy",
+     "start_date": "2025-05-22",
+     "end_date": "2026-05-21",
+     "project": "Procurement of Bunks for PNPA Class of 2028"
+    },
+    {
+     "procuring_entity": "Philippine Merchant Marine Academy",
+     "start_date": "2025-09-02",
+     "end_date": "2026-09-01",
+     "project": "BUNK BEDS FOR PMMA CDO"
     }
    ]
   },
@@ -966,222 +1192,22 @@
    ]
   },
   {
-   "blacklisted_entity": "LEGACY CONSTRUCTION CORPORATION",
+   "blacklisted_entity": "M-NAV SOLUTIONS, INC., VISSIM AS",
    "bo_issued": "2",
-   "min_date": "2024-04-23",
-   "max_date": "2025-04-22",
+   "min_date": "2022-02-03",
+   "max_date": "2024-02-02",
    "orders": [
     {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO and LMC-2024-HAWILIAN-SIP-010-RO"
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2022-02-03",
+     "end_date": "2024-02-02",
+     "project": "Vessel Traffic Management System"
     },
     {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO (REPAIR OF DIVERSION DAM) and LMC-2024-HAWILIAN-SIP-010-RO (CONSTRUCTION OF CANAL STRUCTURES AND CANALIZATION WORKS AT MAIN CANAL)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MMEEN Construction ",
-   "bo_issued": "2",
-   "min_date": "2021-03-10",
-   "max_date": "2023-03-23",
-   "orders": [
-    {
-     "procuring_entity": "Department of Budget and Management - Central Office",
-     "start_date": "2021-03-10",
-     "end_date": "2023-03-10",
-     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget Information Training Service Office"
-    },
-    {
-     "procuring_entity": "Department of Budget and Management - Central Office",
-     "start_date": "2021-03-24",
-     "end_date": "2023-03-23",
-     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget and Management Bureau-B Office"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Fatin Enterprise",
-   "bo_issued": "2",
-   "min_date": "2021-10-05",
-   "max_date": "2022-10-06",
-   "orders": [
-    {
-     "procuring_entity": "Department of Environment and Natural Resources - NCR",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-06",
-     "project": "Procurement of Office Furniture and Portable Generator Set"
-    },
-    {
-     "procuring_entity": "Department of Environment and Natural Resources - NCR",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-06",
-     "project": "Procurement of Office Furniture and Portable Generator Set"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "LEGACY CONSTRUCTION CORPORATION",
-   "bo_issued": "2",
-   "min_date": "2024-04-23",
-   "max_date": "2025-04-22",
-   "orders": [
-    {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO and LMC-2024-HAWILIAN-SIP-010-RO"
-    },
-    {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO (REPAIR OF DIVERSION DAM) and LMC-2024-HAWILIAN-SIP-010-RO (CONSTRUCTION OF CANAL STRUCTURES AND CANALIZATION WORKS AT MAIN CANAL)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Houston Hydrotech Products and Systems, Inc.",
-   "bo_issued": "2",
-   "min_date": "2025-03-07",
-   "max_date": "2026-03-06",
-   "orders": [
-    {
-     "procuring_entity": "National Irrigation Administration - Agusan del Norte, Surigao del Norte and Dinagat Island Irrigation Management Office",
-     "start_date": "2025-03-07",
-     "end_date": "2026-03-06",
-     "project": "Construction of Solar Powered Pump"
-    },
-    {
-     "procuring_entity": "National Irrigation Administration - Agusan del Norte, Surigao del Norte and Dinagat Island Irrigation Management Office",
-     "start_date": "2025-03-07",
-     "end_date": "2026-03-06",
-     "project": "Construction of Solar Powered Pump in Brgy. Aupagan, Butuan City, Agusan del Norte"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "ST. GERRARD CONSTRUCTION GEN. CONTRACTOR & DEVELOPMENT CORP.",
-   "bo_issued": "2",
-   "min_date": "2026-10-09",
-   "max_date": "PERMANENT",
-   "orders": [
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2026-10-09",
-     "end_date": "2028-10-08",
-     "project": "REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS ALONG AKLAN WEST RD (KALIBO-NABAS), K0234 + 736 - K0235+205, K0239+153 - K0239+991, K0244+044 - K0244+174, K0244+298 - K0244+326, K0245+220 - K0245+316"
-    },
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2026-10-09",
-     "end_date": "PERMANENT",
-     "project": "23O00014 - Construction of 10-Storey Multi-Purpose Army Transient Facility, FBMM, Taguig City, Phase II"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MECEL CONSTRUCTION AND ELECTRICAL, INC.",
-   "bo_issued": "2",
-   "min_date": "2024-05-03",
-   "max_date": "2026-05-20",
-   "orders": [
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-03",
-     "end_date": "2026-05-03",
-     "project": "INSTALLATION OF OTHER ELECTRICAL FACILITIES FOR PNP MEDICAL PLAZA"
-    },
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-20",
-     "end_date": "2026-05-20",
-     "project": "THE CONSTRUCTION OF MEDICAL PLAZA (PHASE 2)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "DCCJ TRADING",
-   "bo_issued": "2",
-   "min_date": "2025-05-22",
-   "max_date": "2026-09-01",
-   "orders": [
-    {
-     "procuring_entity": "Philippine National Police Academy",
-     "start_date": "2025-05-22",
-     "end_date": "2026-05-21",
-     "project": "Procurement of Bunks for PNPA Class of 2028"
-    },
-    {
-     "procuring_entity": "Philippine Merchant Marine Academy",
-     "start_date": "2025-09-02",
-     "end_date": "2026-09-01",
-     "project": "BUNK BEDS FOR PMMA CDO"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MC Taguba Construction",
-   "bo_issued": "2",
-   "min_date": "2025-03-31",
-   "max_date": "2027-03-27",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 2",
-     "start_date": "2025-03-31",
-     "end_date": "2026-03-30",
-     "project": "Construction of Tuao FS"
-    },
-    {
-     "procuring_entity": "Development Bank of the Philippines",
-     "start_date": "2026-03-27",
-     "end_date": "2027-03-27",
-     "project": "Grounds-Up Construction of the Tuguegarao Branch of the Development Bank of the Philippines under Reference No. I-2022-07"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "ISOMETRIC ENTERPRISES, INC.",
-   "bo_issued": "2",
-   "min_date": "2025-11-11",
-   "max_date": "2027-12-04",
-   "orders": [
-    {
-     "procuring_entity": "Philippine International Convention Center",
-     "start_date": "2025-11-11",
-     "end_date": "2026-11-10",
-     "project": "Supply and installation of two (2) passenger elevators and one (1) freight elevator as replacement of the old/existing units serving the Delegation and Secretariat Buildings"
-    },
-    {
-     "procuring_entity": "Philippine International Convention Center",
-     "start_date": "2025-12-05",
-     "end_date": "2027-12-04",
-     "project": "Supply, Delivery, and Installation of New Escalators at the 3rd Floor to 4th Floor Delegation Building"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Benguet Agri-Resources",
-   "bo_issued": "2",
-   "min_date": "2020-08-10",
-   "max_date": "2021-08-10",
-   "orders": [
-    {
-     "procuring_entity": "Department of Trade and Industry - CAR",
-     "start_date": "2020-08-10",
-     "end_date": "2021-08-09",
-     "project": "SSF on Chichacorn processing, SSF on Food Processing for Root Cropos"
-    },
-    {
-     "procuring_entity": "Department of Trade and Industry - CAR",
-     "start_date": "2020-08-10",
-     "end_date": "2021-08-10",
-     "project": "SSF on Chichacorn, Food Processing for Root Crops and Fruits, Meat Processing, Coffee processing, and Food Processing"
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2022-02-03",
+     "end_date": "2024-02-02",
+     "project": "Vessel Traffic Management System"
     }
    ]
   },
@@ -1206,22 +1232,102 @@
    ]
   },
   {
-   "blacklisted_entity": "Propmech Corporation",
+   "blacklisted_entity": "L.M. Baltonado Construction",
    "bo_issued": "2",
-   "min_date": "2026-09-07",
-   "max_date": "2028-09-06",
+   "min_date": "2022-12-12",
+   "max_date": "2024-12-11",
    "orders": [
     {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-09-07",
-     "end_date": "2027-09-06",
-     "project": "Supply and Delivery of Parts and Materials for the Preventive Maintenance Schedule of Sixteen (16) Units of Patrol Craft Coastal for the PMC"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2022-12-12",
+     "end_date": "2023-12-11",
+     "project": "1. 19IA0007 - Rehabilitation of Damaged Paved Roads - Tertiary Roads, Maripipi Circumferential Road, K0014+000 - K0015+500 (From 11.81517314 deg, 124.3176803 deg to 11.81536483 deg, 124.329689 deg) and, 2. 20IA0023 - Asset Preservation  - Rehabilitation/Reconstruction/Upgrading of Damaged Paved - Tertiary Roads - Maripipi Circumferential Road, K0004+585 - K0006+600 (124.51507, 11.58347 - 124.51518, 11.58332) Maripipi, Biliran Province"
     },
     {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-09-07",
-     "end_date": "2028-09-06",
-     "project": "Procurement of Float Engine for MCABBN"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2022-12-12",
+     "end_date": "2024-12-11",
+     "project": "19IA0007 - Rehabiitation of Damaged Paved Roads - Tertiary Roads, Maripipi Circumferential Road K0014+000 - K0015+500 (from 11.81517314°, 124.3176803\" to 11.81536483°, 124.329689\"), Maripipi, Biliran Province"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "LEGACY CONSTRUCTION CORPORATION",
+   "bo_issued": "2",
+   "min_date": "2024-04-23",
+   "max_date": "2025-04-22",
+   "orders": [
+    {
+     "procuring_entity": "National Irrigation Administration - Region XIII",
+     "start_date": "2024-04-23",
+     "end_date": "2025-04-22",
+     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO and LMC-2024-HAWILIAN-SIP-010-RO"
+    },
+    {
+     "procuring_entity": "National Irrigation Administration - Region XIII",
+     "start_date": "2024-04-23",
+     "end_date": "2025-04-22",
+     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO (REPAIR OF DIVERSION DAM) and LMC-2024-HAWILIAN-SIP-010-RO (CONSTRUCTION OF CANAL STRUCTURES AND CANALIZATION WORKS AT MAIN CANAL)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "DUBC CONST CORP.",
+   "bo_issued": "2",
+   "min_date": "2021-08-17",
+   "max_date": "2022-08-16",
+   "orders": [
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
+    },
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "LICHT INDUSTRIAL CORPORATION",
+   "bo_issued": "2",
+   "min_date": "2021-05-14",
+   "max_date": "2023-07-11",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2021-05-14",
+     "end_date": "2022-05-14",
+     "project": "PAFPC-CDS-20-126 Procurement of Generators Set Type"
+    },
+    {
+     "procuring_entity": "Pag-IBIG Fund Cagayan Valley Region",
+     "start_date": "2022-07-11",
+     "end_date": "2023-07-11",
+     "project": "SUPPLY, DELIVERY, INSTALLATION AND COMMISSIONING OF BRAND NEW GENERATOR SETS_ ONE UNIT 90KVA FOR Pag-IBIG FUND CAUAYAN BRANCH AND ONE UNIT 350KVA FOR Pag-IBIG FUND TUGUEGARAO HUB"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Benguet Agri-Resources",
+   "bo_issued": "2",
+   "min_date": "2020-08-10",
+   "max_date": "2021-08-10",
+   "orders": [
+    {
+     "procuring_entity": "Department of Trade and Industry - CAR",
+     "start_date": "2020-08-10",
+     "end_date": "2021-08-09",
+     "project": "SSF on Chichacorn processing, SSF on Food Processing for Root Cropos"
+    },
+    {
+     "procuring_entity": "Department of Trade and Industry - CAR",
+     "start_date": "2020-08-10",
+     "end_date": "2021-08-10",
+     "project": "SSF on Chichacorn, Food Processing for Root Crops and Fruits, Meat Processing, Coffee processing, and Food Processing"
     }
    ]
   },
@@ -1266,46 +1372,6 @@
    ]
   },
   {
-   "blacklisted_entity": "NCO General Merchandise",
-   "bo_issued": "2",
-   "min_date": "2026-06-25",
-   "max_date": "2027-06-24",
-   "orders": [
-    {
-     "procuring_entity": "National Power Corporation",
-     "start_date": "2026-06-25",
-     "end_date": "2027-06-24",
-     "project": "Design, Supply, Delivery, Installation, Testing and Commissioning of Butawanan Island Solar PV-Diesel Hybrid System (With ESS)"
-    },
-    {
-     "procuring_entity": "National Power Corporation",
-     "start_date": "2026-06-25",
-     "end_date": "2027-06-24",
-     "project": "Design, Supply, Delivery, Installation, Testing & Commissioning of Calutcot Island Solar PV-Diesel Hybrid System (with ESS)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "LICHT INDUSTRIAL CORPORATION",
-   "bo_issued": "2",
-   "min_date": "2021-05-14",
-   "max_date": "2023-07-11",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Air Force (Air Forces)",
-     "start_date": "2021-05-14",
-     "end_date": "2022-05-14",
-     "project": "PAFPC-CDS-20-126 Procurement of Generators Set Type"
-    },
-    {
-     "procuring_entity": "Pag-IBIG Fund Cagayan Valley Region",
-     "start_date": "2022-07-11",
-     "end_date": "2023-07-11",
-     "project": "SUPPLY, DELIVERY, INSTALLATION AND COMMISSIONING OF BRAND NEW GENERATOR SETS_ ONE UNIT 90KVA FOR Pag-IBIG FUND CAUAYAN BRANCH AND ONE UNIT 350KVA FOR Pag-IBIG FUND TUGUEGARAO HUB"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "AWB Chekibo Company",
    "bo_issued": "2",
    "min_date": "2022-03-29",
@@ -1322,66 +1388,6 @@
      "start_date": "2022-03-29",
      "end_date": "2024-03-28",
      "project": "PO# 2021-3-0524 Proc of 5 rolls 38mm THHN wire & 14 other L/I; PO# 2021-4-0684 Proc of 10 pails Aircraft Toilet Sanitizer (25L/pail) PN_ ADROX 1823 (FN) & 16 other L/I; PO# 2021-4-0689 Proc of 1 lot Maintenance and Cleaning of Air Conditioning units of OCHA; PO# 2021-4-0690 Proc of 40 pcs LED Light bulb 25W & 26 other L/I"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Fatin Enterprise",
-   "bo_issued": "2",
-   "min_date": "2021-10-05",
-   "max_date": "2022-10-06",
-   "orders": [
-    {
-     "procuring_entity": "Department of Environment and Natural Resources - NCR",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-06",
-     "project": "Procurement of Office Furniture and Portable Generator Set"
-    },
-    {
-     "procuring_entity": "Department of Environment and Natural Resources - NCR",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-06",
-     "project": "Procurement of Office Furniture and Portable Generator Set"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "IJM ENTERPRISES AND SERVICES INC.",
-   "bo_issued": "2",
-   "min_date": "2026-06-25",
-   "max_date": "2028-07-05",
-   "orders": [
-    {
-     "procuring_entity": "City of Quezon City, NCR",
-     "start_date": "2026-06-25",
-     "end_date": "2027-06-24",
-     "project": "PROCUREMENT OF VARIOUS APPLIANCES AND OTHERS"
-    },
-    {
-     "procuring_entity": "City of Quezon City, NCR",
-     "start_date": "2026-07-06",
-     "end_date": "2028-07-05",
-     "project": "Venue Accommodation with Food and Drinks and Others under Project No. QCDTRC(TAHANAN)-24-HLMF-1706"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Paropa Construction and Supply",
-   "bo_issued": "2",
-   "min_date": "2023-04-01",
-   "max_date": "2024-09-04",
-   "orders": [
-    {
-     "procuring_entity": "DepEd Schools Division of Surigao City",
-     "start_date": "2023-04-01",
-     "end_date": "2024-03-31",
-     "project": "Repair/Rehabilitation of Two (2) Storey (OSDS Building) and Three (3) Storey (SGOD and CID Building) Division Offices Building under CY 2022 Quick Response Funds (QRF)"
-    },
-    {
-     "procuring_entity": "Department of Health - Caraga Center for Health Development",
-     "start_date": "2023-09-05",
-     "end_date": "2024-09-04",
-     "project": "Proposed Completion/Repair/Renovation of Brgy. Tangbo BHS"
     }
    ]
   },
@@ -1406,22 +1412,62 @@
    ]
   },
   {
-   "blacklisted_entity": "JOHNSEV ENTERPRISES",
+   "blacklisted_entity": "Paropa Construction and Supply",
    "bo_issued": "2",
-   "min_date": "2023-02-20",
-   "max_date": "2024-02-19",
+   "min_date": "2023-04-01",
+   "max_date": "2024-09-04",
    "orders": [
     {
-     "procuring_entity": "Occidental Mindoro State College",
-     "start_date": "2023-02-20",
-     "end_date": "2023-02-19",
-     "project": "Rehabilitation of 2-storey Classroom Building of the College of Criminal Justice Education (CCJE) at OMSC Labangan"
+     "procuring_entity": "DepEd Schools Division of Surigao City",
+     "start_date": "2023-04-01",
+     "end_date": "2024-03-31",
+     "project": "Repair/Rehabilitation of Two (2) Storey (OSDS Building) and Three (3) Storey (SGOD and CID Building) Division Offices Building under CY 2022 Quick Response Funds (QRF)"
     },
     {
-     "procuring_entity": "Occidental Mindoro State College",
-     "start_date": "2023-02-20",
-     "end_date": "2024-02-19",
-     "project": "Rehabilitation of 2-Storey Classroom Building of the College of Criminal Justice Education (CCJE) at OMSC Labangan."
+     "procuring_entity": "Department of Health - Caraga Center for Health Development",
+     "start_date": "2023-09-05",
+     "end_date": "2024-09-04",
+     "project": "Proposed Completion/Repair/Renovation of Brgy. Tangbo BHS"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "FFJJ Construction",
+   "bo_issued": "2",
+   "min_date": "2026-05-26",
+   "max_date": "2027-05-25",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+    },
+    {
+     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
+     "start_date": "2026-05-26",
+     "end_date": "2027-05-25",
+     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Jesse Care Pest Management Services",
+   "bo_issued": "2",
+   "min_date": "2024-01-30",
+   "max_date": "2025-01-30",
+   "orders": [
+    {
+     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
+     "start_date": "2024-01-30",
+     "end_date": "2025-01-29",
+     "project": "One (1) Lot - Supply of Manpower, Tools, Equipment, Supplies, Materials, and Supervision for General Pest Control, with Above-Ground Stations, Baiting System and Other Related Services for the Bangko Sentral ng Pilipinas, Security Plant Complex under BAC-SPC GS No. 2022-076 dated 20 December 2021"
+    },
+    {
+     "procuring_entity": "Bangko Sentral ng Pilipinas",
+     "start_date": "2024-01-30",
+     "end_date": "2025-01-30",
+     "project": "One (1) Lot – Supply of Manpower, Tools, Equipment, Supplies, Materials, and Supervision for General Pest Control, with Above-Ground Stations, Baiting System and Other Related Services for the Bangko Sentral Ng Pilipinas, Security Plant Complex"
     }
    ]
   },
@@ -1446,66 +1492,6 @@
    ]
   },
   {
-   "blacklisted_entity": "ISOMETRIC ENTERPRISES, INC.",
-   "bo_issued": "2",
-   "min_date": "2025-11-11",
-   "max_date": "2027-12-04",
-   "orders": [
-    {
-     "procuring_entity": "Philippine International Convention Center",
-     "start_date": "2025-11-11",
-     "end_date": "2026-11-10",
-     "project": "Supply and installation of two (2) passenger elevators and one (1) freight elevator as replacement of the old/existing units serving the Delegation and Secretariat Buildings"
-    },
-    {
-     "procuring_entity": "Philippine International Convention Center",
-     "start_date": "2025-12-05",
-     "end_date": "2027-12-04",
-     "project": "Supply, Delivery, and Installation of New Escalators at the 3rd Floor to 4th Floor Delegation Building"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MC Taguba Construction",
-   "bo_issued": "2",
-   "min_date": "2025-03-31",
-   "max_date": "2027-03-27",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 2",
-     "start_date": "2025-03-31",
-     "end_date": "2026-03-30",
-     "project": "Construction of Tuao FS"
-    },
-    {
-     "procuring_entity": "Development Bank of the Philippines",
-     "start_date": "2026-03-27",
-     "end_date": "2027-03-27",
-     "project": "Grounds-Up Construction of the Tuguegarao Branch of the Development Bank of the Philippines under Reference No. I-2022-07"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "M-NAV SOLUTIONS, INC., VISSIM AS",
-   "bo_issued": "2",
-   "min_date": "2022-02-03",
-   "max_date": "2024-02-02",
-   "orders": [
-    {
-     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
-     "start_date": "2022-02-03",
-     "end_date": "2024-02-02",
-     "project": "Vessel Traffic Management System"
-    },
-    {
-     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
-     "start_date": "2022-02-03",
-     "end_date": "2024-02-02",
-     "project": "Vessel Traffic Management System"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "Houston Hydrotech Products and Systems, Inc.",
    "bo_issued": "2",
    "min_date": "2025-03-07",
@@ -1526,22 +1512,22 @@
    ]
   },
   {
-   "blacklisted_entity": "LEGACY CONSTRUCTION CORPORATION",
+   "blacklisted_entity": "MMEEN Construction ",
    "bo_issued": "2",
-   "min_date": "2024-04-23",
-   "max_date": "2025-04-22",
+   "min_date": "2021-03-10",
+   "max_date": "2023-03-23",
    "orders": [
     {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO and LMC-2024-HAWILIAN-SIP-010-RO"
+     "procuring_entity": "Department of Budget and Management - Central Office",
+     "start_date": "2021-03-10",
+     "end_date": "2023-03-10",
+     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget Information Training Service Office"
     },
     {
-     "procuring_entity": "National Irrigation Administration - Region XIII",
-     "start_date": "2024-04-23",
-     "end_date": "2025-04-22",
-     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO (REPAIR OF DIVERSION DAM) and LMC-2024-HAWILIAN-SIP-010-RO (CONSTRUCTION OF CANAL STRUCTURES AND CANALIZATION WORKS AT MAIN CANAL)"
+     "procuring_entity": "Department of Budget and Management - Central Office",
+     "start_date": "2021-03-24",
+     "end_date": "2023-03-23",
+     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget and Management Bureau-B Office"
     }
    ]
   },
@@ -1566,22 +1552,42 @@
    ]
   },
   {
-   "blacklisted_entity": "MMEEN Construction ",
+   "blacklisted_entity": "LEGACY CONSTRUCTION CORPORATION",
    "bo_issued": "2",
-   "min_date": "2021-03-10",
-   "max_date": "2023-03-23",
+   "min_date": "2024-04-23",
+   "max_date": "2025-04-22",
    "orders": [
     {
-     "procuring_entity": "Department of Budget and Management - Central Office",
-     "start_date": "2021-03-10",
-     "end_date": "2023-03-10",
-     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget Information Training Service Office"
+     "procuring_entity": "National Irrigation Administration - Region XIII",
+     "start_date": "2024-04-23",
+     "end_date": "2025-04-22",
+     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO and LMC-2024-HAWILIAN-SIP-010-RO"
     },
     {
-     "procuring_entity": "Department of Budget and Management - Central Office",
-     "start_date": "2021-03-24",
-     "end_date": "2023-03-23",
-     "project": "Replacement of Tiles and Repainting of the Interior Walls and Finishes of Budget and Management Bureau-B Office"
+     "procuring_entity": "National Irrigation Administration - Region XIII",
+     "start_date": "2024-04-23",
+     "end_date": "2025-04-22",
+     "project": "REPAIR NIS-BAOY RIS-2024-DISTRICT II-SDN-ADSI-IMO-001-RO (REPAIR OF DIVERSION DAM) and LMC-2024-HAWILIAN-SIP-010-RO (CONSTRUCTION OF CANAL STRUCTURES AND CANALIZATION WORKS AT MAIN CANAL)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "AWB Chekibo Company",
+   "bo_issued": "2",
+   "min_date": "2022-03-29",
+   "max_date": "2024-03-28",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2022-03-29",
+     "end_date": "2024-03-28",
+     "project": "PO# 2021-3-0524 Proc of 5 rolls 38mm THHN wire & 14 other L/I; PO# 2021-4-0684 Proc of 10 pails Aircraft Toilet Sanitizer (25L/pail) PN_ ADROX 1823 (FN) & 16 other L/I; PO# 2021-4-0689 Proc of 1 lot Maintenance and Cleaning of Air Conditioning units of OCHA; PO# 2021-4-0690 Proc of 40 pcs LED Light bulb 25W & 26 other L/I"
+    },
+    {
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2022-03-29",
+     "end_date": "2024-03-28",
+     "project": "PO# 2021-3-0524 Proc of 5 rolls 38mm THHN wire & 14 other L/I; PO# 2021-4-0684 Proc of 10 pails Aircraft Toilet Sanitizer (25L/pail) PN_ ADROX 1823 (FN) & 16 other L/I; PO# 2021-4-0689 Proc of 1 lot Maintenance and Cleaning of Air Conditioning units of OCHA; PO# 2021-4-0690 Proc of 40 pcs LED Light bulb 25W & 26 other L/I"
     }
    ]
   },
@@ -1622,86 +1628,6 @@
      "start_date": "2023-09-05",
      "end_date": "2024-09-04",
      "project": "Proposed Completion/Repair/Renovation of Brgy. Tangbo BHS"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "ST. GERRARD CONSTRUCTION GEN. CONTRACTOR & DEVELOPMENT CORP.",
-   "bo_issued": "2",
-   "min_date": "2026-10-09",
-   "max_date": "PERMANENT",
-   "orders": [
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2026-10-09",
-     "end_date": "2028-10-08",
-     "project": "REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS ALONG AKLAN WEST RD (KALIBO-NABAS), K0234 + 736 - K0235+205, K0239+153 - K0239+991, K0244+044 - K0244+174, K0244+298 - K0244+326, K0245+220 - K0245+316"
-    },
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2026-10-09",
-     "end_date": "PERMANENT",
-     "project": "23O00014 - Construction of 10-Storey Multi-Purpose Army Transient Facility, FBMM, Taguig City, Phase II"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "AWB Chekibo Company",
-   "bo_issued": "2",
-   "min_date": "2022-03-29",
-   "max_date": "2024-03-28",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Air Force (Air Forces)",
-     "start_date": "2022-03-29",
-     "end_date": "2024-03-28",
-     "project": "PO# 2021-3-0524 Proc of 5 rolls 38mm THHN wire & 14 other L/I; PO# 2021-4-0684 Proc of 10 pails Aircraft Toilet Sanitizer (25L/pail) PN_ ADROX 1823 (FN) & 16 other L/I; PO# 2021-4-0689 Proc of 1 lot Maintenance and Cleaning of Air Conditioning units of OCHA; PO# 2021-4-0690 Proc of 40 pcs LED Light bulb 25W & 26 other L/I"
-    },
-    {
-     "procuring_entity": "Philippine Air Force (Air Forces)",
-     "start_date": "2022-03-29",
-     "end_date": "2024-03-28",
-     "project": "PO# 2021-3-0524 Proc of 5 rolls 38mm THHN wire & 14 other L/I; PO# 2021-4-0684 Proc of 10 pails Aircraft Toilet Sanitizer (25L/pail) PN_ ADROX 1823 (FN) & 16 other L/I; PO# 2021-4-0689 Proc of 1 lot Maintenance and Cleaning of Air Conditioning units of OCHA; PO# 2021-4-0690 Proc of 40 pcs LED Light bulb 25W & 26 other L/I"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MECEL CONSTRUCTION AND ELECTRICAL, INC.",
-   "bo_issued": "2",
-   "min_date": "2024-05-03",
-   "max_date": "2026-05-20",
-   "orders": [
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-03",
-     "end_date": "2026-05-03",
-     "project": "INSTALLATION OF OTHER ELECTRICAL FACILITIES FOR PNP MEDICAL PLAZA"
-    },
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-20",
-     "end_date": "2026-05-20",
-     "project": "THE CONSTRUCTION OF MEDICAL PLAZA (PHASE 2)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "FFJJ Construction",
-   "bo_issued": "2",
-   "min_date": "2026-05-26",
-   "max_date": "2027-05-25",
-   "orders": [
-    {
-     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
-     "start_date": "2026-05-26",
-     "end_date": "2027-05-25",
-     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
-    },
-    {
-     "procuring_entity": "Philippine National Oil Company - Exploration Corporation",
-     "start_date": "2026-05-26",
-     "end_date": "2027-05-25",
-     "project": "Construction of Infrastructures for Mine 4 Coal Project in Zamboanga Sibugay"
     }
    ]
   },
@@ -1766,6 +1692,26 @@
    ]
   },
   {
+   "blacklisted_entity": "MECEL CONSTRUCTION AND ELECTRICAL, INC.",
+   "bo_issued": "2",
+   "min_date": "2024-05-03",
+   "max_date": "2026-05-20",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Police- NHQ",
+     "start_date": "2024-05-03",
+     "end_date": "2026-05-03",
+     "project": "INSTALLATION OF OTHER ELECTRICAL FACILITIES FOR PNP MEDICAL PLAZA"
+    },
+    {
+     "procuring_entity": "Philippine National Police- NHQ",
+     "start_date": "2024-05-20",
+     "end_date": "2026-05-20",
+     "project": "THE CONSTRUCTION OF MEDICAL PLAZA (PHASE 2)"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "O.Q. Construction and Supply",
    "bo_issued": "2",
    "min_date": "2024-04-18",
@@ -1786,22 +1732,62 @@
    ]
   },
   {
-   "blacklisted_entity": "Propmech Corporation",
+   "blacklisted_entity": "ST. GERRARD CONSTRUCTION GEN. CONTRACTOR & DEVELOPMENT CORP.",
    "bo_issued": "2",
-   "min_date": "2026-09-07",
-   "max_date": "2028-09-06",
+   "min_date": "2026-10-09",
+   "max_date": "PERMANENT",
    "orders": [
     {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-09-07",
-     "end_date": "2027-09-06",
-     "project": "Supply and Delivery of Parts and Materials for the Preventive Maintenance Schedule of Sixteen (16) Units of Patrol Craft Coastal for the PMC"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "2028-10-08",
+     "project": "REHABILITATION/ RECONSTRUCTION/ UPGRADING OF DAMAGED PAVED ROADS - SECONDARY ROADS ALONG AKLAN WEST RD (KALIBO-NABAS), K0234 + 736 - K0235+205, K0239+153 - K0239+991, K0244+044 - K0244+174, K0244+298 - K0244+326, K0245+220 - K0245+316"
     },
     {
-     "procuring_entity": "Philippine Navy Procurement Center",
-     "start_date": "2026-09-07",
-     "end_date": "2028-09-06",
-     "project": "Procurement of Float Engine for MCABBN"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-10-09",
+     "end_date": "PERMANENT",
+     "project": "23O00014 - Construction of 10-Storey Multi-Purpose Army Transient Facility, FBMM, Taguig City, Phase II"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "M-NAV SOLUTIONS, INC., VISSIM AS",
+   "bo_issued": "2",
+   "min_date": "2022-02-03",
+   "max_date": "2024-02-02",
+   "orders": [
+    {
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2022-02-03",
+     "end_date": "2024-02-02",
+     "project": "Vessel Traffic Management System"
+    },
+    {
+     "procuring_entity": "Authority of the Freeport Area of Bataan (AFAB)",
+     "start_date": "2022-02-03",
+     "end_date": "2024-02-02",
+     "project": "Vessel Traffic Management System"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "DUBC CONST CORP.",
+   "bo_issued": "2",
+   "min_date": "2021-08-17",
+   "max_date": "2022-08-16",
+   "orders": [
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
+    },
+    {
+     "procuring_entity": "City of General Santos (Dadiangas), South Cotabato",
+     "start_date": "2021-08-17",
+     "end_date": "2022-08-16",
+     "project": "19CW-GSC-038 Road Concreting of National Hi-way to Purok Estrella, Barangay Calumpang, General Santos City"
     }
    ]
   },
@@ -1826,6 +1812,26 @@
    ]
   },
   {
+   "blacklisted_entity": "Conplas Builders Corporation",
+   "bo_issued": "2",
+   "min_date": "2024-12-16",
+   "max_date": "2025-12-15",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Police - Region 10",
+     "start_date": "2024-12-16",
+     "end_date": "2025-12-15",
+     "project": "Construction of Standard Municipal Police Station Type \"B/C\" in Opol, Misamis\r\n Oriental"
+    },
+    {
+     "procuring_entity": "Philippine National Police - Region 10",
+     "start_date": "2024-12-16",
+     "end_date": "2025-12-15",
+     "project": "Construction of Standard Municipal Police Station Building Type \"B/C\" in Magsaysay, Misamis Oriental"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "Fourth Generation T Construction",
    "bo_issued": "2",
    "min_date": "2026-07-08",
@@ -1846,82 +1852,122 @@
    ]
   },
   {
-   "blacklisted_entity": "Jeros Construction and Supply",
+   "blacklisted_entity": "ALPHA & OMEGA GEN. CONTRACTOR & DEVELOPMENT CORP.",
    "bo_issued": "2",
-   "min_date": "2024-02-12",
-   "max_date": "2025-02-20",
-   "orders": [
-    {
-     "procuring_entity": "City of Baguio, Benguet",
-     "start_date": "2024-02-12",
-     "end_date": "2025-02-11",
-     "project": "Rehabilitation/Improvement of Child Development Center at Purok Magsaysay, Loakan Proper, Baguio City"
-    },
-    {
-     "procuring_entity": "City of Baguio, Benguet",
-     "start_date": "2024-02-21",
-     "end_date": "2025-02-20",
-     "project": "Sidewalk Recovery and Improvement and Rehabilitation of Drainage"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "MECEL CONSTRUCTION AND ELECTRICAL, INC.",
-   "bo_issued": "2",
-   "min_date": "2024-05-03",
-   "max_date": "2026-05-20",
-   "orders": [
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-03",
-     "end_date": "2026-05-03",
-     "project": "INSTALLATION OF OTHER ELECTRICAL FACILITIES FOR PNP MEDICAL PLAZA"
-    },
-    {
-     "procuring_entity": "Philippine National Police- NHQ",
-     "start_date": "2024-05-20",
-     "end_date": "2026-05-20",
-     "project": "THE CONSTRUCTION OF MEDICAL PLAZA (PHASE 2)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "L.M. Baltonado Construction",
-   "bo_issued": "2",
-   "min_date": "2022-12-12",
-   "max_date": "2024-12-11",
+   "min_date": "2026-10-09",
+   "max_date": "2028-10-08",
    "orders": [
     {
      "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2022-12-12",
-     "end_date": "2023-12-11",
-     "project": "1. 19IA0007 - Rehabilitation of Damaged Paved Roads - Tertiary Roads, Maripipi Circumferential Road, K0014+000 - K0015+500 (From 11.81517314 deg, 124.3176803 deg to 11.81536483 deg, 124.329689 deg) and, 2. 20IA0023 - Asset Preservation  - Rehabilitation/Reconstruction/Upgrading of Damaged Paved - Tertiary Roads - Maripipi Circumferential Road, K0004+585 - K0006+600 (124.51507, 11.58347 - 124.51518, 11.58332) Maripipi, Biliran Province"
+     "start_date": "2026-10-09",
+     "end_date": "2027-10-08",
+     "project": "Manila Bay Rehabilitation Program: Completion of Geo-Engineering Structures for Manila Baywalk Outfalls and Pumping Stations (Remedios and Abad) (Contract ID No.24O00226)"
     },
     {
      "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2022-12-12",
-     "end_date": "2024-12-11",
-     "project": "19IA0007 - Rehabiitation of Damaged Paved Roads - Tertiary Roads, Maripipi Circumferential Road K0014+000 - K0015+500 (from 11.81517314°, 124.3176803\" to 11.81536483°, 124.329689\"), Maripipi, Biliran Province"
+     "start_date": "2026-10-09",
+     "end_date": "2028-10-08",
+     "project": "Construction of Laguna Lake Highway Extension, Taguig City (Phase 6 \"C\") Contract ID No. 23O00050"
     }
    ]
   },
   {
-   "blacklisted_entity": "Herbana Builders and Supply",
+   "blacklisted_entity": "Fatin Enterprise",
    "bo_issued": "2",
-   "min_date": "2021-07-08",
-   "max_date": "2022-06-28",
+   "min_date": "2021-10-05",
+   "max_date": "2022-10-06",
    "orders": [
     {
-     "procuring_entity": "Bureau of Jail Management and Penology - Region 5",
-     "start_date": "2021-07-08",
-     "end_date": "2022-06-28",
-     "project": "Construction of Jail Building Annex Phase 2 at Naga City District Jail"
+     "procuring_entity": "Department of Environment and Natural Resources - NCR",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-06",
+     "project": "Procurement of Office Furniture and Portable Generator Set"
     },
     {
-     "procuring_entity": "Bureau of Jail Management and Penology - Region 5",
-     "start_date": "2021-07-08",
-     "end_date": "2022-06-28",
-     "project": "Construction of Jail Building Annex at Pioduran Municipal Jail"
+     "procuring_entity": "Department of Environment and Natural Resources - NCR",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-06",
+     "project": "Procurement of Office Furniture and Portable Generator Set"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "ISOMETRIC ENTERPRISES, INC.",
+   "bo_issued": "2",
+   "min_date": "2025-11-11",
+   "max_date": "2027-12-04",
+   "orders": [
+    {
+     "procuring_entity": "Philippine International Convention Center",
+     "start_date": "2025-11-11",
+     "end_date": "2026-11-10",
+     "project": "Supply and installation of two (2) passenger elevators and one (1) freight elevator as replacement of the old/existing units serving the Delegation and Secretariat Buildings"
+    },
+    {
+     "procuring_entity": "Philippine International Convention Center",
+     "start_date": "2025-12-05",
+     "end_date": "2027-12-04",
+     "project": "Supply, Delivery, and Installation of New Escalators at the 3rd Floor to 4th Floor Delegation Building"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "INFOSHARE MANAGEMENT SYSTEMS (IFMS)",
+   "bo_issued": "2",
+   "min_date": "2022-08-11",
+   "max_date": "2023-08-11",
+   "orders": [
+    {
+     "procuring_entity": "Department of Trade and Industry - Region 8",
+     "start_date": "2022-08-11",
+     "end_date": "2023-08-11",
+     "project": "CONSULTING SERVICES FOR THE PREPARATION OF REGIONAL STRATEGIC INVESTMENT PLAN FOR COFFEE INDUSTRY AND PROCESSED FRUITS AND NUTS INDUSTRY"
+    },
+    {
+     "procuring_entity": "Department of Trade and Industry - Region 8",
+     "start_date": "2022-08-11",
+     "end_date": "2023-08-11",
+     "project": "CONSULTING SERVICES FOR THE PREPARATION OF REGIONAL STRATEGIC INVESTMENT PLAN FOR COFFEE INDUSTRY AND PROCESSED FRUITS AND NUTS INDUSTRY"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Joint Venture of MLS JC Construction Services and Clean N Green Energy Solutions, Inc.",
+   "bo_issued": "2",
+   "min_date": "2026-06-23",
+   "max_date": "2027-06-22",
+   "orders": [
+    {
+     "procuring_entity": "National Power Corporation",
+     "start_date": "2026-06-23",
+     "end_date": "2027-06-22",
+     "project": "Design, Supply, Delivery, Installation, Test and Commissioning Four (4) Units of Diesel Gensets for Sibolo DPP and Guiwanon DPP in Western Visayas including its Associated Electrical Equipment under Package 31"
+    },
+    {
+     "procuring_entity": "National Power Corporation",
+     "start_date": "2026-06-23",
+     "end_date": "2027-06-22",
+     "project": "Supply, Delivery, Installation, Test and Commissioning of 2x150kW Modular Diesel Generating Sets, Associated Electrical Equipment & Balance of Plant for the Electrification of New Area in Jintotolo Island, Balud, Masbate"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Best Choice Enterprises",
+   "bo_issued": "2",
+   "min_date": "2022-12-20",
+   "max_date": "2027-07-14",
+   "orders": [
+    {
+     "procuring_entity": "Department of Trade and Industry - Central Office",
+     "start_date": "2022-12-20",
+     "end_date": "2023-12-20",
+     "project": "Supply and Delivery of Various Inks and Toners"
+    },
+    {
+     "procuring_entity": "Cebu Port Authority",
+     "start_date": "2026-07-14",
+     "end_date": "2027-07-14",
+     "project": "Supply of 155 Sets of Toner Cartridges for HP Laser Jet Pro Colored Printers"
     }
    ]
   },
@@ -2108,30 +2154,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Grandstellar Builders Inc.",
+   "blacklisted_entity": "ARGOTEK INC.",
    "bo_issued": "1",
-   "min_date": "2025-01-16",
-   "max_date": "2026-01-17",
+   "min_date": "2025-06-05",
+   "max_date": "2026-06-04",
    "orders": [
     {
-     "procuring_entity": "Department of Health - Caraga Center for Health Development",
-     "start_date": "2025-01-16",
-     "end_date": "2026-01-17",
-     "project": "Construction of Luna Super Health Center in Brgy. Luna, Surigao City, Surigao del Norte"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "R2CG Builders, Inc.",
-   "bo_issued": "1",
-   "min_date": "2022-08-03",
-   "max_date": "2024-08-03",
-   "orders": [
-    {
-     "procuring_entity": "Polytechnic University of the Philippines",
-     "start_date": "2022-08-03",
-     "end_date": "2024-08-03",
-     "project": "Repair/Rehabilitation of Hasmin hotel Building"
+     "procuring_entity": "Power Sector Assets and Liabilities Management Corporation",
+     "start_date": "2025-06-05",
+     "end_date": "2026-06-04",
+     "project": "Procurement of Consulting Services for the Survey of Various PSALM Real Estate Assets for 2022 (Project Reference No. 2022-PB-CS-SVREA-059-01)"
     }
    ]
   },
@@ -2206,20 +2238,6 @@
    ]
   },
   {
-   "blacklisted_entity": "Grandstellar Builders Inc.",
-   "bo_issued": "1",
-   "min_date": "2025-01-16",
-   "max_date": "2026-01-17",
-   "orders": [
-    {
-     "procuring_entity": "Department of Health - Caraga Center for Health Development",
-     "start_date": "2025-01-16",
-     "end_date": "2026-01-17",
-     "project": "Construction of Luna Super Health Center in Brgy. Luna, Surigao City, Surigao del Norte"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "ESER Enterprises",
    "bo_issued": "1",
    "min_date": "2025-02-21",
@@ -2248,16 +2266,16 @@
    ]
   },
   {
-   "blacklisted_entity": "R2CG Builders, Inc.",
+   "blacklisted_entity": "Grandstellar Builders Inc.",
    "bo_issued": "1",
-   "min_date": "2022-08-03",
-   "max_date": "2024-08-03",
+   "min_date": "2025-01-16",
+   "max_date": "2026-01-17",
    "orders": [
     {
-     "procuring_entity": "Polytechnic University of the Philippines",
-     "start_date": "2022-08-03",
-     "end_date": "2024-08-03",
-     "project": "Repair/Rehabilitation of Hasmin hotel Building"
+     "procuring_entity": "Department of Health - Caraga Center for Health Development",
+     "start_date": "2025-01-16",
+     "end_date": "2026-01-17",
+     "project": "Construction of Luna Super Health Center in Brgy. Luna, Surigao City, Surigao del Norte"
     }
    ]
   },
@@ -2276,6 +2294,20 @@
    ]
   },
   {
+   "blacklisted_entity": "R2CG Builders, Inc.",
+   "bo_issued": "1",
+   "min_date": "2022-08-03",
+   "max_date": "2024-08-03",
+   "orders": [
+    {
+     "procuring_entity": "Polytechnic University of the Philippines",
+     "start_date": "2022-08-03",
+     "end_date": "2024-08-03",
+     "project": "Repair/Rehabilitation of Hasmin hotel Building"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "Stone of David Corp., GAIA Automotive Industries Limited",
    "bo_issued": "1",
    "min_date": "2021-09-15",
@@ -2290,20 +2322,6 @@
    ]
   },
   {
-   "blacklisted_entity": "DAN-BEL CONSTRUCTION AND SUPPLY",
-   "bo_issued": "1",
-   "min_date": "2025-07-29",
-   "max_date": "2026-07-28",
-   "orders": [
-    {
-     "procuring_entity": "Municipality of Antipas, Cotabato",
-     "start_date": "2025-07-29",
-     "end_date": "2026-07-28",
-     "project": "Concreting of Malangag - Malire Farm to Market Road (PRDP-SU-IB-RO12-COT-001-ANT-001-2023-FMR)"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "ELPA Construction",
    "bo_issued": "1",
    "min_date": "2022-08-22",
@@ -2314,6 +2332,20 @@
      "start_date": "2022-08-22",
      "end_date": "2024-08-21",
      "project": "PAF-CDS-19-048 Improvement of RPC Building"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Safenur  Construction & Supply",
+   "bo_issued": "1",
+   "min_date": "2022-04-05",
+   "max_date": "2023-04-05",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2022-04-05",
+     "end_date": "2023-04-05",
+     "project": "PAFPC-CDS-20-104 Construction of Two-Storey Training Barracks of 710th SPOW"
     }
    ]
   },
@@ -2402,16 +2434,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Remnant Engineering Services",
+   "blacklisted_entity": "HGW=3 Engineering & Construction/KVC Construction Joint Venture",
    "bo_issued": "1",
-   "min_date": "2026-06-22",
-   "max_date": "2027-06-21",
+   "min_date": "2025-09-16",
+   "max_date": "2026-09-15",
    "orders": [
     {
-     "procuring_entity": "City of Baguio, Benguet",
-     "start_date": "2026-06-22",
-     "end_date": "2027-06-21",
-     "project": "Construction of Multi-Purpose Hall, Lourdes Subdivision Extension"
+     "procuring_entity": "Clark Development Corporation",
+     "start_date": "2025-09-16",
+     "end_date": "2026-09-15",
+     "project": "Widening of M.A. Roxas Highway from J. Abad Santos Avenue to C.M. Recto Highway"
     }
    ]
   },
@@ -2426,6 +2458,20 @@
      "start_date": "2025-08-07",
      "end_date": "2026-08-06",
      "project": "SUPPLY AND DELIVERY OF PACKED MEALS FOR THE HANDOG PASASALAMAT 2024 DISTRIBUTION TEAM - OCM"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Avescor Motors Inc.",
+   "bo_issued": "1",
+   "min_date": "2023-12-19",
+   "max_date": "2024-12-19",
+   "orders": [
+    {
+     "procuring_entity": "Provincial Government of Antique",
+     "start_date": "2023-12-19",
+     "end_date": "2024-12-19",
+     "project": "IB No. L-2023-002: Motor Vehicles Dropside Body (MT)"
     }
    ]
   },
@@ -2458,16 +2504,16 @@
    ]
   },
   {
-   "blacklisted_entity": "FREY-FIL CORPORATION",
+   "blacklisted_entity": "JCPRIME NON-SPECIALIZED WHOLESALE TRADING",
    "bo_issued": "1",
-   "min_date": "2025-08-29",
-   "max_date": "2026-08-28",
+   "min_date": "2026-03-06",
+   "max_date": "2027-03-05",
    "orders": [
     {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2025-08-29",
-     "end_date": "2026-08-28",
-     "project": "22B00013 - Organizational Outcome 1: Ensure Safe and Reliable National Road System: Bridge - Widening of Permanent Bridges Dummun Bridge (B01093LZ) along Cagayan Valley Road, Gattaran, Cagayan"
+     "procuring_entity": "Sandiganbayan",
+     "start_date": "2026-03-06",
+     "end_date": "2027-03-05",
+     "project": "Supply and Delivery of the following Information, Education and Communication (IEC) Materials: Six (6) pcs. Acrylic Standee and Twelve (12) pcs. Mounted Glass Boards"
     }
    ]
   },
@@ -2482,20 +2528,6 @@
      "start_date": "2024-01-08",
      "end_date": "2025-01-08",
      "project": "One  (1) Lot Multi-Year Online Premier Subscription to Cyber Threat Intelligence (CTI) and Information Sharing Analysis Center (ISAC)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "GCPK Construction and Supply",
-   "bo_issued": "1",
-   "min_date": "2022-09-08",
-   "max_date": "2023-09-07",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 4A",
-     "start_date": "2022-09-08",
-     "end_date": "2023-09-07",
-     "project": "Proposed 2-Storey San Pascual Fire Station, Batangas and 2-Storey Kalayaan Fire Station, Laguna"
     }
    ]
   },
@@ -2892,16 +2924,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Philippine Life Saving Equipment Inc.",
+   "blacklisted_entity": "Heratyke Trading",
    "bo_issued": "1",
-   "min_date": "2020-10-27",
-   "max_date": "PERMANENT",
+   "min_date": "2023-05-25",
+   "max_date": "2024-05-25",
    "orders": [
     {
-     "procuring_entity": "Philippine Merchant Marine Academy",
-     "start_date": "2020-10-27",
-     "end_date": "PERMANENT",
-     "project": "Procurement of Full Mission Bridge Simulator and Full Mission Engine Simulator with Civil Works"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2023-05-25",
+     "end_date": "2024-05-25",
+     "project": "PO No. C 0113-0313-19 Procurement of One (1) Unit Flipchart and one (1) unit Data Center Labelling Tool"
     }
    ]
   },
@@ -2962,30 +2994,44 @@
    ]
   },
   {
-   "blacklisted_entity": "Mericare Medical Supply",
+   "blacklisted_entity": "Heratyke Trading",
    "bo_issued": "1",
-   "min_date": "2024-05-15",
-   "max_date": "2025-05-14",
+   "min_date": "2023-05-25",
+   "max_date": "2024-05-25",
    "orders": [
     {
-     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
-     "start_date": "2024-05-15",
-     "end_date": "2025-05-14",
-     "project": "Supply and Delivery of 40,000 pcs. KN95 Masks"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2023-05-25",
+     "end_date": "2024-05-25",
+     "project": "PO No. C 0113-0313-19 Procurement of One (1) Unit Flipchart and one (1) unit Data Center Labelling Tool"
     }
    ]
   },
   {
-   "blacklisted_entity": "FIELDTECH ASIA INC",
+   "blacklisted_entity": "Trends and Technologies, Incorporated",
    "bo_issued": "1",
-   "min_date": "2025-01-07",
-   "max_date": "2026-01-06",
+   "min_date": "2024-11-13",
+   "max_date": "2025-11-12",
    "orders": [
     {
-     "procuring_entity": "Philippine Air Force (Air Forces)",
-     "start_date": "2025-01-07",
-     "end_date": "2026-01-06",
-     "project": "PAFPC-CDS-21-230 PROCUREMENT OF SPARES AND SERVICES FOR THE RECOVERY AND AVIONICS UPGRADE OF SF-260TP AIRCRAFT #708"
+     "procuring_entity": "Human Settlements Adjudication Commission - Central Office",
+     "start_date": "2024-11-13",
+     "end_date": "2025-11-12",
+     "project": "1. Supply, Delivery, Installation, Testing, and Commissioning of Communication and Network Infrastructure for the Nine (9)-Storey Housing and Land Use Regulatory Board - Office Building\r\n\r\n2. Repair and Maintenance of Vertiv Smart Cabinet and UPS Battery Replacement\r\n\r\n3. Supply, Delivery Commissioning and Testing of Replacement PDU and Sensors for the Vertiv Smart Cabinet\r\n\r\n4. Maintenance Agreements for the HSAC Central Office Network Infrastructure and Vertiv Smart Cabinet\r\n\r\n5. Maintenance Agreements for the HSAC Central Office Network Infrastructure and Vertiv Smart Cabinet for Nine (9) Months"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "T.J. Velasco Construction and Supply",
+   "bo_issued": "1",
+   "min_date": "2023-12-29",
+   "max_date": "2024-12-28",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Marine Corps",
+     "start_date": "2023-12-29",
+     "end_date": "2024-12-28",
+     "project": "Supply and Delivery of Construction of Two (2) Storey Personnel Barracks of PMC"
     }
    ]
   },
@@ -3032,16 +3078,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Jaylot Trading and Construction",
+   "blacklisted_entity": "FIELDTECH ASIA INC",
    "bo_issued": "1",
-   "min_date": "2022-02-10",
-   "max_date": "2023-02-10",
+   "min_date": "2025-01-07",
+   "max_date": "2026-01-06",
    "orders": [
     {
-     "procuring_entity": "Philippine National Police Special Action Force",
-     "start_date": "2022-02-10",
-     "end_date": "2023-02-10",
-     "project": "One (1) Lot Upgrading of Outside Electrical System of SAF Infrastructure Projects at Camp Bagong Diwa, Bicutan, Taguig City"
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2025-01-07",
+     "end_date": "2026-01-06",
+     "project": "PAFPC-CDS-21-230 PROCUREMENT OF SPARES AND SERVICES FOR THE RECOVERY AND AVIONICS UPGRADE OF SF-260TP AIRCRAFT #708"
     }
    ]
   },
@@ -3060,16 +3106,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Maximum Data Infrastructure Technologies, Inc.",
+   "blacklisted_entity": "RDR Trading",
    "bo_issued": "1",
-   "min_date": "2021-10-05",
-   "max_date": "2022-10-05",
+   "min_date": "2024-06-26",
+   "max_date": "2025-06-25",
    "orders": [
     {
-     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-05",
-     "project": "One (1) Lot Replacement of Old Building Mechanical System Controls and Instrumentations at BSP Main Complex, as per BSP Terms of Reference and Approved Drawings"
+     "procuring_entity": "Office of Civil Defense - Region 13",
+     "start_date": "2024-06-26",
+     "end_date": "2025-06-25",
+     "project": "Supply and Delivery of Non-Food Items (NFIs) for the Prepositioning and Stockpiling in Caraga Region - Lot 1: Family Hygiene Kits"
     }
    ]
   },
@@ -3144,16 +3190,16 @@
    ]
   },
   {
-   "blacklisted_entity": "Eagle Star Industrial Sales Corp.",
+   "blacklisted_entity": "Maximum Data Infrastructure Technologies, Inc.",
    "bo_issued": "1",
-   "min_date": "2022-02-17",
-   "max_date": "2023-02-16",
+   "min_date": "2021-10-05",
+   "max_date": "2022-10-05",
    "orders": [
     {
-     "procuring_entity": "Department of Budget and Management - Procurement Service",
-     "start_date": "2022-02-17",
-     "end_date": "2023-02-16",
-     "project": "Supply and Delivery of Disinfectant Bleaching Solution for the Procurement Service with Ordering Agreement No. RFO-20-03-95 and Purchase Order No. PO20-00369-CSE"
+     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-05",
+     "project": "One (1) Lot Replacement of Old Building Mechanical System Controls and Instrumentations at BSP Main Complex, as per BSP Terms of Reference and Approved Drawings"
     }
    ]
   },
@@ -3172,6 +3218,20 @@
    ]
   },
   {
+   "blacklisted_entity": "WINSFORT CONSTRUCTION AND DEVELOPMENT",
+   "bo_issued": "1",
+   "min_date": "2022-04-01",
+   "max_date": "2023-04-01",
+   "orders": [
+    {
+     "procuring_entity": "Metro Lipa City Water District",
+     "start_date": "2022-04-01",
+     "end_date": "2023-04-01",
+     "project": "Proposed Construction of Prefabricated Metro Lipa Water Districts Warehouse"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "JR & JP Enterprises",
    "bo_issued": "1",
    "min_date": "2021-02-18",
@@ -3182,20 +3242,6 @@
      "start_date": "2021-02-18",
      "end_date": "2022-02-18",
      "project": "Supply and Delivery of Hygiene Kit"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Mericare Medical Supply",
-   "bo_issued": "1",
-   "min_date": "2024-05-15",
-   "max_date": "2025-05-14",
-   "orders": [
-    {
-     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
-     "start_date": "2024-05-15",
-     "end_date": "2025-05-14",
-     "project": "Supply and Delivery of 40,000 pcs. KN95 Masks"
     }
    ]
   },
@@ -3214,58 +3260,58 @@
    ]
   },
   {
-   "blacklisted_entity": "Manalac Construction and Supply",
+   "blacklisted_entity": "Mericare Medical Supply",
    "bo_issued": "1",
-   "min_date": "2024-02-12",
-   "max_date": "2025-02-11",
-   "orders": [
-    {
-     "procuring_entity": "City of Baguio, Benguet",
-     "start_date": "2024-02-12",
-     "end_date": "2025-02-11",
-     "project": "Improvement at the City Abattoir, and Rehabilitation of 3-storey building of Federation of Baguio Senior Citizen's Association (FBASECA)"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "CVAP Construction",
-   "bo_issued": "1",
-   "min_date": "2021-11-10",
-   "max_date": "2022-11-10",
-   "orders": [
-    {
-     "procuring_entity": "Armed Forces of the Philippines - General Headquarters Procurement Service",
-     "start_date": "2021-11-10",
-     "end_date": "2022-11-10",
-     "project": "Repair and Improvement of OH5"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "St. Dominic Industries, Inc.",
-   "bo_issued": "1",
-   "min_date": "2025-12-23",
-   "max_date": "2026-12-22",
-   "orders": [
-    {
-     "procuring_entity": "Department of Budget and Management - Procurement Service",
-     "start_date": "2025-12-23",
-     "end_date": "2026-12-22",
-     "project": "SUPPLY AND DELIVERY OF FIRE EXTINGUISHER, PURE HCFC FOR THE PROCUREMENT SERVICE - DBM"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Maximum Data Infrastructure Technologies, Inc.",
-   "bo_issued": "1",
-   "min_date": "2021-10-05",
-   "max_date": "2022-10-05",
+   "min_date": "2024-05-15",
+   "max_date": "2025-05-14",
    "orders": [
     {
      "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
-     "start_date": "2021-10-05",
-     "end_date": "2022-10-05",
-     "project": "One (1) Lot Replacement of Old Building Mechanical System Controls and Instrumentations at BSP Main Complex, as per BSP Terms of Reference and Approved Drawings"
+     "start_date": "2024-05-15",
+     "end_date": "2025-05-14",
+     "project": "Supply and Delivery of 40,000 pcs. KN95 Masks"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Trends and Technologies, Incorporated",
+   "bo_issued": "1",
+   "min_date": "2024-11-13",
+   "max_date": "2025-11-12",
+   "orders": [
+    {
+     "procuring_entity": "Human Settlements Adjudication Commission - Central Office",
+     "start_date": "2024-11-13",
+     "end_date": "2025-11-12",
+     "project": "1. Supply, Delivery, Installation, Testing, and Commissioning of Communication and Network Infrastructure for the Nine (9)-Storey Housing and Land Use Regulatory Board - Office Building\r\n\r\n2. Repair and Maintenance of Vertiv Smart Cabinet and UPS Battery Replacement\r\n\r\n3. Supply, Delivery Commissioning and Testing of Replacement PDU and Sensors for the Vertiv Smart Cabinet\r\n\r\n4. Maintenance Agreements for the HSAC Central Office Network Infrastructure and Vertiv Smart Cabinet\r\n\r\n5. Maintenance Agreements for the HSAC Central Office Network Infrastructure and Vertiv Smart Cabinet for Nine (9) Months"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "FIELDTECH ASIA INC",
+   "bo_issued": "1",
+   "min_date": "2025-01-07",
+   "max_date": "2026-01-06",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Air Force (Air Forces)",
+     "start_date": "2025-01-07",
+     "end_date": "2026-01-06",
+     "project": "PAFPC-CDS-21-230 PROCUREMENT OF SPARES AND SERVICES FOR THE RECOVERY AND AVIONICS UPGRADE OF SF-260TP AIRCRAFT #708"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "XCELER8 TECHNOLOGIES, INC.",
+   "bo_issued": "1",
+   "min_date": "2025-04-15",
+   "max_date": "2026-04-15",
+   "orders": [
+    {
+     "procuring_entity": "Lung Center of the Philippines (LCP)",
+     "start_date": "2025-04-15",
+     "end_date": "2026-04-15",
+     "project": "PROCUREMENT OF HOSPITAL INFORMATION SYSTEM (HIS) WITH ITB NO. LCP 22-13"
     }
    ]
   },
@@ -3298,16 +3344,16 @@
    ]
   },
   {
-   "blacklisted_entity": "JR & JP Enterprises",
+   "blacklisted_entity": "Maximum Data Infrastructure Technologies, Inc.",
    "bo_issued": "1",
-   "min_date": "2021-02-18",
-   "max_date": "2022-02-18",
+   "min_date": "2021-10-05",
+   "max_date": "2022-10-05",
    "orders": [
     {
-     "procuring_entity": "Department of Education - NCR",
-     "start_date": "2021-02-18",
-     "end_date": "2022-02-18",
-     "project": "Supply and Delivery of Hygiene Kit"
+     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
+     "start_date": "2021-10-05",
+     "end_date": "2022-10-05",
+     "project": "One (1) Lot Replacement of Old Building Mechanical System Controls and Instrumentations at BSP Main Complex, as per BSP Terms of Reference and Approved Drawings"
     }
    ]
   },
@@ -3368,16 +3414,16 @@
    ]
   },
   {
-   "blacklisted_entity": "1.\tBIAN-JOHN OFFICE SUPPLIES & GEN. MERCHANDISE",
+   "blacklisted_entity": "JR & JP Enterprises",
    "bo_issued": "1",
-   "min_date": "2025-04-29",
-   "max_date": "2026-04-28",
+   "min_date": "2021-02-18",
+   "max_date": "2022-02-18",
    "orders": [
     {
-     "procuring_entity": "Pamantasan ng Lungsod ng Maynila",
-     "start_date": "2025-04-29",
-     "end_date": "2026-04-28",
-     "project": "“Materials for the Repair and Improvements of Various Facilities” (Lot Nos. 1, 2, and 3 only)"
+     "procuring_entity": "Department of Education - NCR",
+     "start_date": "2021-02-18",
+     "end_date": "2022-02-18",
+     "project": "Supply and Delivery of Hygiene Kit"
     }
    ]
   },
@@ -3410,30 +3456,30 @@
    ]
   },
   {
-   "blacklisted_entity": "St. Dominic Industries, Inc.",
+   "blacklisted_entity": "J-Marbela Construction and Supply",
    "bo_issued": "1",
-   "min_date": "2025-12-23",
-   "max_date": "2026-12-22",
+   "min_date": "2023-03-21",
+   "max_date": "2024-03-20",
    "orders": [
     {
-     "procuring_entity": "Department of Budget and Management - Procurement Service",
-     "start_date": "2025-12-23",
-     "end_date": "2026-12-22",
-     "project": "SUPPLY AND DELIVERY OF FIRE EXTINGUISHER, PURE HCFC FOR THE PROCUREMENT SERVICE - DBM"
+     "procuring_entity": "City of Naga, Camarines Sur",
+     "start_date": "2023-03-21",
+     "end_date": "2024-03-20",
+     "project": "Construction of 2-Storey 8-Classroom School Building and Road Concreting Project at CCN/Molecular Laboratory Access Road"
     }
    ]
   },
   {
-   "blacklisted_entity": "Heratyke Trading",
+   "blacklisted_entity": "Polarr Azanje Construction",
    "bo_issued": "1",
-   "min_date": "2023-05-25",
-   "max_date": "2024-05-25",
+   "min_date": "2025-07-25",
+   "max_date": "2026-07-24",
    "orders": [
     {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2023-05-25",
-     "end_date": "2024-05-25",
-     "project": "PO No. C 0113-0313-19 Procurement of One (1) Unit Flipchart and one (1) unit Data Center Labelling Tool"
+     "procuring_entity": "Department of National Defense",
+     "start_date": "2025-07-25",
+     "end_date": "2026-07-24",
+     "project": "Construction of Five (5) Units 5-Storey 16-Door Condominium with Roofdeck of the General Headquarters"
     }
    ]
   },
@@ -3466,44 +3512,30 @@
    ]
   },
   {
-   "blacklisted_entity": "J-Marbela Construction and Supply",
+   "blacklisted_entity": "Stars and Stripes Construction",
    "bo_issued": "1",
-   "min_date": "2023-03-21",
-   "max_date": "2024-03-20",
+   "min_date": "2022-03-02",
+   "max_date": "2023-03-02",
    "orders": [
     {
-     "procuring_entity": "City of Naga, Camarines Sur",
-     "start_date": "2023-03-21",
-     "end_date": "2024-03-20",
-     "project": "Construction of 2-Storey 8-Classroom School Building and Road Concreting Project at CCN/Molecular Laboratory Access Road"
+     "procuring_entity": "Bureau of Fire Protection - Region 10",
+     "start_date": "2022-03-02",
+     "end_date": "2023-03-02",
+     "project": "Construction of Typical Fire Station with Mezzanine and Roofing of Villanueva Fire Station"
     }
    ]
   },
   {
-   "blacklisted_entity": "ROTAFLEX CONSTRUCTION AND DEVELOPMENT CORPORATION",
+   "blacklisted_entity": "JCJD Construction",
    "bo_issued": "1",
-   "min_date": "2026-05-21",
-   "max_date": "2027-05-20",
+   "min_date": "2022-09-30",
+   "max_date": "2023-09-30",
    "orders": [
     {
-     "procuring_entity": "City of Quezon City, NCR",
-     "start_date": "2026-05-21",
-     "end_date": "2027-05-20",
-     "project": "Proposed Rehabilitation of Balingasa Health Center with Covid-19 Triage Area (Phase 2), Barangay Balingasa, under Project No. 21-029N"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Wide Integrated Solutions Expert (WISE) Corporation",
-   "bo_issued": "1",
-   "min_date": "2023-10-12",
-   "max_date": "2024-10-11",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Center for Economic Development",
-     "start_date": "2023-10-12",
-     "end_date": "2024-10-11",
-     "project": "Supply, Installation, Implementation and Commissioning of Integrated Management System Application Software Developed Solely for UPSEPhase 1 – Lot 1 and Lot 2"
+     "procuring_entity": "Cebu South Medical Center Former Talisay District Hospital",
+     "start_date": "2022-09-30",
+     "end_date": "2023-09-30",
+     "project": "One Job Order for Cebu South Medical Center Infrastructure Projects_ A. Construction of New Building \"B\" Septic Tank B. Completion of Acute-Chronic Psychiatric Facility- Phase 3"
     }
    ]
   },
@@ -3522,30 +3554,44 @@
    ]
   },
   {
-   "blacklisted_entity": "Square Meter Trading and Construction Corporation (SMTCC)",
+   "blacklisted_entity": "Mericare Medical Supply",
    "bo_issued": "1",
-   "min_date": "2021-10-06",
-   "max_date": "2022-10-05",
+   "min_date": "2024-05-15",
+   "max_date": "2025-05-14",
    "orders": [
     {
-     "procuring_entity": "Philippine Science High School - Main Campus",
-     "start_date": "2021-10-06",
-     "end_date": "2022-10-05",
-     "project": "Construction of Academic Building for Senior High Program"
+     "procuring_entity": "Bangko Sentral ng Pilipinas - Head Office and Security Plant Complex",
+     "start_date": "2024-05-15",
+     "end_date": "2025-05-14",
+     "project": "Supply and Delivery of 40,000 pcs. KN95 Masks"
     }
    ]
   },
   {
-   "blacklisted_entity": "Heratyke Trading",
+   "blacklisted_entity": "J-Marbela Construction and Supply",
    "bo_issued": "1",
-   "min_date": "2023-05-25",
-   "max_date": "2024-05-25",
+   "min_date": "2023-03-21",
+   "max_date": "2024-03-20",
    "orders": [
     {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2023-05-25",
-     "end_date": "2024-05-25",
-     "project": "PO No. C 0113-0313-19 Procurement of One (1) Unit Flipchart and one (1) unit Data Center Labelling Tool"
+     "procuring_entity": "City of Naga, Camarines Sur",
+     "start_date": "2023-03-21",
+     "end_date": "2024-03-20",
+     "project": "Construction of 2-Storey 8-Classroom School Building and Road Concreting Project at CCN/Molecular Laboratory Access Road"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Control House International Supplies and Services",
+   "bo_issued": "1",
+   "min_date": "2023-02-07",
+   "max_date": "2024-02-07",
+   "orders": [
+    {
+     "procuring_entity": "Department of Education - Region 3",
+     "start_date": "2023-02-07",
+     "end_date": "2024-02-07",
+     "project": "Construction of Two (2) Storey Storage/Office Building and Completion of Two (2) Storey LRMDC Building at DepEd RO III (R3INFRA-2020-003)"
     }
    ]
   },
@@ -3648,44 +3694,30 @@
    ]
   },
   {
-   "blacklisted_entity": "KB KONSTRAK BILDING SOLUSYONS",
+   "blacklisted_entity": "Stars and Stripes Construction",
    "bo_issued": "1",
-   "min_date": "2024-07-04",
-   "max_date": "2025-07-03",
+   "min_date": "2022-03-02",
+   "max_date": "2023-03-02",
    "orders": [
     {
-     "procuring_entity": "University of the Philippines - Diliman Campus",
-     "start_date": "2024-07-04",
-     "end_date": "2025-07-03",
-     "project": "(Contract Reference No: IB-2017-031) for the Proposed Construction of Nursery of Indigenous and Endemic Plants"
+     "procuring_entity": "Bureau of Fire Protection - Region 10",
+     "start_date": "2022-03-02",
+     "end_date": "2023-03-02",
+     "project": "Construction of Typical Fire Station with Mezzanine and Roofing of Villanueva Fire Station"
     }
    ]
   },
   {
-   "blacklisted_entity": "LSV Global Ventures Inc.",
+   "blacklisted_entity": "JCJD Construction",
    "bo_issued": "1",
-   "min_date": "2021-10-07",
-   "max_date": "2022-10-07",
+   "min_date": "2022-09-30",
+   "max_date": "2023-09-30",
    "orders": [
     {
-     "procuring_entity": "Philippine National Police Special Action Force",
-     "start_date": "2021-10-07",
-     "end_date": "2022-10-07",
-     "project": "Supply and Delivery of 40 Units Parachute under Contract No. SAF 2018-64"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "J-Marbela Construction and Supply",
-   "bo_issued": "1",
-   "min_date": "2023-03-21",
-   "max_date": "2024-03-20",
-   "orders": [
-    {
-     "procuring_entity": "City of Naga, Camarines Sur",
-     "start_date": "2023-03-21",
-     "end_date": "2024-03-20",
-     "project": "Construction of 2-Storey 8-Classroom School Building and Road Concreting Project at CCN/Molecular Laboratory Access Road"
+     "procuring_entity": "Cebu South Medical Center Former Talisay District Hospital",
+     "start_date": "2022-09-30",
+     "end_date": "2023-09-30",
+     "project": "One Job Order for Cebu South Medical Center Infrastructure Projects_ A. Construction of New Building \"B\" Septic Tank B. Completion of Acute-Chronic Psychiatric Facility- Phase 3"
     }
    ]
   },
@@ -3704,6 +3736,34 @@
    ]
   },
   {
+   "blacklisted_entity": "Kaisa Consulting Company, Inc. and Polaris Consulting and Services Limited",
+   "bo_issued": "1",
+   "min_date": "2021-02-16",
+   "max_date": "2022-02-15",
+   "orders": [
+    {
+     "procuring_entity": "Development Bank of the Philippines",
+     "start_date": "2021-02-16",
+     "end_date": "2022-02-15",
+     "project": "Procurement, Customization and Implementation of an Integrated Core Banking Solution for the Development Bank of the Philippines"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "WERR Corporation International",
+   "bo_issued": "1",
+   "min_date": "2022-04-04",
+   "max_date": "2023-04-04",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2022-04-04",
+     "end_date": "2023-04-04",
+     "project": "Supply and Delivery of Labor and Materials for the Improvement of Storage and Maintenance Facility"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "Square Meter Trading and Construction Corporation (SMTCC)",
    "bo_issued": "1",
    "min_date": "2021-10-06",
@@ -3714,20 +3774,6 @@
      "start_date": "2021-10-06",
      "end_date": "2022-10-05",
      "project": "Construction of Academic Building for Senior High Program"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Stars and Stripes Construction",
-   "bo_issued": "1",
-   "min_date": "2022-03-02",
-   "max_date": "2023-03-02",
-   "orders": [
-    {
-     "procuring_entity": "Bureau of Fire Protection - Region 10",
-     "start_date": "2022-03-02",
-     "end_date": "2023-03-02",
-     "project": "Construction of Typical Fire Station with Mezzanine and Roofing of Villanueva Fire Station"
     }
    ]
   },
@@ -3760,48 +3806,6 @@
    ]
   },
   {
-   "blacklisted_entity": "Saver-Tech Computer Sales and Services",
-   "bo_issued": "1",
-   "min_date": "2022-02-07",
-   "max_date": "2023-02-07",
-   "orders": [
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2022-02-07",
-     "end_date": "2023-02-07",
-     "project": "19GSK00021 - Lot 2, Supply and Delivery of IT Equipment, Accessories and Office Consumables for Use in the Office of the Regional Director - ARD, PAIO, Procurement Unit and Legal Division"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "LUCKY A CONSTRUCTION",
-   "bo_issued": "1",
-   "min_date": "2021-03-04",
-   "max_date": "2021-03-03",
-   "orders": [
-    {
-     "procuring_entity": "Municipality of Natonin, Mountain Province",
-     "start_date": "2021-03-04",
-     "end_date": "2021-03-03",
-     "project": "POBLACION - MADUCAYAN - SALIOK ACCESS ROAD"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "JCJD Construction",
-   "bo_issued": "1",
-   "min_date": "2022-09-30",
-   "max_date": "2023-09-30",
-   "orders": [
-    {
-     "procuring_entity": "Cebu South Medical Center Former Talisay District Hospital",
-     "start_date": "2022-09-30",
-     "end_date": "2023-09-30",
-     "project": "One Job Order for Cebu South Medical Center Infrastructure Projects_ A. Construction of New Building \"B\" Septic Tank B. Completion of Acute-Chronic Psychiatric Facility- Phase 3"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "NBB DRAGON SHIPPING CORPORATION",
    "bo_issued": "1",
    "min_date": "2026-06-09",
@@ -3816,114 +3820,58 @@
    ]
   },
   {
-   "blacklisted_entity": "PL INK SUPPLIES AND PRINTING STATION",
+   "blacklisted_entity": "SCP Construction",
    "bo_issued": "1",
-   "min_date": "2025-07-16",
-   "max_date": "2026-07-15",
+   "min_date": "2020-07-03",
+   "max_date": "2021-07-03",
    "orders": [
     {
-     "procuring_entity": "Philippine Health Insurance Corporation - Region 09",
-     "start_date": "2025-07-16",
-     "end_date": "2026-07-15",
-     "project": "PROCUREMENT OF VARIOUS PHILHEALTH COLLATERALS (VACUUM FLASK, 3 FOLDS UMBRELLA AND EXECUTIVE PEN)"
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2020-07-03",
+     "end_date": "2021-07-03",
+     "project": "Contract ID No. 17K00434, Construction of Three (3) Storey Department of Agriculture, Regional Field Office No. 10 (DA-RFO-10) Main Building, Phase I"
     }
    ]
   },
   {
-   "blacklisted_entity": "J-Marbela Construction and Supply",
+   "blacklisted_entity": "RBLG Enterprises",
    "bo_issued": "1",
-   "min_date": "2023-03-21",
-   "max_date": "2024-03-20",
+   "min_date": "2023-09-21",
+   "max_date": "2024-09-20",
    "orders": [
     {
-     "procuring_entity": "City of Naga, Camarines Sur",
-     "start_date": "2023-03-21",
-     "end_date": "2024-03-20",
-     "project": "Construction of 2-Storey 8-Classroom School Building and Road Concreting Project at CCN/Molecular Laboratory Access Road"
+     "procuring_entity": "Philippine Amusement and Gaming Corporation",
+     "start_date": "2023-09-21",
+     "end_date": "2024-09-20",
+     "project": "Supply and Delivery of Various Office Supplies"
     }
    ]
   },
   {
-   "blacklisted_entity": "Pythos Technology Philippines, Inc.",
+   "blacklisted_entity": "RCJ Trading and General Merchandise",
    "bo_issued": "1",
-   "min_date": "2026-04-21",
-   "max_date": "2027-04-21",
+   "min_date": "2024-12-17",
+   "max_date": "2025-12-17",
    "orders": [
     {
-     "procuring_entity": "Supreme Court of the Philippines",
-     "start_date": "2026-04-21",
-     "end_date": "2027-04-21",
-     "project": "Procurement of Twenty-Nine (29) Branded and Brand-New Specialized Desktop Computers and Uninterruptible Power Supplies for the Office on the Halls of Justice (BAC-GS-SC-12-2024)"
+     "procuring_entity": "Mariano Marcos State University",
+     "start_date": "2024-12-17",
+     "end_date": "2025-12-17",
+     "project": "Supply & Delivery of Various ICT Equipment for Colleges and Units of the University"
     }
    ]
   },
   {
-   "blacklisted_entity": "A.P. TAGARINO ENGINEERING AND CONSTRUCTION SERVICES",
+   "blacklisted_entity": "Scuderia Enterprises",
    "bo_issued": "1",
-   "min_date": "2026-06-30",
-   "max_date": "2027-06-29",
+   "min_date": "2022-08-11",
+   "max_date": "2023-08-11",
    "orders": [
     {
-     "procuring_entity": "Philippine Army (Land Forces)",
-     "start_date": "2026-06-30",
-     "end_date": "2027-06-29",
-     "project": "Construction of Warehouse with Amenities (Maintenance Facility) for 2ID, PA at Camp General Mateo Capinpin, Tanay, Rizal"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Joint Venture of Integrated Energy Systems & Resources, Inc. and Unimasters Conglomeration Incorporated",
-   "bo_issued": "1",
-   "min_date": "2020-12-23",
-   "max_date": "2021-12-23",
-   "orders": [
-    {
-     "procuring_entity": "Department of Budget and Management - Procurement Service",
-     "start_date": "2020-12-23",
-     "end_date": "2021-12-23",
-     "project": "Supply and Delivery of Testing Kits for COVID-19 Response for the Department of Health (DOH) under RFO No. MDC-RFO-20-03-91"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Alog & Company, Inc.",
-   "bo_issued": "1",
-   "min_date": "2022-05-01",
-   "max_date": "2023-05-01",
-   "orders": [
-    {
-     "procuring_entity": "Department of Health-Metro Manila Center for Health Development",
-     "start_date": "2022-05-01",
-     "end_date": "2023-05-01",
-     "project": "Procurement of 1,432 sachet of Clothianidin 50% + Deltamethrin 6.24% Wettable powder in water-soluble sachet, 100g/Sachet"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "Square Meter Trading and Construction Corporation (SMTCC)",
-   "bo_issued": "1",
-   "min_date": "2021-10-06",
-   "max_date": "2022-10-05",
-   "orders": [
-    {
-     "procuring_entity": "Philippine Science High School - Main Campus",
-     "start_date": "2021-10-06",
-     "end_date": "2022-10-05",
-     "project": "Construction of Academic Building for Senior High Program"
-    }
-   ]
-  },
-  {
-   "blacklisted_entity": "DCLABRO3 CONSTRUCTION",
-   "bo_issued": "1",
-   "min_date": "2023-05-15",
-   "max_date": "2024-05-14",
-   "orders": [
-    {
-     "procuring_entity": "National Power Corporation",
-     "start_date": "2023-05-15",
-     "end_date": "2024-05-14",
-     "project": "Expansion and Repair of Powerhouse and Transfer of Switchyard of Itbayat DPP"
+     "procuring_entity": "Philippine Navy Procurement Center",
+     "start_date": "2022-08-11",
+     "end_date": "2023-08-11",
+     "project": "Supply and Delivery of 72-100 RF Supplies of PN Units Lot 8 - Vehicular Supplies (Batteries)"
     }
    ]
   },
@@ -3956,6 +3904,90 @@
    ]
   },
   {
+   "blacklisted_entity": "RMMC General Merchandise",
+   "bo_issued": "1",
+   "min_date": "2026-11-12",
+   "max_date": "2027-11-11",
+   "orders": [
+    {
+     "procuring_entity": "Light Rail Transit Authority",
+     "start_date": "2026-11-12",
+     "end_date": "2027-11-11",
+     "project": "Contract for One (1) Lot Supply of 1,564 Boxes of Groceries"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Pythos Technology Philippines, Inc.",
+   "bo_issued": "1",
+   "min_date": "2026-04-21",
+   "max_date": "2027-04-21",
+   "orders": [
+    {
+     "procuring_entity": "Supreme Court of the Philippines",
+     "start_date": "2026-04-21",
+     "end_date": "2027-04-21",
+     "project": "Procurement of Twenty-Nine (29) Branded and Brand-New Specialized Desktop Computers and Uninterruptible Power Supplies for the Office on the Halls of Justice (BAC-GS-SC-12-2024)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Joint Venture of Integrated Energy Systems & Resources, Inc. and Unimasters Conglomeration Incorporated",
+   "bo_issued": "1",
+   "min_date": "2020-12-23",
+   "max_date": "2021-12-23",
+   "orders": [
+    {
+     "procuring_entity": "Department of Budget and Management - Procurement Service",
+     "start_date": "2020-12-23",
+     "end_date": "2021-12-23",
+     "project": "Supply and Delivery of Testing Kits for COVID-19 Response for the Department of Health (DOH) under RFO No. MDC-RFO-20-03-91"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Alog & Company, Inc.",
+   "bo_issued": "1",
+   "min_date": "2022-05-01",
+   "max_date": "2023-05-01",
+   "orders": [
+    {
+     "procuring_entity": "Department of Health-Metro Manila Center for Health Development",
+     "start_date": "2022-05-01",
+     "end_date": "2023-05-01",
+     "project": "Procurement of 1,432 sachet of Clothianidin 50% + Deltamethrin 6.24% Wettable powder in water-soluble sachet, 100g/Sachet"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "JROG Marketing Corporation",
+   "bo_issued": "1",
+   "min_date": "2024-11-25",
+   "max_date": "2025-11-24",
+   "orders": [
+    {
+     "procuring_entity": "Provincial Government of Pampanga",
+     "start_date": "2024-11-25",
+     "end_date": "2025-11-24",
+     "project": "PR# 24-0631\r\nSupply and Delivery of 21 units Ambulance\r\nContract Price: 49,894,992.00"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "Square Meter Trading and Construction Corporation (SMTCC)",
+   "bo_issued": "1",
+   "min_date": "2021-10-06",
+   "max_date": "2022-10-05",
+   "orders": [
+    {
+     "procuring_entity": "Philippine Science High School - Main Campus",
+     "start_date": "2021-10-06",
+     "end_date": "2022-10-05",
+     "project": "Construction of Academic Building for Senior High Program"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "NBB DRAGON SHIPPING CORPORATION",
    "bo_issued": "1",
    "min_date": "2026-06-09",
@@ -3966,6 +3998,34 @@
      "start_date": "2026-06-09",
      "end_date": "2027-06-08",
      "project": "Three (3) Months Fuel Hauling Services requirements of SPUG Power Plants and Barges for CY 2026 (Lot 6A-Lubang/Tingloy and Two (2) Others)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "SCP Construction",
+   "bo_issued": "1",
+   "min_date": "2020-07-03",
+   "max_date": "2021-07-03",
+   "orders": [
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2020-07-03",
+     "end_date": "2021-07-03",
+     "project": "Contract ID No. 17K00434, Construction of Three (3) Storey Department of Agriculture, Regional Field Office No. 10 (DA-RFO-10) Main Building, Phase I"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "EABP DRILLING AND CONSTRUCTION",
+   "bo_issued": "1",
+   "min_date": "2026-03-16",
+   "max_date": "2027-03-15",
+   "orders": [
+    {
+     "procuring_entity": "City of Pasig, NCR",
+     "start_date": "2026-03-16",
+     "end_date": "2027-03-15",
+     "project": "PROCUREMENT OF SOIL INVESTIGATION ON VARIOUS CITY OWNED PROPERTIES - CITY ENGINEERING OFFICE"
     }
    ]
   },
@@ -4026,72 +4086,72 @@
    ]
   },
   {
-   "blacklisted_entity": "JEROS CONSTRUCTION AND SUPPLY",
+   "blacklisted_entity": "Interworld Enterprises",
    "bo_issued": "1",
-   "min_date": "2026-05-26",
-   "max_date": "2027-05-25",
+   "min_date": "2025-05-08",
+   "max_date": "2026-05-07",
    "orders": [
     {
-     "procuring_entity": "Social Security System",
-     "start_date": "2026-05-26",
-     "end_date": "2027-05-25",
-     "project": "REPAINTING OF EXTERIOR WALLS AND VARIOUS EXTERIOR REPAIR WORKS  AT THE SOCIAL SECURITY SYSTEM (SSS) MAIN BUILDING"
+     "procuring_entity": "Office of the Solicitor General",
+     "start_date": "2025-05-08",
+     "end_date": "2026-05-07",
+     "project": "Supply; Delivery, and Commissioning of Structured Cabling\r\nSystem (36 Data Nodes) of Lebbeus R. Wilfley Division (now\r\nGuillermo Torres Division) (Lot 2)"
     }
    ]
   },
   {
-   "blacklisted_entity": "SCP Construction",
+   "blacklisted_entity": "LABX CORPORATION",
    "bo_issued": "1",
-   "min_date": "2020-07-03",
-   "max_date": "2021-07-03",
+   "min_date": "2021-10-28",
+   "max_date": "2022-10-27",
    "orders": [
     {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2020-07-03",
-     "end_date": "2021-07-03",
-     "project": "Contract ID No. 17K00434, Construction of Three (3) Storey Department of Agriculture, Regional Field Office No. 10 (DA-RFO-10) Main Building, Phase I"
+     "procuring_entity": "University of the Philippines - Diliman Campus",
+     "start_date": "2021-10-28",
+     "end_date": "2022-10-27",
+     "project": "Supply and Delivery of One (1) Lot Hot Plate"
     }
    ]
   },
   {
-   "blacklisted_entity": "MAZON ENGINEERING AND CONTRUCTION",
+   "blacklisted_entity": "JODANS Engineering",
    "bo_issued": "1",
-   "min_date": "2025-07-29",
-   "max_date": "2027-07-29",
+   "min_date": "2024-03-01",
+   "max_date": "2025-03-01",
    "orders": [
     {
-     "procuring_entity": "Municipality of Brooke's Point, Palawan",
-     "start_date": "2025-07-29",
-     "end_date": "2027-07-29",
-     "project": "PROPOSED PERIMETER FENCE WITH GATE, PERGOLA & GUARD HOUSE OF NEW MUNICIPAL BUILDING"
+     "procuring_entity": "Baguio General Hospital and Medical Center",
+     "start_date": "2024-03-01",
+     "end_date": "2025-03-01",
+     "project": "One (1) Lot Labor and Materials for the Proposed Multi-Specialty Center Building Phase II of BGHMC (Re-bid)"
     }
    ]
   },
   {
-   "blacklisted_entity": "Magnum Integrated Technologies Inc. / Waterbury Farrel",
+   "blacklisted_entity": "GLOBAL MYOHO RENGE COPY, INC.",
    "bo_issued": "1",
-   "min_date": "2025-06-09",
-   "max_date": "2026-06-08",
+   "min_date": "2023-04-20",
+   "max_date": "2024-04-19",
    "orders": [
     {
-     "procuring_entity": "Department of National Defense",
-     "start_date": "2025-06-09",
-     "end_date": "2026-06-08",
-     "project": "Supply and Delivery of One (1) Lot Case Manufacture Equipment Contract of the Government Arsenal"
+     "procuring_entity": "Philippine Amusement and Gaming Corporation",
+     "start_date": "2023-04-20",
+     "end_date": "2024-04-19",
+     "project": "Procurement of Consulting Services for the Development, Operation, and Management of Intermediation Platform/Audit Program for the Philippine Offshore Gaming Operations (POGO)"
     }
    ]
   },
   {
-   "blacklisted_entity": "Woland Construction and Development Corporation",
+   "blacklisted_entity": "Joint Venture of ARN Builders Inc. and IServe Customer Management Solutions (ISERVE) Inc., ARN Builders Inc, IServe Customer Management Solutions (ISERVE) Inc",
    "bo_issued": "1",
-   "min_date": "2024-08-02",
-   "max_date": "2025-08-01",
+   "min_date": "2021-02-03",
+   "max_date": "2022-02-03",
    "orders": [
     {
-     "procuring_entity": "Department of Health - Caraga Center for Health Development",
-     "start_date": "2024-08-02",
-     "end_date": "2025-08-01",
-     "project": "Construction of Clinical Laboratory at Agusan del Norte Provincial Hospital (ADNPH)"
+     "procuring_entity": "University of the Philippines - Diliman Campus",
+     "start_date": "2021-02-03",
+     "end_date": "2022-02-03",
+     "project": "Construction of UP Diliman Swimming Pool and Stadium."
     }
    ]
   },
@@ -4474,20 +4534,6 @@
    ]
   },
   {
-   "blacklisted_entity": "ST. MATTHEW GEN. CONTRACTOR & DEVELOPMENT CORP.",
-   "bo_issued": "1",
-   "min_date": "2026-10-09",
-   "max_date": "2027-10-08",
-   "orders": [
-    {
-     "procuring_entity": "Department of Public Works and Highways - Central Office",
-     "start_date": "2026-10-09",
-     "end_date": "2027-10-08",
-     "project": "Contract ID No. 24GA0247 - Construction of Flood Control Structure along Malinao River, Barangay Banaybanay, Malinao"
-    }
-   ]
-  },
-  {
    "blacklisted_entity": "VERZONTAL INFRASTRUCTURE CORPORATION",
    "bo_issued": "1",
    "min_date": "2024-04-12",
@@ -4610,6 +4656,20 @@
      "start_date": "2020-12-01",
      "end_date": "2022-11-30",
      "project": "Construction of San Jose Fire Station Building; and Construction of Barotac Viejo Fire Station Building"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "PAPERCAT OFFICE SUPPLIES AND EQUIPMENT TRADING",
+   "bo_issued": "1",
+   "min_date": "2026-11-13",
+   "max_date": "2027-11-12",
+   "orders": [
+    {
+     "procuring_entity": "Mindoro State University",
+     "start_date": "2026-11-13",
+     "end_date": "2027-11-12",
+     "project": "1. Procurement of Engine Service Trainer Equipment for MCC\r\n\tLocation of the Project: MinSU Calapan City Campus\r\n    Approved Budget for the Contract: ₱499,850.00\r\n\r\n2. Purchasing of Other Supplies for School ID in MCC\r\n     Location of the Project: MinSU Calapan City Campus\r\n     Approved Budget for the Contract: ₱13,860.00\r\n\r\n3. Supply and Delivery of ICT Equipment and Internet Hardware for the\r\n          Research and Development Office of MinSU main Campus \r\n    Location of the Project: MinSU Victoria Campus\r\n    Approved Budget for the Contract: ₱96,378.00"
     }
    ]
   },
@@ -4824,6 +4884,20 @@
    ]
   },
   {
+   "blacklisted_entity": "SYNDTITE CONSTRUCTION CORPORATION",
+   "bo_issued": "1",
+   "min_date": "2026-11-27",
+   "max_date": "2027-11-26",
+   "orders": [
+    {
+     "procuring_entity": "Department of Public Works and Highways - Central Office",
+     "start_date": "2026-11-27",
+     "end_date": "2027-11-26",
+     "project": "25ME0008 - NRJ Malalag leading to Barangay Kiayap Road leading to Kiayap Falls"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "CJDS Enterprise",
    "bo_issued": "1",
    "min_date": "2020-12-23",
@@ -4946,6 +5020,20 @@
      "start_date": "2022-04-25",
      "end_date": "2023-04-25",
      "project": "One (1) Lot One (1) Year Services for the Hauling, Treatment and Disposal of Hazardous Medical Waste (M501) and Pharmaceutical Waste (M503) at the Bangko Sentral ng Pilipinas Head Office, as per BSP Terms of Reference"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "GLS Construction and General Merchandise",
+   "bo_issued": "1",
+   "min_date": "2026-06-10",
+   "max_date": "2027-06-09",
+   "orders": [
+    {
+     "procuring_entity": "National Dairy Authority",
+     "start_date": "2026-06-10",
+     "end_date": "2027-06-09",
+     "project": "Construction of NDA's Small Water Impounding Project (SWIP)"
     }
    ]
   },
@@ -6042,6 +6130,20 @@
    ]
   },
   {
+   "blacklisted_entity": "PG MICRO WORLD COMPUTERS",
+   "bo_issued": "1",
+   "min_date": "2026-09-20",
+   "max_date": "2027-09-19",
+   "orders": [
+    {
+     "procuring_entity": "Davao Del Sur State College",
+     "start_date": "2026-09-20",
+     "end_date": "2027-09-19",
+     "project": "SUPPLY, DELIVERY AND INSTALLATION OF ICT EQUIPMENT OF DAVAO DEL SUR STATE COLLEGE: EARLY PROCUREMENT ACTIVITY"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "CIALMAR BUILDERS",
    "bo_issued": "1",
    "min_date": "2022-01-25",
@@ -6248,6 +6350,20 @@
      "start_date": "2021-01-21",
      "end_date": "2022-01-21",
      "project": "Consultancy Services for the Preparation of Detailed Engineering Design for Various Tourism Projects"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "PANPISCO TECHNOLOGIES, INC",
+   "bo_issued": "1",
+   "min_date": "2026-11-09",
+   "max_date": "2027-11-08",
+   "orders": [
+    {
+     "procuring_entity": "Philippine National Police Headquarters Support Service",
+     "start_date": "2026-11-09",
+     "end_date": "2027-11-08",
+     "project": "Supply and Delivery of CBRN Equipment under ITB Number 50203\r\n13000-480-2026"
     }
    ]
   },
@@ -6518,6 +6634,20 @@
    ]
   },
   {
+   "blacklisted_entity": "D.L Cervantes Corporation./Kimikarlai Construction Development Corp. – JV",
+   "bo_issued": "1",
+   "min_date": "2023-09-07",
+   "max_date": "2024-07-07",
+   "orders": [
+    {
+     "procuring_entity": "Civil Aviation Authority of the Philippines (CAAP)",
+     "start_date": "2023-09-07",
+     "end_date": "2024-07-07",
+     "project": "Tuguegarao Airport Development Project (Rehabilitation of Existing PTB, Construction of Administrative Building and Construction of Pumphouse)"
+    }
+   ]
+  },
+  {
    "blacklisted_entity": "BIOSITE MEDICAL INSTRUMENTS",
    "bo_issued": "1",
    "min_date": "2025-06-16",
@@ -6532,16 +6662,16 @@
    ]
   },
   {
-   "blacklisted_entity": "D.L Cervantes Corporation./Kimikarlai Construction Development Corp. – JV",
+   "blacklisted_entity": "ALEXANDRITE BLUE INC.",
    "bo_issued": "1",
-   "min_date": "2023-09-07",
-   "max_date": "2024-07-07",
+   "min_date": "2026-12-02",
+   "max_date": "2027-12-01",
    "orders": [
     {
-     "procuring_entity": "Civil Aviation Authority of the Philippines (CAAP)",
-     "start_date": "2023-09-07",
-     "end_date": "2024-07-07",
-     "project": "Tuguegarao Airport Development Project (Rehabilitation of Existing PTB, Construction of Administrative Building and Construction of Pumphouse)"
+     "procuring_entity": "City of Quezon City, NCR",
+     "start_date": "2026-12-02",
+     "end_date": "2027-12-01",
+     "project": "Procurement of Digital Flat Weighing Scale and Stadiometer"
     }
    ]
   },
@@ -7718,6 +7848,34 @@
      "start_date": "2022-07-08",
      "end_date": "2024-07-07",
      "project": "Repair/Rehabilitation of NFA Sulu Provincial Office."
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "ESER Enterprises",
+   "bo_issued": "1",
+   "min_date": "2025-02-21",
+   "max_date": "2026-02-20",
+   "orders": [
+    {
+     "procuring_entity": "National Irrigation Administration Regional - Tarlac Balog-balog Multipurpose Project - Phase II (BBMP)",
+     "start_date": "2025-02-21",
+     "end_date": "2026-02-20",
+     "project": "Construction of Lateral L Package 2 Sta1+558.00 - Sta 4+047.00 (new station Sta1+680.00 - Sta.3+369.442)"
+    }
+   ]
+  },
+  {
+   "blacklisted_entity": "MABB Construction",
+   "bo_issued": "1",
+   "min_date": "2024-03-18",
+   "max_date": "2025-03-17",
+   "orders": [
+    {
+     "procuring_entity": "DepEd Schools Division of Bohol",
+     "start_date": "2024-03-18",
+     "end_date": "2025-03-17",
+     "project": "CY 2020 Basic Educational Facilities Fund Electrification of Un-Energized Schools and Modernization of Electrical Systems On-Grid Schools - LOT Nos. 1, 7 and 8"
     }
    ]
   }
