@@ -1,7 +1,507 @@
 {
- "generatedAt": "2026-12-10T22:53:57.869Z",
+ "generatedAt": "2026-12-11T01:29:39.734Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/kamara-pagtutugmain-ang-9-na-panukala-sa-pagtatayo-ng-rainwater-harvesting-facilities-sa-buong-bansa/",
+   "title": "Kamara, pagtutugmain ang 9 na panukala sa pagtatayo ng rainwater harvesting facilities sa buong bansa",
+   "source": "Radyo Pilipinas",
+   "summary": "Nagtalaga ng technical working group (TWG) ang House Committee on Public Works and Highways upang pagsamahin at pagtugmain",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T01:17:10.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793023/don-mclean-american-pie-singer-dead-at-81",
+   "title": "Don Mclean, ‘American Pie’ singer, dead at 81",
+   "source": "Cebu Daily News",
+   "summary": "LOS ANGELES, United States — Don McLean, the US singer whose anthemic 1971 hit “American Pie” chronicled a generational loss of innocence with the death of Buddy Holly, has died in California, his manager said Thursday. He was 81. The…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T01:16:12.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261210__E2793NQ__v1__HighRes__DonMclean50thAnniversaryAmericanPieTourNashvill-1024x724.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/newsbreak/inside-track/leandro-leviste-solar-deparment-energy-sharon-garin-noisier/",
+   "title": "Leviste singled out? DOE says some are just ‘noisier than the others’",
+   "source": "Rappler",
+   "summary": "With over a thousand renewable energy contracts terminated since 2008, the DOE says Leandro Leviste's solar companies are not being specifically targeted",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T01:02:23.000Z",
+   "image": "https://www.youtube.com/embed/Asti0o0QF_4",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793019/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel",
+   "title": "Eisenkot ousts Netanyahu as PM, promising ‘new chapter’ for Israel",
+   "source": "Cebu Daily News",
+   "summary": "JERUSALEM — Gadi Eisenkot ousted the polarising Benjamin Netanyahu as Israel’s prime minister on Thursday, promising to get to work healing the country’s divisions and rehabilitating an international image battered by the Gaza war and…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T00:59:34.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261210__E27A8UF__v1__HighRes__IsraelPolitics-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012300/cop-who-let-another-person-take-exam-on-his-behalf-dismissed-from-service-napolcom/story/",
+   "title": "Cop who let another person take exam on his behalf dismissed from service --NAPOLCOM",
+   "source": "GMA News",
+   "summary": "Cop who let another person take exam on his behalf dismissed from service --NAPOLCOM",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-11T00:58:25.000Z",
+   "image": "https://images.gmanews.tv/webpics/2020/07/Untitled_2020_07_28_18_56_35.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/landbank-kauna-unahang-nagwagi-ng-gocc-of-the-year-award/",
+   "title": "LANDBANK, kauna-unahang nagwagi ng GOCC of the Year Award",
+   "source": "RMN Networks",
+   "summary": "Tinanggap ng ng LANDBANK ang kauna-unahang Government-Owned or Controlled Corporation (GOCC) of the Year Award mula kina GCG Chairman Atty. Marius P. Corpus (5th from right) at GCG Commissioners Atty. Brian Keith F. Hosaka (4th from left)…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T00:56:39.000Z",
+   "image": "https://i0.wp.com/rmn.ph/wp-content/uploads/2026/12/viber_image_2026-12-09_09-10-09-166.jpg?resize=613%2C486&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352296/nobel-peace-prize-winner-pillay-condemns-us-russia-attacks-on-icc",
+   "title": "Nobel Peace Prize winner Pillay condemns US, Russia attacks on ICC",
+   "source": "Inquirer",
+   "summary": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T00:56:30.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/AP26344460681463-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://bworldonline.com/technology/2026/12/11/800291/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings/",
+   "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+   "source": "BusinessWorld",
+   "summary": "BEIJING — Megaspeed on Wednesday disavowed any business connection to Chinese businessman Shuwei Shao, who the US Justice…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T00:52:39.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/11/ALICE-HUANG-300x211.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/malacanang-iginagalang-ang-desisyon-ng-korte-suprema-sa-voting-threshold-ng-impeachment-court/",
+   "title": "Malacañang, iginagalang ang desisyon ng Korte Suprema sa voting threshold ng impeachment court",
+   "source": "Radyo Pilipinas",
+   "summary": "Iginagalang ng Malacañang ang naging desisyon ng Korte Suprema (SC) na ibasura ang mga petisyon ng kampo ni",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:51:54.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/world/2026/12/11/800289/meghan-markles-father-pleads-not-guilty-to-child-pornography-charge/",
+   "title": "Meghan Markle’s father pleads not guilty to child pornography charge",
+   "source": "BusinessWorld",
+   "summary": "THOMAS MARKLE, the estranged father of Britain’s Duchess of Sussex Meghan Markle, pleaded not guilty to possessing child…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T00:51:00.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/11/markle-home-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://bworldonline.com/world/2026/12/11/800287/us-house-backs-resolution-seeking-to-end-iran-war/",
+   "title": "US House backs resolution seeking to end Iran war",
+   "source": "BusinessWorld",
+   "summary": "WASHINGTON — The US House of Representatives on Thursday narrowly backed a resolution aiming to stop the Iran…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T00:49:34.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/07/IRAN-CRISIS-ANTI-US-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/mga-pulis-na-nagpanatili-ng-kapayapaan-sa-mga-kilos-protesta-noong-dec-9-pinuri-ng-pnp-chief/",
+   "title": "Mga pulis na nagpanatili ng kapayapaan sa mga kilos-protesta noong Dec. 9, pinuri ng PNP Chief",
+   "source": "Radyo Pilipinas",
+   "summary": "Kinilala ng liderato Philippine National Police (PNP) ang pagsisikap ng mga tauhang itinalaga para mapanatili ang kapayapaan at",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:48:41.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/arts-and-leisure/2026/12/11/800285/don-mclean-who-sang-folk-rock-epic-american-pie-dies-at-81/",
+   "title": "Don McLean, who sang folk-rock epic ‘American Pie’, dies at 81",
+   "source": "BusinessWorld",
+   "summary": "STRUMMING his guitar in 1971, Don McLean thought about the series of tragedies that had ended his carefree…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T00:48:04.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2021/08/rlc-1280x582-1-300x169.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+   "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+   "source": "Al Jazeera",
+   "summary": "Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T00:38:41.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://davaotoday.com/headline/photojournalist-tells-icc-police-withheld-reports-as-drug-war-criticism-grew/",
+   "title": "Photojournalist tells ICC: Police withheld reports as drug war criticism grew",
+   "source": "Davao Today",
+   "summary": "MANILA, Philippines — Filipino photojournalist Rafael “Raffy” Lerma told the International Criminal Court (ICC) that police became less willing to share information with journalists as international criticism of former president Rodrigo…",
+   "feed": "Davao Today",
+   "published_at": "2026-12-11T00:34:15.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.brigadanews.ph/238427-pnp-personnel-to-receive-%e2%82%b15000-incentive-on-december-15/",
+   "title": "238,427 PNP personnel to receive ₱5,000 incentive on December 15",
+   "source": "Brigada News",
+   "summary": "A total of 238,427 police personnel nationwide will receive a ₱5,000 Productivity Enhancement Incentive (PEI) each on Dec. 15, 2026, the Philippine National Police (PNP) announced. The PNP confirmed that…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T00:31:54.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/sotr-dizon-pinuri-ang-pcg-mga-magnanakaw-sa-mga-barko-sa-manila-bay-binalaan/",
+   "title": "SOTR Dizon, pinuri ang PCG; Mga magnanakaw sa mga barko sa Manila Bay, binalaan",
+   "source": "Radyo Pilipinas",
+   "summary": "Lubos na pinapurihan ni Department of Transportation (DOTR) Secretary Vince Dizon ang Philippine Coast Guard (PCG) kasabay ng",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:31:51.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://davaotoday.com/headline/branded-trash-found-in-davao-watershed-raises-questions-on-epr-compliance/",
+   "title": "Branded trash found in Davao watershed raises questions on EPR compliance",
+   "source": "Davao Today",
+   "summary": "DAVAO CITY, Philippines – Nearly 2,000 pieces of waste, including discarded food packaging and plastic bottles bearing familiar consumer brands, were collected from a section of the Panigan-Tamugan Watershed during a Waste Assessment and…",
+   "feed": "Davao Today",
+   "published_at": "2026-12-11T00:29:32.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/philippines/photojournalists-work-gives-duterte-drug-war-victims-voice-icc-trial/",
+   "title": "Photojournalists’ work gives Duterte drug war victims a voice at ICC trial",
+   "source": "Rappler",
+   "summary": "Photojournalist Vincent Go recounts the circumstances surrounding the hundreds of people he photographed, saying his records show he documented around 900 crime scenes during Duterte’s presidency",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T00:27:58.000Z",
+   "image": "https://www.youtube.com/embed/F86c4ow_Rlc",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.brigadanews.ph/2-filipino-police-officers-5-civilians-arrested-in-malaysia/",
+   "title": "2 Filipino police officers, 5 civilians arrested in Malaysia",
+   "source": "Brigada News",
+   "summary": "Philippine National Police Chief Gen. Jose Melencio Nartatez Jr. is coordinating with Malaysian counterparts following the arrest of two Filipino police officers and five civilians in Lahad Datu, Sabah, Malaysia,…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T00:25:53.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://davaotoday.com/headline/killings-in-dutertes-drug-war-could-be-turned-off-or-on-up-expert-tells-icc/",
+   "title": "Killings in Duterte’s drug war ‘could be turned off or on,’ UP expert tells ICC",
+   "source": "Davao Today",
+   "summary": "MANILA, Philippines —The pattern of killings during former President Rodrigo Duterte’s war on drugs suggests centralized control by his government, with violence declining amid public scrutiny and accountability measures, a University of…",
+   "feed": "Davao Today",
+   "published_at": "2026-12-11T00:23:23.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/mabigat-na-daloy-ng-trapiko-sa-edsa-asahan-ngayong-huling-weekend-bago-ang-pasko-mmda/",
+   "title": "Mabigat na daloy ng trapiko sa EDSA, asahan ngayong huling weekend bago ang Pasko – MMDA",
+   "source": "Radyo Pilipinas",
+   "summary": "Pinaghahanda ng Metropolitan Manila Development Authority (MMDA) ang publiko, partikular na ang mga motorista hinggil sa lalo pang",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:19:23.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://mindanaodailynews.com/dhl-express-strengthens-south-luzon-presence-with-relocated-service-point-at-sm-nuvali/",
+   "title": "DHL Express strengthens South Luzon presence with relocated service point at SM Nuvali",
+   "source": "Mindanao Daily News",
+   "summary": "Manila, Philippines, 7 December 2026: DHL Express, the world’s leading international express service provider, has relocated its Nuvali service point to SM Nuvali, reinforcing its reach across South Luzon. The new location offers customers…",
+   "feed": "Mindanao Daily News",
+   "published_at": "2026-12-11T00:18:22.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/pbbm-tiniyak-ang-walang-patid-na-serbisyo-at-programa-ng-pamahalaan-gamit-ang-2027-national-budget/",
+   "title": "PBBM, tiniyak ang walang-patid na serbisyo at programa ng pamahalaan gamit ang 2027 National Budget",
+   "source": "Radyo Pilipinas",
+   "summary": "Tiniyak ni Pangulong Ferdinand R. Marcos Jr. na magpapatuloy ang mga programa at serbisyo ng pamahalaan sa paglipat",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:18:21.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/philhealth-tiniyak-ang-saklaw-ng-family-planning-services-mas-pinalawak-na-benepisyo-ilulunsad-sa-2027/",
+   "title": "PhilHealth, tiniyak ang saklaw ng family planning services; Mas pinalawak na benepisyo, ilulunsad sa 2027",
+   "source": "Radyo Pilipinas",
+   "summary": "Tiniyak ng Philippine Health Insurance Corporation (PhilHealth) na sagot nito ang iba’t ibang paraan ng family planning, kabilang",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:17:02.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/ust-nagpaalala-sa-mga-student-organization-nito-patungkol-sa-isyu-ng-hazing/",
+   "title": "UST, nagpaalala sa mga student organization nito patungkol sa isyu ng hazing",
+   "source": "Radyo Pilipinas",
+   "summary": "Nagpaalala ang Office for Sudent Affairs ng University of Santo Tomas (UST) sa mga student organizations na mahigpit",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:15:09.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/karagdagang-pondo-para-sa-expanded-career-progression-asahan-sa-susunod-na-taon-deped/",
+   "title": "Karagdagang pondo para sa expanded career progression, asahan sa susunod na taon — DepEd",
+   "source": "Radyo Pilipinas",
+   "summary": "Tiniyak ng Department of Education (DepEd) ang karagdagang pondo upang madagdagan pa ang mga promosyon sa hanay ng",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T00:09:55.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+   "title": "Kenya’s femicide crisis: When home is no longer safe",
+   "source": "Al Jazeera",
+   "summary": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T00:05:14.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012296/napolcom-dismisses-cop-over-alleged-sexual-abuse-of-14-year-old-girl/story/",
+   "title": "NAPOLCOM dismisses cop over alleged sexual abuse of 14-year-old girl",
+   "source": "GMA News",
+   "summary": "The National Police Commission (NAPOLCOM) has dismissed a police officer from the service for grave misconduct and conduct unbecoming of a police officer in connection with the alleged sexual abuse of a 14-year-old girl.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-11T00:02:26.000Z",
+   "image": "https://images.gmanews.tv/webpics/2023/08/dilg-napolcom_2023_08_16_16_23_25.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793007/in-memoriam-dong-abay-april-5-1971-dec-1-2026",
+   "title": "In Memoriam Dong Abay (April 5, 1971- Dec. 1, 2026)",
+   "source": "Cebu Daily News",
+   "summary": "“Una kong naligtas noong kami’y ma-tear gas buti’t nakaiwas/ sa mga ahas at mga hudas/ ako at aking tsinelas.” Lyrics from the popular song “Tsinelas” of the 1994 self-titled debut album of Dong Abay’s band Yano. Abay was the founding…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/01/gorecho-feature-image-1024x1142.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+   "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+   "source": "Al Jazeera",
+   "summary": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+   "title": "Raging floods deluge parts of northeast Afghanistan",
+   "source": "Al Jazeera",
+   "summary": "Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-10T23:47:20.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://edgedavao.net/the-big-news/2026/12/france-eyes-davao-investments-in-food-processing-agribusiness-agrotechnology/",
+   "title": "France eyes Davao investments in food processing, agribusiness, agrotechnology",
+   "source": "Edge Davao",
+   "summary": "France is looking to expand its business presence in Davao Region and other parts of Mindanao, with potential investments in food processing, agribusiness and agricultural technology as both countries explore opportunities for stronger…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T23:45:16.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "source": "BBC News",
+   "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-10T23:43:05.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+   "title": "Trump awarded honorary FBI agent title despite felony convictions",
+   "source": "Al Jazeera",
+   "summary": "US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-10T23:39:32.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://rmn.ph/palm-civet-o-musang-na-nahuli-sa-barangay-wawa-bayambang-pangasinan-nasa-pangangalaga-na-ng-denr/",
+   "title": "PALM CIVET O MUSANG NA NAHULI SA BARANGAY WAWA, BAYAMBANG, PANGASINAN, NASA PANGANGALAGA NA NG DENR",
+   "source": "RMN Networks",
+   "summary": "Isang palm civet o musang, na kilala rin bilang alamid sa Tagalog at kuyangen sa wikang Pangasinan, ang ligtas na napasailalim sa Department of Environment and Natural Resources (DENR) matapos itong mahuli sa isang bitag sa Barangay Wawa,…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:37:39.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/20-anyos-na-lalaki-arestado-sa-buy-bust-operation-sa-pozorrubio-pangasinan/",
+   "title": "20-ANYOS NA LALAKI, ARESTADO SA BUY-BUST OPERATION SA POZORRUBIO, PANGASINAN",
+   "source": "RMN Networks",
+   "summary": "Arestado ang isang 20-anyos na lalaki sa isinagawang buy-bust operation ng mga tauhan ng Pozorrubio Police Station sa bayan ng Pozorrubio, Pangasinan, nitong Disyembre 9, 2026. Isinagawa ang operasyon sa pagitan ng alas-4:30 at alas-5:30 ng…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:36:42.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/mga-ipinagbabawal-na-materyales-sa-paggawa-ng-paputok-nasamsam-sa-dagupan-city/",
+   "title": "MGA IPINAGBABAWAL NA MATERYALES SA PAGGAWA NG PAPUTOK, NASAMSAM SA DAGUPAN CITY",
+   "source": "RMN Networks",
+   "summary": "Nagsagawa ng operasyon ang Dagupan City Police Office (DCPO) at nakumpiska ang iba’t ibang hinihinalang sangkap sa paggawa ng paputok at mga kagamitang ginagamit sa ilegal na paggawa nito sa Barangay Bacayao Norte, Dagupan City, noong…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:36:26.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/la-union-youth-hub-pormal-nang-binuksan-upang-mailapit-ang-mga-programa-at-serbisyo-sa-kabataan/",
+   "title": "LA UNION YOUTH HUB, PORMAL NANG BINUKSAN UPANG MAILAPIT ANG MGA PROGRAMA AT SERBISYO SA KABATAAN",
+   "source": "RMN Networks",
+   "summary": "Mayroon nang bagong pasilidad ang mga kabataan sa La Union na magsisilbing sentro ng kanilang mga pagtitipon, pagpaplano ng mga proyekto, at pag-access sa iba’t ibang serbisyong pangkabataan matapos pormal na buksan ang La Union Youth Hub…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:36:07.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/32-child-development-teachers-at-workers-sa-mangaldan-sinanay-sa-wastong-paggabay-sa-mga-magulang-at-proteksyon-sa-mga-bata/",
+   "title": "32 CHILD DEVELOPMENT TEACHERS AT WORKERS SA MANGALDAN, SINANAY SA WASTONG PAGGABAY SA MGA MAGULANG AT PROTEKSYON SA MGA BATA",
+   "source": "RMN Networks",
+   "summary": "Sumailalim sa Parent Effectiveness Service o PES Orientation ang 32 Child Development Teachers at Workers sa bayan ng Mangaldan, Pangasinan bilang bahagi ng pagpapalawak ng kanilang kaalaman sa wastong pangangalaga at paghubog sa mga bata.…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:35:53.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/urdaneta-city-naghahanda-sa-pagtatatag-ng-sariling-hiv-treatment-hub-mga-health-worker-sumailalim-sa-pagsasanay/",
+   "title": "URDANETA CITY, NAGHAHANDA SA PAGTATATAG NG SARILING HIV TREATMENT HUB; MGA HEALTH WORKER, SUMAILALIM SA PAGSASANAY",
+   "source": "RMN Networks",
+   "summary": "Pinaghahandaan na ng pamahalaang lungsod ng Urdaneta, Pangasinan ang pagtatatag ng sarili nitong HIV Treatment Hub upang mailapit sa mga residente ang mga serbisyo para sa pag-iwas, pagsusuri at paggamot sa Human Immunodeficiency Virus o…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:35:40.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/mga-food-handler-sa-manaoag-sinanay-sa-wastong-paghahanda-at-kaligtasan-ng-pagkain/",
+   "title": "MGA FOOD HANDLER SA MANAOAG, SINANAY SA WASTONG PAGHAHANDA AT KALIGTASAN NG PAGKAIN",
+   "source": "RMN Networks",
+   "summary": "Upang maiwasan ang mga sakit na nakukuha sa kontaminadong pagkain at maprotektahan ang kalusugan ng publiko, pinalalakas ng lokal na pamahalaan ng Manaoag ang kaalaman ng mga food handler hinggil sa wastong paghahanda, paghawak, at…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:35:25.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/kampanya-para-sa-kaligtasan-sa-kalsada-ng-lto-region-1-inilunsad-sa-san-carlos-city/",
+   "title": "KAMPANYA PARA SA KALIGTASAN SA KALSADA NG LTO REGION 1, INILUNSAD SA SAN CARLOS CITY‎",
+   "source": "RMN Networks",
+   "summary": "Pinaigting ng Land Transportation Office o LTO Region 1 ang kampanya nito para sa kaligtasan sa kalsada sa pamamagitan ng paglulunsad ng programang “Ligtas Christmas 2026” sa San Carlos City, Pangasinan. ‎ ‎Ginanap ang paglulunsad sa…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-10T23:35:06.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://edgedavao.net/the-big-news/2026/12/davao-city-maps-downtown-areas-at-risk-of-fire-as-heat-wave-persists/",
+   "title": "Davao City maps downtown areas at risk of fire as heat wave persists",
+   "source": "Edge Davao",
+   "summary": "The city government of Davao is conducting fire risk mapping in the downtown area to identify locations vulnerable to fire incidents and strengthen its preparedness and emergency response amid the ongoing heat wave. City Disaster Risk…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T23:34:46.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2355956/amihan-easterlies-to-affect-parts-of-ph-on-friday-pagasa",
+   "title": "Pagasa: Amihan, easterlies to affect parts of PH on Friday",
+   "source": "Inquirer",
+   "summary": "Pagasa: Amihan, easterlies to affect parts of PH on Friday",
+   "feed": "Inquirer",
+   "published_at": "2026-12-10T23:28:54.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/image-46.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793013/duterte-trial-at-icc-photographer-says-saw-more-than-900-killings",
+   "title": "Duterte trial at ICC: Photographer says saw ‘more than 900 killings’",
+   "source": "Cebu Daily News",
+   "summary": "THE HAGUE, Netherlands — A Philippines photojournalist told the International Criminal Court on Thursday he documented more than 900 killings he believed were connected to former president Rodrigo Duterte’s “war on drugs”. Duterte is on…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-10T23:25:16.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Vincent-Go-witness-ICC-10december2026.jpg-1024x567.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/business/bdo-nestor-tan-2027-outlook-flat/",
+   "title": "BDO chief sees little reason for optimism in 2027",
+   "source": "Rappler",
+   "summary": "Once the Iran war hit, it was ‘just expected that things will get worse,’ says BDO president and CEO Nestor Tan, who maintains a flat outlook for 2027",
+   "feed": "Rappler",
+   "published_at": "2026-12-10T23:10:01.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/12/BSP-RATE.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+   "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+   "source": "Al Jazeera",
+   "summary": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-10T23:07:06.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.philstar.com/technology/2026/12/11/2576116/917ventures-supports-whales-philippine-expansion-demand-enterprise-ai-grows",
+   "title": "917Ventures supports Whale’s Philippine expansion as demand for enterprise AI grows",
+   "source": "Philstar",
+   "summary": "Global enterprise AI company Whale is expanding into the Philippine market through a distributorship agreement with 917Ventures, Globe’s venture builder, bringing its AI Operating System to businesses seeking to connect artificial…",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-10T23:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1012293/be-wary-of-toys-sold-online-eu-warns-before-istmas/story/",
+   "title": "Be wary of toys sold online, EU warns before Christmas",
+   "source": "GMA News",
+   "summary": "The EU has a message for parents as they rush to buy presents before Christmas: watch out for dangerous toys bought online.",
+   "feed": "GMA World",
+   "published_at": "2026-12-10T22:55:38.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-10T171132Z_294569338_RC2G4PA9RM93_RTRMADP_3_CHRISTMAS-SEASON-GERMANY-MUNICH_2026_12_11_06_51_26.jpg",
+   "section": "World"
+  },
   {
    "url": "https://radyopilipinas.ph/2026/12/11/karapatan-sa-legal-identity-ng-bawat-pilipino-palalakasin-sa-philippine-civil-registry-act/",
    "title": "Karapatan sa legal identity ng bawat Pilipino, palalakasin sa Philippine Civil Registry Act",
@@ -11,6 +511,16 @@
    "published_at": "2026-12-10T22:52:31.000Z",
    "image": null,
    "section": "Nation"
+  },
+  {
+   "url": "https://edgedavao.net/vantage-points/2026/12/think-on-these-the-fascinating-origins-of-santa-claus/",
+   "title": "THINK ON THESE | The Fascinating Origins of Santa Claus",
+   "source": "Edge Davao",
+   "summary": "Every Christmas season, one figure seems to dominate homes, shopping malls, greeting cards, and children’s dreams: Santa Claus. Dressed in a bright red suit with white fur trim, sporting a flowing beard and carrying a sack full of gifts,…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:48:49.000Z",
+   "image": null,
+   "section": "Regions"
   },
   {
    "url": "https://www.rappler.com/people/crimes/pnp-cidg-urges-nico-sebastian-roque-fellow-neophytes-come-forward/",
@@ -23,6 +533,46 @@
    "section": "Nation"
   },
   {
+   "url": "https://edgedavao.net/vantage-points/2026/12/my-scene-marilog-a-beautiful-place-with-an-unsettling-reality/",
+   "title": "MY SCENE | Marilog: A Beautiful Place With An Unsettling Reality",
+   "source": "Edge Davao",
+   "summary": "For city-dwellers, going to Marilog is like stepping into a quiet, beautiful place to unplug and recharge. Yet, beneath its natural appeal are challenges that could undermine the very qualities that make it attractive. Marilog’s scenic…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:41:35.000Z",
+   "image": "https://edgedavao.net/wp-content/uploads/2026/12/Adi-Quisado-1-224x300.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://edgedavao.net/latest-news/2026/12/dole-urges-davao-manufacturers-to-address-el-nino-heat-risks/",
+   "title": "DOLE urges Davao manufacturers to address El Niño heat risks",
+   "source": "Edge Davao",
+   "summary": "Manufacturing companies in Davao Region are being urged to strengthen workplace safety measures against extreme heat as anticipated El Niño conditions raise concerns over workers’ health and safety, particularly those exposed to high…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:32:07.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://edgedavao.net/vantage-points/2026/12/kuwentong-peyups-in-memoriam-dong-abay-april-5-1971-december-1-2026/",
+   "title": "Kuwentong Peyups | In Memoriam Dong Abay (April 5, 1971- December 1, 2026)",
+   "source": "Edge Davao",
+   "summary": "“Una kong naligtas noong kami’y ma-tear gas buti’t nakaiwas / sa mga ahas at mga hudas / ako at aking tsinelas.” Lyrics from the popular song “Tsinelas” of the 1994 self-titled debut album of Dong Abay’s band Yano, Abay was the founding…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:30:02.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://edgedavao.net/the-big-news/2026/12/vp-sara-rules-out-resignation-ahead-of-impeachment-verdict/",
+   "title": "VP Sara rules out resignation ahead of impeachment verdict",
+   "source": "Edge Davao",
+   "summary": "Vice President Sara Duterte has no plans to resign despite speculation that she could step down ahead of the expected verdict in her impeachment trial, her spokesperson said Thursday. “Hindi mangyayari po ‘yan (that will not happen),”…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:24:13.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
    "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
    "title": "Why is the UK blocking visitor visas for Eritreans?",
    "source": "Al Jazeera",
@@ -31,6 +581,16 @@
    "published_at": "2026-12-10T22:19:37.000Z",
    "image": null,
    "section": "World"
+  },
+  {
+   "url": "https://edgedavao.net/the-big-news/2026/12/ric-daily-fresh-stall-opens-in-agdao-public-market/",
+   "title": "RIC Daily Fresh stall opens in Agdao Public Market",
+   "source": "Edge Davao",
+   "summary": "Bringing quality fresh vegetables from the farm to the market and to the table, the Rural Improvement Club (RIC) Daily Fresh stall opened at the Agdao Public Market on December 4. This marks a significant milestone for women farmers in the…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T22:15:13.000Z",
+   "image": null,
+   "section": "Regions"
   },
   {
    "url": "https://cebudailynews.inquirer.net/793010/cebu-to-deploy-10-electric-buses-by-february-2027",
@@ -69,6 +629,16 @@
    "summary": "Millions of Filipino farmers could face livelihood risks if the Philippines joins the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), Federation of Free Farmers (FFF) Board Chairman Leonardo Montemayor…",
    "feed": "Brigada News",
    "published_at": "2026-12-10T21:50:45.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://edgedavao.net/the-economy/2026/12/da-sees-rice-imports-reaching-6-million-mt-this-year-amid-el-nino/",
+   "title": "DA sees rice imports reaching 6 million MT this year amid El Niño",
+   "source": "Edge Davao",
+   "summary": "The Philippines could import as much as 6 million metric tons (MT) of rice this year as the country prepares for the possible effects of El Niño, the Department of Agriculture (DA) said Thursday. Agriculture Secretary Francisco Tiu Laurel…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T21:50:04.000Z",
    "image": null,
    "section": "Regions"
   },
@@ -211,6 +781,16 @@
    "published_at": "2026-12-10T21:32:00.000Z",
    "image": "https://newsinfo.inquirer.net/files/2026/12/1348910.jpeg",
    "section": "Nation"
+  },
+  {
+   "url": "https://edgedavao.net/the-economy/2026/12/bsp-foreign-investments-fall-10-3-in-first-9-months-of-26/",
+   "title": "BSP: Foreign investments fall 10.3% in first 9 months of ’26",
+   "source": "Edge Davao",
+   "summary": "Net inflows of foreign direct investments (FDI) into the Philippines dropped by 10.3% in the January-to-September period of 2026, according to data released by the Bangko Sentral ng Pilipinas (BSP) on Thursday. The central bank reported…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-10T21:30:44.000Z",
+   "image": null,
+   "section": "Regions"
   },
   {
    "url": "https://globalnation.inquirer.net/352254/5th-icc-witness-killings-were-systematic",
@@ -30760,46 +31340,6 @@
    "feed": "BBC Asia",
    "published_at": "2026-12-04T01:26:25.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04ef/live/a0ccec00-ef81-11f1-b7f6-5b8b6009a638.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://davaotoday.com/headline/dutertes-the-rise-the-reckoning/",
-   "title": "Dutertes: The rise, the reckoning",
-   "source": "Davao Today",
-   "summary": "DAVAO CITY, Philippines—When Sara Duterte won the vice presidency in 2022 with more than 32 million votes – the highest ever garnered by a vice presidential candidate, her victory cemented a political journey that began in Davao City. From…",
-   "feed": "Davao Today",
-   "published_at": "2026-12-04T00:25:34.000Z",
-   "image": "https://davaotoday.com/wp-content/uploads/2026/12/image-2-1024x1024.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/",
-   "title": "US, Philippines Sign 5-Year Agreement to Bolster Critical Infrastructure, Supply Chains",
-   "source": "The Diplomat",
-   "summary": "The Economic Prosperity and Resilience Strategic Objective Agreement is part of the wide-ranging U.S. effort to reduce its reliance on China-centered supply chains.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-03T23:59:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2024/04/thediplomat_2024-04-21-233946.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-   "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-   "source": "BBC News",
-   "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-   "feed": "BBC Asia",
-   "published_at": "2026-12-03T23:15:32.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-   "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-   "source": "BBC News",
-   "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-   "feed": "BBC Asia",
-   "published_at": "2026-12-03T22:59:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5dc/live/e4b8e390-ef6a-11f1-9636-ad2d671f972f.jpg",
    "section": "World"
   }
  ]
