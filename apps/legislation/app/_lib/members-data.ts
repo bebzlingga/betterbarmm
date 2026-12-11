@@ -378,7 +378,13 @@ const toSlug = (rosterName: string) =>
  * both spellings land on one entry.
  */
 /** Names Parliament writes two ways: the acts index shortened the Chief Minister's middle name in November 2026. */
-const NAME_ALIASES: Record<string, string> = { 'EBRAHIM, AHOD B.': 'EBRAHIM, AHOD BALAWAG' }
+// Parliament's indexes sometimes respell a name the roster keeps in its old form (11 Dec 2026: Balindong's nickname,
+// Gandamra's suffix moved).
+const NAME_ALIASES: Record<string, string> = {
+	'EBRAHIM, AHOD B.': 'EBRAHIM, AHOD BALAWAG',
+	'BALINDONG, AHMAD AMIR "ARRIE" A.': 'BALINDONG, AHMAD AMIR A.',
+	'GANDAMRA, CAMID U., JR.': 'GANDAMRA JR., CAMID U.',
+}
 
 const matchKey = (name: string) => {
 	const key = name

@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -10,6 +10,38 @@
   "barangays": "datasets/accidents/barangay-centres.json"
  },
  "incidents": [
+  {
+   "date": "2026-12-10",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Gunfire in Kiladap, Talitay sends residents to spend the night in the municipal hall",
+   "summary": "Residents of Barangay Kiladap, Talitay, Maguindanao del Norte, fled at about 7:30 p.m. on Thursday, 10 December 2026, after gunfire was reported in the village, and spent the night at the municipal hall. DXMS Radyo Bida said hundreds of residents were affected. No casualties were reported, and who was firing was not stated. Armed groups had clashed in Gadungan, Talitay, in late November, and on 7 December the Ministry of Public Order and Safety, Talitay's mayor and the Army's 6th Infantry Division held a dialogue to ease tension in the town.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Talitay",
+   "barangay": "Kiladap",
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.0352,
+   "lon": 124.3745,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid029QJjWzEgQhnT2ssFZuUMP2NeR3BtTUJhGj2PXx8zHiKj8H9TQUzxuqfaPUZWnAwzl&id=100068735708353",
+     "title": "LOOK: Sa municipal hall ng Talitay sa Maguindanao del Norte nagpalipas ng gabi ang ilang mga residente kasunod ng naitalang putukan sa Brgy. Kiladap ng bayan.",
+     "date": "2026-12-11"
+    },
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/4546594408894920/",
+     "title": "PANOORIN: Daan-daang mga residente, apektado ng bakbakan sa Talitay, Maguindanao del Norte",
+     "date": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-10-talitay-shooting"
+  },
   {
    "date": "2026-12-09",
    "type": "shooting",

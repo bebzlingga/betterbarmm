@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-11T07:27:12.421Z",
+ "generatedAt": "2026-12-11T11:34:26.734Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -525,6 +525,26 @@
    "published_at": "2026-12-09T20:23:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356092/adiong-appeals-to-senator-judges-dont-abstain-its-a-waste-of-vote",
+   "title": "Adiong appeals to senator-judges: Don’t abstain, it’s a waste of vote",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Lanao del Sur Rep. Zia Alonto Adiong has appealed to senator-judges to refrain from abstaining when the Senate Impeachment Court hands down its verdict on Vice President Sara Duterte’s impeachment case, as it will be a…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T08:09:14.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/07/Zia-Alonto-Adiong-20July2026_2.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://mb.com.ph/2026/12/11/fearless-adiong-doesnt-care-about-political-backlash-says-sara-duterte-undeserving-of-vp-seat",
+   "title": "Fearless Adiong doesn't care about political backlash; says Sara Duterte undeserving of VP seat",
+   "source": "Manila Bulletin",
+   "summary": "Lanao del Sur 1st district Rep. Zia Alonto Adiong says he is prepared to face the political consequences of supporting Vice President Sara ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-10T18:47:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -539,8 +559,6 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Malaya: Malaya: HTTP 403",
-  "Mindanao Times: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
   "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
