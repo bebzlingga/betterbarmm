@@ -1,7 +1,1217 @@
 {
- "generatedAt": "2026-12-11T04:28:28.528Z",
+ "generatedAt": "2026-12-11T07:27:12.406Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/dof-at-jica-lumagda-sa-kasunduang-magbibigay-ng-pondo-para-sa-serbisyong-pangkalusugan-at-proteksyon-sa-ekonomiya-ng-mga-pilipino/",
+   "title": "DOF at JICA, lumagda sa kasunduang magbibigay ng pondo para sa serbisyong pangkalusugan at proteksyon sa ekonomiya ng mga Pilipino",
+   "source": "Radyo Pilipinas",
+   "summary": "Lumagda ng financial agreement ang Department of Finance (DOF) at ang Japan International Cooperation Agency (JICA) upang mapabuti",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T07:24:56.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/world/2026/12/11/800352/china-institute-accused-of-spy-links-funds-research-across-us-europe/",
+   "title": "China institute accused of spy links funds research across US, Europe",
+   "source": "BusinessWorld",
+   "summary": "BRUSSELS — A Chinese institute that Britain says helps China advance its espionage capabilities has funded researchers across…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T07:18:30.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2025/03/blueeyed-cyborg-woman-watches-futuristic-computer-data-generated-by-AI-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://sports.inquirer.net/710762/nba-warriors-beat-nuggets-in-highest-scoring-game-of-season",
+   "title": "NBA: Warriors beat Nuggets in highest scoring game of season",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules SAN FRANCISCO— Yaxel Lendeborg had 25 points, nine rebounds and eight assists, Stephen Curry added 23 points and six assists, and the Golden State Warriors beat the Denver Nuggets 142-117 in the NBA on…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T07:16:06.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345249115097-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793158/cebu-city-olympics-abellana-natl-school-leads-medal-race",
+   "title": "Cebu City Olympics: Abellana Nat’l School leads medal race",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Defending secondary division champion Abellana National School (ANS) is poised to retain its overall supremacy in the 34th Cebu City Olympics after building a commanding lead in the medal standings with only a few…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T07:15:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/957155390_1111479881923921_726554353374873926_n-1-1024x575.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012343/nba-warriors-hit-21-threes-in-rout-of-nuggets/story/",
+   "title": "NBA: Warriors hit 21 threes in rout of Nuggets",
+   "source": "GMA News",
+   "summary": "Stephen Curry poured 14 of his 23 points into the first six minutes of the fourth quarter and the Golden State Warriors ran away from the visiting Denver Nuggets for a 142-117 victory Thursday night in San Francisco.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T07:14:32.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T020656Z_182255861_MT1USATODAY30563483_RTRMADP_3_NBA-DENVER-NUGGETS-AT-GOLDEN-STATE-WARRIORS_2026_12_11_15_13_33.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/pamahalaan-tuloy-sa-paghahanap-ng-mga-paraan-upang-mapagaan-pa-ang-buhay-ng-mga-pilipino-pangulong-marcos/",
+   "title": "Pamahalaan, tuloy sa paghahanap ng mga paraan, upang mapagaan pa ang buhay ng mga Pilipino — Pangulong Marcos",
+   "source": "Radyo Pilipinas",
+   "summary": "Hindi tumutigil ang gobyerno sa pag-iisip ng mga paraan upang mapagaan ang buhay ng mga Pilipino. Ito ang",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T07:13:31.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://thechronicle.com.ph/raffy-lerma-recounts-human-toll-of-dutertes-drug-war-before-icc/",
+   "title": "Raffy Lerma recounts human toll of Duterte’s drug war before ICC",
+   "source": "The Chronicle PH",
+   "summary": "(Screengrab from ICC YouTube) Photojournalist Raffy Lerma delivered an emotional testimony before the International Criminal Court (ICC), recounting his experiences documenting killings during the controversial anti-drug campaign of former…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T07:13:15.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/images-2026-12-11T151140.997.jpg?resize=299%2C168&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/pagbaba-ng-boto-para-sa-conviction-nagpababa-rin-sa-kailangag-bilang-para-sa-acquittal/",
+   "title": "Pagbaba ng boto para sa conviction, nagpababa rin sa kailangag bilang para sa acquittal",
+   "source": "Radyo Pilipinas",
+   "summary": "Iginiit ni House Lead Prosecutor Gerville Luistro na hindi lamang ang prosecution ang nakinabang sa desisyon ng Senate",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T07:13:13.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://sports.inquirer.net/710759/nba-kings-rally-to-beat-timberwolves-for-third-win-of-season",
+   "title": "NBA: Kings rally to beat Timberwolves for third win of season",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules SACRAMENTO, California — Darius Acuff Jr. had 29 points, eight rebounds and seven assists and the Sacramento Kings overcame a 14-point deficit in the fourth quarter to stun the Minnesota Timberwolves…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T07:13:12.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345216564325-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.rappler.com/world/asia-pacific/singapore-changi-airport-breach-passengers-data-december-2026/",
+   "title": "Singapore’s Changi Airport investigates breach of 1.7 million passengers’ data",
+   "source": "Rappler",
+   "summary": "The breach exposes personal and passport information linked to flight bookings, while the airport said critical systems and flight operations remain unaffected",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T07:08:20.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://sports.inquirer.net/710756/nba-keyonte-george-hits-3-with-0-2-seconds-left-as-jazz-stun-lakers",
+   "title": "NBA: Keyonte George hits 3 with 0.2 seconds left as Jazz stun Lakers",
+   "source": "Inquirer",
+   "summary": "SCHEDULE: 2026 PBA Governors’ Cup semifinals LOS ANGELES — Keyonte George hit a 3-pointer with 0.2 seconds remaining, and the Utah Jazz rallied for a 120-119 win over the Los Angeles Lakers in the NBA Thursday night. George hit a 26-foot…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T07:04:11.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345213281422-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012342/nba-alperen-sengun-rockets-extend-winning-streak-to-7-with-win-over-clippers/story/",
+   "title": "NBA: Alperen Sengun, Rockets extend winning streak to 7 with win over Clippers",
+   "source": "GMA News",
+   "summary": "Alperen Sengun had a triple-double with 21 points, 10 rebounds and 11 assists as the Houston Rockets increased their season-high winning streak to seven games with a 127-113 victory over the host Los Angeles Clippers on Thursday.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T07:02:42.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T004419Z_628984812_MT1USATODAY30563147_RTRMADP_3_NBA-HOUSTON-ROCKETS-AT-LOS-ANGELES-CLIPPERS_2026_12_11_15_01_48.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/doj-tiniyak-ang-masusing-imbestigasyon-sa-pagkamatay-ng-up-student-na-si-basti-roque/",
+   "title": "DOJ, tiniyak ang masusing imbestigasyon sa pagkamatay ng UP student na si Basti Roque",
+   "source": "Radyo Pilipinas",
+   "summary": "Tiniyak ng Department of Justice (DOJ) na buong-buo nitong gagampanan ang kanilang mandato sa pagkalap ng matitibay na",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T07:00:20.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-laugh-sol-iglesias-icc-trial/",
+   "title": "FACT CHECK: Duterte did not laugh at Iglesias during ICC hearing",
+   "source": "Rappler",
+   "summary": "A clip of Duterte from the November 30 hearing was stitched on to a clip showing an exchange between ICC Judge Nicolas Guillou and the prosecution’s third witness",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T07:00:00.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/12/2-fact-check-full-post-4.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793165/sugo-sa-diyos-man-wears-unpaid-clothes-out-of-colon-store-as-test-of-faith",
+   "title": "‘Sugo sa Diyos’: Man wears unpaid clothes out of Colon store as test of faith",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — A 36-year-old man was arrested on Thursday afternoon, December 10, 2026, after allegedly attempting to walk out of a department store along Colon Street while wearing more than P6,000 worth of unpaid clothes. Police…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T07:00:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/958277776_29461963983444042_8841885557502652542_n-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012341/nba-darius-acuff-jr-kings-overtake-timberwolves-snap-6-game-skid/story/",
+   "title": "NBA: Darius Acuff Jr., Kings overtake Timberwolves, snap 6-game skid",
+   "source": "GMA News",
+   "summary": "Rookie Darius Acuff Jr. scored a game-high 29 points and added eight rebounds and seven assists as the Sacramento Kings rallied for a 109-106 victory over the visiting Minnesota Timberwolves on Thursday.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T06:57:54.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T002949Z_1224975933_MT1USATODAY30562918_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-SACRAMENTO-KINGS_2026_12_11_14_56_29.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://bworldonline.com/arts-and-leisure/2026/12/11/800350/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win/",
+   "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
+   "source": "BusinessWorld",
+   "summary": "LOS ANGELES — “Grand Theft Auto VI” won Game of the Year on Thursday at The Game Awards…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T06:55:49.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/11/GTA-6-300x169.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://business.inquirer.net/625949/banko-app-remains-unavailable",
+   "title": "BanKo app remains unavailable",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — BPI Direct BanKo said Friday it had applied all necessary system fixes to address reports of unrecognized transactions, but its mobile app remained unavailable. In its Dec. 11 advisory, the Bank of the Philippine…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-11T06:52:54.000Z",
+   "image": "https://business.inquirer.net/files/2023/01/Banko-bpi-stock-file-01282023.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://sports.inquirer.net/710752/nba-shai-gilgeous-alexander-scores-25-thunder-rout-suns",
+   "title": "NBA: Shai Gilgeous-Alexander scores 25 as Thunder rout Suns",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules PHOENIX— Shai Gilgeous-Alexander and Ajay Mitchell scored 25 points apiece to lead the Oklahoma City Thunder to a 123-104 victory over the Phoenix Suns in the NBA on Thursday night. Gilgeous-Alexander…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T06:48:12.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345171134754-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://bworldonline.com/world/2026/12/11/800348/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote/",
+   "title": "Thai PM Anutin, 17 ministers win parliamentary confidence vote",
+   "source": "BusinessWorld",
+   "summary": "BANGKOK — Thai Prime Minister Anutin Charnvirakul and 17 of his ministers resoundingly won a no-confidence vote in…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T06:48:07.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/05/PH-STAR_20260507_PBBM-Trilateral-ASEAN-Summit-Family-Photo_Noel-B-Pabalate_-11-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/money/economy/1012340/scam-calls-surge-to-3-4-million-in-ph-in-2026-whoscall-report/story/",
+   "title": "Scam calls surge to 3.4 million in PH in 2026 --Whoscall report",
+   "source": "GMA News",
+   "summary": "Scammers in the Philippines are shifting away from text messages and turning heavily to voice calls, according to the 2026 Philippines Scam Report by Gogolook, the developer of the caller ID app Whoscall.",
+   "feed": "GMA Money",
+   "published_at": "2026-12-11T06:48:06.000Z",
+   "image": "https://images.gmanews.tv/webpics/2025/04/text_call_scam_thumb_2025_04_03_09_13_39.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793131/bsp-investigates-bpi-direct-banko-user-complaints",
+   "title": "BSP investigates BPI Direct BanKo user complaints",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) said it continues to investigate unauthorized transactions reported by BPI Direct BanKo customers. BSP said: “We are closely coordinating with the bank to establish the…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T06:45:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/1252646-2048x1152-1-1024x576.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793140/man-who-believed-he-was-an-ai-survives-fall-from-bridge-in-cebu-city",
+   "title": "Man, who believed he was an AI, survives fall",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — A man, who told emergency responders that he believed he was an artificial intelligence (AI [being]), was rescued by Bureau of Fire Protection (BFP) personnel below a bridge Barangay Sambag 1, Cebu City. This was…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T06:42:42.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Screenshot-2026-12-11-at-2.21.31-PM-1024x756.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356064/bukidnon-declared-insurgency-free",
+   "title": "Bukidnon declared insurgency-free",
+   "source": "Inquirer",
+   "summary": "MALAYBALAY CITY, Bukidnon — Bukidnon province was officially declared under Stable Internal Peace and Security (SIPS) status on Thursday following decades of armed conflict between government troops and communist rebels. Gov. Rogelio Neil…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T06:41:50.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/Bukidnon-Governor-Rogelio-Neil-Roque-11December2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012339/nba-keyonte-george-hits-game-winner-jazz-complete-comeback-over-lakers/story/",
+   "title": "NBA: Keyonte George hits game-winner, Jazz complete comeback over Lakers",
+   "source": "GMA News",
+   "summary": "Keyonte George buried a contested 3-pointer with 0.2 seconds left to give the Utah Jazz a 120-119 comeback victory over the host Los Angeles Lakers on Thursday night.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T06:39:37.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T024644Z_1970235970_MT1USATODAY30563554_RTRMADP_3_NBA-UTAH-JAZZ-AT-LOS-ANGELES-LAKERS_2026_12_11_14_38_24.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/8-miyembro-ng-upsilon-sigma-phi-fraternity-nagtungo-sa-camp-karingal-sa-qc/",
+   "title": "8 miyembro ng Upsilon Sigma Phi Fraternity, nagtungo sa Camp Karingal",
+   "source": "Radyo Pilipinas",
+   "summary": "Humarap sa Camp Karingal sa Quezon City ngayong araw ang walong miyembro ng Upsilon Sigma Phi Fraternity. Pasado",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T06:39:20.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://sports.inquirer.net/710749/nba-scottie-barnes-continues-his-torrid-stretch-as-raptors-beat-bucks",
+   "title": "NBA: Scottie Barnes continues his torrid stretch as Raptors beat Bucks",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules MILWAUKEE — Scottie Barnes had 27 points and a season-high 11 assists, Jamison Battle scored all 23 of his points in the first half and the Toronto Raptors beat the Milwaukee Bucks 130-119 in the NBA on…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T06:35:16.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345170574364-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012338/barrier-less-toll-gates-launched-dizon-warns-of-p1k-fine-for-fee-evaders/story/",
+   "title": "Barrier-less toll gates launched; Dizon warns of P1K fine for fee evaders",
+   "source": "GMA News",
+   "summary": "The pilot testing of barrier-less toll gates has kicked off in several expressways, with Transportation Secretary Vince Dizon warning motorists not to cheat the new system as they may face a penalty.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-11T06:33:32.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Barrier-less_toll_gates_launched_Dizon_warns_of_P1K_fine_for_abusive_motorists_20261211_2026_12_11_14_22_17.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
+   "title": "Thousands of migrant children were detained in Europe, some alone",
+   "source": "Al Jazeera",
+   "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T06:33:16.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352323/5-witnesses-tell-icc-duterte-drug-war-story-killing-will-never-be-ok",
+   "title": "5 witnesses tell ICC Duterte drug war story: ‘Killing will never be OK’",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The prosecution concluded its first round of witness testimonies in the trial of former President Rodrigo Duterte at the International Criminal Court (ICC) on Dec. 10, with five witnesses taking the stand before the…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T06:32:41.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/Witness-iCC-11December2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://sports.inquirer.net/710745/nba-cooper-flagg-leads-mavericks-to-rout-of-trail-blazers",
+   "title": "NBA: Cooper Flagg leads Mavericks to rout of Trail Blazers",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules DALLAS — Cooper Flagg had 25 points, 10 assists and eight rebounds and Daniel Gafford had 22 points, nine rebounds and a season-high four blocks as the Dallas Mavericks beat the Portland Trail Blazers…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T06:29:40.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345087774196.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356058/barangay-chair-treasurer-nabbed-in-zamboanga-sibugay-drug-sting",
+   "title": "Barangay chair, treasurer nabbed in Zamboanga Sibugay drug sting",
+   "source": "Inquirer",
+   "summary": "PAGADIAN CITY, Zamboanga del Sur—Police arrested a village chief and his treasurer, both tagged as high-value drug targets, during a buy-bust operation in Naga, Zamboanga Sibugay, early Friday. Operatives of the Naga Municipal Police…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T06:29:38.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/37021.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december/",
+   "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
+   "source": "BusinessWorld",
+   "summary": "MANILA ELECTRIC CO. (Meralco) announced on Friday a P0.0393-per-kilowatt-hour (kWh) increase in electricity rates for December, reflecting higher…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T06:27:17.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2022/07/electric-meter-linemen-PHILSTAR-MICHAELVARCAS-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://sports.inquirer.net/710742/nba-nets-edge-pelicans-in-ot-behind-julius-randle-mikel-brown",
+   "title": "NBA: Nets edge Pelicans in OT behind Julius Randle, Mikel Brown",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules NEW YORK— Julius Randle scored 32 points and rookie Mikel Brown Jr. had a career-high 29 as the Brooklyn Nets held off the New Orleans Pelicans 121-116 in overtime in the NBA on Thursday night. The Nets…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T06:24:38.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345119661934-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://newsline.ph/pagadian-salt-makers-get-new-equipment-to-turn-local-harvests-into-bigger-livelihoods/",
+   "title": "Pagadian salt makers get new equipment to turn local harvests into bigger livelihoods",
+   "source": "NewsLine Philippines",
+   "summary": "PAGADIAN CITY (December 11) — From seaweed farming to producing nearly seven metric tons of salt in a year, a community enterprise in Pagadian is getting a new push to grow its business, improve product quality and put more income into the…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-11T06:24:30.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352342/israel-new-pm-eisenkot-to-heal-wounds-after-unseating-netanyahu",
+   "title": "New Israel PM Eisenkot ‘to heal wounds’ after unseating Netanyahu",
+   "source": "Inquirer",
+   "summary": "JERUSALEM — Gadi Eisenkot, a retired general, became Israel’s new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T06:23:25.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/AP26344587452074-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/malacanang-pinatitiyak-sa-kongreso-ang-wastong-paggamit-ng-2027-national-budget/",
+   "title": "Malacañang, pinatitiyak sa Kongreso ang wastong paggamit ng 2027 National Budget",
+   "source": "Radyo Pilipinas",
+   "summary": "Pinasisiguro ni Pangulong Ferdinand Marcos Jr. sa Kongreso na iiral ang mga repormang una nang nailatag ng gobyerno",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T06:21:57.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://thechronicle.com.ph/palace-seeks-probe-into-tiquias-p2-billion-senate-bribery-claim/",
+   "title": "Palace seeks probe into Tiquia’s P2-billion Senate bribery claim",
+   "source": "The Chronicle PH",
+   "summary": "(Photo courtesy of PCO) MANILA – Palace Press Officer Undersecretary Claire Castro proposed that the Presidential Fake News Desk investigate political strategist Malou Tiquia’s social media post alleging that senators were offered Php 2…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T06:21:42.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/images-2026-12-11T142007.199.jpg?resize=640%2C411&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsline.ph/nbi-turns-to-us-cybercrime-experts-as-online-predators-scammers-target-filipino-families/",
+   "title": "NBI turns to US cybercrime experts as online predators, scammers target Filipino families",
+   "source": "NewsLine Philippines",
+   "summary": "MANILA (December 11) — Filipino children and families targeted by online sexual exploitation and transnational scams are increasingly caught in crimes that cross borders, with perpetrators, money trails and digital evidence often scattered…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-11T06:21:20.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsline.ph/military-drills-raise-civilian-protection-concerns-in-lumad-communities/",
+   "title": "Military drills raise civilian protection concerns in Lumad communities",
+   "source": "NewsLine Philippines",
+   "summary": "DAVAO CITY (December 11) — As the military conducts territorial defense exercises in three Davao Region provinces, human rights and Lumad groups are demanding that war games be kept away from civilian communities, warning that military…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-11T06:19:42.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://business.inquirer.net/625921/meralco-bills-rise-again-in-december",
+   "title": "Meralco bills rise again in December",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Manila Electric Co. (Meralco) customers will face another power rate hike in December, marking the third straight month of increases. On Friday, the Pangilinan-led firm announced a P0.0393 per kWh adjustment, raising…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-11T06:18:38.000Z",
+   "image": "https://business.inquirer.net/files/2026/11/Meralco-meter.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356055/nia-set-to-deploy-solar-powered-irrigation-pumps-in-ilocos-region",
+   "title": "NIA set to deploy solar-powered irrigation pumps in Ilocos Region",
+   "source": "Inquirer",
+   "summary": "DAGUPAN CITY — The National Irrigation Administration (NIA) in the Ilocos Region is ready to deploy 20 mobile solar-powered irrigation pumps to areas with possible water shortages as the region braces for the effects of a strong El Niño. In…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T06:18:29.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/11/Ilocos-Region-MAP-09082022.jpeg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsline.ph/iligan-dengue-cases-hit-617-residents-urged-to-destroy-mosquito-breeding-sites/",
+   "title": "Iligan dengue cases hit 617; residents urged to destroy mosquito breeding sites",
+   "source": "NewsLine Philippines",
+   "summary": "ILIGAN CITY (December 11) — Dengue-carrying mosquitoes are finding breeding grounds in and around Iligan homes, prompting health officials to sound the alarm as infections reach 617 this year and urge residents to eliminate stagnant water…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-11T06:17:37.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/technology/gaming/grand-theft-auto-vi-game-awards-year-2026/",
+   "title": "‘Grand Theft Auto VI’ is Game of the Year at The Game Awards 2026",
+   "source": "Rappler",
+   "summary": "Rockstar Games' Grand Theft Auto VI dominates The Game Awards, winning Game of the Year and six additional accolades, while stirring political discourse during the ceremony.",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T06:17:09.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/12/reuters-music-perfomance-tga-2026-scaled.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/chairmanship-ng-southeast-asian-ombudsman-forum-ipinasa-na-ng-pilipinas-sa-thailand/",
+   "title": "Chairmanship ng Southeast Asian Ombudsman Forum, ipinasa na ng Pilipinas sa Thailand",
+   "source": "Radyo Pilipinas",
+   "summary": "Pormal nang ipinasa ng Office of the Ombudsman sa Thailand ang chairmanship ng Southeast Asian Ombudsman Forum (SEAOF).",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T06:17:06.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsline.ph/barobo-brings-healthcare-to-bedridden-elderly-earns-national-and-regional-honors/",
+   "title": "Barobo brings healthcare to bedridden elderly, earns national and regional honors",
+   "source": "NewsLine Philippines",
+   "summary": "SAN FRANCISCO, Agusan del Sur (December 11) — For bedridden seniors and residents too frail to travel to health centers, getting medical care in Barobo, Surigao del Sur, means health workers come to their doorsteps. The homegrown program…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-11T06:16:08.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/11/2576150/search-future-olympians-begins-record-batang-pinoy-games",
+   "title": "Search for future Olympians begins at record Batang Pinoy Games",
+   "source": "Philstar",
+   "summary": "Philippine Sports Commission Chairman Patrick Gregorio said putting up the massive Batang Pinoy in Bacolod City provides a challenge like no other but with a far greater reward: giving the country’s young athletes the chance to compete.",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-11T06:16:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://bworldonline.com/spotlight/2026/12/11/800338/marco-polo-plaza-cebu-welcomes-the-holidays-as-federal-land-marks-landmark-industry-wins/",
+   "title": "Marco Polo Plaza Cebu welcomes the holidays as Federal Land marks landmark industry wins",
+   "source": "BusinessWorld",
+   "summary": "The iconic Cebu hotel kicks off the festive season, while Federal Land, Inc. celebrates its ‘Developer of the…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T06:15:13.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/12/PHOTO-1-OL-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793134/cebu-province-records-1-6m-tourist-arrivals-from-january-to-october-2026",
+   "title": "Cebu Province records 1.6M tourist arrivals from January to October 2026",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Cebu Province recorded more than 1.6 million tourist arrivals from January to October 2026, a 35.67 percent increase from the same 10-month period last year, according to the latest provincial tourism statistics.…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T06:15:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/02/IMG_8687-1024x768.png",
+   "section": "Regions"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/38-lgu-na-lilipat-sa-paggamit-ng-solar-energy-pinuri-ng-isang-mambabatas/",
+   "title": "38 LGU na lilipat sa paggamit ng solar energy, pinuri ng isang mambabatas",
+   "source": "Radyo Pilipinas",
+   "summary": "Pinuri ni Abra Lone District Representative JB Bernos ang 38 local government units (LGUs) na nangakong lilipat sa",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T06:13:29.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/mga-manggagawa-sa-central-luzon-may-%e2%82%b145-na-dagdag-sa-arawang-sahod-%e2%82%b11000-dagdag-sa-buwanang-sahod-ng-mga-kasambahay/",
+   "title": "Mga manggagawa sa Central Luzon may ₱45 na dagdag sa arawang sahod; ₱1,000, dagdag sa buwanang sahod ng mga kasambahay",
+   "source": "Radyo Pilipinas",
+   "summary": "Tataas ng ₱45 ang sahod ng mga manggagawa sa Central Luzon habang ₱1,000 ang itataas sa buwanang sahod",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T06:12:30.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/prc-deped-sign-memorandum-of-understanding-to-strengthen-red-cross-youth-councils-in-raising-disaster-ready-youth-leaders/",
+   "title": "PRC, DepEd sign memorandum of understanding to strengthen Red Cross Youth Councils in raising disaster-ready youth leaders",
+   "source": "RMN Networks",
+   "summary": "MANILA – The Philippine Red Cross (PRC) officially formalized its partnership with the Department of Education (DepEd) by signing a Memorandum of Understanding (MOU) to strengthen the Red Cross Youth Councils in elementary and high school…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T06:11:21.000Z",
+   "image": "https://i0.wp.com/rmn.ph/wp-content/uploads/2026/12/Slide1-21.jpg?resize=696%2C391&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.brigadanews.ph/35-areas-across-15-regions-breach-dengue-epidemic-thresholds-as-cases-rise-by-10-doh/",
+   "title": "35 areas across 15 regions breach dengue epidemic thresholds as cases rise by 10% — DOH",
+   "source": "Brigada News",
+   "summary": "The Department of Health (DOH) has reported a 10% increase in dengue cases nationwide, with 35 provinces and highly urbanized cities across 15 regions breaching epidemic thresholds. Based on the…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T06:07:24.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.brigadanews.ph/us-house-backs-resolution-to-halt-iran-war-without-congressional-authorization/",
+   "title": "US House backs resolution to halt Iran war without congressional authorization",
+   "source": "Brigada News",
+   "summary": "The US House of Representatives has voted in favor of a resolution seeking to prevent further military action against Iran unless authorized by Congress. The measure narrowly passed with 213…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T06:06:15.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.brigadanews.ph/gadi-eisenkot-replaces-benjamin-netanyahu-as-israels-new-prime-minister/",
+   "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s new prime minister",
+   "source": "Brigada News",
+   "summary": "Benjamin Netanyahu has officially been ousted as Israel’s prime minister after opposition leader Gadi Eisenkot secured majority support in a parliamentary vote, paving the way for a change in the…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T06:02:22.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://ptvnews.ph/vp-sara-testimony-backfires-as-support-for-conviction-jumps-to-44/",
+   "title": "VP Sara testimony backfires as support for conviction jumps to 44%",
+   "source": "PTV News",
+   "summary": "By Jose Cielito Reganit | Philippine News Agency Instead of easing public doubts, the testimony of Vice President Sara Duterte before the Senate impeachment court appears to have strengthened public support for her conviction, House leaders…",
+   "feed": "PTV News",
+   "published_at": "2026-12-11T06:00:02.000Z",
+   "image": "https://ptvnews.ph/wp-content/uploads/2026/12/933673157_4583162321829473_9058463517096749500_n-1024x705.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.brigadanews.ph/alex-eala-tops-female-personalities-category-in-googles-2026-year-in-search/",
+   "title": "Alex Eala tops Female Personalities category in Google’s 2026 Year in Search",
+   "source": "Brigada News",
+   "summary": "Filipina tennis star Alex Eala topped Google’s Female Personalities category in the Philippines’ 2026 Year in Search report, released on December 9. Eala also made it to the overall trending…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T05:59:10.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://sports.inquirer.net/710738/nba-giannis-antetokounmpo-heat-clobber-cavaliers-by-50-points",
+   "title": "NBA: Giannis Antetokounmpo, Heat clobber Cavaliers by 50 points",
+   "source": "Inquirer",
+   "summary": "MIAMI — Giannis Antetokounmpo scored 21 points, Bam Adebayo had 20 points and 11 rebounds, and the Miami Heat routed the Cleveland Cavaliers 139-89 in the NBA on Thursday night. The 50-point margin of victory is the second largest in…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T05:59:04.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345112175650-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/11/ppa-may-paalala-para-sa-mga-fur-mom-and-dad-na-bibiyahe-ngayong-holiday-season/",
+   "title": "PPA, may paalala para sa mga fur mom and dad na bibiyahe ngayong holiday season",
+   "source": "Radyo Pilipinas",
+   "summary": "Pinayuhan ni PPA General Manager Jay Daniel Santiago ang mga pasahero na bumili na ng kanilang mga tiket",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-11T05:58:05.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/bloomberg/2026/12/11/800333/vista-land-on-brink-of-default-spotlights-2-4-billion-debt/",
+   "title": "Vista Land on brink of default spotlights $2.4-billion debt",
+   "source": "BusinessWorld",
+   "summary": "By Ditas B Lopez, Bloomberg Distressed Philippine developer Vista Land & Lifescapes Inc. faces the risk of a…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T05:56:50.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/12/478488716-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.brigadanews.ph/they-deserve-to-be-happy-pokwang-backs-coco-martin-julia-montes/",
+   "title": "‘They Deserve to Be Happy’: Pokwang backs Coco Martin, Julia Montes",
+   "source": "Brigada News",
+   "summary": "Pokwang expressed happiness over Coco Martin and Julia Montes finally introducing their three children to the public, saying the couple deserves to enjoy their family life without criticism. The actress…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T05:56:16.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-rodrigo-duterte-trial-no-real-testimony/",
+   "title": "FACT CHECK: ICC judge did not say Duterte trial witnesses had ‘no real testimony’",
+   "source": "Rappler",
+   "summary": "The video, which also claims to show ICC Judge Joanna Korner supposedly speaking in Filipino, is AI-generated",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T05:55:25.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-31.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.brigadanews.ph/boobay-expresses-support-for-gmas-decision-to-give-tbats-slot-to-ggv/",
+   "title": "Boobay expresses support for GMA’s decision to give TBATS’ slot to GGV",
+   "source": "Brigada News",
+   "summary": "Comedian Boobay expressed his respect and understanding of GMA Network’s decision to temporarily put The Boobay and Tekla Show (TBATS) on hiatus and give its former Sunday timeslot to Vice…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-11T05:54:58.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793114/diesel-price-cut-expected-next-week-but-gasoline-prices-seen-to-go-up",
+   "title": "Diesel price cut expected next week, but gasoline prices seen to go up",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines – Domestic oil prices are projected to go different paths next week due to attacks in the Strait of Hormuz. Citing price developments, Jetti Petroleum President Leo Bellas on Friday estimated diesel prices to decline…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T05:51:15.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/OcDKw37fQgAZGOe0CSNyfYMGwr69dpUQYoJjAsiA-1024x642.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356050/1-dead-another-injured-as-truck-falls-off-bridge-in-batangas-city",
+   "title": "1 dead, another injured as truck falls off bridge in Batangas City",
+   "source": "Inquirer",
+   "summary": "LUCENA CITY — A man died while another was injured after a 16-wheeler truck plunged off a bridge along the San Pedro Bypass Road and fell about 30 meters down a ravine in Batangas City, early Friday. The Batangas City Fire Station said its…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T05:49:24.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/09/Batangas-map-filephoto-091122.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012335/nba-scores-today-pistons-vs-sixers-lakers-vs-jazz-and-other-games/story/",
+   "title": "NBA scores today: Pistons vs Sixers, Lakers vs Jazz, and other games",
+   "source": "GMA News",
+   "summary": "Here are the scores and results for the NBA games played on Thursday, December 10 (US time), including the Pistons\" blowout win over the 76ers. Detroit Pistons vs Philadephia 76ers, Los Angeles Lakers vs Utah Jazz.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T05:49:21.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T015619Z_1571661327_MT1USATODAY30561564_RTRMADP_3_NBA-DETROIT-PISTONS-AT-PHILADELPHIA-76ERS_2026_12_11_12_20_32.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://sports.inquirer.net/710735/nba-daniss-jenkins-leads-short-handed-pistons-to-rout-of-76ers",
+   "title": "NBA: Daniss Jenkins leads short-handed Pistons to rout of 76ers",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules PHILADELPHIA — Daniss Jenkins scored 20 points, John Collins added 18 and the Detroit Pistons routed the Philadelphia 76ers 110-93 in the NBA on Thursday night. Duncan Robinson contributed 15 points for…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T05:48:50.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345093957676-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012334/nba-shai-gilgeous-alexander-thunder-top-suns-in-matchup-of-slumping-teams/story/",
+   "title": "NBA: Shai Gilgeous-Alexander, Thunder top Suns in matchup of slumping teams",
+   "source": "GMA News",
+   "summary": "Shai Gilgeous-Alexander scored 25 points and grabbed nine rebounds, Ajay Mitchell added 25 points and the Oklahoma City Thunder pulled away in the second half for a 123-104 victory over the host Phoenix Suns on Thursday.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T05:48:05.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T001829Z_604172986_MT1USATODAY30562088_RTRMADP_3_NBA-OKLAHOMA-CITY-THUNDER-AT-PHOENIX-SUNS_2026_12_11_13_44_27.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/sports/ph-seeks-finals-berth-eyes-rematch-with-hong-kong-at-east-asia-cup/2488322",
+   "title": "PH seeks finals berth, eyes rematch with Hong Kong at East Asia Cup",
+   "source": "The Manila Times",
+   "summary": "MANILA, Philippines — THE Philippines squares off against Hong Kong on Saturday at the close of the preliminary round of the 15th East Asia Cup presented by the Philippine Sports Commission at the Rizal Memorial Baseball Stadium. The…",
+   "feed": "Manila Times Sports",
+   "published_at": "2026-12-11T05:46:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345660.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://sports.inquirer.net/710732/nba-josh-giddey-bulls-end-magics-4-game-win-streak",
+   "title": "NBA: Josh Giddey, Bulls end Magic’s 4-game win streak",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules ORLANDO, Florida — Josh Giddey had 18 points and eight rebounds, and his floater in the final minute helped the Chicago Bulls beat the Orlando Magic 106-101 in the NBA on Thursday night. Tre Jones added 17…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T05:44:19.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345097923624-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/sports/mojdeh-brothers-spearhead-18-strong-best-tankers-charge-at-2026-batang-pinoy/2488320",
+   "title": "Mojdeh brothers spearhead 18-strong BEST tankers charge at 2026 Batang Pinoy",
+   "source": "The Manila Times",
+   "summary": "MANILA, Philippines — Brothers Behrouz Mohammad \"Madi\" and Mikhail Jasper \"Mikee\" Mojdeh are set to lead the Behrouz Elite Swimming Team (BEST) as the squad launches an aggressive campaign at the 2026 Batang Pinoy National Championships in…",
+   "feed": "Manila Times Sports",
+   "published_at": "2026-12-11T05:43:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345659.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/money/companies/1012332/meralco-hikes-power-rate-by-p0-393-per-kwh-in-december-2026/story/",
+   "title": "Meralco hikes power rate by P0.393 per kWh in December 2026",
+   "source": "GMA News",
+   "summary": "Customers of the Manila Electric Company (Meralco) should expect higher electricity bills this month as the power distributor hiked its household rate due to higher generation costs.",
+   "feed": "GMA Money",
+   "published_at": "2026-12-11T05:40:57.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/01/meralco_2017_08_08_13_28_30_2026_01_07_12_45_00.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://thechronicle.com.ph/beyond-bank-accounts-eight-programs-help-filipinos-build-financial-resilience/",
+   "title": "Beyond bank accounts, eight programs help Filipinos build financial resilience",
+   "source": "The Chronicle PH",
+   "summary": "Bangko Sentral ng Pilipinas (BSP) Governor Eli M. Remolona, Jr. (seventh from left) joins the awardees of the Financial Health and Inclusion Excellence Awards at the BSP Head Office on 9 December 2026. Also in the photo are (from left)…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T05:40:19.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-99.png?resize=640%2C368&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://sports.inquirer.net/710728/nba-knicks-flip-the-script-to-beat-hornets-snap-5-game-slide",
+   "title": "NBA: Knicks flip the script to beat Hornets, snap 5-game slide",
+   "source": "Inquirer",
+   "summary": "CHARLOTTE, N.C.– Karl-Anthony Towns walked into the locker room at halftime of Thursday night’s NBA game against the Charlotte Hornets feeling an eerie sense of deja vu. The Hornets had made eight 3s and were outrebounding the Knicks 24-17.…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T05:39:50.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345105341536.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352331/japan-deploys-long-range-missiles-near-russia",
+   "title": "Japan deploys long-range missiles near Russia",
+   "source": "Inquirer",
+   "summary": "TOKYO, Japan – Japan deployed long-range missiles Friday on the northern island of Hokkaido near Russia, the defense ministry said, in a move likely to spark further tensions with Moscow. The deployment has long been planned as part of…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T05:37:49.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/04/Japan-overhauls-decades-old-weapons-export-rules-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.bulatlat.com/2026/12/11/up-professor-says-duterte-drug-war-killings-suggest-centralized-control/",
+   "title": "UP professor says Duterte drug war killings suggest centralized control",
+   "source": "Bulatlat",
+   "summary": "\"the violence could be turned off or on, like a faucet.”",
+   "feed": "Bulatlat",
+   "published_at": "2026-12-11T05:37:10.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://thechronicle.com.ph/meralcos-900-mw-power-auction-draws-low-bid-of-%e2%82%b14-76-per-kwh/",
+   "title": "Meralco’s 900-MW power auction draws low bid of ₱4.76 per kWh",
+   "source": "The Chronicle PH",
+   "summary": "Atimonan One Energy Inc. and Mariveles Power Gen Corp. submitted the two lowest bids to supply Manila Electric Co. (Meralco) with 900 megawatts (MW) of baseload power, putting them in line for 15-year contracts with deliveries scheduled to…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T05:33:21.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-98.png?resize=640%2C360&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://thechronicle.com.ph/ltfrb-house-panel-back-higher-motorcycle-taxi-caps-amid-holiday-rush/",
+   "title": "LTFRB, House panel back higher motorcycle taxi caps amid holiday rush",
+   "source": "The Chronicle PH",
+   "summary": "The Land Transportation Franchising and Regulatory Board (LTFRB) and members of the House Committee on Transportation backed a proposal to allow more motorcycle taxi riders on accredited platforms, citing the need to give commuters more…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T05:28:10.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-97.png?resize=480%2C315&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793119/cebu-archdiocese-welcomes-its-new-auxiliary-bishop",
+   "title": "Cebu Archdiocese welcomes its new auxiliary bishop",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — The Archdiocese of Cebu has welcomed Pope Leo XIV’s appointment of Msgr. Freddie “Nonoy” Billanes of the Archdiocese of Capiz as its new Auxiliary Bishop. In a statement released Dec. 10, Cebu Archbishop Alberto Uy…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T05:26:17.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Fr.-Freddie-Billanes-1024x576.png",
+   "section": "Regions"
+  },
+  {
+   "url": "https://mindanaodailynews.com/make-the-holidays-extra-fresh-and-fun-at-sm-city-zamboanga-and-feihes-fresh-holiday-fest/",
+   "title": "Make the Holidays Extra Fresh and Fun at SM City Zamboanga and FEIHE’s Fresh Holiday Fest!",
+   "source": "Mindanao Daily News",
+   "summary": "Zamboanga City, December 10, 2026 – Looking for a fun way to spend the holidays with the family? Get ready for a day of exciting activities, games, and delightful surprises as SM City Zamboanga brings you Fresh Holiday Fest: A Family Day…",
+   "feed": "Mindanao Daily News",
+   "published_at": "2026-12-11T05:24:49.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://thechronicle.com.ph/meralco-speeds-up-refund-as-december-bill-increase-narrows-to-about-%e2%82%b18/",
+   "title": "Meralco speeds up refund as December bill increase narrows to about ₱8",
+   "source": "The Chronicle PH",
+   "summary": "Meralco is accelerating a regulator-ordered refund this December, helping limit the increase in a typical 200-kilowatt-hour household’s electricity bill to about ₱8 despite a sharp rise in power supply costs. The overall residential rate…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T05:24:09.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-96.png?resize=640%2C427&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352328/colombian-president-says-20-killed-in-bombing-of-armed-group-camp",
+   "title": "Colombian president says 20 killed in bombing of armed group camp",
+   "source": "Inquirer",
+   "summary": "Colombian president says 20 killed in bombing of armed group camp BOGOTÁ, Colombia – Colombian President Abelardo de la Espriella said on Thursday that 20 FARC dissidents who were working with the country’s largest drug cartel, Gulf Clan,…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T05:23:45.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/11/Hegseth-makes-surprise-stop-in-Venezuela-en-route-to-Colombia-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+   "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+   "source": "Al Jazeera",
+   "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi's alleged transnational crimes.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T05:20:11.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/world/americas-emea/sword-napoleon-carried-into-battle-on-his-path-to-emperor-sells-for-34m-in-paris/2488317",
+   "title": "Sword Napoleon carried into battle on his path to emperor sells for $3.4M in Paris",
+   "source": "The Manila Times",
+   "summary": "PARIS — A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction in Paris on Thursday, Sotheby's said. The price of 3.155 million euros, including fees, was about a third less than the…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-11T05:20:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345649.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/world/americas-emea/new-york-city-attorneys-move-to-delay-trial-of-youth-arrested-in-subway-violence-that-led-to-death/2488315",
+   "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death",
+   "source": "The Manila Times",
+   "summary": "NEW YORK — City attorneys pressed Thursday for more time to gather evidence before they start a trial for a teenage girl arrested in connection with the violence aboard a New York City subway train that led to the death of Chinese immigrant…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-11T05:18:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345643.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://bworldonline.com/banking-finance/2026/12/11/800316/banko-extends-system-maintenance-until-dec-14/",
+   "title": "BanKo extends system maintenance until Dec. 14",
+   "source": "BusinessWorld",
+   "summary": "BANK of the Philippine Islands (BPI) subsidiary BPI Direct BanKo, Inc., A Savings Bank (BanKo) has extended its…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T05:16:59.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/12/BanKo-300x200.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/world/americas-emea/el-nino-remains-dangerous-but-meteorologists-are-split-on-whether-its-strongest-on-record/2488314",
+   "title": "El Niño remains dangerous but meteorologists are split on whether it's strongest on record",
+   "source": "The Manila Times",
+   "summary": "COLLEGE PARK, Maryland — The super strong El Ni&ntilde;o that's already wreaking havoc all over the world — including pummeling California with heavy rains — got a bit weirder in November. It intensified almost beyond belief in one area of…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-11T05:14:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345641.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793098/poll-lawyer-sara-duterte-should-resign-before-impeachment-verdict",
+   "title": "Election lawyer: Who should VP submit resignation to before verdict?",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — Poll lawyer Romulo Macalintal on Thursday asked who should Vice President Sara Duterte submit her resignation to if she decides to step down before the judgment. This questioned followed calls for the vice president to…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T05:11:50.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Screenshot-2025-10-06-at-6.40.02-PM-1200x740-1-1024x631.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/philippines/video-recap-vincent-go-witness-rodrigo-duterte-icc-trial-december-10-2026/",
+   "title": "Rappler Recap: Photojournalist Vincent Go says Duterte’s drug war was systematic",
+   "source": "Rappler",
+   "summary": "Rappler’s Jairo Bolledo recaps the highlights of Vincent Go’s testimony at the International Criminal Court",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T05:11:15.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+   "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+   "source": "Al Jazeera",
+   "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T05:11:05.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+   "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+   "source": "Al Jazeera",
+   "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T05:04:56.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
+   "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+   "source": "Al Jazeera",
+   "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T05:04:08.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://businessweekmindanao.com/pag-ibig-multi-purpose-loan-benefits-over-3-million-members-in-eleven-months-loan-releases-reach-%e2%82%b189-68-billion-as-raffle-draws-are-set-to-reward-borrowers/",
+   "title": "Pag-IBIG Multi-Purpose Loan benefits over 3 million members in eleven months, loan releases reach ₱89.68 billion as raffle draws are set to reward borrowers",
+   "source": "BusinessWeek Mindanao",
+   "summary": "More than 3 million members benefited from the Pag-IBIG Fund Multi-Purpose Loan (MPL) from January to November 2026, with loan releases reaching ₱89.68 billion, as qualified borrowers stand to win cash prizes in upcoming raffle draws in…",
+   "feed": "BusinessWeek Mindanao",
+   "published_at": "2026-12-11T05:04:05.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+   "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+   "source": "Al Jazeera",
+   "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T05:02:53.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://thechronicle.com.ph/icc-witness-cites-inconsistencies-in-police-nanlaban-claims/",
+   "title": "ICC witness cites inconsistencies in police ‘nanlaban’ claims",
+   "source": "The Chronicle PH",
+   "summary": "(Screengrab from ICC YouTube) Photojournalist Vincent Go testified before the International Criminal Court (ICC) that he observed inconsistencies in police accounts of alleged armed encounters during the anti-drug campaign of former…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T05:01:48.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/images-2026-12-11T130030.555.jpg?resize=594%2C336&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2355971/recto-inaugurates-school-of-the-future-in-camsur",
+   "title": "Recto inaugurates ‘School of the Future’ in CamSur",
+   "source": "Inquirer",
+   "summary": "PILI, Camarines Sur – Camarines Sur’s youth can now train in artificial intelligence, game development, coding, and other digital skills through a newly inaugurated P148-million school. Executive Secretary Ralph Recto and Gov. Luis Raymund…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T05:01:34.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/School-of-the-Future-recto-CamSur-11December2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://bworldonline.com/spotlight/2026/12/11/800315/from-breakfast-to-dinner-enjoy-garden-side-dining-at-sm-nuvali/",
+   "title": "From breakfast to dinner: Enjoy garden-side dining at SM Nuvali",
+   "source": "BusinessWorld",
+   "summary": "At SM Nuvali, a good day in the South is punctuated by dining experiences that feed all the…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-11T05:00:08.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/12/1-Cover-OL-300x158.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://ptvnews.ph/ph-vietnam-beef-up-defense-ties-with-deal-on-logistics-support/",
+   "title": "PH, Vietnam beef up defense ties with deal on logistics support",
+   "source": "PTV News",
+   "summary": "By Priam Nepomuceno | Philippine News Agency The security partnership between the Philippines and Vietnam got a boost following the signing of a Memorandum of Understanding (MOU) on Mutual Logistics Support during the meeting among defense…",
+   "feed": "PTV News",
+   "published_at": "2026-12-11T05:00:08.000Z",
+   "image": "https://ptvnews.ph/wp-content/uploads/2026/12/939759798_1485724210415162_5025645736803452913_n-1024x683.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.rappler.com/voices/newsletters/trend-intel-spotify-audio-twin/",
+   "title": "Trend Intel: Have you found your Spotify Audio Twin yet?",
+   "source": "Rappler",
+   "summary": "Why are users looking for their music taste match on the other side of the world?",
+   "feed": "Rappler",
+   "published_at": "2026-12-11T05:00:00.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/12/inline-02-1.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+   "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+   "source": "Al Jazeera",
+   "summary": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T04:59:58.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://thechronicle.com.ph/icc-judge-korner-urges-accurate-time-estimates-in-duterte-trial/",
+   "title": "ICC judge Korner urges accurate time estimates in Duterte trial",
+   "source": "The Chronicle PH",
+   "summary": "(Screengrab from ICC YouTube) International Criminal Court (ICC) Trial Chamber III Presiding Judge Joanna Korner called on both the prosecution and defense to provide more accurate time estimates for the examination and cross-examination of…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T04:57:13.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/images-2026-12-11T125551.020.jpg?resize=640%2C374&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/senador-hinimok-ang-lahat-na-umusad-na-sa-iba-pang-mga-isyu-sa-bansa-pagkatapos-ng-inaasahang-botohan-sa-impeachment-case-ni-vp-sara-duterte/",
+   "title": "Senador, hinimok ang lahat na umusad na sa iba pang mga isyu sa bansa pagkatapos ng inaasahang botohan sa impeachment case ni VP Sara Duterte",
+   "source": "RMN Networks",
+   "summary": "Hinimok ni Senator Chiz Escudero ang buong gobyerno at ang bansa na tuluyang umusad pagkatapos ng inaasahang botohan sa impeachment trial ni Vice President Sara Duterte. Ayon kay Escudero, anuman ang resulta o sinuman ang paboran sa…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T04:56:22.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/maayos-na-kondisyon-ng-mga-empleyado-sa-mga-gawaan-ng-paputok-pinatitiyak-ng-dole/",
+   "title": "Maayos na kondisyon ng mga empleyado sa mga gawaan ng paputok, pinatitiyak ng DOLE",
+   "source": "RMN Networks",
+   "summary": "Pinatitiyak ng Department of Labor and Employment (DOLE) sa mga negosyong gumagawa ng paputok na tiyaking maayos ang kondisyon ng kanilang mga empleyado. Sa harap ito ng inaasahang pagdami ng produksiyon ng mga legal na fireworks at iba…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T04:54:16.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/11/world/americas-emea/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-on-kingdom-escalate/2488306",
+   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
+   "source": "The Manila Times",
+   "summary": "WASHINGTON — Saudi Crown Prince Mohammed bin Salman will skip next week's Group of 20 summit in Florida as Houthi attacks on the kingdom have escalated, a senior Saudi government official said Thursday. The official, who was not authorized…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-11T04:54:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345621.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012330/nba-scottie-barnes-27-points-11-assists-power-raptors-past-bucks/story/",
+   "title": "NBA: Scottie Barnes' 27 points, 11 assists power Raptors past Bucks",
+   "source": "GMA News",
+   "summary": "Scottie Barnes scored 27 points and dished 11 assists while leading the visiting Toronto Raptors to a 130-119 victory over the Milwaukee Bucks on Thursday night.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T04:53:52.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T024549Z_1636271412_MT1USATODAY30562769_RTRMADP_3_NBA-TORONTO-RAPTORS-AT-MILWAUKEE-BUCKS_2026_12_11_12_50_44.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://rmn.ph/isang-mambabatas-may-hamon-sa-senator-judges-kaugnay-ng-nalalapit-na-botohan-sa-impeachment-trial-ni-vp-sara-duterte/",
+   "title": "Isang mambabatas, may hamon sa senator-judges kaugnay ng nalalapit na botohan sa impeachment trial ni VP Sara Duterte",
+   "source": "RMN Networks",
+   "summary": "Hinamon ni Akbayan Party-list Representative Percy Cendaña ang mga senator-judges na ibatay sa bigat at kredibilidad ng mga ebidensyang iniharap ng prosekusyon at depensa ang kanilang magiging boto sa impeachment trial ni Vice President…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T04:52:02.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/cidg-humirit-ng-hdo-sa-mga-person-of-interest-sa-pagkamatay-ng-up-student-na-si-basti-roque/",
+   "title": "CIDG, humirit ng HDO sa mga person of interest sa pagkamatay ng UP student na si Basti Roque",
+   "source": "RMN Networks",
+   "summary": "Hiniling ngayon ng Criminal Investigation and Detection Group o CIDG sa Department of Justice (DOJ) na maglabas ng Preliminary Hold Departure Order o PHDO laban sa mga itinuturing na persons of interest sa umano’y hazing death ng University…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-11T04:50:07.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356038/345-passengers-evacuated-from-grounded-vessel-off-leyte-reef",
+   "title": "345 passengers evacuated from grounded vessel off Leyte reef",
+   "source": "Inquirer",
+   "summary": "TACLOBAN CITY—Coast Guard personnel assisted 345 passengers in evacuating from a vessel that ran aground off Dawahon Reef in Bato, Leyte, on Friday as authorities monitored the ship for possible oil leaks. The Philippine Coast Guard (PCG)…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T04:49:20.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/11519.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012329/nba-cooper-flagg-leads-mavericks-rout-of-trail-blazers/story/",
+   "title": "NBA: Cooper Flagg leads Mavericks' rout of Trail Blazers",
+   "source": "GMA News",
+   "summary": "Cooper Flagg recorded 25 points, 10 assists, eight rebounds and three steals to help the Dallas Mavericks roll to a 129-95 victory over the visiting Portland Trail Blazers on Thursday night.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T04:47:02.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T020200Z_1412395031_MT1USATODAY30562648_RTRMADP_3_NBA-PORTLAND-TRAIL-BLAZERS-AT-DALLAS-MAVERICKS_2026_12_11_12_46_01.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://businessweekmindanao.com/cine-de-oro-film-festival-5-feature/",
+   "title": "Cine de Oro Film Festival 5 Feature",
+   "source": "BusinessWeek Mindanao",
+   "summary": "Kagay-anon Student’s Film Flags Risks to Journalists in pursuit of the Truth By Mike Baños James Murillo Elaco’s “The Last Issue” tells the powerful story of a fearless college journalist who risks everything to expose missing student…",
+   "feed": "BusinessWeek Mindanao",
+   "published_at": "2026-12-11T04:45:26.000Z",
+   "image": "https://businessweekmindanao.com/wp-content/uploads/2026/12/The-Last-Issue-1024x1024.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://thechronicle.com.ph/sotto-seeks-show-cause-order-vs-tiquia-over-senate-bribery-claims/",
+   "title": "Sotto seeks show cause order vs Tiquia over Senate bribery claims",
+   "source": "The Chronicle PH",
+   "summary": "(Screengrab from Senate) MANILA – Senate President Pro Tempore Vicente “Tito” Sotto III called for the issuance of a show cause order against political analyst Malou Tiquia over her allegation that senators were offered between Php 2…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T04:45:23.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/images-2026-12-11T124321.433.jpg?resize=638%2C480&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/money/economy/1012328/dole-central-luzon-minimum-wage-earners-get-p45-daily-increase/story/",
+   "title": "DOLE: Central Luzon minimum wage earners get P45 daily increase",
+   "source": "GMA News",
+   "summary": "The Department of Labor and Employment (DOLE) has announced a daily increase of P45 for minimum wage earners in Central Luzon, as well as a monthly increase of P1,000 for house helpers or kasambahays.",
+   "feed": "GMA Money",
+   "published_at": "2026-12-11T04:45:15.000Z",
+   "image": "https://images.gmanews.tv/webpics/2020/12/dole_building_2020_12_03_21_41_57.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://sports.inquirer.net/710725/nba-youngs-key-shot-20-blocks-lead-wizards-past-pacers",
+   "title": "NBA: Young’s key shot, 20 blocks lead Wizards past Pacers",
+   "source": "Inquirer",
+   "summary": "READ: NBA Scores, News, Schedules WASHINGTON— Trae Young had 26 points and 12 assists, and his floater with 9.1 seconds remaining lifted the Washington Wizards to a 106-105 victory over the Indiana Pacers in the NBA on Thursday night.…",
+   "feed": "Inquirer Sports",
+   "published_at": "2026-12-11T04:41:16.000Z",
+   "image": "https://sports.inquirer.net/files/2026/12/AP26345100151275-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://thechronicle.com.ph/dof-jica-sign-100-billion-yen-financing-deals-to-strengthen-philippine-healthcare-economic-resilience/",
+   "title": "DOF, JICA sign 100-billion-yen financing deals to strengthen Philippine healthcare, economic resilience",
+   "source": "The Chronicle PH",
+   "summary": "(Photo from DOF) MANILA – The Department of Finance (DOF) and the Japan International Cooperation Agency (JICA) signed financing agreements worth 100 billion Japanese yen to strengthen the Philippines’ healthcare system, enhance economic…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-11T04:39:17.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/CBwaKk8GQeIVjok9V17jmigh4bPrusom525St7JC-1.webp?resize=640%2C401&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012326/senate-retains-p111-b-unprogrammed-funds-in-2027-budget/story/",
+   "title": "Senate retains P111-B unprogrammed funds in 2027 budget",
+   "source": "GMA News",
+   "summary": "The Senate has retained P111.7 billion in unprogrammed appropriations under the proposed P7.2-trillion national budget for fiscal year 2027.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-11T04:36:01.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/05/24_Oras_teleconferencing_in_Senate_5-27-2026_2026_05_27_21_47_02.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2356027/mavulis-wall-of-marker-unveiled-at-naval-detachment-in-batanes",
+   "title": "‘Mavulis Wall of Marker’ unveiled at naval detachment in Batanes",
+   "source": "Inquirer",
+   "summary": "TUGUEGARAO CITY – The military on Thursday unveiled the “Mavulis Wall of Marker” at the Naval Detachment on Mavulis Island in Itbayat, Batanes, as part of the Armed Forces of the Philippines’ 91st pre-anniversary activities. The move also…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-11T04:33:41.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/1000035079.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/793072/nba-knicks-snap-losing-streak-with-114-103-win-at-hornets",
+   "title": "NBA: Knicks snap losing streak with 114-103 win at Hornets",
+   "source": "Cebu Daily News",
+   "summary": "LOS ANGELES, United States — The New York Knicks rallied late to snap their five-game losing streak with a 114-103 win over the Charlotte Hornets on Thursday, Karl-Anthony Towns leading the NBA reigning champions’ fightback with 33 points.…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-11T04:33:30.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/AFP__20261211__2309289972__v1__HighRes__NewYorkKnicksVCharlotteHornets-1-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/11/2576135/diesel-kerosene-prices-may-drop-p390-next-week",
+   "title": "Diesel, kerosene prices may drop by P3.90 next week",
+   "source": "Philstar",
+   "summary": "Diesel and kerosene prices may drop by around P3.90 per liter next week, while gasoline could see a slight increase.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-11T04:33:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012325/nba-heat-mark-giannis-antetokounmpo-s-return-by-blowing-out-cavaliers/story/",
+   "title": "NBA: Heat mark Giannis Antetokounmpo's return by blowing out Cavaliers",
+   "source": "GMA News",
+   "summary": "Giannis Antetokounmpo returned from a one-game injury absence to score a game-high 21 points and dish out seven assists, leading the Miami Heat to a wire-to-wire 139-89 romp over the visiting Cleveland Cavaliers on Thursday.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T04:30:53.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T021527Z_678887964_MT1USATODAY30562035_RTRMADP_3_NBA-CLEVELAND-CAVALIERS-AT-MIAMI-HEAT_2026_12_11_12_30_11.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1012323/nba-julius-randle-scores-32-as-nets-outlast-pelicans-in-ot/story/",
+   "title": "NBA: Julius Randle scores 32 as Nets outlast Pelicans in OT",
+   "source": "GMA News",
+   "summary": "Julius Randle scored 32 points, including a pair of clutch baskets late in overtime, as the Brooklyn Nets outlasted the New Orleans Pelicans for a 121-116 victory Thursday night in New York.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-11T04:27:00.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-11T011334Z_678539133_MT1USATODAY30560927_RTRMADP_3_NBA-NEW-ORLEANS-PELICANS-AT-BROOKLYN-NETS_2026_12_11_12_26_19.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+   "title": "Will the US government shut down? Here’s what to know",
+   "source": "Al Jazeera",
+   "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T04:26:04.000Z",
+   "image": null,
+   "section": "World"
+  },
   {
    "url": "https://radyopilipinas.ph/2026/12/11/pagpapatayo-ng-mga-bagong-pasilidad-para-sa-pagpapalakas-ng-industriya-ng-tela-sa-pilipinas-plano-ng-dost-ptri-at-uplb/",
    "title": "Pagpapatayo ng mga bagong pasilidad para sa pagpapalakas ng industriya ng tela sa Pilipinas, plano ng DOST-PTRI at UPLB",
@@ -43,6 +1253,26 @@
    "section": "Sports"
   },
   {
+   "url": "https://www.philstar.com/headlines/2026/12/11/2576130/will-p975-b-deleted-dpwh-projects-return-watchdog-warns-bicam-fight",
+   "title": "Will P97.5-B in deleted DPWH projects return? Watchdog warns of bicam fight",
+   "source": "Philstar",
+   "summary": "The P97.5 billion worth of DPWH projects removed by the Senate could become a major sticking point in negotiations over the proposed 2027 national budget.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-11T04:21:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+   "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "source": "Al Jazeera",
+   "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T04:18:58.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
    "source": "BBC News",
@@ -61,6 +1291,16 @@
    "published_at": "2026-12-11T04:17:22.000Z",
    "image": null,
    "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+   "title": "US House votes again to end war on Iran, with support of four Republicans",
+   "source": "Al Jazeera",
+   "summary": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-11T04:16:11.000Z",
+   "image": null,
+   "section": "World"
   },
   {
    "url": "https://www.gmanetwork.com/news/sports/basketball/1012320/nba-trae-young-helps-wizards-outlast-pacers-by-one/story/",
@@ -121,6 +1361,16 @@
    "published_at": "2026-12-11T04:02:00.000Z",
    "image": "https://images.gmanews.tv/webpics/2016/03/ust_2016_03_15_15_09_04.jpg",
    "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/11/2576138/natakot-yun-pacquiao-reiterates-blame-mayweather-rematch-postponement",
+   "title": "‘Natakot ‘yun’: Pacquiao reiterates blame on Mayweather for rematch postponement",
+   "source": "Philstar",
+   "summary": "“Natakot &#39;yun e.”",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-11T04:02:00.000Z",
+   "image": null,
+   "section": "Sports"
   },
   {
    "url": "https://ptvnews.ph/malacanang-respects-sc-ruling-on-sara-impeachment-voting-threshold/",
@@ -251,6 +1501,16 @@
    "published_at": "2026-12-11T03:44:56.000Z",
    "image": "https://newsinfo.inquirer.net/files/2026/09/1301935.jpeg",
    "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/352318/raquel-fortun-pathologist-examining-drug-war-victims-bodies-receives-dutch-human-rights-award",
+   "title": "Pathologist examining drug war victims receives Dutch Human Rights Award",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Dr. Raquel Fortun, the country’s leading forensic pathologist who has spent years examining the bodies of drug war victims, received an international human rights award from the Dutch government. Fortun obtained the…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-11T03:38:19.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/image-12.png",
+   "section": "World"
   },
   {
    "url": "https://radyopilipinas.ph/2026/12/11/voting-threshold-ruling-pabor-sa-parehong-panig-luistro/",
@@ -32131,146 +33391,6 @@
    "published_at": "2026-12-04T07:35:43.000Z",
    "image": "https://businessweekmindanao.com/wp-content/uploads/2026/12/935666468_1673208204188035_1941699919086630003_n-1024x768.jpg",
    "section": "Business"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/money/economy/1011669/customs-collects-p84-8b-revenue-in-november-2026-up-13-3/story/",
-   "title": "Customs collects P84.8B revenue in November 2026, up 13.3%",
-   "source": "GMA News",
-   "summary": "The Bureau of Customs (BOC) saw its collections grow by double digits in November 2026.",
-   "feed": "GMA Money",
-   "published_at": "2026-12-04T07:10:16.000Z",
-   "image": "https://images.gmanews.tv/webpics/2025/08/Bureau_of_Customs_thumbnail_2025_08_27_21_27_01.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://ptvnews.ph/shfc-awards-record-5-8k-land-titles-in-2026/",
-   "title": "SHFC awards record 5.8K land titles in 2026",
-   "source": "PTV News",
-   "summary": "By Ma. Teresa Montemayor | Philippine News Agency The Social Housing Finance Corporation (SHFC) on Thursday said it has awarded 5,823 land titles from Jan. 1 to Dec. 3, mostly to urban poor families nationwide, surpassing the 3,186 titles…",
-   "feed": "PTV News",
-   "published_at": "2026-12-04T07:00:36.000Z",
-   "image": "https://ptvnews.ph/wp-content/uploads/2026/12/849250216_1003180619455967_1503677301130373690_n-1024x769.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
-   "title": "Starlink says it has cleared security requirements for India launch",
-   "source": "BBC News",
-   "summary": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
-   "feed": "BBC Asia",
-   "published_at": "2026-12-04T06:38:31.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dfb/live/a1096580-ef91-11f1-8334-f50350eb67fe.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://newsline.ph/ressa-dutertes-rule-relied-on-fear-violence-and-online-propaganda/",
-   "title": "Ressa: Duterte’s rule relied on fear, violence and online propaganda",
-   "source": "NewsLine Philippines",
-   "summary": "MANILA (December 4) — When a country’s leader repeatedly speaks of killing people, the question is whether the words are empty threats or signals that violence is an acceptable way to govern. For Nobel Peace Prize laureate and journalist…",
-   "feed": "NewsLine Philippines",
-   "published_at": "2026-12-04T06:16:45.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://newsline.ph/mindanao-port-expansion-to-accommodate-bigger-ships-boost-northern-mindanao-trade/",
-   "title": "Mindanao port expansion to accommodate bigger ships, boost Northern Mindanao trade",
-   "source": "NewsLine Philippines",
-   "summary": "CAGAYAN DE ORO CITY (December 4) — Northern Mindanao’s growing trade is pushing the region’s main international container gateway to expand its capacity, with bigger ships, additional cranes and expanded cargo facilities expected to…",
-   "feed": "NewsLine Philippines",
-   "published_at": "2026-12-04T06:15:11.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://newsline.ph/dole-clarifies-holiday-pay-rules-for-five-december-non-working-days/",
-   "title": "DOLE clarifies holiday pay rules for five December non-working days",
-   "source": "NewsLine Philippines",
-   "summary": "MANILA (December 4) — Workers reporting for duty during the Christmas and New Year holidays are entitled to additional pay, but the amount depends on whether the day is a regular holiday or a special non-working day, the Department of Labor…",
-   "feed": "NewsLine Philippines",
-   "published_at": "2026-12-04T06:13:48.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://newsline.ph/agusan-del-sur-households-brace-for-higher-electricity-bills-as-rates-jump-p2-06-per-kwh/",
-   "title": "Agusan del Sur households brace for higher electricity bills as rates jump P2.06 per kWh",
-   "source": "NewsLine Philippines",
-   "summary": "SAN FRANCISCO, Agusan del Sur (December 4) — Households in Agusan del Sur will have to stretch their budgets further this month as electricity rates in the province climbed by P2.06 per kilowatt-hour (kWh), adding to the financial pressure…",
-   "feed": "NewsLine Philippines",
-   "published_at": "2026-12-04T06:10:28.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://ptvnews.ph/us-commits-126-m-inks-5-year-economic-cooperation-deal-with-ph/",
-   "title": "US commits $126-M, inks 5-year economic cooperation deal with PH",
-   "source": "PTV News",
-   "summary": "By Joyce Ann Rocamora | Philippine News Agency The United States and the Philippines have signed a landmark economic agreement, with Washington D.C., committing more than US$126 million in initial funding for infrastructure projects,…",
-   "feed": "PTV News",
-   "published_at": "2026-12-04T06:00:04.000Z",
-   "image": "https://ptvnews.ph/wp-content/uploads/2026/12/viber_image_2026-12-04_11-27-51-390-1024x619.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/technology/nvidia-tim-teter-china-companies-gave-us-government-feedback-chip-sales/",
-   "title": "Nvidia lawyer says Chinese tech giants gave US gov’t feedback on planned chip sale guardrails",
-   "source": "Rappler",
-   "summary": "A US congressional committee says China's Alibaba and ByteDance gave feedback to the Trump administration on the conditions Washington planned to impose on sales of Nvidia AI chips",
-   "feed": "Rappler World",
-   "published_at": "2026-12-04T05:21:56.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://ptvnews.ph/ombudsman-to-file-plunder-raps-vs-legarda-2-others/",
-   "title": "Ombudsman to file plunder raps vs. Legarda, 2 others",
-   "source": "PTV News",
-   "summary": "By Benjamin Pulta | Philippine News Agency The Office of the Ombudsman on Thursday said it will file plunder and graft charges before the Sandiganbayan against Senator Loren Legarda, her son, Batangas Rep. Leandro Leviste, and former Energy…",
-   "feed": "PTV News",
-   "published_at": "2026-12-04T05:20:57.000Z",
-   "image": "https://ptvnews.ph/wp-content/uploads/2026/12/470221634_619534140471136_4752137110798668575_n-1024x681.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/top-stories/2026/12/vp-sara-the-impeachment-trial-is-the-proper-forum-to-answer-saln-questions/",
-   "title": "VP Sara: The impeachment trial is the proper forum to answer SALN questions",
-   "source": "MindaNews",
-   "summary": "DAVAO CITY (MindaNews / 4 December 2026) – Vice President Sara Duterte on Friday said the Senate impeachment court is the proper forum for her to answer questions relating to her Statement of Assets, Liabilities and Net Worth (SALN) despite…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-04T05:14:12.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-10.16.10-AM-1124x628.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.bulatlat.com/2026/12/04/coca-cola-workers-launch-strike-after-cba-deadlock/",
-   "title": "Coca-Cola workers launch strike after CBA deadlock",
-   "source": "Bulatlat",
-   "summary": "“Why are violence, threats, and coercion the answers to their calls?\"",
-   "feed": "Bulatlat",
-   "published_at": "2026-12-04T05:03:49.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/",
-   "title": "Prabowo Says That China and Indonesia Have ‘Overlapping Claims’ in South China Sea",
-   "source": "The Diplomat",
-   "summary": "The Indonesian president's comments appear to mark a shift in Jakarta's policy toward the maritime disputes.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-04T04:52:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2021/09/thediplomat_2021-09-23-4.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/ai-enabled-fraud-and-how-to-prevent-it/",
-   "title": "AI-Enabled Fraud and How to Prevent it",
-   "source": "The Diplomat",
-   "summary": "A conversation with Bence Jendruszák about how to combat fraud in Southeast Asia and beyond.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-04T04:39:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-04-134843.jpg",
-   "section": "World"
   }
  ]
 }
