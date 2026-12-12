@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-11",
+  "type": "shooting",
+  "province": "Maguindanao del Sur",
+  "municipality": "Shariff Aguak",
+  "barangay": "Timbangan",
+  "title": "Ambulance caught in gunfire on an Army detachment in Timbangan, Shariff Aguak; 4 on board hurt",
+  "summary": "At about 10 p.m. on Friday, 11 December 2026, unidentified gunmen fired on the roadside detachment of the Army's 90th Infantry Battalion in Barangay Timbangan, Shariff Aguak, Maguindanao del Sur, as an ambulance on its way to pick up a patient passed on the national highway. All 4 people riding in it were hurt, 1 critically; the driver was unhurt. The provincial police director, Col. John Michael Mangahis, said investigators were looking into whether the ambulance was targeted and had identified persons of interest. No group has claimed the attack; the village is a known area of operation of the Bangsamoro Islamic Armed Forces and Dawlah Islamiya.",
+  "deaths": 0,
+  "injured": 4,
+  "missing": 0,
+  "vehicles": ["ambulance"],
+  "sources": [
+   {
+    "date": "2026-12-12",
+    "outlet": "Inquirer",
+    "title": "4 injured as gunmen harass Army base in Maguindanao del Sur",
+    "url": "https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur"
+   },
+   {
+    "date": "2026-12-12",
+    "outlet": "DXMS Radyo Bida",
+    "title": "WATCH: Army detachment sa Shariff Aguak, pinaputukan kagabi, ambulansyang dumaan lang, nadamay; apat na sakay, sugatan",
+    "url": "https://www.facebook.com/reel/40558215147158332/"
+   },
+   {
+    "date": "2026-12-12",
+    "outlet": "DXMS Radyo Bida",
+    "title": "WATCH: Panayam ngayong umaga kay Maguindanao del Sur Police Provincial Director, Col. Michael John Mangahis, kaugnay sa insidente ng pamamaril sa bayan ng Shariff Aguak kung saan tinamaan ang isang ambulansya.",
+    "url": "https://www.facebook.com/reel/1165874725916879/"
+   }
+  ]
+ }
+]
