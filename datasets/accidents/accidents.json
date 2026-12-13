@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-12",
+ "generatedAt": "2026-12-13",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
  "sources": {
@@ -15,7 +15,7 @@
    "type": "shooting",
    "kind": "Shooting",
    "title": "Ambulance caught in gunfire on an Army detachment in Timbangan, Shariff Aguak; 4 on board hurt",
-   "summary": "At about 10 p.m. on Friday, 11 December 2026, unidentified gunmen fired on the roadside detachment of the Army's 90th Infantry Battalion in Barangay Timbangan, Shariff Aguak, Maguindanao del Sur, as an ambulance on its way to pick up a patient passed on the national highway. The 4 people in it, Theng Agak Kalon, Jamil Agak, Datu Ali Agak and Yasser Mobpon, all of Mamasapano, were hurt, 1 critically; The Chronicle names Kalon as the driver, while Inquirer said the driver was unhurt. No soldiers were hurt. The provincial police director, Col. John Michael Mangahis, said police and Army investigators had identified persons of interest and were looking into whether the ambulance was targeted. No group has claimed the attack; the village is a known area of operation of the Bangsamoro Islamic Armed Forces and Dawlah Islamiya.",
+   "summary": "At about 10 p.m. on Friday, 11 December 2026, unidentified gunmen fired on the roadside detachment of the Army's 90th Infantry Battalion in Barangay Timbangan, Shariff Aguak, Maguindanao del Sur, as a Mamasapano municipal ambulance on its way to pick up a patient passed on the national highway. The 4 people in it, the driver, Theng Agak Kalon, and Jamil Agak, Datu Ali Agak and Yasser Mobpon, all of Mamasapano, were hurt, 1 critically, and were taken to a government hospital in Shariff Aguak. No soldiers were hurt. The provincial police director, Col. John Michael Mangahis, said police and Army investigators had identified persons of interest and were looking into whether the ambulance was targeted. On Sunday, 13 December, the Army's 6th Infantry Division condemned the attack; its commander, Maj. Gen. Edgar Catu, said the Army and police were working to identify, find and charge the gunmen. No group has claimed the attack; the village is a known area of operation of the Bangsamoro Islamic Armed Forces and Dawlah Islamiya.",
    "province": "Maguindanao del Sur",
    "municipality": "Shariff Aguak",
    "barangay": "Timbangan",
@@ -64,6 +64,18 @@
      "url": "https://www.philstar.com/nation/2026/12/12/2576393/4-emergency-responders-hurt-maguindanao-del-sur-gun-attack",
      "title": "4 emergency responders hurt in Maguindanao del Sur gun attack",
      "date": "2026-12-12"
+    },
+    {
+     "date": "2026-12-13",
+     "outlet": "Inquirer",
+     "title": "Military condemns attack on ambulance, army camp in Maguindanao del Sur",
+     "url": "https://newsinfo.inquirer.net/2356875/military-condemns-attack-on-ambulance-army-camp-in-maguindanao-del-sur"
+    },
+    {
+     "date": "2026-12-13",
+     "outlet": "Philippine News",
+     "title": "Army Condemns Attack On Mamasapano Ambulance, 90IB Detachment That Wounded 4 Responders In Shariff Aguak",
+     "url": "https://philnews.ph/2026/12/13/army-condemns-attack-on-mamasapano-ambulance-90ib-detachment-that-wou"
     }
    ],
    "id": "2026-12-11-shariff-aguak-shooting"
@@ -242,6 +254,12 @@
      "outlet": "The Chronicle PH",
      "title": "Two teenagers wounded in Maguindanao del Sur shootings; two suspects arrested",
      "url": "https://thechronicle.com.ph/two-teenagers-wounded-in-maguindanao-del-sur-shootings-two-suspects-arrested/"
+    },
+    {
+     "date": "2026-12-13",
+     "outlet": "ABS-CBN",
+     "title": "2 minors wounded in Maguindanao shootings; 1 suspect killed, 2 arrested",
+     "url": "https://www.abs-cbn.com/news/regions/2026/12/13/2-minors-wounded-in-maguindanao-shootings-1-suspect-killed-2-arrested-1022"
     }
    ],
    "id": "2026-12-07-buluan-shooting"
@@ -286,6 +304,12 @@
      "outlet": "The Chronicle PH",
      "title": "Two teenagers wounded in Maguindanao del Sur shootings; two suspects arrested",
      "url": "https://thechronicle.com.ph/two-teenagers-wounded-in-maguindanao-del-sur-shootings-two-suspects-arrested/"
+    },
+    {
+     "date": "2026-12-13",
+     "outlet": "ABS-CBN",
+     "title": "2 minors wounded in Maguindanao shootings; 1 suspect killed, 2 arrested",
+     "url": "https://www.abs-cbn.com/news/regions/2026/12/13/2-minors-wounded-in-maguindanao-shootings-1-suspect-killed-2-arrested-1022"
     }
    ],
    "id": "2026-12-07-datu-paglas-shooting"
