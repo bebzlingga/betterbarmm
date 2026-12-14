@@ -1,0 +1,55 @@
+# Once a day: re-read Parliament's listings of bills and resolutions, and each
+# measure's own page for its authors, status and stage history, and commit
+# datasets/bills to main. That is what the legislation workspace's Latest
+# updates show. No AI, no database and no secrets: plain Python, the same script
+# run at a desk.
+#
+# Left to a desk: a member whose name Parliament respells drops their credits
+# until an alias is added to NAME_ALIASES in apps/legislation/app/_lib/members-data.ts.
+
+name: Fetch legislation
+
+on:
+  schedule:
+    # 8:47pm in Manila (UTC+8), after the day's filings; off the hour, and clear
+    # of the news job's :17 runs.
+    - cron: '47 12 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: fetch-legislation
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  legislation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Asia/Manila
+    steps:
+      - uses: actions/checkout@v4
+      # About 20 minutes: it opens every measure's page.
+      - run: python3 -I datasets/bills/scripts/fetch_measure_authors.py --all
+      # The news job pushes to main every 3 hours, touching other files, so a refused push rebases onto it and tries again.
+      - name: Commit and push
+        run: |
+          git config user.name "BetterBARMM updates"
+          git config user.email "support@betterbarmm.com"
+          git add -A datasets/bills
+          if git diff --cached --quiet; then
+            echo "Nothing new" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git commit -m "data(legislation): Parliament's measures to $(date '+%-d %B %Y')"
+          for try in 1 2 3 4 5; do
+            if git push; then
+              git show --stat --format=%s HEAD >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep $((RANDOM % 8 + 2))
+            git pull --rebase origin main
+          done
+          exit 1
