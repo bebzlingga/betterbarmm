@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-14T09:32:35.586Z",
+ "generatedAt": "2026-12-14T15:27:26.812Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -565,6 +565,16 @@
    "published_at": "2026-12-12T16:21:13.000Z",
    "image": "https://newsinfo.inquirer.net/files/2026/11/1000030634-e1795266465512.jpg",
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1Q3d0UwUTNoWExkZHl2MVNQQk5UUHVvbUVvc0dDdHNnV1BfV2dyZ3k1dUV4aGZvNHJxMzJROFBZazJ0aXVVVmFmRy05OXI4aWljZDBfd0VaSDRKRUFyTHROanlObWhBVk9mZGRHNDFHYUlJNGNaZ2QxWno1c29INmUxeC14T3M1c3NaalY2Tk5iUk9FeFo5ZUI0OVVFX241WVowU1k2T0kzLTNacHVlcjBWdDZ4Tk5OTVJvS1dIN25CWUxiTW1fS2hwN0poUjdyM1h6X1Y4Q25Pd21qcmEwLQ?oc=5",
+   "title": "Light mag. 3.4 earthquake - Philippines: 005 km S 86° E of Buluan (Maguindanao Del Sur) on Monday, Dec 14, 2026, at 08:12 pm (Manila time)",
+   "source": "Volcano Discovery",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-14T12:26:00.000Z",
+   "image": null,
+   "reason": "not a news report: an automated earthquake listing"
   }
  ],
  "weeks": [
@@ -583,8 +593,8 @@
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
+  "BusinessWeek Mindanao: BusinessWeek Mindanao: HTTP 520",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
-  "Google News: Google News: HTTP 429"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
