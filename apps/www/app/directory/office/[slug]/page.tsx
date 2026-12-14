@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { DirectoryHead, Phone, linkClass, monthYear } from '../../../_components/directory-bits'
 import { DirectoryDialog } from '../../../_components/directory-dialog'
-import { directoryMeta, directoryOffice, directoryOffices, fieldOffices, officeHistory, officeStructure } from '../../../_lib/directory'
+import { directoryMeta, directoryOffice, directoryOffices, fieldOffices, officeHistory, officeStructure, type Tenure } from '../../../_lib/directory'
 import { headPhoto, officeLogo, officePhoto } from '../../../_lib/images'
 import { OfficeStructure, OrgNote } from '../../../_components/office-structure'
 import { HeadPortrait } from '../../../_components/head-portrait'
@@ -32,6 +32,7 @@ export default async function OfficeDirectoryPage({ params }: { params: Promise<
 	const o = directoryOffice((await params).slug)
 	if (!o) notFound()
 	const history = officeHistory(o.slug)
+	const deputies = officeHistory(o.slug, 'deputies')
 	const field = fieldOffices(o.slug)
 	const parent = o.parent ? directoryOffice(o.parent) : undefined
 	const within = directoryOffices.filter((x) => x.parent === o.slug && x.kind === 'unit')
@@ -214,23 +215,7 @@ export default async function OfficeDirectoryPage({ params }: { params: Promise<
 						Who has headed it
 					</h2>
 					{history.length ? (
-						<ol className='mt-3 divide-y divide-[var(--rule-soft)] border-y border-[var(--rule)] text-[0.875rem]'>
-							{history.map((h) => (
-								<li key={h.name + h.from} className='grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[13rem_minmax(0,1fr)_auto]'>
-									<span className='tabular-nums text-[var(--ink-3)]'>
-										{h.from ? monthYear(h.from) : h.first_seen ? `By ${monthYear(h.first_seen)}` : '?'} –{' '}
-										{h.to ? monthYear(h.to) : h.former ? (h.last_seen ? `at least ${monthYear(h.last_seen)}` : 'undated') : 'Present'}
-									</span>
-									<span>
-										<span className='font-semibold'>{h.name}</span>
-										<span className='text-[var(--ink-2)]'>, {h.title}</span>
-									</span>
-									<a href={h.source} target='_blank' rel='noreferrer' className='inline-flex items-center gap-0.5 text-[0.75rem] text-[var(--ink-3)] hover:text-[var(--accent)]'>
-										Source <ArrowUpRightIcon size={10} weight='bold' aria-hidden='true' />
-									</a>
-								</li>
-							))}
-						</ol>
+						<Tenures list={history} />
 					) : (
 						<p className='mt-3 text-[0.84375rem] text-[var(--ink-3)]'>No dated list of past heads found yet.</p>
 					)}
@@ -242,6 +227,15 @@ export default async function OfficeDirectoryPage({ params }: { params: Promise<
 						, a tenure says who ran the office when its money was spent.
 					</p>
 				</section>
+
+				{deputies.length ? (
+					<section aria-labelledby='deputies' className='mt-10'>
+						<h2 id='deputies' className='font-[family-name:var(--font-display)] text-[1.375rem] font-bold tracking-[-0.02em]'>
+							Its deputy ministers
+						</h2>
+						<Tenures list={deputies} />
+					</section>
+				) : null}
 
 				{within.length ? (
 					<section aria-labelledby='within' className='mt-10'>
@@ -293,5 +287,28 @@ export default async function OfficeDirectoryPage({ params }: { params: Promise<
 				</section>
 			</section>
 		</DirectoryDialog>
+	)
+}
+
+/** Who held a post, newest first: when, who and their title, and the source. */
+function Tenures({ list }: { list: Tenure[] }) {
+	return (
+		<ol className='mt-3 divide-y divide-[var(--rule-soft)] border-y border-[var(--rule)] text-[0.875rem]'>
+			{list.map((h) => (
+				<li key={h.name + (h.from ?? h.first_seen)} className='grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[13rem_minmax(0,1fr)_auto]'>
+					<span className='tabular-nums text-[var(--ink-3)]'>
+						{h.from ? monthYear(h.from) : h.first_seen ? `By ${monthYear(h.first_seen)}` : '?'} –{' '}
+						{h.to ? monthYear(h.to) : h.former ? (h.last_seen ? `at least ${monthYear(h.last_seen)}` : 'undated') : 'Present'}
+					</span>
+					<span>
+						<span className='font-semibold'>{h.name}</span>
+						<span className='text-[var(--ink-2)]'>, {h.title}</span>
+					</span>
+					<a href={h.source} target='_blank' rel='noreferrer' className='inline-flex items-center gap-0.5 text-[0.75rem] text-[var(--ink-3)] hover:text-[var(--accent)]'>
+						Source <ArrowUpRightIcon size={10} weight='bold' aria-hidden='true' />
+					</a>
+				</li>
+			))}
+		</ol>
 	)
 }

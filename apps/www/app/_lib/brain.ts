@@ -379,6 +379,7 @@ export function brain() {
 	const officeThreads: Thread[] = directoryOffices.map((o) => {
 		const field = fieldOffices(o.slug)
 		const past = officeHistory(o.slug).length
+		const deputies = officeHistory(o.slug, 'deputies').length
 		const name = squash(o.name)
 		const own = entities.filter((e) => squash(e.name).startsWith(name))
 		const notices = own.reduce((k, e) => k + e.notices, 0)
@@ -386,7 +387,7 @@ export function brain() {
 		const service = officeBySlug(o.slug)
 		const charter = service && hasCharter(service)
 		const links = [
-			{ where: 'Directory', what: `Head, contacts, structure${past ? `, ${plural(past, 'past head')}` : ''}${charter && service.services.length ? ', its first services' : ''}`, href: `/directory/office/${o.slug}` },
+			{ where: 'Directory', what: `Head, contacts, structure${past ? `, ${plural(past, 'past head')}` : ''}${deputies ? `, ${plural(deputies, 'deputy minister')}` : ''}${charter && service.services.length ? ', its first services' : ''}`, href: `/directory/office/${o.slug}` },
 			{ where: 'Budget', what: budgetOf ? 'Funded within its parent ministry’s budget' : 'Its appropriations, year by year', href: budgetHref({ slug: budgetOf ?? o.slug }) },
 			...(service
 				? [{ where: 'Programs & services', what: charter ? `${plural(service.services.length, 'service')} and ${plural(service.programs.length, 'program')}` : 'No Citizen’s Charter; what its budget funds', href: `/services/${service.slug}` }]

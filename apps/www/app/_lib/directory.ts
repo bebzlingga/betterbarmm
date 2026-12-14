@@ -103,9 +103,9 @@ export const directoryOffices = (dataset.offices as DirectoryOffice[]).map((o) =
 }))
 export const directoryOffice = (slug: string) => directoryOffices.find((o) => o.slug === slug)
 
-/** Every head an office has had, newest first. */
-export function officeHistory(slug: string): Tenure[] {
-	const h = (historyFile.offices as { slug: string; history: Tenure[] }[]).find((o) => o.slug === slug)?.history ?? []
+/** Every head an office has had, newest first; with `deputies`, every deputy minister instead. */
+export function officeHistory(slug: string, list: 'history' | 'deputies' = 'history'): Tenure[] {
+	const h = (historyFile.offices as { slug: string; history: Tenure[]; deputies?: Tenure[] }[]).find((o) => o.slug === slug)?.[list] ?? []
 	return [...h].sort((a, b) => (b.from ?? b.first_seen ?? '').localeCompare(a.from ?? a.first_seen ?? ''))
 }
 

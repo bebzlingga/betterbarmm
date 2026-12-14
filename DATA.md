@@ -334,6 +334,11 @@ Beside it, also read on 17 October 2026:
   BARMM releases and news reports. Where no source dates a start or an end,
   `first_seen` and `last_seen` give the months a source first and last shows
   the person in office, and `former` marks a past head whose end is undated.
+  Each of the 15 ministries also has `deputies`: its 45 deputy ministers since
+  2019 in the same shape, read 14 December 2026 from every BIO release that
+  names a deputy minister, the MSSD, MPW, MFBM and MPOS sites' own posts, and
+  the reports that dated an appointment (BIO's 2022 cabinet list, MindaNews,
+  Inquirer). Most early tenures carry only `first_seen` and `last_seen`.
 - **`field-offices.json`**: 52 provincial and field offices of the nine
   ministries, with the head, address and phones each ministry lists. Four
   offices named only "Maguindanao" keep that name; their sources do not say

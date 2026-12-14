@@ -1,7 +1,7 @@
 {
  "name": "Who headed each office of the Bangsamoro Government, and when",
  "generatedAt": "2026-10-17",
- "note": "Each tenure as an official source or a news report dated it; a year alone where the month was not stated. Where no source dates a start or an end, the month a source first or last shows the person in office is given instead.",
+ "note": "Each tenure as an official source or a news report dated it; a year alone where the month was not stated. Where no source dates a start or an end, the month a source first or last shows the person in office is given instead. Each ministry also lists its deputy ministers the same way, from BIO and ministry releases and the news reports that dated an appointment, read 14 December 2026.",
  "offices": [
   {
    "slug": "office-of-the-chief-minister",
@@ -61,6 +61,39 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Atty. Haron S. Meling",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mbhte-partners-with-plan-intl-lgu-to-advance-barmms-technical-education/",
+     "first_seen": "2020-11",
+     "former": true,
+     "last_seen": "2023-12",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews)."
+    },
+    {
+     "name": "Atty. Bantuas Lucman",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/more-college-students-from-low-income-families-get-scholarship-grants-from-barmm/",
+     "first_seen": "2026-08",
+     "former": true,
+     "last_seen": "2026-08",
+     "note": "By 2026-09-22 BIO calls Abubakar Katambak the acting deputy minister. Lucman was elected Secretary-General of the Parliament on 2026-10-30."
+    },
+    {
+     "name": "Atty. Abubakar A. Katambak",
+     "title": "Acting Deputy Minister, then Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/over-1600-scholars-to-receive-p80k-cash-stipend-from-barmm-govt/",
+     "first_seen": "2026-09",
+     "note": "BIO calls him acting deputy minister from 2026-09-22; sworn in as deputy minister with the new cabinet (Inquirer, 2026-11-09)."
     }
    ]
   },
@@ -124,6 +157,27 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Dr. Zul Qarneyn M. Abas",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-launches-fatwa-or-islamic-ruling-on-immunization/",
+     "first_seen": "2019-03",
+     "former": true,
+     "last_seen": "2026-02",
+     "note": "OIC Minister in 2022 until a minister was named; then deputy minister again. Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews)."
+    },
+    {
+     "name": "Dr. Bai Samirah S. Ampatuan-Singgon, FPPS",
+     "title": "Deputy Minister",
+     "from": "2026-12",
+     "to": null,
+     "source": "https://www.facebook.com/100057451119285/posts/today-i-administer-the-oath-of-office-to-dr-bai-samirah-s-ampatuan-singgon-fpps/1703879701537051/",
+     "note": "Took her oath of office on 2026-12-09."
+    }
    ]
   },
   {
@@ -145,6 +199,26 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Arced Abdukahal",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mssd-launches-upb-program-in-tawi-tawi-releases-grants-to-411-slp-beneficiaries/",
+     "first_seen": "2021-10",
+     "former": true,
+     "last_seen": "2021-10"
+    },
+    {
+     "name": "Nur-Ainee Tan Lim",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-ebrahims-swears-in-new-set-of-cabinet/",
+     "note": "Named in the cabinet sworn in on 2022-09-23. Sworn in again with the new cabinet in November 2026 (Inquirer, 2026-11-09)."
     }
    ]
   },
@@ -176,6 +250,37 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Ammal D. Solaiman",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-lends-emergency-loan-for-farmers-fisherfolks-and-enterprises-affected-by-covid-19/",
+     "first_seen": "2020-08",
+     "former": true,
+     "last_seen": "2024-07",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews)."
+    },
+    {
+     "name": "Aisah Abdullah-Sanggacala",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mafar-basilan-hosts-12th-expanded-mancom-to-improve-service-delivery/",
+     "first_seen": "2026-08",
+     "former": true,
+     "last_seen": "2026-09"
+    },
+    {
+     "name": "Mubarak Dumato",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/bangsamoro-agriculturists-equipped-with-tech-policy-support-for-regions-agricultural-progress/",
+     "first_seen": "2026-11"
+    }
    ]
   },
   {
@@ -205,6 +310,37 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Engr. Abdul Maomit M. Tomawis",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mpw-conducts-region-wide-training-on-road-network-mapping/",
+     "first_seen": "2021-03",
+     "former": true,
+     "last_seen": "2026-01",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews). Also District Engineer of the Lanao del Sur 2nd District Engineering Office."
+    },
+    {
+     "name": "Mahid B. Palawan",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://mpw.bangsamoro.gov.ph/mpw-barmm-engages-partner-contractors-for-project-implementation/",
+     "first_seen": "2026-07",
+     "former": true,
+     "last_seen": "2026-08"
+    },
+    {
+     "name": "Engr. Don Mustapha A. Loong",
+     "title": "Deputy Minister",
+     "from": "2026-11",
+     "to": null,
+     "source": "https://mpw.bangsamoro.gov.ph/ibrahim-assumes-mpw-barmm-leadership-pledges-continuity-reforms-and-people-centered-infrastructure-development/",
+     "note": "Took over with Minister Basir Ibrahim at a turnover on 2026-11-17."
     }
    ]
   },
@@ -242,6 +378,54 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-bayam-as-barmm-interior-minister/",
      "note": "Took his oath 2026-04-06. Reappointed to the elected government’s cabinet on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Juni Rasheid Ilimin",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://www.ndbcnews.com.ph/node/82214",
+     "former": true,
+     "note": "A Yakan peace activist from Tipo-Tipo, Basilan, named deputy minister under Minister Naguib Sinarimbo (NDBC News, undated; the page no longer loads). The cabinet sworn in on 2022-09-23 gave the post to Maslamama, so he served before then. Confirmed by a BetterBARMM editor on 14 December 2026."
+    },
+    {
+     "name": "Abunawas \"Von Al-Haq\" L. Maslamama",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": "2023-04",
+     "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-ebrahims-swears-in-new-set-of-cabinet/",
+     "to_source": "https://bangsamoro.gov.ph/news/latest-news/barmm-senior-minister-maslamama-takes-oath-pledges-to-work-for-progressive-bangsamoro/",
+     "note": "Moved from MOTC in the cabinet sworn in on 2022-09-23; sworn in as Senior Minister on 2023-04-24."
+    },
+    {
+     "name": "Ibrahim Ibay",
+     "title": "Deputy Minister",
+     "from": "2023-06",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/newly-appointed-barmm-deputy-ministers-swear-in-with-focus-on-moral-governance/",
+     "former": true,
+     "last_seen": "2023-08",
+     "note": "Sworn in on 2023-06-14, taking over from Maslamama."
+    },
+    {
+     "name": "Prof. Eddie M. Alih",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmms-commitment-to-peace-38-former-ltg-members-in-basilan-receive-new-homes/",
+     "first_seen": "2025-05",
+     "former": true,
+     "last_seen": "2026-07"
+    },
+    {
+     "name": "Atty. Sittie Fahanie Uy-Oyod",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-unveils-pioneering-all-hazards-plan-for-regions-emergency-preparedness-vs-disasters/",
+     "first_seen": "2026-12"
     }
    ]
   },
@@ -282,6 +466,26 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Atty. Jose I. Lorena",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mhsd-staff-undergoes-training-on-comprehensive-land-use-plan/",
+     "first_seen": "2021-02",
+     "former": true,
+     "last_seen": "2022-04"
+    },
+    {
+     "name": "Aldin H. Asiri",
+     "title": "Deputy Minister",
+     "from": "2023-06",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/newly-appointed-barmm-deputy-ministers-swear-in-with-focus-on-moral-governance/",
+     "note": "Sworn in on 2023-06-14. Also the ministry’s Officer-in-Charge from February to April 2026."
+    }
    ]
   },
   {
@@ -302,6 +506,36 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-holds-57th-cabinet-meeting-3-new-ministers-take-oath-of-moral-governance/",
      "note": "Took the oath on 2022-03-14, having assumed office \"weeks\" earlier. Reappointed to the elected government’s cabinet on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Dr. Norodin Salam",
+     "title": "Deputy Minister for Energy",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-conducts-1st-energy-forum/",
+     "first_seen": "2019-08",
+     "former": true,
+     "last_seen": "2019-11"
+    },
+    {
+     "name": "Akmad A. Brahim",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": "2022-03",
+     "source": "https://bangsamoro.gov.ph/news/latest-news/ex-milf-combatants-receive-mobile-rice-mill-machines-from-opapp-dti/",
+     "first_seen": "2021-06",
+     "to_source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-holds-57th-cabinet-meeting-3-new-ministers-take-oath-of-moral-governance/",
+     "note": "Became Minister in the March 2022 reshuffle (BIO, 2022-03-14). BIO of 2021-06-11 spells him Akmad Ebrahim."
+    },
+    {
+     "name": "Muslima A. Asmawil",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-ebrahims-swears-in-new-set-of-cabinet/",
+     "note": "Named in the cabinet sworn in on 2022-09-23; still named in 2026 (BIO, 2026-10-15)."
     }
    ]
   },
@@ -334,6 +568,30 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Atty. Sukarno Abas",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/15-maguindanao-mlgus-receive-timbangan-ng-bayan-from-barmm/",
+     "first_seen": "2020-11",
+     "former": true,
+     "last_seen": "2024-04",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews)."
+    },
+    {
+     "name": "Padian Macarimbang Jr.",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/industry-stakeholders-unite-to-bolster-barmms-economic-resilience/",
+     "first_seen": "2025-06",
+     "former": true,
+     "last_seen": "2025-08",
+     "note": "Reappointed by Chief Minister Macacua in August 2025 (MindaNews, 2025-08-05). No source after that names the ministry’s deputy minister."
+    }
    ]
   },
   {
@@ -362,6 +620,26 @@
      "to": null,
      "source": "https://mindanews.com/top-stories/2025/08/sama-leader-makes-history-as-first-from-tawi-tawi-to-be-appointed-in-barmm-cabinet/",
      "note": "Wikipedia gives 2025-08-08. Reappointed to the elected government’s cabinet on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Abunawas \"Von Al-Haq\" L. Maslamama",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": "2022-09",
+     "source": "https://bangsamoro.gov.ph/news/latest-news/motc-holds-1st-stakeholders-conference-for-land-transport-co-ops/",
+     "first_seen": "2021-07",
+     "to_source": "https://mindanews.com/peace-process/2022/09/bangsamoros-new-cabinet-mostly-reappointed-misuaris-daughter-is-deputy-minister-for-social-services/",
+     "note": "Moved to MILG in the cabinet sworn in on 2022-09-23."
+    },
+    {
+     "name": "Muhammad Ameen M. Abbas",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": null,
+     "source": "https://motc.bangsamoro.gov.ph/?p=2896",
+     "note": "Newly appointed in September 2022, then a Bangsamoro Telecommunications Commission commissioner (MOTC; MindaNews). The ministry’s Key Officials page still lists him."
     }
    ]
   },
@@ -401,6 +679,45 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Dan Salah Asnawi",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/most-gives-processing-equipment-worth-p700k-to-tawi-tawi-coop/",
+     "first_seen": "2022-06",
+     "former": true,
+     "last_seen": "2022-09"
+    },
+    {
+     "name": "Edsel Mohammad Jilhano",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-ebrahims-swears-in-new-set-of-cabinet/",
+     "former": true,
+     "note": "Named in the cabinet sworn in on 2022-09-23; no later source names him."
+    },
+    {
+     "name": "Jehan Amella Usop",
+     "title": "Deputy Minister (also Acting Minister to 2025-08)",
+     "from": "2025-05",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/bangsamoro-govt-to-uphold-science-technology-advancement-in-barmm-cm-macacua/",
+     "former": true,
+     "last_seen": "2025-09",
+     "note": "Sworn in as acting minister and deputy minister in May 2025 (BIO, 2025-05-29)."
+    },
+    {
+     "name": "Bai Safrihainie D. Diocolano-Simpal, MPA",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid073zxkfYE1VW77yBhAjc68cM8Z1Wucpi9iKiWq38FdfXjYaxkYdPDSdogdUasdn7ul&id=100068735708353",
+     "first_seen": "2026-11"
+    }
    ]
   },
   {
@@ -429,6 +746,47 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-holds-57th-cabinet-meeting-3-new-ministers-take-oath-of-moral-governance/",
      "note": "Took the oath on 2022-03-14, having assumed office \"weeks\" earlier. Previously Deputy Minister. Reappointed to the elected government’s cabinet on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Atty. Ubaida C. Pacasem",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": "2022-03",
+     "source": "https://bangsamoro.gov.ph/news/latest-news/ebrahim-tells-barmm-ministries-offices-to-plan-budget-in-line-with-bdp-target-goals/",
+     "first_seen": "2020-07",
+     "to_source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-holds-57th-cabinet-meeting-3-new-ministers-take-oath-of-moral-governance/",
+     "note": "Became Minister in the March 2022 reshuffle (BIO, 2022-03-14)."
+    },
+    {
+     "name": "Amilbahar S. Amilasan Jr.",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mfbm-holds-forum-in-preparation-for-barmms-budget-for-fy-2023/",
+     "first_seen": "2022-04",
+     "former": true,
+     "last_seen": "2024-08",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews). Appointed acting chairman and CEO of Al-Amanah Islamic Investment Bank on 2024-06-19 (BIO, 2024-08-15)."
+    },
+    {
+     "name": "Abdullah M. Cusain",
+     "title": "Deputy Minister",
+     "from": "2024-10",
+     "to": null,
+     "source": "https://mfbm.bangsamoro.gov.ph/newly-appointed-deputy-minister-of-mfbm-abdullah-m-cusain/",
+     "former": true,
+     "last_seen": "2025-02",
+     "note": "Welcomed as newly appointed on 2024-10-02. Cabinet Secretary from November 2026."
+    },
+    {
+     "name": "Amilbahar S. Amilasan Jr.",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://mfbm.bangsamoro.gov.ph/mfbm-update-barmmlbp-ink-moa-to-improve-monitoring-of-government-accounts/",
+     "first_seen": "2026-11"
     }
    ]
   },
@@ -459,6 +817,35 @@
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
     }
+   ],
+   "deputies": [
+    {
+     "name": "Matarul Estino",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/byc-holds-youth-peace-and-security-consultation-in-tawi-tawi/",
+     "first_seen": "2021-12",
+     "former": true,
+     "last_seen": "2021-12"
+    },
+    {
+     "name": "Tommy Nawa",
+     "title": "Deputy Minister",
+     "from": "2022-09",
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/chief-minister-ebrahims-swears-in-new-set-of-cabinet/",
+     "former": true,
+     "last_seen": "2025-06"
+    },
+    {
+     "name": "Engr. Dimaporo Diocolano",
+     "title": "Deputy Minister",
+     "from": "2026-11",
+     "to": null,
+     "source": "https://newsinfo.inquirer.net/2338465/macacua-swears-in-4-deputy-ministers-marawi-rehab-manager",
+     "note": "Sworn in with the new cabinet (Inquirer, 2026-11-09)."
+    }
    ]
   },
   {
@@ -480,6 +867,38 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Abdulkudos \"Jimmy\" Balitok",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-p106-million-bridge-in-dbs-maguindanao/",
+     "first_seen": "2021-04",
+     "former": true,
+     "last_seen": "2024-06",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews). Also spelled Balitoc."
+    },
+    {
+     "name": "Dr. Osmeña I. Montañer",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://mpos.bangsamoro.gov.ph/a-new-era-of-peace-dawns-in-malabang-lds-conflict-ends-as-a-rido-settlement-clears-the-path-forward/",
+     "first_seen": "2025-12",
+     "former": true,
+     "last_seen": "2026-05",
+     "note": "MPOS, 2026-01-09, has him supervising a settlement on 2025-12-14."
+    },
+    {
+     "name": "Mohammed Yuseef P. Paglas",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://mpos.bangsamoro.gov.ph/mpos-barmm-hails-7th-bangsamoro-peace-champion-awards-php-150000-cash-prize-and-sponsored-umrah-pilgrimage/",
+     "first_seen": "2026-12"
     }
    ]
   },
@@ -510,6 +929,47 @@
      "to": null,
      "source": "https://bangsamoro.gov.ph/news/latest-news/cm-macacua-names-new-bangsamoro-cabinet-vows-accountable-governance/",
      "note": "Named to Chief Minister Macacua’s cabinet, the first of the elected Bangsamoro Government, on 2026-11-05."
+    }
+   ],
+   "deputies": [
+    {
+     "name": "Guiamal B. Abdulrahman",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/cotabato-city-msmes-benefit-from-mosts-training-on-food-safety-halal-compliance/",
+     "first_seen": "2021-11",
+     "former": true,
+     "last_seen": "2022-09",
+     "note": "Reappointed with the cabinet sworn in on 2022-09-23 (BIO; MindaNews). BIO of 2021-11-04 spells him Guialil. Minister from August 2025."
+    },
+    {
+     "name": "Suadi Campong-Pagayao",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/mipa-trains-30-ip-women-on-traditional-teduray-dressmaking/",
+     "first_seen": "2025-06",
+     "former": true,
+     "last_seen": "2025-06"
+    },
+    {
+     "name": "Rene Batitao",
+     "title": "Deputy Minister",
+     "from": null,
+     "to": null,
+     "source": "https://bangsamoro.gov.ph/news/latest-news/2205-tvet-scholars-complete-training-receive-cash-allowances-from-mbhte-tesd/",
+     "first_seen": "2025-09",
+     "former": true,
+     "last_seen": "2026-06"
+    },
+    {
+     "name": "Edchamcy Abelardo",
+     "title": "Deputy Minister",
+     "from": "2026-11",
+     "to": null,
+     "source": "https://newsinfo.inquirer.net/2338465/macacua-swears-in-4-deputy-ministers-marawi-rehab-manager",
+     "note": "Sworn in with the new cabinet (Inquirer, 2026-11-09)."
     }
    ]
   },

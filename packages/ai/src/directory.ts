@@ -120,28 +120,32 @@ function officers(): Entry[] {
 	return rows
 }
 
-/** Who led each office before, with the dates the sources support. */
+/** Who led each office before, and each ministry's deputy ministers, with the dates the sources support. */
 function pastHeads(): Entry[] {
 	const rows: Entry[] = []
-	for (const h of (historyFile as { offices: { slug: string; history: Tenure[] }[] }).offices) {
+	const span = (t: Tenure) => {
+		const from = month(t.from) || (t.first_seen ? `by ${month(t.first_seen)}` : '?')
+		const to = t.to ? month(t.to) : t.former ? (t.last_seen ? `at least ${month(t.last_seen)}` : 'undated') : 'present'
+		return `${from} to ${to}`
+	}
+	for (const h of (historyFile as { offices: { slug: string; history: Tenure[]; deputies?: Tenure[] }[] }).offices) {
 		const o = officeName(h.slug)
-		if (!o || h.history.length < 2) continue
-		const ordered = [...h.history].sort((a, b) => (b.from ?? b.first_seen ?? '').localeCompare(a.from ?? a.first_seen ?? ''))
-		const span = (t: Tenure) => {
-			const from = month(t.from) || (t.first_seen ? `by ${month(t.first_seen)}` : '?')
-			const to = t.to ? month(t.to) : t.former ? (t.last_seen ? `at least ${month(t.last_seen)}` : 'undated') : 'present'
-			return `${from} to ${to}`
+		if (!o) continue
+		const name = o.acronym ? `${o.name} (${o.acronym})` : o.name
+		// "Tenures", not "heads": a title carrying the word head outranks the
+		// office's own row on "who heads the ministry", which is about now.
+		for (const [list, label, min] of [[h.history, 'who led it before', 2], [h.deputies ?? [], 'its deputy ministers over time', 1]] as const) {
+			if (list.length < min) continue
+			const ordered = [...list].sort((a, b) => (b.from ?? b.first_seen ?? '').localeCompare(a.from ?? a.first_seen ?? ''))
+			rows.push({
+				space: 'directory',
+				kind: 'Tenures',
+				title: `${name}: ${label}`,
+				note: ordered.map((t) => `${t.name}, ${t.title}, ${span(t)}`).join('; ') + '.',
+				href: `${WWW}/directory/office/${o.slug}`,
+				text: joined([o.name, o.acronym, ...ordered.map((t) => `${t.name} ${t.title}`)]).toLowerCase(),
+			})
 		}
-		rows.push({
-			space: 'directory',
-			kind: 'Tenures',
-			// "Tenures", not "heads": a title carrying the word head outranks the
-			// office's own row on "who heads the ministry", which is about now.
-			title: `${o.acronym ? `${o.name} (${o.acronym})` : o.name}: who led it before`,
-			note: ordered.map((t) => `${t.name}, ${t.title}, ${span(t)}`).join('; ') + '.',
-			href: `${WWW}/directory/office/${o.slug}`,
-			text: joined([o.name, o.acronym, ...ordered.map((t) => `${t.name} ${t.title}`)]).toLowerCase(),
-		})
 	}
 	return rows
 }
@@ -420,7 +424,7 @@ export const DIRECTORY_ASKED: Record<string, string> = {
 	'Office head':
 		'office ministry minister head heads headed leads chief director administrator secretary commissioner chairperson who contact phone number numbers hotline call email address reach located where',
 	Officers: 'officers officials officer key staff team people deputy director directors chief chiefs division bureau unit units structure management',
-	Tenures: 'previous former past before predecessor history earlier led tenure served until minister secretary administrator director',
+	Tenures: 'previous former past before predecessor history earlier led tenure served until minister deputy secretary administrator director',
 	'Field office': 'provincial field office district branch province contact phone address who heads',
 	Hotline: 'hotline emergency number call text complaint feedback',
 	'Emergency lines': 'emergency number numbers hotline police fire ambulance rescue drrm disaster health contact phone call email town hall',
