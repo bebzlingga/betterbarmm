@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-14T18:29:13.383Z",
+ "generatedAt": "2026-12-14T21:24:17.947Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -575,6 +575,16 @@
    "published_at": "2026-12-14T12:26:00.000Z",
    "image": null,
    "reason": "not a news report: an automated earthquake listing"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/15/2576851/milf-exit-agreement-seeks-extra-p4-billion-fund",
+   "title": "MILF Exit Agreement seeks extra P4 billion fund",
+   "source": "Philstar",
+   "summary": "The Office of the Presidential Adviser on Peace, Reconciliation and Unity is seeking over P4 billion in additional funding for next year to fulfill decommissioning commitments and seal an Exit Agreement with the Moro Islamic Liberation…",
+   "feed": "Philstar",
+   "published_at": "2026-12-14T16:00:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -594,7 +604,6 @@
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
