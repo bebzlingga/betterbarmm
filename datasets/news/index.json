@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-16T00:40:33.129Z",
+ "generatedAt": "2026-12-16T06:28:54.710Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -585,6 +585,16 @@
    "published_at": "2026-12-14T16:00:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://rmn.ph/house-prosecution-tiwalang-nakabase-sa-ebidensya-at-hindi-sa-pabor-o-takot-ang-gagawing-paghatol-ng-mga-senator-judge-kay-vp-duterte/",
+   "title": "House Prosecution, tiwalang nakabase sa ebidensya at hindi sa pabor o takot ang gagawing paghatol ng mga Senator Judge kay VP Duterte",
+   "source": "RMN Networks",
+   "summary": "Tiwala ang House Prosecution Panel na ibabatay ng mga Senator-Judge sa mga ebidensya ang paghatol nila kay Vice President Sara Duterte bukas, at hindi sa anumang pabor o takot. Apela ni House Prosecution Spokesperson Lanao del Sur Rep. Zia…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-16T04:14:13.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -603,7 +613,6 @@
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
-  "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
