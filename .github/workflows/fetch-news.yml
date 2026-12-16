@@ -1,4 +1,4 @@
-# Every 3 hours, or when an editor presses Run now in the admin: read the
+# Four times a day, or when an editor presses Run now in the admin: read the
 # news feeds, strike what the rules say is not about the region, check each
 # story's date on its outlet's own page, find its picture, and commit
 # datasets/news to main. Vercel then rebuilds the site. No AI, no database and no
@@ -10,11 +10,11 @@ name: Fetch news
 
 on:
   schedule:
-    # 2:17, 5:17, 8:17 and 11:17, am and pm, in Manila (UTC+8): off the hour,
-    # when GitHub's schedule is least crowded and least late. Every 3 hours
-    # because Facebook shows a signed-out reader only about 6 hours of DXMS's
-    # posts; the old five-a-day schedule had an 8-hour gap overnight.
-    - cron: '17 */3 * * *'
+    # 5am, 12 noon, 6pm and 11pm in Manila (UTC+8), 7 minutes past: on the
+    # hour GitHub's schedule is most crowded, and runs start late or not at all.
+    # Facebook shows a signed-out reader only about 6 hours of DXMS's posts, so
+    # the 7 hours from 5am to noon can miss some.
+    - cron: '7 4,10,15,21 * * *'
   workflow_dispatch:
 
 concurrency:

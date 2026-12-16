@@ -1,7 +1,7 @@
 import { NEWS_FEEDS, readFeed, type FetchedItem } from '../../../packages/db/src/news'
 import { FACEBOOK_PAGES, readFacebookPage } from './facebook'
 
-/* `bun news:update` runs this and the three steps after it; GitHub Actions does so five times a day (fetch-news.yml).
+/* `bun news:update` runs this and the three steps after it; GitHub Actions does so four times a day (fetch-news.yml).
 
    `bun datasets/news/scripts/fetch_news.ts [YYYY-MM-DD]` — read the news feeds and add
    what is new to the news (a week to a file in datasets/news/weeks, see store.py), from the given day (default: this week's
