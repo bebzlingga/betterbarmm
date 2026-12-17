@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-17T15:15:00.099Z",
+ "generatedAt": "2026-12-17T21:15:39.365Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -650,9 +650,14 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler: Rappler: HTTP 403",
+  "Rappler Business: Rappler Business: HTTP 403",
+  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
+  "The Monitor Mindanao Today: The Monitor Mindanao Today: HTTP 401",
+  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
