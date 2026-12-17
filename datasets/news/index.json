@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-17T10:14:51.220Z",
+ "generatedAt": "2026-12-17T15:15:00.099Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -603,6 +603,36 @@
    "summary": "Lanao del Sur Rep. Zia Alonto Adiong challenges the timing of bribery claims linked to Vice President Sara Duterte's impeachment, calling them a distraction from the constitutional proceedings and the ...",
    "feed": "Bing News",
    "published_at": "2026-12-15T22:35:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2359512/truth-prevailed-in-sara-duterte-impeachment-case-verdict-adiong",
+   "title": "Truth prevailed in Sara Duterte impeachment case verdict – Adiong",
+   "source": "Inquirer",
+   "summary": "ILIGAN CITY — Lanao del Sur 1st District Rep. Zia Alonto Adiong said the Senate impeachment court’s ruling on Thursday afternoon serves as a reminder that no one is above the Constitution and ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-16T20:09:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/nanalo-ang-katotohanan-adiong-says-evidence-not-politics-sealed-sara-dutertes-fate/",
+   "title": "‘Nanalo ang katotohanan!’ Adiong says evidence, not politics, sealed Sara Duterte’s fate",
+   "source": "POLITIKO",
+   "summary": "For Lanao del Sur Rep. Zia Alonto Adiong, the political price of helping prosecute Vice President Sara Duterte was worth paying in defense of the Constitution.",
+   "feed": "Bing News",
+   "published_at": "2026-12-16T21:57:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://politiko.com.ph/sara-duterte-conviction-shows-no-public-official-is-above-the-constitution-beyond-accountability-alonto-adiong/",
+   "title": "Sara Duterte conviction shows no public official is above the Constitution, beyond accountability – Alonto Adiong",
+   "source": "POLITIKO",
+   "summary": "House prosecution panel spokesperson and Lanao del Sur Rep. Zia Alonto Adiong said the conviction of Vice President Sara Duterte by the Senate Impeachment Court is an affirmation that no public ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-16T21:30:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
   }
