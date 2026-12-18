@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-18T04:17:55.868Z",
+ "generatedAt": "2026-12-18T10:15:50.251Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -635,6 +635,27 @@
    "published_at": "2026-12-16T21:30:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://mb.com.ph/2026/12/18/mindanao-connection-in-house-prosecution-panel-reflects-on-vp-dutertes-conviction-divisive-trial",
+   "title": "'Mindanao connection' in House prosecution panel reflects on VP Duterte's conviction, divisive trial",
+   "source": "Manila Bulletin",
+   "summary": "Former Surigao del Norte Rep. Robert Ace Barbers and Lanao del Sur 1st district Rep. Zia Alonto Adiong had one thing in common during the six-month ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-17T16:51:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://www.abs-cbn.com/life/09/08/20/look-breathtaking-light-pillars-seen-in-isabela",
+   "title": "LOOK: Breathtaking 'light pillars' seen in Basilan",
+   "source": "ABS-CBN",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-17T12:22:39.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWhtcHZyZW5ncm9JZk4zMGRqVGlGVmg1ZkNXZ1l5OHd0ZDF3STNQU1RNc2lMczl0VXYzWVhnZkNMX3Nqa2VPcDFPZGlPeUx6VlMzRDRCSHZZcVVnTWNjVFp6VUtSa2sxTWxtRXJ6YWVxdjVOUTRJYmZOalJ1TXFzbDZBZ0ZOam50R0RaX3hR?oc=5",
+   "reason": "published 2020-09-08"
   }
  ],
  "weeks": [
@@ -650,12 +671,9 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Rappler World: Rappler World: HTTP 403",
-  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
-  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
