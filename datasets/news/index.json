@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-19T15:13:21.618Z",
+ "generatedAt": "2026-12-19T21:13:03.251Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -656,6 +656,16 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWhtcHZyZW5ncm9JZk4zMGRqVGlGVmg1ZkNXZ1l5OHd0ZDF3STNQU1RNc2lMczl0VXYzWVhnZkNMX3Nqa2VPcDFPZGlPeUx6VlMzRDRCSHZZcVVnTWNjVFp6VUtSa2sxTWxtRXJ6YWVxdjVOUTRJYmZOalJ1TXFzbDZBZ0ZOam50R0RaX3hR?oc=5",
    "reason": "published 2020-09-08"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXhIRENlcm03ckhVOE54YVdmalJvUHpEd3Z5bVlfMHIzYVBWT1dVX29nQW03bnFxWjRoaWIxLXQ1UFdsU1R0eWFSU29hd0NjSmlYbWdTSHV3Q2M3VUt6WlRBdE54YzJjWDUzV0JTclZnUkN2U0Y5dkJyYUozb3dGcWFJb1BRZ2xyR1hQazBEOFRYUWVFR3dodmtiWUh3bUhQSVVDV29GS3E2bGdhbC01TTM2OXVMWkVmVGpqa09BMjhSaG5XODdMd1RIVEh2WGp6a1VDUmNCeEQ?oc=5",
+   "title": "Weak mag. 2.8 earthquake - Cotabato City, Autonomous Region in Muslim Mindanao, 41 km northwest of Kalamansig, Philippines, on Sunday, Dec 20, 2026, at 03:10 am (Manila time)",
+   "source": "Volcano Discovery",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-19T19:18:00.000Z",
+   "image": null,
+   "reason": "not a news report: an automated earthquake listing"
   }
  ],
  "weeks": [
@@ -671,9 +681,13 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler World: Rappler World: HTTP 403",
+  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
+  "The Monitor Mindanao Today: The Monitor Mindanao Today: HTTP 403",
+  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }

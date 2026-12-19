@@ -45,6 +45,28 @@
    "pictured": true
   },
   {
+   "url": "https://weather.com/en-PH/ph/lanao-del-sur/city/madalum/hourbyhour",
+   "title": "Madalum, Lanao del Sur",
+   "source": "The Weather Channel",
+   "summary": "Hourly Local Weather Forecast, weather conditions, precipitation, dew point, humidity, wind from Weather.com and The Weather Channel ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-19T11:47:00.000Z",
+   "image": null,
+   "checked": "2026-12-20",
+   "pictured": true
+  },
+  {
+   "url": "https://weather.com/ph/lanao-del-sur/city/madalum/cold-flu",
+   "title": "Madalum, Lanao del Sur, Philippines",
+   "source": "The Weather Channel",
+   "summary": "Flu risk in Madalum, Lanao del Sur, Philippines for the next 15 days, plus local case trends, which strains are spreading & where to get a flu shot near you.",
+   "feed": "Bing News",
+   "published_at": "2026-12-19T11:47:00.000Z",
+   "image": null,
+   "checked": "2026-12-20",
+   "pictured": true
+  },
+  {
    "url": "https://bangsamoro.gov.ph/news/latest-news/shariff-kabunsuans-legacy-must-reach-the-next-generation-mtit-minister/?utm_source=rss&utm_medium=rss&utm_campaign=shariff-kabunsuans-legacy-must-reach-the-next-generation-mtit-minister",
    "title": "Shariff Kabunsuan’s legacy must reach the next generation—MTIT Minister",
    "source": "Bangsamoro Government",
@@ -152,6 +174,17 @@
    "published_at": "2026-12-19T04:01:00.000Z",
    "image": "https://media.philstar.com/photos/2026/12/18/jollibee-tawi-tawi-lead_2026-12-18_14-45-42.jpg",
    "checked": "2026-12-19",
+   "pictured": true
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2360446/govt-assistance-sought-for-7-filipinos-held-in-malaysia",
+   "title": "Gov’t assistance sought for 7 Filipinos held in Malaysia",
+   "source": "Inquirer",
+   "summary": "Engr. Karwin H. Hamjani, a Member of the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) Parliament representing Tawi-Tawihas appealed to Philippine and Malaysian ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-19T03:36:00.000Z",
+   "image": null,
+   "checked": "2026-12-20",
    "pictured": true
   },
   {
