@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-20T15:14:19.734Z",
+ "generatedAt": "2026-12-20T21:15:18.070Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -666,9 +666,21 @@
    "published_at": "2026-12-19T19:18:00.000Z",
    "image": null,
    "reason": "not a news report: an automated earthquake listing"
+  },
+  {
+   "url": "https://en.yenisafak.com/world/bangsamoro-approves-over-4000-business-registrations-3571711",
+   "title": "Bangsamoro approves over 4,000 business registrations",
+   "source": "Yeni Safak English",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-19T17:37:07.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzBvMVE1WkppcTdlX2ZESlVFN05HRU5YN2VCR3dBR19nZl9LVHRYVjNub29JQk1vdHA1ODcwdDFhb0NoT2YtdlUwT0Rqcm5tOGhwQmtFRVR2d2VuYWswUXQySEFKUE5EMmllbjB1ei0yTnNtRjVkRUV6Qk9vM2RqUmNtRmUzaTBCRGNTVFd0RDJ3ZERKLVE?oc=5",
+   "reason": "published 2021-05-06"
   }
  ],
  "weeks": [
+  "2026-12-21",
   "2026-12-14",
   "2026-12-07",
   "2026-11-30",
@@ -681,6 +693,7 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Bangsamoro Parliament: Bangsamoro Parliament: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Malaya: Malaya: HTTP 403",
