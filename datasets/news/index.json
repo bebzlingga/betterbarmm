@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-21T21:15:57.560Z",
+ "generatedAt": "2026-12-22T04:16:45.317Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -688,6 +688,16 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUowRzhKQkxYNFBvc2VyY3dQVzVGdmJyLVY2cExWT0s2UU5oVXVaejN5WjhDbDkxWTFtSHdxN1hhNUMxR3JxOVpyX1JuZFV0WGwtUlNpUTBEUTZBOUwxSjVieU1CdG1fZEtISWZLRW1CTDRWWmZDaDFsUk14Tml2ZVR0WlpFZldkNTdEczRxcU9pQQ?oc=5",
    "reason": "published 2017-09-14"
+  },
+  {
+   "url": "https://businessmirror.com.ph/2026/07/22/biff-bomb-maker-involved-in-killing-of-49-cops-nabbed/",
+   "title": "BIFF bomb maker involved in killing of 49 cops nabbed",
+   "source": "BusinessMirror",
+   "summary": "A WANTED person linked to the massacre of 44 Special Action Force troopers in 2015 and the ambush that killed five policemen in Maguindanao del Sur earlier this year was arrested on Tuesday by joint ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-19T16:00:00.000Z",
+   "image": null,
+   "reason": "published 2026-07-22"
   }
  ],
  "weeks": [
@@ -704,12 +714,8 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Rappler Business: Rappler Business: HTTP 403",
-  "Rappler World: Rappler World: HTTP 403",
-  "Rappler Sports: Rappler Sports: HTTP 403",
   "Malaya: Malaya: HTTP 403",
-  "The Monitor Mindanao Today: The Monitor Mindanao Today: HTTP 401",
-  "NewsLine Philippines: The operation timed out.",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
+  "Google News (PH outlets): Google News (PH outlets): HTTP 429"
  ]
 }
