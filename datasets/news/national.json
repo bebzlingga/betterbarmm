@@ -1,7 +1,1447 @@
 {
- "generatedAt": "2026-12-22T15:15:55.908Z",
+ "generatedAt": "2026-12-22T21:12:52.835Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://www.gmanetwork.com/news/sports/football/1013462/argentine-court-convicts-six-in-maradona-homicide-trial-doctor-gets-10-years/story/",
+   "title": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years",
+   "source": "GMA News",
+   "summary": "BUENOS AIRES - An Argentine court on Tuesday convicted six members of Diego Maradona's medical team of negligent homicide in the soccer legend's 2020 death, handing his neurosurgeon Leopoldo Luque the longest prison sentence of 10 years.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-22T21:00:00.000Z",
+   "image": "https://images.gmanews.tv/webpics/2020/11/Maradona_2020_11_10_11_16_42.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/23/private-sector-employees-at-kasambahay-mabibigyan-ng-libreng-sakay-sa-lrt-at-mrt-sa-ilalim-ng-12-days-of-christmas-ng-dotr/",
+   "title": "Private sector employees at kasambahay, mabibigyan ng libreng sakay sa LRT at MRT sa ilalim ng “12 Days of Christmas” ng DOTr",
+   "source": "Radyo Pilipinas",
+   "summary": "Mga empleyado ng pribadong sektor at mga kasambahay naman ang mabibigyan ngayong araw, December 23, ng “Libreng Sakay”",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-22T20:33:51.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+   "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+   "source": "Al Jazeera",
+   "summary": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T20:27:52.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "source": "Al Jazeera",
+   "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T20:01:27.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "source": "Al Jazeera",
+   "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:57:51.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "title": "Can the war in Sudan widen into a regional conflict?",
+   "source": "Al Jazeera",
+   "summary": "Fighting spreads across the country causing more deaths and displacement.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:40:30.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "source": "Al Jazeera",
+   "summary": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:39:23.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+   "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+   "source": "Al Jazeera",
+   "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:30:41.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+   "source": "Al Jazeera",
+   "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:25:15.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "source": "Al Jazeera",
+   "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T19:15:10.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "source": "Al Jazeera",
+   "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T18:47:59.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+   "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+   "source": "Al Jazeera",
+   "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T18:38:08.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+   "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+   "source": "Al Jazeera",
+   "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T18:34:17.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+   "title": "France’s Macron proposes new multinational force in Lebanon",
+   "source": "Al Jazeera",
+   "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T18:29:48.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+   "title": "Source of Mers virus cases in China remains unexplained",
+   "source": "BBC News",
+   "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-22T18:28:47.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://business.inquirer.net/627688/peso-touches-new-low-as-dollar-strength-persists",
+   "title": "Peso touches new low as dollar strength persists",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The Philippine peso touched another record low level on Tuesday as the US dollar steadied ahead of a closely watched inflation report due this week. The local currency weakened to as low as 64.275 against the greenback…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:12:00.000Z",
+   "image": "https://business.inquirer.net/files/2026/03/Peso-dollar-stock-23March2026.png",
+   "section": "Business"
+  },
+  {
+   "url": "https://rmn.ph/hampas-sa-ulo-at-iba-pang-bahagi-ng-katawan-sanhi-ng-pagkasawi-ni-basti-roque/",
+   "title": "Hampas sa ulo at iba pang bahagi ng katawan, sanhi ng pagkasawi ni Basti Roque",
+   "source": "RMN Networks",
+   "summary": "Kinakitaan ng matinding pinsala ang katawan ng nasawing UP student na si Basti Roque batay sa medico legal ng PNP. Sa pagdinig sa Senado, may mga bukol sa likod ng ulo, pamamaga ng utak at mga hampas sa tagiliran, puwitan at likod ng hita…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-22T18:11:32.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://business.inquirer.net/627693/ph-auto-sales-continued-to-lose-steam-in-november",
+   "title": "PH auto sales continued to lose steam in November",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The Philippine automotive industry’s woes extended through November, with sales among major industry players dropping 15.1 percent year-on-year, putting the sector on course for a down year after a record 2025. Members…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:10:00.000Z",
+   "image": "https://business.inquirer.net/files/2025/01/Cars-for-export-in-Japan-scaled.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://rmn.ph/pnp-nagbabala-sa-mga-tauhan-nito-laban-sa-iresponsableng-paggamit-ng-kanilang-baril-ngayong-kapaskuhan/",
+   "title": "PNP, nagbabala sa mga tauhan nito laban sa iresponsableng paggamit ng kanilang baril ngayong kapaskuhan",
+   "source": "RMN Networks",
+   "summary": "Nagbabala ang Philippine National Police (PNP) sa mga tauhan nito laban sa iresponsableng paggamit ng kanilang mga baril na panserbisyo ngayong kapaskuhan. Ayon kay PNP Chief General Jose Melencio Nartatez Jr., inililipat na ng organisasyon…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-22T18:09:40.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/senators-kiko-pangilinan-at-ping-lacson-pinagpipiliang-susunod-na-senate-president-pro-tempore/",
+   "title": "Senators Kiko Pangilinan at Ping Lacson, pinagpipiliang susunod na senate president pro-tempore",
+   "source": "RMN Networks",
+   "summary": "Lumutang ang pangalan nina Senator Kiko Pangilinan at Senator Ping Lacson na susunod na Senate President pro-tempore kapalit ni Vice Presidential nominee at Senate President pro-tempore Tito Sotto III. Ayon kay Sotto, dalawa ang…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-22T18:09:05.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://business.inquirer.net/627692/angs-p15-b-semirara-offer-aggressive",
+   "title": "Ang’s P15-B Semirara offer ‘aggressive’",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Billionaire Ramon Ang’s proposed P15-billion signing bonus to wrest the Semirara coal contract from the Consunji group is “aggressive” given the island’s remaining mine life, an analyst said on Tuesday. To recover the…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:08:00.000Z",
+   "image": "https://business.inquirer.net/files/2026/12/Semirara-coal-mining-8December2026.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://business.inquirer.net/627687/treasury-sets-p1-335-trillion-domestic-borrowing-program",
+   "title": "Treasury sets P1.335-Trillion domestic borrowing program",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The Marcos administration plans to borrow P1.335 trillion from the domestic market in the first quarter of 2027 to help finance the government’s budget deficit, a slight adjustment from its earlier P1.3-trillion plan.…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:06:00.000Z",
+   "image": "https://business.inquirer.net/files/2025/10/1101157.png",
+   "section": "Business"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362121/the-year-rodrigo-duterte-finally-faced-trial-for-drug-war-killings",
+   "title": "The year Rodrigo Duterte finally faced trial for drug war killings",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — After years of impunity claims, legal battles and demands for accountability, former President Rodrigo Duterte reached a historic reckoning in 2026: He finally went on trial before the International Criminal Court…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T18:05:27.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/11/Duterte-icc-30November2026_10.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://business.inquirer.net/627691/jg-summit-eyes-49-in-dhl-supply-chain-unit",
+   "title": "JG Summit eyes 49% in DHL Supply Chain unit",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — JG Summit Holdings Inc. is deepening its push into Philippine logistics through a proposed 49-percent stake in DHL Supply Chain’s local contract logistics unit, though no deal value was disclosed. On Tuesday, the…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:04:00.000Z",
+   "image": "https://business.inquirer.net/files/2024/08/JG-Summit-Holdings-logo-111523-file.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://business.inquirer.net/627689/doe-pushing-for-alert-free-first-half-in-2027",
+   "title": "DOE pushing for alert-free first half in 2027",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — The Philippines may avoid power grid alerts in the first half of 2027 despite the threat of a very strong El Niño, as the government banks on more than 500 megawatts (MW) of added capacity, primarily in the Visayas. At…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:02:00.000Z",
+   "image": "https://business.inquirer.net/files/2023/09/Department-of-Energy-DOE-09062023.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://business.inquirer.net/627694/dont-let-christmas-cost-you-christmas",
+   "title": "Don’t let Christmas cost you Christmas",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Christmas has always been a special season for Filipinos. We probably celebrate it longer than anyone else in the world. Once the “ber” months arrive, Christmas songs start playing, decorations begin appearing,…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T18:00:00.000Z",
+   "image": "https://business.inquirer.net/files/2025/11/RANDELL-TIONGSON-Money-Matters-12November2025.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+   "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+   "source": "Al Jazeera",
+   "summary": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T17:50:37.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+   "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+   "source": "GMA News",
+   "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) late Tuesday raised Kanlaon Volcano's alert status to Level 3, recommending the evacuation of residents within a six-kilometer radius of its summit crater.",
+   "feed": "GMA Regions",
+   "published_at": "2026-12-22T17:40:56.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/11/kanlaon_2026_11_16_09_18_52.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+   "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+   "source": "Al Jazeera",
+   "summary": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T17:30:41.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "title": "Israeli attacks kill five Palestinians across Gaza",
+   "source": "Al Jazeera",
+   "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T17:15:14.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362115/phivolcs-raises-kanlaon-volcano-alert-level-as-quake-swarm-recorded",
+   "title": "Phivolcs raises Kanlaon volcano alert level as quake swarm recorded",
+   "source": "Inquirer",
+   "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — The Philippine Institute of Volcanology and Seismology (Phivolcs) raised Kanlaon Volcano’s alert status to level 3 on Tuesday evening, Dec. 22, citing a high level of volcanic unrest following…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T17:11:14.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/10/Kanlaon-12october2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/796474/santacon-boss-accused-of-looting-1-4m-in-donations-is-set-to-plead-guilty",
+   "title": "SantaCon boss accused of looting $1.4M in donations is set to plead guilty",
+   "source": "Cebu Daily News",
+   "summary": "NEW YORK — The man behind New York City’s drunken, debauched SantaCon bar crawl is getting ready to tell a federal judge he’s been a naughty boy — but not as naughty as prosecutors originally charged. Stefan Pildes, the former organizer and…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-22T17:00:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/AP26346664862380-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2361959/from-a-spreadsheet-entry-to-impeachment-sara-dutertes-fall",
+   "title": "From a spreadsheet entry to impeachment: Sara Duterte’s fall",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Telling the story of Sara Duterte’s rise and fall from power is a long and difficult task, and is probably deserving of its own chapter in Philippine history books due to the huge mandate she received in the 2022…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T16:55:04.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/sara-duterte-guilty-verdict-17dec26.jpeg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362108/bacolod-city-logs-58-4-more-dengue-cases-this-year",
+   "title": "Bacolod City logs 58.4% more dengue cases this year",
+   "source": "Inquirer",
+   "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — Health authorities have noted a significant rise in dengue cases here this year compared to last year. According to the City Health Office (CHO), it has recorded some 1,562 dengue infections as…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T16:51:46.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2023/08/Bacolod-Negros-Occidental-map-filephoto-081423.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+   "title": "Maradona doctors given prison terms of up to 10 years over his death",
+   "source": "Al Jazeera",
+   "summary": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T16:40:36.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013455/istmas-travelers-fill-ports-amid-tightened-security-measures/story/",
+   "title": "Christmas travelers fill ports amid tightened security measures",
+   "source": "GMA News",
+   "summary": "Security across ports is tightening as more people travel during the holiday rush, with authorities also arresting one traveler due to marijuana possession.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-22T16:39:29.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/port_2026_12_23_00_39_04.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://rmn.ph/pbbm-sa-palasyo-magpapasko-habang-nakabinbin-sa-kongreso-ang-2027-budget/",
+   "title": "PBBM, sa Palasyo magpapasko habang nakabinbin sa Kongreso ang 2027 budget",
+   "source": "RMN Networks",
+   "summary": "Sa Malacañang magpapasko si Pangulong Ferdinand Marcos Jr. habang hinihintay ang pinal na bersyon ng 2027 national budget na nakabinbin pa sa Kongreso. Ayon kay Palace Press Officer at PCO Usec. Claire Castro, hindi pa naipapadala sa…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-22T16:39:02.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "source": "Al Jazeera",
+   "summary": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T16:35:18.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://rmn.ph/palasyo-hindi-magdedeklara-ng-half-day-work-ngayong-araw/",
+   "title": "Palasyo, hindi magdedeklara ng half-day work ngayong araw",
+   "source": "RMN Networks",
+   "summary": "Walang ipatutupad na half-day work sa mga tanggapan ng gobyerno ang Malacañang sa ngayong araw, December 23. Ibig sabihin, mananatiling buong araw ang pasok ng mga kawani ng gobyerno bago ang Pasko. Samantala, special non-working day ang…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-22T16:32:18.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/congress-clears-way-for-sotto-confirmation/2496372",
+   "title": "Congress clears way for Sotto confirmation",
+   "source": "The Manila Times",
+   "summary": "THE two chambers of Congress assured that preparations are in place for the confirmation of Senate President Pro Tempore Vicente Sotto III as the country’s 16th vice president. Following President Ferdinand Marcos Jr.’s signing of Sotto’s…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:25:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404562.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/weak-economy-holidays-blamed-as-car-sales-slump/2496447",
+   "title": "Weak economy, holidays blamed as car sales slump",
+   "source": "The Manila Times",
+   "summary": "CAR sales plunged in November amid a broader economic slowdown, several holidays and work suspensions ordered by the government as the country hosted a regional summit, an industry group said on Tuesday. The Chamber of Automotive…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:25:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404702.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/palace-assures-2027-budget-scrutiny/2496381",
+   "title": "Palace assures 2027 budget scrutiny",
+   "source": "The Manila Times",
+   "summary": "PRESIDENT Ferdinand Marcos Jr. will carefully sift through the 2027 national budget before signing it into law, Malaca&ntilde;ang assured Tuesday. The bicameral committee is set to ratify the proposed P7.2 trillion budget today, Dec. 23. On…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:22:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404706.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/6-in-10-filipinos-to-spend-less-on-christmassurvey/2496380",
+   "title": "6 in 10 Filipinos to spend less on Christmas–survey",
+   "source": "The Manila Times",
+   "summary": "SIX in 10 Filipino adults plan to spend less on Christmas and New Year celebrations this year, with most choosing to celebrate at home amid concerns over holiday expenses, a survey by Momentum Research showed. The survey, conducted from…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:21:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404581.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/police-tighten-security-as-cpp-anniversary-nears/2496379",
+   "title": "Police tighten security as CPP anniversary nears",
+   "source": "The Manila Times",
+   "summary": "POLICE commanders have stepped up intelligence gathering and security assessments in areas with known communist rebel presence ahead of the Communist Party of the Philippines’ (CPP) anniversary on Dec. 26. Through the years, CPP has been…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:20:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404579.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/pagcor-pcso-ordered-to-remit-to-philhealth/2496374",
+   "title": "Pagcor, PCSO ordered to remit to PhilHealth",
+   "source": "The Manila Times",
+   "summary": "STARTING next year, the Philippine Amusement and Gaming Corp. (Pagcor) and the Philippine Charity Sweepstakes Office (PCSO) will remit their mandated shares directly to the Philippine Health Insurance Corp. (PhilHealth) every quarter,…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:19:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404564.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/marcos-doing-fine-after-skipping-afp-event/2496373",
+   "title": "Marcos ‘doing fine’ after skipping AFP event",
+   "source": "The Manila Times",
+   "summary": "MALACA&Ntilde;ANG assured the public that President Ferdinand Marcos Jr. was “doing fine,” saying his absence from an event was simply because he was not feeling well. “The president is doing fine. He is just not feeling well. He was at…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:18:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404563.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/dswd-warns-vs-scams-using-ai-generated-videos/2496371",
+   "title": "DSWD warns vs scams using AI-generated videos",
+   "source": "The Manila Times",
+   "summary": "THE Department of Social Welfare and Development (DSWD) is calling on the public to remain vigilant against scammers who use the agency’s name, impersonating individuals through artificial intelligence (AI)-generated video calls. DSWD’s…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:17:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404560.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/bsp-nine-month-net-balloons-to-p2113b/2496459",
+   "title": "BSP nine-month net balloons to P211.3B",
+   "source": "The Manila Times",
+   "summary": "THE Bangko Sentral ng Pilipinas (BSP) more than doubled its net income as of end-September as gains from foreign exchange rate fluctuations surged despite lower overall revenues. Preliminary and unaudited financial statements showed a net…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:17:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404717.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/protect-kids-from-online-extremism-gatchalian/2496365",
+   "title": "Protect kids from online extremism – Gatchalian",
+   "source": "The Manila Times",
+   "summary": "SENATE President Win Gatchalian has called for stronger measures to protect children from online exploitation and violent extremism following the reported arrest in London of a 12-year-old boy allegedly involved in grooming and inciting a…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:16:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404544.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/extended-no-price-hikes-for-basic-goods-eyed/2496458",
+   "title": "Extended no price hikes for basic goods eyed",
+   "source": "The Manila Times",
+   "summary": "THE Department of Trade and Industry (DTI) wants manufacturers to extend a no price increase commitment for basic goods to early next year. “Definitely for the consumers, we want to extend the no-price-increase for basic necessities and…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:16:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404716.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/deped-aims-to-strengthen-public-school-sports-clubs/2496364",
+   "title": "DepEd aims to strengthen public school sports clubs",
+   "source": "The Manila Times",
+   "summary": "THE Department of Education has institutionalized school sports clubs (SSCs) across public elementary and secondary schools, Community Learning Centers, and Inclusive Learning Resource Centers nationwide to keep learners active, build…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:15:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404543.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/inflation-ai-and-debt-to-test-central-bankers/2496457",
+   "title": "Inflation, AI and debt to test central bankers",
+   "source": "The Manila Times",
+   "summary": "THE world’s top central bankers face a year fraught with tricky issues to assess, from the lingering inflationary fallout of the Iran war to cracks in the artificial intelligence boom and politicians pressing them to loosen the purse…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:15:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/sc-sets-requirements-for-criminal-liability-over-unregistered-workers/2496363",
+   "title": "SC sets requirements for criminal liability over unregistered workers",
+   "source": "The Manila Times",
+   "summary": "THE Supreme Court ruled that employers can be held criminally liable for failing to register workers with the Social Security System (SSS) only if prosecutors prove an employer-employee relationship exists, there is a need to enforce…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:14:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404542.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/when-the-weather-reaches-the-dinner-table/2496450",
+   "title": "When the weather reaches the dinner table",
+   "source": "The Manila Times",
+   "summary": "BEFORE 2025, I thought of survivalism as something that only belonged in apocalypse movies. Then a string of strong earthquakes struck across Asia and as someone living alone, I accepted that packing an emergency go-bag did not mean having…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:14:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404021.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/caap-suspends-pilots-license-in-chopper-crash/2496362",
+   "title": "CAAP suspends pilot’s license in chopper crash",
+   "source": "The Manila Times",
+   "summary": "THE Civil Aviation Authority of the Philippines (CAAP) announced on Tuesday the immediate suspension of the commercial license of the pilot-in-command involved in a Bell 505 helicopter crash. The suspension serves as a preventive safety…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:13:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404541.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/issuance-of-fish-import-clearances-extended/2496449",
+   "title": "Issuance of fish import clearances extended",
+   "source": "The Manila Times",
+   "summary": "The Department of Agriculture (DA) has extended the issuance of sanitary and phytosanitary import clearances (SPSICs) for 250,000 metric tons of fish imports to the middle of March next year. Department Circular (DC) 72, signed by…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:13:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404704.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/afp-to-withdraw-saras-military-security-detail/2496358",
+   "title": "AFP to withdraw Sara’s military security detail",
+   "source": "The Manila Times",
+   "summary": "DEFENSE Secretary Gilberto Teodoro Jr. announced that the Armed Forces of the Philippines (AFP) will pull out the military security detail assigned to former vice president Sara Duterte following her removal from office. Speaking to…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:12:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404534.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/when-trust-becomes-an-internal-control/2496448",
+   "title": "When trust becomes an internal control",
+   "source": "The Manila Times",
+   "summary": "AS the year draws to a close, business owners have much to be grateful for, including the people whose word they have taken without a moment’s hesitation. Few can run a business, much less get home in time for dinner, if they have to check…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:12:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404703.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/ncda-seeks-mall-safeguards-for-children-with-autism/2496357",
+   "title": "NCDA seeks mall safeguards for children with autism",
+   "source": "The Manila Times",
+   "summary": "THE National Council on Disability Affairs (NCDA) on Tuesday urged retailers nationwide to train staff and security personnel to look for a parent or caregiver before approaching a child when a store alarm sounds. This came after an…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:11:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404533.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/spacex-seeks-first-full-spacecraft-recovery/2496228",
+   "title": "SpaceX seeks first full spacecraft recovery",
+   "source": "The Manila Times",
+   "summary": "SPACEX launched its giant, next-generation Starship from Texas on Monday (Tuesday in Manila), aiming to pull off the unprecedented feat of returning an entire orbital-class spacecraft to its launch tower in a test of Elon Musk’s ambition of…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:11:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403893.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362111/p55-9m-readied-for-year-end-benefits-of-northern-samar-employees",
+   "title": "P55.9M readied for year-end benefits of Northern Samar employees",
+   "source": "Inquirer",
+   "summary": "TACLOBAN CITY, LEYTE, Philippines — The provincial government of Northern Samar has approved P55.92 million in funding for year-end benefits and incentives for its employees. These include a P20,000 Service Recognition Incentive (SRI) for…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T16:10:25.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/northern-samar-provincial-capitol.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/sc-upholds-stricter-bucor-standards/2496338",
+   "title": "SC upholds stricter BuCor standards",
+   "source": "The Manila Times",
+   "summary": "THE Supreme Court has upheld the stricter qualification standards mandated for Bureau of Corrections (BuCor) personnel, a ruling BuCor chief Gregorio Pio Catapang Jr. hailed on Tuesday as a decisive victory for the agency’s ongoing prison…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:10:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404496.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/megadeals-to-drive-global-ma-surge/2496227",
+   "title": "Megadeals to drive global M&A surge",
+   "source": "The Manila Times",
+   "summary": "NEW YORK/LONDON — The global mergers and acquisitions boom (M&A) is set to extend into 2027, reflecting robust corporate health and a shift to artificial intelligence (AI) that is leaving companies little choice but to adapt, bankers said.…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:10:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/review-of-anti-hazing-law-sought-following-frat-death/2496327",
+   "title": "Review of anti-hazing law sought following frat death",
+   "source": "The Manila Times",
+   "summary": "SENATE President Sherwin Gatchalian called for a review of the Anti-Hazing Act of 2018 to identify gaps in its implementation and strengthen safeguards against fraternity-related deaths. Gatchalian made the call during the Senate Committee…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:09:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404492.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+   "title": "Nvidia’s $13B Hugging Face acquisition under fire",
+   "source": "The Manila Times",
+   "summary": "DEMOCRATIC US Senator Elizabeth Warren on Monday (Tuesday in Manila) called on the Department of Justice to \"closely scrutinize\" Nvidia's $12.93-billion acquisition of Hugging Face, warning the deal could further entrench the artificial…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:09:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403895.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/maritime/batangas-port-logs-21720-holiday-surge-passengers/2496160",
+   "title": "Batangas Port logs 21,720 holiday surge passengers",
+   "source": "The Manila Times",
+   "summary": "OUTBOUND travel drove 21,720 passengers through the Port of Batangas on Dec. 19, 2026, an early holiday-rush snapshot, according to data released by the Philippine Ports Authority (PPA). PPA said outbound traffic accounted for most movement…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:09:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403757.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/boc-surpasses-p1t-revenue-collection/2496325",
+   "title": "BOC surpasses P1T revenue collection",
+   "source": "The Manila Times",
+   "summary": "THE Bureau of Customs (BOC) shattered a historic ceiling, surpassing P1 trillion in annual revenue collections for the first time, putting the agency within striking distance of its full-year goal, its top official revealed on Tuesday.…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:08:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404473.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/maritime/cold-storage-driving-ph-warehouse-growth/2496159",
+   "title": "Cold storage driving PH warehouse growth",
+   "source": "The Manila Times",
+   "summary": "THE Philippines warehousing market is expected to grow from $471.2 million in 2026 to $500.1 million in 2027, according to Imarc Group report. The global market research and consulting firm projects the sector will reach $727.2 million by…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:08:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/iran-us-behind-terrorist-killings-in-iraq/2496157",
+   "title": "Iran: US behind ‘terrorist’ killings in Iraq",
+   "source": "The Manila Times",
+   "summary": "TEHRAN — Iran blamed the United States on Tuesday for a drone strike that killed three Iranians and a pro-Iran commander in Iraq, as its security chief vowed to avenge the “assassinations.” Three Iranians and a commander from Iraq’s…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:08:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404170.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/watchdog-group-warns-of-toxic-particles-in-toys/2496326",
+   "title": "Watchdog group warns of toxic particles in toys",
+   "source": "The Manila Times",
+   "summary": "WITH just a few days left before Christmas Day, watchdog group BAN Toxics on Tuesday warned consumers about hazardous chemicals in children’s toys available in the Philippine market. In a statement, the group said it purchased over 200…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:07:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404475.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/binance-reports-3b-profit-in-2025/2496222",
+   "title": "Binance reports $3B profit in 2025",
+   "source": "The Manila Times",
+   "summary": "LONDON — Binance, the world’s largest crypto exchange, earned &euro;2.8 billion ($3 billion) in pre-tax profit via Irish companies in 2025, as new European Union (EU) reporting requirements lifted the lid on a business that has historically…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:07:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404255.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/maritime/cokaliong-under-investigation-over-reported-violations/2496158",
+   "title": "Cokaliong under investigation over reported violations",
+   "source": "The Manila Times",
+   "summary": "COKALIONG Shipping Lines Inc. is the subject of a probe by the Maritime Industry Authority (Marina) following a series of maritime incidents and violations in less than two weeks this December. The Cebu-based operator of Ro-Ro ships…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:07:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403759.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/maritime/fastcat-operator-disputes-sanitation-safety-allegations/2496155",
+   "title": "FastCat operator disputes sanitation, safety allegations",
+   "source": "The Manila Times",
+   "summary": "ARCHIPELAGO Philippine Ferries Corp. (APFC), which owns and operates FastCat, has called for fairness, transparency, and accurate public communications after the Maritime Industry Authority (Marina) singled out the operator in show cause…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:07:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403755.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/australia-opportunistic-criminals-behind-hacks/2496156",
+   "title": "Australia: 'Opportunistic' criminals behind hacks",
+   "source": "The Manila Times",
+   "summary": "SYDNEY, Australia — Offshore criminals and not state actors are behind a wave of cyberattacks on Australia's businesses and organizations, intelligence officials said on Tuesday after briefing government leaders. Prime Minister Anthony…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:07:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403899.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/meralco-ready-247-for-holidays-exec/2496313",
+   "title": "Meralco ready 24/7 for holidays – exec",
+   "source": "The Manila Times",
+   "summary": "POWER distributor Manila Electric Co. (Meralco) assures consumers that it is ready to respond to any electricity service concerns this Christmas season, with crews and personnel remaining on standby 24/7. “Our priority is to help ensure…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:06:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404449.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/boeing-ge-engine-issue-fix-key-to-777x-certification/2496221",
+   "title": "Boeing: GE engine issue fix key to 777X certification",
+   "source": "The Manila Times",
+   "summary": "BOEING said on Monday resolving a durability issue with GE Aerospace’s engine for its 777X jet would be critical to securing certification and delivering the aircraft to customers, as it grapples with a recent setback. GE Aerospace said on…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:06:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404254.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/us-lawmakers-pass-chip-export-controls-vs-china/2496219",
+   "title": "US lawmakers pass chip export controls vs China",
+   "source": "The Manila Times",
+   "summary": "WASHINGTON, D.C. — US lawmakers on Monday (Tuesday in Manila) unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, with Beijing vowing to take…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:06:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404252.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/maritime/the-christmas-star-over-the-pacific/2496151",
+   "title": "The Christmas star over the Pacific",
+   "source": "The Manila Times",
+   "summary": "THIS scenario has become painfully familiar for every Filipino seafarer and is repeated year after year at Christmastime: A cargo vessel has been at sea for months. Christmas Eve finds her crossing the vast Pacific Ocean, far from any port…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:06:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404169.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/nkoreas-kim-pledges-to-bolster-nuke-forces/2496154",
+   "title": "NKorea’s Kim pledges to bolster nuke forces",
+   "source": "The Manila Times",
+   "summary": "SEOUL — North Korean leader Kim Jong Un said Pyongyang had taken \"additional measures\" to strengthen its nuclear forces, state media reported on Tuesday, reiterating the country's commitment to retain its arsenal. The announcement came at…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:06:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403897.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362068/negros-hospitals-on-code-white-alert-for-yuletide-holiday",
+   "title": "Negros hospitals on ‘Code White’ alert for Yuletide holiday",
+   "source": "Inquirer",
+   "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — All public and private hospitals in the Negros Island Region (NIR) are on “Code White” alert for potential surges in vehicular accidents and fireworks-related injuries during the holiday…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T16:05:08.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2023/09/Negros-Island-region-map.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/passenger-arrested-for-stripping-in-naia/2496312",
+   "title": "Passenger arrested for stripping in NAIA",
+   "source": "The Manila Times",
+   "summary": "THE Aviation Security Group (Avsegroup) held an American passenger who caused a disturbance at Ninoy Aquino International Airport (NAIA) Terminal 1, police said on Tuesday. Avsegroup said the passenger grew unruly after arguing with airline…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:05:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404448.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/raynovent-abbvie-forge-22b-obesity-drug-deal/2496218",
+   "title": "Raynovent, AbbVie forge $2.2B obesity drug deal",
+   "source": "The Manila Times",
+   "summary": "ABBVIE said on Monday it signed a licensing deal worth up to $2.2 billion with China’s Raynovent for an experimental obesity drug, expanding its push into the weight-loss market as pharmaceutical companies compete to reduce dosing…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:05:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404251.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/chinese-automakers-expand-europe-grip/2496211",
+   "title": "Chinese automakers expand Europe grip",
+   "source": "The Manila Times",
+   "summary": "DEMAND for electrified vehicles drove growth in Europe’s car market in November, offsetting a sharp decline in petrol and diesel car sales, data from the European Automobile Manufacturers’ Association (ACEA) showed on Tuesday. Higher…",
+   "feed": "Manila Times Business",
+   "published_at": "2026-12-22T16:05:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403907.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/hong-kong-tycoon-jimmy-lai-in-hospital/2496153",
+   "title": "Hong Kong tycoon Jimmy Lai in hospital",
+   "source": "The Manila Times",
+   "summary": "HONG KONG — Hong Kong pro-democracy media tycoon Jimmy Lai, who was sentenced to 20 years in prison earlier this year, has been hospitalized, local media reported on Tuesday. Newspaper Ming Pao cited two sources saying that Lai, 79, founder…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:05:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403901.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/news/national/3-lanes-opened-for-qc-caloocan-valenzuela/2496302",
+   "title": "3 lanes opened for QC, Caloocan, Valenzuela",
+   "source": "The Manila Times",
+   "summary": "THE Department of Public Works and Highways (DPWH) on Tuesday opened three additional lanes on the long-delayed road project serving Quezon City, Caloocan and Valenzuela to ease traffic congestion amid the Christmas holidays. Public Works…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-22T16:04:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404435.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/anwars-deputy-pm-pick-snubs-swearing-in-ceremony/2496152",
+   "title": "Anwar’s deputy-PM pick snubs swearing-in ceremony",
+   "source": "The Manila Times",
+   "summary": "KUALA LUMPUR — Malaysian Prime Minister Anwar Ibrahim’s choice for deputy premier skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:04:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404168.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+   "title": "Diego Maradona: The people’s anti-colonial footballer",
+   "source": "Al Jazeera",
+   "summary": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T16:03:58.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/americas-emea/kuwait-intercepts-missile-drone-attack/2496136",
+   "title": "Kuwait intercepts missile, drone attack",
+   "source": "The Manila Times",
+   "summary": "KUWAIT CITY — Kuwait said on Tuesday it was targeted by a missile and drone attack as Iran's Islamic Revolutionary Guard Corps (IRGC) claimed a strike on a United States Patriot missile defense system at a base in the Gulf nation. \"Kuwaiti…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:03:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404151.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/americas-emea/tomb-linked-to-ramses-iis-family-uncovered/2496129",
+   "title": "Tomb linked to Ramses II’s family uncovered",
+   "source": "The Manila Times",
+   "summary": "CAIRO — Archaeologists have uncovered a tomb south of Cairo linked to the royal family of Ramses II, one of ancient Egypt's most prominent pharaohs, the government announced on Monday. Prime Minister Mostafa Madbouly told a press conference…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:02:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403973.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://bworldonline.com/spotlight/2026/12/23/802792/growing-protecting-and-passing-on-wealth-a-more-complete-approach/",
+   "title": "Growing, protecting, and passing on wealth: A more complete approach",
+   "source": "BusinessWorld",
+   "summary": "Many people spend years building wealth, but financial success is not measured by accumulation alone. It is also…",
+   "feed": "BusinessWorld",
+   "published_at": "2026-12-22T16:01:02.000Z",
+   "image": "https://bworldonline.com/wp-content/uploads/2026/12/AXA-300x200.jpeg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/23/world/asia-oceania/swanocide-plans-spark-ire-in-new-zealand-city/2496127",
+   "title": "‘Swanocide’ plans spark ire in New Zealand city",
+   "source": "The Manila Times",
+   "summary": "WELLINGTON — Local representatives in Auckland have ruffled feathers with plans for a “mass swanocide” to manage increasing numbers of the birds in New Zealand’s largest city. Swans are protected under New Zealand law and can only be killed…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-22T16:01:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404144.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578537/afp-sustains-anti-npa-operations-during-holidays",
+   "title": "AFP sustains anti-NPA operations during holidays",
+   "source": "Philstar",
+   "summary": "Even during the holidays, the Armed Forces of the Philippines operations against the Communist Party of the Philippines-New People’s Army will continue.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578538/denr-narrows-down-origin-dead-sea-turtles",
+   "title": "DENR narrows down origin of dead sea turtles",
+   "source": "Philstar",
+   "summary": "The Department of Environment and Natural Resources has narrowed down the points of origin of the dead sea turtles found in Romblon.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578539/police-officer-dies-after-suspect-pushes-him-moving-vehicle",
+   "title": "Police officer dies after suspect pushes him from moving vehicle",
+   "source": "Philstar",
+   "summary": "A police officer died after he was allegedly pushed out of a moving patrol vehicle by a handcuffed suspect in Sipalay City, Negros Occidental on Monday.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578540/95824-beneficiaries-malabon-get-christmas-aid",
+   "title": "95,824 beneficiaries in Malabon get Christmas aid",
+   "source": "Philstar",
+   "summary": "The Malabon City government has started distributing Noche Buena packages to 95,824 beneficiaries ahead of Christmas.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578541/pinoy-seafarer-killed-saudi-port-strike",
+   "title": "Pinoy seafarer killed in Saudi port strike",
+   "source": "Philstar",
+   "summary": "The Department of Migrant Workers has confirmed the death of a Filipino seafarer in a strike on a marine pier at Jazan Port in Saudi Arabia.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578542/doe-exec-faces-graft-complaint",
+   "title": "DOE exec faces graft complaint",
+   "source": "Philstar",
+   "summary": "Amid allegations of collusion to favor big liquefied petroleum gas firms, an official of the Department of Energy and two executives of an LPG company are facing a graft complaint before the Office of the Ombudsman.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578543/edsa-repairs-resume-december-24",
+   "title": "EDSA repairs resume December 24",
+   "source": "Philstar",
+   "summary": "Road repairs along EDSA will resume tomorrow at midnight following a two-week holiday moratorium.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578544/groomer-caloocan-school-stabbing-arrested-london",
+   "title": "Groomer in Caloocan school stabbing arrested in London",
+   "source": "Philstar",
+   "summary": "A 12-year-old boy from London tagged as the alleged groomer of a student who stabbed two of his schoolmates at the Kalayaan Elementary School in Caloocan City has been apprehended, Interior Secretary Jonvic Remulla announced yesterday.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/23/2578545/forensics-confirm-bastis-death-hazing",
+   "title": "Forensics confirm Basti’s death by hazing",
+   "source": "Philstar",
+   "summary": "Forensic findings presented yesterday to the Senate contradicted Upsilon Sigma Phi’s claims that University of the Philippines student Nico Sebastian Roque suffered only “half-swings” during “playful” paddling.",
+   "feed": "Philstar",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578582/sotto-denies-being-offered-dilg-post",
+   "title": "Sotto denies being offered DILG post",
+   "source": "Philstar",
+   "summary": "Senate President Pro Tempore Vicente Sotto III denied Monday that he was offered the helm of the Department of the Interior and Local Government, saying he instead wants to serve as an all-around “troubleshooter” for any agency that needs…",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578583/simbang-gabi-filipinos-gift-world",
+   "title": "‘Simbang Gabi is Filipinos’ gift to the world’",
+   "source": "Philstar",
+   "summary": "The traditional nine-day votive mass Simbang Gabi is the Filipino people’s gift to the world, according to Kalookan Bishop Pablo Virgilio Cardinal David.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578585/marcos-spend-christmas-malacaang",
+   "title": "Marcos to spend Christmas at Malacañang",
+   "source": "Philstar",
+   "summary": "Unlike thousands of Filipinos who are spending the holidays in their respective provinces, President Marcos is expected to stay in Manila and to celebrate Christmas at the Palace.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578587/bishop-sara-theres-life-after-conviction",
+   "title": "Bishop to Sara: There’s life after conviction",
+   "source": "Philstar",
+   "summary": "Hurt as she may be, ousted vice president Sara Duterte should look forward to life after conviction, a bishop said yesterday.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578589/3-new-laws-strengthen-depeds-push-education-reforms",
+   "title": "3 new laws strengthen DepEd’s push for education reforms",
+   "source": "Philstar",
+   "summary": "Three landmark laws enacted in 2026 have equipped the Department of Education with stronger tools to address classroom congestion, improve teaching strategies and reach remote communities, Education Secretary Sonny Angara said yesterday.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578595/pcso-pagcor-directly-remit-funds-philhealth",
+   "title": "PCSO, PAGCOR to directly remit funds to PhilHealth",
+   "source": "Philstar",
+   "summary": "To ensure the timely delivery and expansion of health care benefits for Filipinos, the Philippine Amusement and Gaming Corp. and the Philippine Charity Sweepstakes Office will directly remit their mandated contributions to the Philippine…",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578601/majority-hoping-recruit-more-minority-senators",
+   "title": "Majority hoping to recruit more minority senators",
+   "source": "Philstar",
+   "summary": "The Senate majority members are hoping to recruit one or two colleagues from the minority if they would drop to a “thin” 13 members should Senate President Pro Tempore Vicente Sotto III be confirmed as vice president.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578603/dti-seeks-extension-no-price-hike-basic-goods",
+   "title": "DTI seeks extension of no price hike on basic goods",
+   "source": "Philstar",
+   "summary": "The Department of Trade and Industry is in talks with manufacturers of basic goods to keep prices steady until next year.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578607/jv-decries-scammer-tag-budget-watchdogs",
+   "title": "JV decries ‘scammer’ tag by budget watchdogs",
+   "source": "Philstar",
+   "summary": "Sen. JV Ejercito yesterday cried foul after critics branded him a “scammer” for abandoning the Senate’s version of the proposed 2027 national budget, venting frustration at civil society watchdogs he accused of crossing from oversight into…",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/23/2578610/doh-records-3-firecracker-injuries",
+   "title": "DOH records 3 firecracker injuries",
+   "source": "Philstar",
+   "summary": "Three days before Christmas, the Department of Health has recorded three cases of fireworks-related injuries or FWRI.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce",
+   "title": "APECO, TESDA partner for future-ready workforce",
+   "source": "Philstar",
+   "summary": "The Aurora Pacific Economic Zone and Freeport Authority has teamed up with the Technical Education and Skills Development Authority Region 3 to train the workforce and prepare them for the requirements of existing and prospective industries…",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578512/clark-host-own-world-trade-center-boost-tourist-arrivals",
+   "title": "Clark to host own World Trade Center to boost tourist arrivals",
+   "source": "Philstar",
+   "summary": "The state-owned regulator of the Clark International Airport has signed two agreements that aim to transform 26 hectares of the Clark Civil Aviation Complex into a World Trade Center.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578513/aboitiz-economic-estates-named-best-industrial-developer-asia",
+   "title": "Aboitiz Economic Estates named Best Industrial Developer in Asia",
+   "source": "Philstar",
+   "summary": "Aboitiz Economic Estates was awarded the Best Industrial Developer (Asia) during the recently concluded 21st PropertyGuru Asia Property Awards Grand Final 2026 in Bangkok, Thailand.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578515/dti-inks-evis-guidelines",
+   "title": "DTI inks EVIS guidelines",
+   "source": "Philstar",
+   "summary": "The Department of Trade and Industry has signed the implementing rules and regulations for the Electric Vehicle Incentive Strategy program.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578516/customs-collections-top-p1-trillion-near-2026-target",
+   "title": "Customs collections top P1 trillion, near 2026 target",
+   "source": "Philstar",
+   "summary": "The Bureau of Customs has breached the P1-trillion revenue mark for the first time in its history, with a possible surplus by year-end, Commissioner Charlito Martin Mendoza said",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578517/icc-endorses-changes-clean-water-project",
+   "title": "ICC endorses changes to clean water project",
+   "source": "Philstar",
+   "summary": "The Investment Coordination Committee-Cabinet Committee recommended the approval of key adjustments to an Asian Development Bank-funded project aimed at improving access to clean water.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578518/alternergy-bags-top-credit-rating-p4-billion-bond-sale",
+   "title": "Alternergy bags top credit rating for P4 billion bond sale",
+   "source": "Philstar",
+   "summary": "Alternergy Holdings Corp. has secured a very strong investment credit rating from Philippine Rating Services Corp. (PhilRatings) for its up to P4 billion green bonds, reflecting its strong financial position and expanding energy portfolio.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578519/know-more-lose-less",
+   "title": "Know more, lose less",
+   "source": "Philstar",
+   "summary": "On Nov. 24, the Bangko Sentral ng Pilipinas gathered government, banks, schools, civil society and development partners in one hall to launch a plan to teach Filipinos about money.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578520/aspac-budget-carriers-told-rethink-route-strategy",
+   "title": "AsPac budget carriers told to rethink route strategy",
+   "source": "Philstar",
+   "summary": "Asian low-cost carriers like Cebu Pacific and AirAsia Philippines have to reassess how they sustain their margins, as fleet and route expansion no longer easily translate to more profits.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578521/philippines-seeking-p700-million-oda-farm-tramlines",
+   "title": "Philippines seeking P700 million ODA for farm tramlines",
+   "source": "Philstar",
+   "summary": "The country is seeking about P700 million in official development assistance to build tramlines for agricultural products, according to the Department of Agriculture.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578522/doe-awards-12-contracts-waste-energy-projects",
+   "title": "DOE awards 12 contracts for waste-to-energy projects",
+   "source": "Philstar",
+   "summary": "The Department of Energy has awarded 12 waste-to-energy projects with a combined capacity of 428 megawatts, as well as 2,170 MW in natural gas capacity as part of efforts to diversify the country’s power generation mix.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578523/protocol-needed-digital-glitches",
+   "title": "Protocol needed for digital glitches",
+   "source": "Philstar",
+   "summary": "I am sure that most of us were inconvenienced last week by the unexpected disruption in the use of our digital payment accounts and credit cards.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578524/jg-summit-expands-dhl-partnership",
+   "title": "JG Summit expands DHL partnership",
+   "source": "Philstar",
+   "summary": "JG Summit Holdings Inc. of the Gokongwei Group is bolstering its presence in the country’s logistics space as the conglomerate expands its alliance with logistics giant DHL.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578525/pse-craft-new-margin-trading-rules",
+   "title": "PSE to craft new margin trading rules",
+   "source": "Philstar",
+   "summary": "The Philippine Stock Exchange is set to issue the margin trading rules after the Securities and Exchange Commission amended the margin financing framework.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578526/middle-class-health",
+   "title": "Middle-class health",
+   "source": "Philstar",
+   "summary": "We often hear the working middle class complain that they pay over half the income taxes the BIR collects and separately contribute to PhilHealth but are left on their own if they get hit by high hospital bills.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578527/shares-bounce-back-bargain-hunting",
+   "title": "Shares bounce back on bargain hunting",
+   "source": "Philstar",
+   "summary": "The local stock market rebounded as investors engaged in bargain hunting following the previous day’s drop.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578528/smpc-dmci-smc-shares-mixed-after-semirara-auction",
+   "title": "SMPC, DMCI, SMC shares mixed after Semirara auction",
+   "source": "Philstar",
+   "summary": "Semirara Mining and Power Corp. saw its share price jump yesterday, while shares of San Miguel Corp. and DMCI Holdings Inc. slumped, a day after SMC emerged as the winning bidder of the Semirara coal mine auction.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578529/car-sales-fall-15-xevs-buck-downturn-november",
+   "title": "Car sales fall 15%, but xEVs buck downturn in November",
+   "source": "Philstar",
+   "summary": "Car sales declined by 15 percent in November from a year ago amid moderating economic conditions, but demand for electrified vehicles held steady, with sales surging by 114 percent year-on-year.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578530/groups-wary-foreign-coke-products-sold-online",
+   "title": "Groups wary of foreign Coke products sold online",
+   "source": "Philstar",
+   "summary": "E-commerce has become a norm on how Filipinos access and avail themselves of goods and even services.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/23/2578531/government-borrow-p134-trillion-local-debt-market",
+   "title": "Government to borrow P1.34 trillion from local debt market",
+   "source": "Philstar",
+   "summary": "The Marcos administration plans to borrow up to P1.34 trillion from the domestic market in the first quarter of 2027 to finance its budgetary and other funding requirements, according to the Bureau of the Treasury.",
+   "feed": "Philstar Business",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Business"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/23/2578532/tnt-still-must-win-mode",
+   "title": "TNT still in must-win mode",
+   "source": "Philstar",
+   "summary": "TNT survived a dire predicament in Game 3 of the PBA Governors’ Cup Finals against NLEX at the Smart Araneta Coliseum last Sunday and avoided falling into a 0-3 hole. But with the Road Warriors on top 2-1, the Tropang 5G is still in a…",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/23/2578533/philippines-archers-suddenly-target",
+   "title": "Philippines archers suddenly on target",
+   "source": "Philstar",
+   "summary": "When legendary Korean archery coach Ryu Su-Jeng took over the country’s national archery program last year, she vowed to help Filipinos qualify not just in the 2028 Los Angeles Olympics but in the 2032 Brisbane Games as well.",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/23/2578534/manila-wta125-ten-top-100s-coming",
+   "title": "Manila WTA125: Ten Top-100s coming",
+   "source": "Philstar",
+   "summary": "Like last year, Alex Eala’s availability for the second edition of the WTA125 Philippine Women’s Open will depend on how deep her campaign would be in the Australian Open.",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/23/2578535/lascua-early-breakaway-eagle-spiked-67",
+   "title": "Lascuña in early breakaway with eagle-spiked 67",
+   "source": "Philstar",
+   "summary": "Antonio Lascu&ntilde;a jumped out of the gates hard on a humid Tuesday and all but put a second Stronghold Insurance Senior Open title in the bag as a closing eagle 3 for a five-under-par 67 at tough-as-nails Villamor had him opening up a…",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.philstar.com/sports/2026/12/23/2578536/brink-or-even-keel",
+   "title": "Brink or even keel",
+   "source": "Philstar",
+   "summary": "In Sunday’s Game 3, TNT was every inch the squad that has ruled the last two editions of the PBA Governors’ Cup and NLEX, the greenhorn in the Last Dance.",
+   "feed": "Philstar Sports",
+   "published_at": "2026-12-22T16:00:00.000Z",
+   "image": null,
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013452/budget-watchdog-slams-p1-trillion-worth-of-red-flags-in-2027-budget/story/",
+   "title": "Budget watchdog slams P1-trillion worth of 'red flags' in 2027 budget",
+   "source": "GMA News",
+   "summary": "A budget watchdog group warned there were P1 trillion worth of \"red flags\" in the 2027 national budget after it passed through the bicameral conference committee.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-22T15:56:30.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-14_144909_2026_12_14_14_49_46.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "source": "Al Jazeera",
+   "summary": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T15:55:13.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+   "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+   "source": "Al Jazeera",
+   "summary": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T15:50:33.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/796469/lotto-draw-dec-22-ultra-lotto-jackpot-worth-%e2%82%b1788-56m-won-by-lone-bettor",
+   "title": "Lotto result Dec. 22: Ultra Lotto jackpot worth ₱788.56M won by lone bettor",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — It will be a merry Christmas for a lone bettor who won the ₱788.56 million Ultra Lotto 6/58 jackpot in the Lotto draw Tuesday night, Dec. 22, 2026. The Philippine Charity Sweepstakes Office (PCSO) results show the…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-22T15:38:59.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/12-05-ultra-lotto-658-1024x697.png",
+   "section": "Regions"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2362025/nbi-to-create-composite-team-to-hunt-fugitives",
+   "title": "NBI to create composite team to hunt ‘fugitives’",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — National Bureau of Investigation (NBI) Director Melvin Matibag said on Tuesday that the bureau and other agencies will form a “composite team” to hunt personalities considered “fugitives” from justice. In an interview,…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-22T15:33:29.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/10/Melvin-Matibag-27October2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+   "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+   "source": "Al Jazeera",
+   "summary": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T15:22:51.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/796464/lotto-results-for-dec-22-2026",
+   "title": "Lotto results for Dec. 22, 2026",
+   "source": "Cebu Daily News",
+   "summary": "Here are the lotto draw results of the Philippine Charity Sweepstakes Office (PCSO) for Tuesday, Dec. 22, 2026. Check these out. READ MORE: Lotto draw Dec. 22: Ultra Lotto jackpot worth ₱788.56M won by lone bettor Lotto results for Dec. 21,…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-22T15:22:48.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/09/576d257e-d6bd-4cd2-b603-6f7448d84e41-1024x576.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013451/robin-padilla-bong-go-ask-sc-to-stop-sotto-s-confirmation-as-vp/story/",
+   "title": "Robin Padilla, Bong Go ask SC to stop Sotto's confirmation as VP",
+   "source": "GMA News",
+   "summary": "The camp of Senators Robin Padilla and Bong Go has asked the Supreme Court to issue a temporary restraining order and a status quo ante order to halt the confirmation of Senator Vicente Sotto III as the new vice president.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-22T15:21:26.000Z",
+   "image": "https://images.gmanews.tv/webpics/2020/11/supreme_court_2020_11_26_16_07_04.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "source": "Al Jazeera",
+   "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-22T15:06:08.000Z",
+   "image": null,
+   "section": "World"
+  },
   {
    "url": "https://www.gmanetwork.com/news/sports/basketball/1013448/durant-heartbroken-after-nike-ends-lifetime-contract/story/",
    "title": "Durant 'heartbroken' after Nike ends lifetime contract",
@@ -131,6 +1571,16 @@
    "published_at": "2026-12-22T14:28:11.000Z",
    "image": "https://images.gmanews.tv/webpics/2017/09/21576856_515729705428589_4517473290859577344_n_2017_09_19_14_12_51.jpg",
    "section": "World"
+  },
+  {
+   "url": "https://www.rappler.com/video/daily-wrap/december-22-2026/",
+   "title": "Basti Roque’s frat brods: Paddling only on back of thighs | The wRap",
+   "source": "Rappler",
+   "summary": "Today’s headlines: Basti Roque, Baguio City, ‘Dune’ movie",
+   "feed": "Rappler",
+   "published_at": "2026-12-22T14:23:00.000Z",
+   "image": "https://www.youtube.com/embed/0RdBkeA8ygc",
+   "section": "Nation"
   },
   {
    "url": "https://business.inquirer.net/627570/biz-buzz-mmda-practicing-censorship",
@@ -273,6 +1723,16 @@
    "section": "World"
   },
   {
+   "url": "https://thediplomat.com/2026/12/what-japans-updated-national-security-strategy-means-for-southeast-asia/",
+   "title": "What Japan’s Updated National Security Strategy Means for Southeast Asia",
+   "source": "The Diplomat",
+   "summary": "Japan's new strategy changes the language Tokyo uses for its partners, with the 2026 NSS explicitly referring to the \"Global South.”",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-22T13:30:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-22-223230.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://www.bulatlat.com/2026/12/22/taiwans-migrant-caregivers-face-backlash-over-demands-for-higher-pay-days-off/",
    "title": "Taiwan’s migrant caregivers face backlash over demands for higher pay, days off",
    "source": "Bulatlat",
@@ -291,6 +1751,16 @@
    "published_at": "2026-12-22T13:16:59.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/12/eric_gene_pilapil_2026_12_22_21_10_23.jpg",
    "section": "Nation"
+  },
+  {
+   "url": "https://edgedavao.net/governance/2026/12/bam-to-house-pass-cadena-act-as-deped-faces-30-day-deadline-on-2027-classroom-rollout/",
+   "title": "Bam to House: Pass CADENA Act as DepEd faces 30-day deadline on 2027 classroom rollout",
+   "source": "Edge Davao",
+   "summary": "​Senator Bam Aquino is turning up the heat on Congress to finally pass the long-stalled Citizens’ Access and Disclosure of Expenditures for National Accountability (CADENA) Act, arguing that Filipinos can no longer afford to be kept in the…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-22T13:09:30.000Z",
+   "image": null,
+   "section": "Regions"
   },
   {
    "url": "https://radyopilipinas.ph/2026/12/22/pondo-para-sa-el-nino-response-programs-itinaas-sa-p113-71-billion-sa-2027-budget-gatchalian/",
@@ -631,6 +2101,16 @@
    "published_at": "2026-12-22T12:30:37.000Z",
    "image": null,
    "section": "Nation"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/australia-timor-leste-set-out-plan-for-deeper-relations/",
+   "title": "Australia, Timor-Leste Set Out Plan for Deeper Relations",
+   "source": "The Diplomat",
+   "summary": "The agenda-setting agreement sets out practical pathways forward from the New Partnership for a New Era signed back in January.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-22T12:28:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-22-213242.jpg",
+   "section": "World"
   },
   {
    "url": "https://radyopilipinas.ph/2026/12/22/mambabatas-pinuna-ang-pagpapakita-ng-dirty-finger-ng-dating-pangalawang-pangulo/",
@@ -2083,6 +3563,16 @@
    "section": "Regions"
   },
   {
+   "url": "https://thediplomat.com/2026/12/is-pakistan-rethinking-its-financial-dependence-on-china/",
+   "title": "Is Pakistan Rethinking its Financial Dependence on China?",
+   "source": "The Diplomat",
+   "summary": "It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-22T07:41:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/07/thediplomat_2025-07-28-081131.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://www.bulatlat.com/2026/12/22/after-6-years-of-imprisonment-3-labor-leaders-acquitted-of-fabricated-charges/",
    "title": "After 6 years of imprisonment, 3 labor leaders acquitted of fabricated charges",
    "source": "Bulatlat",
@@ -2231,6 +3721,16 @@
    "published_at": "2026-12-22T07:25:42.000Z",
    "image": null,
    "section": "Nation"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/",
+   "title": "Assessing US-Maldives Ties in 2026",
+   "source": "The Diplomat",
+   "summary": "Repeated U.S. offers of assistance in developing the port at Thilafushi reflect a concerted effort to forestall greater Chinese involvement.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-22T07:25:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-22-163947.jpg",
+   "section": "World"
   },
   {
    "url": "https://newsinfo.inquirer.net/2361722/navy-flagship-brp-jose-rizal-arrives-in-cebu",
@@ -38561,1596 +40061,6 @@
    "published_at": "2026-12-15T21:11:06.000Z",
    "image": null,
    "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
-   "title": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
-   "source": "Al Jazeera",
-   "summary": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T20:53:54.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/trump-tells-g20-us-totally-rejects-global-ai-oversight/2490977",
-   "title": "Trump tells G20 US 'totally rejects' global AI oversight",
-   "source": "The Manila Times",
-   "summary": "DORAL — US President Donald Trump on Tuesday rebuffed any attempts to create a \"globalist regime\" to regulate AI, as G20 leaders wrestled with the potential dangers of the fast-accelerating technology. \"The United States totally rejects any…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T20:53:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350767.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://newsinfo.inquirer.net/2358329/ca-upholds-pma-cadets-conviction-in-dormitorio-death",
-   "title": "CA upholds PMA cadets’ conviction in Dormitorio death",
-   "source": "Inquirer",
-   "summary": "BAGUIO CITY, Philippines — The Court of Appeals (CA) upheld the 2024 conviction and sentencing of disgraced former Philippine Military Academy (PMA) upperclass cadets Shalimar Imperial Jr. and Felix Lumbag Jr. for the hazing and murder of…",
-   "feed": "Inquirer Regions",
-   "published_at": "2026-12-15T20:40:00.000Z",
-   "image": "https://newsinfo.inquirer.net/files/2025/03/COURT-OF-APPEALS-CA-03March2025.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://newsinfo.inquirer.net/2358321/bacolod-home-becomes-festive-miniature-christmas-village",
-   "title": "Bacolod home becomes festive miniature Christmas village",
-   "source": "Inquirer",
-   "summary": "BACOLOD CITY, NEGROS OCCIDENTAL, Philippines — A little world of Christmas magic awaits visitors at an ancestral home along San Juan Street in Bacolod City, where miniature towns, spinning carnival rides and snowy landscapes bring the…",
-   "feed": "Inquirer Regions",
-   "published_at": "2026-12-15T20:35:00.000Z",
-   "image": "https://newsinfo.inquirer.net/files/2026/12/Bamboo-Tonogbanua-Bacolod-16december2026.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://sports.inquirer.net/711433/jru-an-ncaa-champion-again-after-54-years",
-   "title": "JRU an NCAA champion again after 54 years",
-   "source": "Inquirer",
-   "summary": "The NCAA has a new basketball king, groomed for the last 54 years and now hoping for a long reign. Jose Rizal University, with its star duo of Chris Hubilla and Lawrence Mangubat, chopped down San Beda on Wednesday night, with a 74-65 win…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-15T20:30:41.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/1351761.jpeg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://newsinfo.inquirer.net/2358311/sea-turtle-mortality-in-romblon-rises-to-130",
-   "title": "Sea turtle mortality in Romblon rises to 130",
-   "source": "Inquirer",
-   "summary": "CALAPAN CITY, Oriental Mindoro, Philippines — The number of dead sea turtles recorded in Romblon has climbed to 130, with Magdiwang town accounting for the highest number of cases, according to the latest provincial government tally…",
-   "feed": "Inquirer Regions",
-   "published_at": "2026-12-15T20:30:00.000Z",
-   "image": "https://newsinfo.inquirer.net/files/2026/12/dead-green-sea-turtle-16december2026.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/15/world/un-news/cuba-facing-its-most-difficult-year-in-decades/2491104",
-   "title": "Cuba facing its ‘most difficult year’ in decades",
-   "source": "The Manila Times",
-   "summary": "15 December 2026 Humanitarian Aid Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T20:21:24.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/16/1350985.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/711429/tropang-5g-road-warriors-try-to-shut-off-noise-as-govs-cup-finals-gets-going",
-   "title": "Tropang 5G, Road Warriors try to shut off noise as Govs’ Cup Finals gets going",
-   "source": "Inquirer",
-   "summary": "NLEX and TNT start their PBA Governors’ Cup Finals series on Wednesday, even as the controversy surrounding the end of the semifinals—or the Road Warriors’ entry into a first best-of-seven title series—has yet to simmer down. The sibling…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-15T20:20:41.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/PBA-Image24.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/15/world/un-news/be-clear-eyed-about-ai-risks-embrace-opportunities-general-assembly-president/2491102",
-   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-   "source": "The Manila Times",
-   "summary": "15 December 2026 Economic Development Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T20:19:06.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/16/1350981.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/711434/maroons-have-broom-out-seek-to-close-out-hard-fighting-tams-in-game-2",
-   "title": "Maroons have broom out, seek to close out hard-fighting Tams in Game 2",
-   "source": "Inquirer",
-   "summary": "Having all momentum on its side, University of the Philippines braces for a big and hard Far Eastern stand when the Fighting Maroons seek to complete the first UAAP men’s basketball Finals sweep in seven years in their Game 2 tussle with…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-15T20:15:41.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/Noy-Remogat-Maroon-16december2026.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://sports.inquirer.net/711435/focused-lady-falcons-a-win-from-v-league-title-shot",
-   "title": "Focused Lady Falcons a win from V-League title shot",
-   "source": "Inquirer",
-   "summary": "Focused as they could ever be, the Adamson Lady Falcons inched closer to another title shot after dealing Central Philippine University a 25-18, 25-19, 19-25, 25-15 beating in the V-League National Finals at Philsports Arena on Tuesday. The…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-15T20:05:42.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/Lana-Barrera-16december2026.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-   "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-   "source": "Al Jazeera",
-   "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T20:04:26.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-   "title": "Russia and Ukraine free 1,000 prisoners of war",
-   "source": "Al Jazeera",
-   "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T19:58:29.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-   "title": "US House Democrats lay out plan to renew Epstein investigation next year",
-   "source": "Al Jazeera",
-   "summary": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T19:47:40.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/trump-to-face-deposition-jan-19-in-10b-defamation-lawsuit-against-bbc/2490969",
-   "title": "Trump to face deposition Jan. 19 in $10B defamation lawsuit against BBC",
-   "source": "The Manila Times",
-   "summary": "FORT LAUDERDALE, Florida — A federal judge on Tuesday scheduled President Donald Trump to sit for a deposition starting Jan. 19 in his $10 billion defamation lawsuit against the BBC. Federal Judge Jeffrey Kuntz signed off on the plan in…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T19:36:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350751.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-   "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-   "source": "Al Jazeera",
-   "summary": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T19:33:46.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/money/motoring/1012767/driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/story/",
-   "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
-   "source": "GMA News",
-   "summary": "SEOUL - South Korea's first driverless taxi began operating in Seoul on Tuesday -- albeit with a safety operator in the front passenger seat -- as the country joins a growing number of nations trying to close a technology gap with the US…",
-   "feed": "GMA Money",
-   "published_at": "2026-12-15T19:30:00.000Z",
-   "image": "https://images.gmanews.tv/webpics/2024/11/2024-11-28T025846Z_879752431_RC22EBATLY8Z_RTRMADP_3_ASIA-WEATHER-SOUTHKOREA_2024_11_28_15_33_56.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-   "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-   "source": "Al Jazeera",
-   "summary": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T19:10:18.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
-   "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
-   "source": "Al Jazeera",
-   "summary": "Against expectations, the Sundowns have found themselves in the Intercontinental Cup final against European giants PSG.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T18:54:34.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
-   "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
-   "source": "Al Jazeera",
-   "summary": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T18:51:59.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://mindanaodailynews.com/debunking-myths-rethinking-fuel-efficiency-for-modern-drivers/",
-   "title": "Debunking myths: rethinking fuel efficiency for modern drivers",
-   "source": "Mindanao Daily News",
-   "summary": "In a fast-paced world reliant on constant need for mobility, daily commutes call for smarter transportation choices. The distance between residential areas, workplaces, as well as to and from the city highlights more than ever the value of…",
-   "feed": "Mindanao Daily News",
-   "published_at": "2026-12-15T18:37:25.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://mindanaodailynews.com/scan-pay-celebrate-let-bdo-pays-qr-features-help-you-stay-on-top-of-your-spending-this-holiday-season/",
-   "title": "Scan, pay, celebrate: Let BDO Pay’s QR features help you stay on top of your spending this holiday season",
-   "source": "Mindanao Daily News",
-   "summary": "A few taps, a quick scan, and the transaction is done. Across the country, digital payments have transformed the way people manage their daily finances, making cashless transactions an everyday habit rather than an occasional choice. The…",
-   "feed": "Mindanao Daily News",
-   "published_at": "2026-12-15T18:34:33.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://rmn.ph/christmas-wish-ni-nbi-dir-melvin-matibag-mahuli-na-ang-mga-nagtatago/",
-   "title": "Christmas wish ni NBI Dir. Melvin Matibag, mahuli na ang mga nagtatago",
-   "source": "RMN Networks",
-   "summary": "Umaasa si NBI Director Melvin Matibag na matutupad ang kanyang Christmas wish na mahuli ang mga nagtatago. Nagtungo sa Senado si Matibag at nakipag-ugnayan sa Senado sakaling magpakita sina Senator Ronald “Bato” dela Rosa at Senator Loren…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-15T18:30:56.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://rmn.ph/mahigit-12000-mga-paputok-at-pyrotechnic-devices-na-ilegal-na-binibenta-online-nasamsam-ng-pnp-acg/",
-   "title": "Mahigit 12,000 mga paputok at pyrotechnic devices na ilegal na binibenta online, nasamsam ng PNP-ACG",
-   "source": "RMN Networks",
-   "summary": "Nasamsam ng mga operatiba ng PNP-Anti-Cybercrime Group sa kinasang operasyon ang nasa 12,607 na mga paputok at pyrotechnic devices na ilegal na binibenta online. Ayon sa PNP-ACG, ang mga narekober na produkto ay mula sa kinasang 10…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-15T18:21:44.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012766/sara-duterte-supporters-pray-for-acquittal-ahead-of-senate-vote/story/",
-   "title": "Sara Duterte supporters pray for acquittal ahead of Senate vote",
-   "source": "GMA News",
-   "summary": "Supporters of Vice President Sara Duterte held prayer vigils on Tuesday, calling for her acquittal in her impeachment trial.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-15T18:16:01.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/prayer_vigil_pro-sara_2026_12_16_01_31_04.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/794452/p730-94-m-ultra-lotto-jackpot-for-dec-15-draw-has-no-winner-pcso",
-   "title": "P730.94-M Ultra Lotto jackpot for Dec. 15 draw has no winner — PCSO",
-   "source": "Cebu Daily News",
-   "summary": "MANILA, Philippines — The P730.94 million Ultra Lotto 6/58 jackpot drawn on Tuesday, Dec. 15, was not won by any bettor. This was according to the results of the Philippine Charity Sweepstakes Office (PCSO) Dec. 15 draw. No bettor got the…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-15T18:13:52.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/12-05-ultra-lotto-658-1024x697.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://rmn.ph/offer-of-evidence-ng-defense-team-bigong-kontrahin-ang-ebidensya-ng-prosekusyon/",
-   "title": "Offer of evidence ng Defense Team, bigong kontrahin ang ebidensya ng Prosekusyon",
-   "source": "RMN Networks",
-   "summary": "Binigyang-diin ng House Prosecution Panel na hanggang ngayon ay bigo pa rin ang Defense Team na pabulaanan ang alegasyon na may hindi maipaliwanag na yaman si Vice President Sara Duterte. Ayon kay House prosecutor at Bicol Saro Party-list…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-15T18:10:35.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://business.inquirer.net/626695/people-not-technology-must-drive-business-success",
-   "title": "People, not technology, must drive business success",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — People must remain at the heart of progress. Labor Secretary Francis Tolentino said, in his keynote address at the fourth What Works at Work Summit, “the true measure of a high-performing organization is how it values…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:09:00.000Z",
-   "image": "https://business.inquirer.net/files/2026/12/People-not-technology-16december2026.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626652/investors-brace-for-twin-tests-bsp-sara-trial-decisions",
-   "title": "Investors brace for twin tests: BSP, Sara trial decisions",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Investors are bracing for a consequential on Thursday, when the vote on Vice President Sara Duterte’s impeachment case and the Bangko Sentral ng Pilipinas’ (BSP) next policy decision could shape market sentiment,…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:08:00.000Z",
-   "image": "https://business.inquirer.net/files/2024/08/Bangko-Sentral-ng-Pilipinas-BSP-06August2024.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626651/remittances-soared-to-10-mo-high-of-3-3b-in-oct",
-   "title": "Remittances soared to 10-mo high of $3.3B in Oct",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Money sent home by Filipinos overseas soared to a 10-month high in October, lifted by easing geopolitical tensions and usual surge in inflows ahead of the holiday season. Latest data from the Bangko Sentral ng…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:07:00.000Z",
-   "image": "https://business.inquirer.net/files/2026/04/939172.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626656/cebu-pacific-upbeat-on-christmas-rush",
-   "title": "Cebu Pacific upbeat on Christmas rush",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Gokongwei-led Cebu Pacific is entering the Christmas travel rush with optimism after posting encouraging November traffic figures despite the headwinds clouding the global aviation industry. Last month, the budget…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:06:00.000Z",
-   "image": "https://business.inquirer.net/files/2026/08/cebu-pacific-14august2026.jpeg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626653/sari-sari-stores-fear-they-wont-survive-233-sugary-drink-tax-hike",
-   "title": "‘Sari-sari’ stores fear they won’t survive 233% sugary drink tax hike",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — A group of sari-sari store and carinderia owners is warning of possible store closures over the proposed 233-percent hike in the excise on sweetened beverages, pitched as an offsetting measure for personal income tax…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:05:00.000Z",
-   "image": "https://business.inquirer.net/files/2022/09/taxes-filephoto-091422-2.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626655/lower-consumer-charge-for-green-energy-set-in-2027",
-   "title": "Lower consumer charge for green energy set in 2027",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Consumers will see lower charges for renewable energy projects selected through government green energy auctions starting in January as power regulators hope to ease the burden on Filipino households. The Energy…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:04:00.000Z",
-   "image": "https://business.inquirer.net/files/2025/03/Energy-Regulatory-Commission-ERC-31March2025.png",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626658/acen-sells-entire-stake-in-areit",
-   "title": "ACEN sells entire stake in AREIT",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — ACEN Corp. is divesting its entire stake in the real estate investment trust (REIT) unit of sister firm Ayala Land Inc. (ALI) to raise fresh capital for its renewable energy expansion. In a regulatory filing on…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:03:00.000Z",
-   "image": "https://business.inquirer.net/files/2026/12/1349382.jpeg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/zelenskyy-set-for-paris-talks-on-bolstering-ukraine-air-defenses/2490931",
-   "title": "Zelenskyy set for Paris talks on bolstering Ukraine air defenses",
-   "source": "The Manila Times",
-   "summary": "PARIS, France — Ukrainian President Volodymyr Zelenskyy is set to discuss a Europe-backed air defense project in Paris on Wednesday, as increasing numbers of Russian missiles cause devastation in Kyiv and other major cities. Zelenskyy will…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T18:03:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350687.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://business.inquirer.net/626654/sec-pushes-mandatory-audit-quality-reporting",
-   "title": "SEC pushes mandatory audit quality reporting",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — The Securities and Exchange Commission (SEC) is proposing to require external auditors of publicly listed companies to report 12 audit quality indicators to corporate audit committees, which would establish a…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:02:00.000Z",
-   "image": "https://business.inquirer.net/files/2022/09/Secuurities-and-Exchange-Commission-SEC-09072022-02.jpeg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626659/discussing-estate-planning-with-parents",
-   "title": "Discussing estate planning with parents",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Question: How do you convince your parents to do estate planning, especially if they don’t like talking about “death”?–Mechor Co Answer: Among the different areas of personal finance, estate planning is probably one of…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:01:00.000Z",
-   "image": "https://business.inquirer.net/files/2025/11/RANDELL-TIONGSON-Money-Matters-12November2025.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://business.inquirer.net/626762/best-employers-recognizing-companies-that-put-people-first",
-   "title": "Best Employers: Recognizing Companies That Put People First",
-   "source": "Inquirer",
-   "summary": "Now in its fifth year, the Best Employers initiative of the Philippine Daily Inquirer, in partnership with global data and research firm Statista, continues to recognize organizations that demonstrate a strong commitment to their people and…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T18:00:00.000Z",
-   "image": "https://business.inquirer.net/files/2026/12/Shakeys-Pizza-Asia-Ventures-16december2026.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://rmn.ph/pbbm-tanggap-ang-anumang-maging-hatol-sa-impeachment-trial-ni-vp-sara/",
-   "title": "PBBM, tanggap ang anumang maging hatol sa Impeachment Trial ni VP Sara",
-   "source": "RMN Networks",
-   "summary": "Tatanggapin ni Pangulong Ferdinand Marcos Jr. ang anumang magiging desisyon ng Senado sa impeachment trial ni Vice President Sara Duterte. Ayon kay Palace Press Officer Usec. Claire Castro, magpapatuloy lamang sa pagtatrabaho ang Pangulo…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-15T17:55:47.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanaodailynews.com/oro-lgu-kicks-off-simbang-gabi-with-spectacular-fireworks-display/",
-   "title": "Oro LGU kicks off Simbang Gabi with spectacular fireworks display",
-   "source": "Mindanao Daily News",
-   "summary": "CAGAYAN de Oro City lit up last night (Tuesday) with a spectacular five-minute long fireworks display to mark the start of the nine evenings that precede Christmas or what is traditionally known locally as the Simbang Gabi. According to…",
-   "feed": "Mindanao Daily News",
-   "published_at": "2026-12-15T17:34:36.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss",
-   "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
-   "source": "Al Jazeera",
-   "summary": "Former Manchester United forward Wayne Rooney brands the current football squad 'an absolute embarrassment'.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T17:29:35.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
-   "title": "France proposes social media ban for children",
-   "source": "Al Jazeera",
-   "summary": "Macron welcomes a European Commission decision allowing Paris to move ahead with restrictions for under-15s.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T17:25:50.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
-   "title": "French MP decries inaction over babies dying from cold in Gaza",
-   "source": "Al Jazeera",
-   "summary": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T17:17:38.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-   "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
-   "source": "Al Jazeera",
-   "summary": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T17:10:22.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-   "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-   "source": "Al Jazeera",
-   "summary": "The fighter jets will be 'delivered quickly', says US President Trump.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T17:08:03.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-   "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-   "source": "Al Jazeera",
-   "summary": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:54:51.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-   "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-   "source": "Al Jazeera",
-   "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:43:49.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
-   "title": "Stellantis cuts North American production amid vehicle backlog",
-   "source": "Al Jazeera",
-   "summary": "Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:32:22.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://radyopilipinas.ph/2026/12/16/turkey-may-pinasok-na-kasunduan-para-maalis-ang-russian-made-air-defense-system-sa-kanilang-bansa-u-s-pres-trump/",
-   "title": "Turkey may pinasok na kasunduan para maalis ang Russian-made air defense system sa kanilang bansa – U.S. Pres. Trump",
-   "source": "Radyo Pilipinas",
-   "summary": "Inanunsyo ni United States President Donald Trump na may pinasok nang deal ang Ankara upang maalis ang Russian-made",
-   "feed": "Radyo Pilipinas",
-   "published_at": "2026-12-15T16:32:08.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/kazakh-and-uzbek-leaders-get-to-business-and-shake-many-hands-at-miami-g20/",
-   "title": "Kazakh and Uzbek Leaders Get to Business and Shake Many Hands at Miami G20",
-   "source": "The Diplomat",
-   "summary": "While business was a major focus for both Central Asian presidents, face-time with world leaders was equally critical.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-15T16:26:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-16-013421.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/inflation-easing-in-nov-not-a-decisive-reversal/2490814",
-   "title": "Inflation easing in Nov not a decisive reversal",
-   "source": "The Manila Times",
-   "summary": "DESPITE headline inflation easing to 7.4 percent in November, a think tank on Tuesday warned that underlying price pressures remained too high to establish a sustained downward trend. GlobalSource Partners economist and former Bangko…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:20:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350509.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/peso-psei-post-gains/2490913",
-   "title": "Peso, PSEi post gains",
-   "source": "The Manila Times",
-   "summary": "THE peso regained lost ground against the greenback on Tuesday amid higher remittances, while the main stock market index closed stronger. The peso strengthened by 10 centavos on Tuesday to P64.08 from the previous P64.18:$1. It opened at…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:19:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350664.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-   "title": "Russia and Ukraine conduct largest prisoner swap of war",
-   "source": "Al Jazeera",
-   "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:18:17.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/remittances-accelerate-in-oct/2490902",
-   "title": "Remittances accelerate in Oct",
-   "source": "The Manila Times",
-   "summary": "MONEY sent home by overseas Filipinos through banks and other financial channels climbed to a year-to-date high in October, rising 3 percent year on year to hit $3.268 billion. Bangko Sentral ng Pilipinas data released yesterday showed…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:18:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350643.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/padilla-go-urge-sc-to-reverse-its-ruling/2490160",
-   "title": "Padilla, Go urge SC to reverse its ruling",
-   "source": "The Manila Times",
-   "summary": "SENS. Robinhood Padilla and Bong Go have asked the Supreme Court to reconsider its Dec. 9 ruling on the Senate’s constitutional power to decide the impeachment case against Vice President Sara Duterte, warning that allowing the proceedings…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:17:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349264.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/tax-expert-exemptions-create-loopholes-revenue-leakages/2490901",
-   "title": "Tax expert: Exemptions create loopholes, revenue leakages",
-   "source": "The Manila Times",
-   "summary": "THE government should reconsider its reliance on tax exemptions and instead pursue lower tax rates to simplify compliance and prevent potential revenue leakages, a tax expert said. “We don’t need exemptions, what we need is to reduce the…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:17:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/to-strengthen-security-pagcor-rolls-out-cashless-gaming-wallet/2490899",
-   "title": "To strengthen security, Pagcor rolls out cashless gaming wallet",
-   "source": "The Manila Times",
-   "summary": "THE Philippine Amusement and Gaming Corp. (Pagcor) is looking to expand its newly launched cashless gaming wallet to other Casino Filipino branches following its pilot implementation. The mobile-based application, launched on Monday, allows…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:16:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350639.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/police-on-full-alert-for-vp-verdict-day/2490361",
-   "title": "Police on full alert for VP verdict day",
-   "source": "The Manila Times",
-   "summary": "POLICE forces nationwide were placed on full alert starting Tuesday, Dec. 15, as part of security measures for the Dec. 17 promulgation in the impeachment trial of Vice President Sara Duterte. In a press briefing at Camp Crame, BGen. Allen…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:15:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349730.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/accounting-for-the-cost-of-traffic/2490871",
-   "title": "Accounting for the cost of traffic",
-   "source": "The Manila Times",
-   "summary": "IN his recent article, Vince de Paz, director for Advisory Services at P&A Grant Thornton, explored a deceptively simple question: What makes a city truly sustainable? His reflections prompted me to look closer to home and ask a related…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:15:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350607.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/senate-house-bicam-panel-okay-p72t-natl-budget/2490106",
-   "title": "Senate, House bicam panel okay P7.2T natl budget",
-   "source": "The Manila Times",
-   "summary": "THE Senate and the House of Representatives approved the proposed P7.2-trillion national budget for 2027 after reconciling differences in their respective versions of the general appropriations bill, concluding more than 10 hours of…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:14:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349126.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/maritime/ppa-earns-p2762b-finishes-13-port-projects/2490290",
-   "title": "PPA earns P27.62B, finishes 13 port projects",
-   "source": "The Manila Times",
-   "summary": "THE Philippine Ports Authority (PPA) generated P27.62 billion in revenues through October 2026, up nearly 10.6 percent from P24.97 billion in the same period last year, driven by steady trade volume and nationwide terminal expansions. PPA…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:14:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349596.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/gm-promotes-ex-tesla-exec-boosting-chatter-he-will-be-ceo/2490978",
-   "title": "GM promotes ex-Tesla exec, boosting chatter he will be CEO",
-   "source": "The Manila Times",
-   "summary": "NEW YORK, United States — General Motors promoted automotive technology expert Sterling Anderson to president on Tuesday, boosting the former Tesla executive's prospects as a possible successor to CEO Mary Barra. Anderson, who co-founded…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:14:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350768.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/top-business/what-the-accounting-books-should-show-at-year-end/2490898",
-   "title": "What the accounting books should show at year-end",
-   "source": "The Manila Times",
-   "summary": "DECEMBER is a busy month for most businesses. While people prepare for Christmas celebrations and family gatherings, accountants have their eyes set on closing the books. Business owners want to know how much they earned for the year. Some…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:13:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350633.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
-   "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-   "source": "Al Jazeera",
-   "summary": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:12:40.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/794428/lotto-results-for-dec-15-2026",
-   "title": "Lotto results for Dec. 15, 2026",
-   "source": "Cebu Daily News",
-   "summary": "Here are the lotto draw results of the Philippine Charity Sweepstakes Office (PCSO) for Monday, Dec. 14, 2026. Check these out. READ MORE: Lotto results for Dec. 14, 2026 Lotto results for Dec. 13, 2026 PCSO lotto games and results The PCSO…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-15T16:12:00.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/09/576d257e-d6bd-4cd2-b603-6f7448d84e41-1024x576.jpeg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/clark-airport-focuses-on-cargo-expansion/2490730",
-   "title": "Clark airport focuses on cargo expansion",
-   "source": "The Manila Times",
-   "summary": "CLARK International Airport operator Luzon International Premiere Airport Development Corp. (Lipad) is shifting its immediate focus towards a massive cargo expansion, Lipad President and CEO Noel Manankil told The Manila Times on Tuesday.…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:12:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350257.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/corporate-news/ayala-taps-foreign-banks-for-p7b-floating-rate-deal/2490853",
-   "title": "Ayala taps foreign banks for P7B floating-rate deal",
-   "source": "The Manila Times",
-   "summary": "AYALA Corp. has secured up to P7 billion in floating-rate financing from seven international banks, including first-time lenders, to refinance maturing debt and fund general corporate requirements. The conglomerate said on Tuesday that the…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:12:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350581.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/teodoro-urges-faster-build-up-of-defenses/2490728",
-   "title": "Teodoro urges faster build-up of defenses",
-   "source": "The Manila Times",
-   "summary": "​DEFENSE Secretary Gilberto Teodoro Jr. called for a faster military buildup to defend the Philippines’ exclusive economic zone, warning that China’s maritime activities have expanded beyond traditional flashpoints in the West Philippine…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:11:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350388.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/corporate-news/al-amanah-eyes-lending-to-cooperatives-msmes/2490852",
-   "title": "Al-Amanah eyes lending to cooperatives, MSMEs",
-   "source": "The Manila Times",
-   "summary": "AL-AMANAH Islamic Investment Bank of the Philippines wants to expand financing for smaller businesses through the credit surety fund (CSF) program. The state-owned Islamic bank will explore participation in the CSF initiative under a…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:11:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/icc-rejects-extra-proof/2490199",
-   "title": "ICC rejects extra proof",
-   "source": "The Manila Times",
-   "summary": "THE International Criminal Court (ICC) has rejected the prosecution’s request to introduce 10 additional pieces of evidence in the case against former president Rodrigo Duterte, citing its failure to justify why the materials were not…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:10:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350359.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/nvidia-suspends-china-shipments-of-ai-chips/2490851",
-   "title": "Nvidia suspends China shipments of AI chips",
-   "source": "The Manila Times",
-   "summary": "NVIDIA has told Chinese customers it is suspending shipments of several artificial intelligence (AI) chips that comply with US export controls, two people familiar with the matter said, a major reversal of the US chipmaker’s long-held…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:10:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350580.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/cloudflare-signs-86b-deal-raises-forecasts/2490850",
-   "title": "Cloudflare signs $8.6B deal, raises forecasts",
-   "source": "The Manila Times",
-   "summary": "CLOUDFLARE said on Monday (Tuesday in the Philippines) it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based artificial intelligence (AI) company, as it looks to meet the surging demand for computing power…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:09:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349681.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/maritime/lacanilao-to-overhaul-outdated-marina-policies/2490288",
-   "title": "Lacanilao to overhaul outdated Marina policies",
-   "source": "The Manila Times",
-   "summary": "THE Maritime Industry Authority (Marina), under the leadership of Transportation Undersecretary for Maritime Markus Lacanilao, is set to undergo reforms that seek to modernize a system described as “outdated.” Lacanilao is the fourth chief…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:09:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349598.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/tulfo-questions-renaming-of-medical-aid/2490686",
-   "title": "Tulfo questions renaming of medical aid",
-   "source": "The Manila Times",
-   "summary": "​SEN. Erwin Tulfo asked Monday whether renaming the Medical Assistance to Indigent and Financially Incapacitated Patients program to Medical Assistance Program (MAP) would expand aid to all Filipinos in need, regardless of financial status.…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:08:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350323.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/maritime/shipping-disruptions-squeeze-food-importers-and-vulnerable-households/2490281",
-   "title": "Shipping disruptions squeeze food importers and vulnerable households",
-   "source": "The Manila Times",
-   "summary": "MARITIME chokepoint disruptions, higher fuel costs and weaker local currencies drove up the cost of shipping and buying staple foods across multiple regions in 2026, compounding food security pressures for import-reliant countries,…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:08:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349529.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/maroons-seek-sweep-of-tams-for-uaap-crown/2490324",
-   "title": "Maroons seek sweep of Tams for UAAP crown",
-   "source": "The Manila Times",
-   "summary": "SEEKING to reclaim the crown it lost last year, University of the Philippines (UP) aims to sweep Far Eastern University (FEU) in Game Two of their best-of-3 University Athletic Association of the Philippines (UAAP) Season 89 men’s…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:08:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349624.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/doj-wins-2nd-straight-green-legacy-award/2490631",
-   "title": "DOJ wins 2nd straight Green Legacy Award",
-   "source": "The Manila Times",
-   "summary": "THE Department of Justice (DOJ) secured its second consecutive Green Legacy Award for strengthening environmental law enforcement and supporting the government’s rehabilitation of Manila Bay. The Department of Environment and Natural…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:07:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350262.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/stellantis-plans-to-cut-north-america-output/2490831",
-   "title": "Stellantis plans to cut North America output",
-   "source": "The Manila Times",
-   "summary": "CHRYSLER-PARENT Stellantis said on Monday (Tuesday in the Philippines) it plans to cut production across all its North American factories in the first three months of 2027 to reduce high vehicle inventories, sparking investor concerns. The…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:07:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349683.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/maritime/marina-grounds-negros-boat-warns-cokaliong/2490279",
-   "title": "Marina grounds Negros boat, warns Cokaliong",
-   "source": "The Manila Times",
-   "summary": "THE Maritime Industry Authority (Marina) suspended a passenger motorbanca’s safety certificate in Negros Occidental and ordered Cokaliong Shipping Lines Inc. to explain two fleet mishaps as regulators tighten oversight ahead of the peak…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:07:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/asia-oceania/north-korea-to-reset-nuke-defense-posture/2490383",
-   "title": "North Korea to reset nuke defense posture",
-   "source": "The Manila Times",
-   "summary": "SEOUL — North Korea said on Tuesday it was resetting its nuclear defense posture in response to what it described as growing military threats from the United States, South Korea and Japan. Pyongyang has continued to develop nuclear weapons,…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:07:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349691.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/tnt-nlex-start-sibling-rivalry-in-pba-finals/2490323",
-   "title": "TNT, NLEX start sibling rivalry in PBA Finals",
-   "source": "The Manila Times",
-   "summary": "TNT continues its quest for a third straight PBA Governors’ Cup crown when it battles sister team and first-time Finalist NLEX in Game 1 of their best-of-seven title series on Wednesday at the PhilSports Arena in Pasig. Game starts at 7…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:07:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-   "title": "Planes collide at JFK Airport, injuring three",
-   "source": "Al Jazeera",
-   "summary": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:06:23.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/paos-acosta-launches-inspirational-book/2490628",
-   "title": "PAO's Acosta launches inspirational book",
-   "source": "The Manila Times",
-   "summary": "PUBLIC Attorney's Office (PAO) chief Persida Rueda-Acosta has turned to Filipino literature to share life lessons drawn from her childhood, personal struggles and professional experiences, hoping to inspire her fellowmen to remain…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:06:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350237.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/malaysias-kk-mart-up-57-in-market-debut/2490816",
-   "title": "Malaysia’s KK Mart up 5.7% in market debut",
-   "source": "The Manila Times",
-   "summary": "HONG KONG — Malaysian convenience store operator KK Mart Retail rose 5.7 percent to 56 sen in its market debut on Tuesday following an initial public offering (IPO) that raised 445.2 million ringgit ($106.74 million). Shares opened at 54…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:06:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350510.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/maritime/the-spring-cannot-rise-higher-than-the-source/2490276",
-   "title": "The spring cannot rise higher than the source",
-   "source": "The Manila Times",
-   "summary": "Third of a series IN September 2020, then-senator now Labor Secretary Francis Tolentino delivered a privilege speech on “Law vs. IRR – The Spring Cannot Rise Higher than the Source” in which he lambasted executive agencies not only for…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:06:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349580.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/asia-oceania/japan-to-delay-replacing-aegis-destroyers-by-years/2490382",
-   "title": "Japan to delay replacing Aegis destroyers by years",
-   "source": "The Manila Times",
-   "summary": "TOKYO — Japan plans to delay replacing four aging Aegis missile defense destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said. Prime Minister…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:06:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349693.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/stephens-keen-on-pairing-with-eala/2490322",
-   "title": "Stephens keen on pairing with Eala",
-   "source": "The Manila Times",
-   "summary": "EIGHT-TIME WTA champion Sloane Stephens of the United States expressed her admiration and desire to team up with Filipina tennis ace Alexandra “Alex” Eala. Stephens, who reached a career-high of World No. 3 in 2018, told the “Fantastic…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:06:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349622.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/business/foreign-business/chinas-2026-economic-growth-estimated-at-46/2490812",
-   "title": "China’s 2026 economic growth estimated at 4.6%",
-   "source": "The Manila Times",
-   "summary": "CHINA’S economy is estimated to have grown by about 4.6 percent in 2026, with per capita GDP exceeding 100,000 yuan ($14,972.86) and new growth drivers contributing more than 40 percent to economic growth, an official with the Office of the…",
-   "feed": "Manila Times Business",
-   "published_at": "2026-12-15T16:05:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350506.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/asia-oceania/rescuers-struggle-to-reach-50-trapped-miners-in-india/2490381",
-   "title": "Rescuers struggle to reach 50 trapped miners in India",
-   "source": "The Manila Times",
-   "summary": "ASANSOL, India — At least 50 miners remained trapped in an underground coal mine in eastern India on Tuesday, 36 hours after a deadly explosion there, with rescue teams struggling to reach them, authorities said. The teams had advanced…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:05:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349687.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/buyco-strikes-2-golds-in-batang-pinoy-bowling/2490321",
-   "title": "Buyco strikes 2 golds in Batang Pinoy bowling",
-   "source": "The Manila Times",
-   "summary": "BACOLOD CITY — Local bet Cameron Carmielle Eryka Buyco struck two golds in the inaugural bowling competition of the Batang Pinoy 2026 at the Lopue’s East Bowling Center — the very place “Cassie” used to train at. Buyco ruled the girls…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:05:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349621.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/bi-urged-to-ditch-fax-machines-embrace-digital-technology/2490627",
-   "title": "BI urged to ditch fax machines, embrace digital technology",
-   "source": "The Manila Times",
-   "summary": "THE Philippines must ditch outdated immigration systems, including fax machines, and embrace digital technology to strengthen border security, combat human trafficking, and speed up passenger processing, an organization of IT executives…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:04:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350235.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/asia-oceania/hotter-australia-faces-fire-floods-drought/2490380",
-   "title": "Hotter Australia faces fire, floods, drought",
-   "source": "The Manila Times",
-   "summary": "SYDNEY, Australia — Australia is “virtually certain” to get hotter in the coming years, stoking longer bushfires while worsening droughts and marine heat waves that leech life from coral reefs, a milestone climate report warned on Tuesday.…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:04:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349689.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/pnvf-mvpsf-plot-2027-road-map-for-alas/2490320",
-   "title": "PNVF, MVPSF plot 2027 road map for Alas",
-   "source": "The Manila Times",
-   "summary": "THE Philippine National Volleyball Federation (PNVF) has officially set the wheels in motion for its 2027 campaign, sitting down with key benefactor MVP Sports Foundation (MVPSF) and members of the Alas Pilipinas Women’s national team on…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:04:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349601.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/pnvf-plots-2027-road-map-for-alas/2490320",
-   "title": "PNVF plots 2027 road map for Alas",
-   "source": "The Manila Times",
-   "summary": "THE Philippine National Volleyball Federation (PNVF) has officially set the wheels in motion for its 2027 campaign, sitting down with key benefactor and members of the Alas Pilipinas Women’s national team on Monday to align their strategic…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:04:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/bicam-weighs-classroom-masterlist-disclosure/2490626",
-   "title": "Bicam weighs classroom masterlist disclosure",
-   "source": "The Manila Times",
-   "summary": "LAWMAKERS reconciling the proposed 2027 national budget agreed to study a provision requiring the Department of Education (DepEd) to publish a detailed master list of classroom construction projects and their specific locations. ​Introduced…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:03:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350234.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/israeli-govt-seeks-reset-of-eu-ties-as-envoy-visits/2490379",
-   "title": "Israeli govt seeks reset of EU ties as envoy visits",
-   "source": "The Manila Times",
-   "summary": "JERUSALEM — Israel’s new government on Tuesday welcomed the European Union’s top diplomat, who was shunned by the country’s previous leadership, as Prime Minister Gadi Eisenkot attempts a reset of rock-bottom relations with the West. EU…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:03:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349723.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/sixers-mauled-by-in-form-magic/2490319",
-   "title": "Sixers mauled by in-form Magic",
-   "source": "The Manila Times",
-   "summary": "MIAMI, Florida — The star-studded Philadelphia 76ers slumped to their fourth straight loss with a 133-101 mauling by the in-form Orlando Magic on Monday (Tuesday in Manila). After the blockbuster off-season acquisitions of LeBron James and…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:03:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349523.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://bworldonline.com/special-features/2026/12/16/801500/ing-finex-name-aev-executive-cfo-of-the-year/",
-   "title": "ING, FINEX name AEV executive CFO of the Year",
-   "source": "BusinessWorld",
-   "summary": "Annual award celebrates two decades of outstanding financial leadership in the Philippines The Financial Executives Institute of the…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-15T16:02:58.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/SF_1-ING-FINEX-2-OL-200x300.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/spotlight/2026/12/16/800771/a-lasting-landmark-of-faith-in-riverpark/",
-   "title": "A lasting landmark of faith in Riverpark, General Trias, Cavite",
-   "source": "BusinessWorld",
-   "summary": "Following a six-month pilgrimage across 120 churches in the Philippines, the nationwide devotion to Our Lady of Guadalupe…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-15T16:02:20.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/A-Lasting-Landmark-of-Faith-in-Riverpark_vf-6-OL-300x150.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/house-launches-budget-portal/2490625",
-   "title": "House launches budget portal",
-   "source": "The Manila Times",
-   "summary": "​THE House of Representatives launched an online transparency portal giving the public access to supporting documents for infrastructure projects in its proposed P7.2 trillion national budget for 2027. ​House Committee on Appropriations…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:02:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350232.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/venezuelas-rodriguez-pardons-1200-prisoners/2490378",
-   "title": "Venezuela’s Rodriguez pardons 1,200 prisoners",
-   "source": "The Manila Times",
-   "summary": "CARACAS — Venezuela’s interim leader Delcy Rodriguez pardoned some 1,200 people on Monday, the majority of whom were charged with “acts of violence and political destabilization.” About 300 of those pardoned were in custody, while others…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:02:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349729.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/jaguars-win-over-steelers/2490318",
-   "title": "Jaguars win over Steelers",
-   "source": "The Manila Times",
-   "summary": "JACKSONVILLE, Florida — Bhayshul Tuten scored in his return from a two-game absence, J.K. Dobbins found the end zone in his Jacksonville debut, and the Jaguars leaned on a stout defense to beat the Pittsburgh Steelers, 27-9, in a steady…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:02:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349527.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-   "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
-   "source": "Al Jazeera",
-   "summary": "Arbitrary arrests and home demolitions continue in the occupied West Bank, despite a new Israeli government.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:01:34.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/news/national/house-passes-self-generation-power-bill/2490624",
-   "title": "House passes self-generation power bill",
-   "source": "The Manila Times",
-   "summary": "​THE House of Representatives approved on third and final reading Monday a bill aimed at making it easier and cheaper for Filipino households and small businesses to generate renewable electricity for personal use. ​House Bill 12084, or the…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-15T16:01:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350231.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/colombia-cuts-ties-with-cuba-nicaragua/2490377",
-   "title": "Colombia cuts ties with Cuba, Nicaragua",
-   "source": "The Manila Times",
-   "summary": "BOGOT&Aacute; — Colombia severed diplomatic ties with Cuba and Nicaragua, President Abelardo de la Espriella announced on Monday, describing the countries as \"authoritarian regimes.\" The right-wing de la Espriella has redrawn Colombia's…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-15T16:01:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349727.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/16/sports/fever-coach-fired-in-offseason-shakeup/2490317",
-   "title": "Fever coach fired in offseason shakeup",
-   "source": "The Manila Times",
-   "summary": "INDIANAPOLIS, Indiana — Stephanie White returned to her home state to make a title run with Caitlin Clark. Two years later, she’s out of a job instead as the Indiana Fever undergo a massive offseason overhaul. On Monday, new general manager…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-15T16:01:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1349525.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-   "title": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-   "source": "Al Jazeera",
-   "summary": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T16:00:07.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577064/p2921-million-shabu-seized-cebu-airport",
-   "title": "P29.21 million shabu seized at Cebu airport",
-   "source": "Philstar",
-   "summary": "Suspected shabu with an estimated street value of P29.21 million was intercepted at the Mactan-Cebu International Airport in Lapu-Lapu City, Cebu on Monday.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577069/no-holiday-truce-npa-teodoro",
-   "title": "No holiday truce with NPA – Teodoro",
-   "source": "Philstar",
-   "summary": "As in the past several years, the Armed Forces of the Philippines will not observe a ceasefire with communist rebels this holiday season.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577075/romblon-sea-turtle-deaths-climb-130",
-   "title": "Romblon sea turtle deaths climb to 130",
-   "source": "Philstar",
-   "summary": "The number of sea turtles in Romblon that have died due to still unknown reasons has increased to 130 from 85.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577076/7-die-baguio-nueva-ecija-fires",
-   "title": "7 die in Baguio, Nueva Ecija fires",
-   "source": "Philstar",
-   "summary": "Seven people including two minors died while two others were injured in separate fire incidents that occurred in Nueva Ecija and Baguio City on Monday.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577078/kanlaon-eruption-affects-water-sources",
-   "title": "Kanlaon eruption affects water sources",
-   "source": "Philstar",
-   "summary": "Water rationing is being conducted in some barangays in Negros Occidental affected by ashfall following the moderately explosive eruption of Kanlaon Volcano on Sunday.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577079/3-pma-cadets-graduate-australia-military-school",
-   "title": "3 PMA cadets graduate from Australia military school",
-   "source": "Philstar",
-   "summary": "Three cadets of the Philippine Military Academy graduated from the Australian Defence Force Academy in Canberra last week, earning advanced skills and international experience that are useful in protecting the country.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577080/deped-revives-ppp-program-classroom-construction",
-   "title": "DepEd revives PPP program for classroom construction",
-   "source": "Philstar",
-   "summary": "The Department of Education resumed its public-private partnership program as it awarded on Tuesday three contracts for the construction and maintenance of 2,680 new classrooms in the country.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577081/phlpost-resumes-mail-parcel-deliveries-us",
-   "title": "PHLPost resumes mail, parcel deliveries to US",
-   "source": "Philstar",
-   "summary": "The Philippine Postal Corp. yesterday resumed accepting mails and parcels bound for the United States.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577082/begins-probe-bastis-death",
-   "title": "UP begins probe on Basti’s death",
-   "source": "Philstar",
-   "summary": "The University of the Philippines said its special investigating committee has begun its probe into the death of Business Administration and Accountancy student Nico Sebastian “Basti” Roque, suspected to be a victim of fraternity hazing.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/nation/2026/12/16/2577084/cops-see-red-flags-actions-driver-casino-robbery",
-   "title": "Cops see red flags in actions of driver in casino robbery",
-   "source": "Philstar",
-   "summary": "The vehicle driver who drove a businessman and his wife before they were held up by motorcycle-riding men is being investigated after police found their cash and valuables intact, contrary to his initial claim that these had been taken.",
-   "feed": "Philstar",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577154/napoles-8-others-convicted-over-malampaya",
-   "title": "Napoles, 8 others convicted over Malampaya",
-   "source": "Philstar",
-   "summary": "The Sandiganbayan convicted yesterday businesswoman Janet Lim Napoles, four of her employees and four former Department of Agrarian Reform officials of 194 counts of graft and malversation over the illegal disbursement of P900 million in…",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577157/marcos-oks-yearend-incentives-government-workers",
-   "title": "Marcos OKs yearend incentives for government workers",
-   "source": "Philstar",
-   "summary": "Qualified regular employees, as well as contract of service and job order workers in government, will receive their cash incentives this Christmas season, President Marcos announced yesterday.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577161/vp-allies-ask-sc-reconsider-impeach-vote-ruling",
-   "title": "VP, allies ask SC to reconsider impeach vote ruling",
-   "source": "Philstar",
-   "summary": "Vice President Sara Duterte and Senators Robinhood Padilla and Bong Go have filed a “very urgent” motion calling on the Supreme Court to reverse its decision regarding the Senate impeachment court’s ruling on the number of votes to convict…",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577170/marcos-highlights-importance-free-fair-press",
-   "title": "Marcos highlights importance of free, fair press",
-   "source": "Philstar",
-   "summary": "President Marcos yesterday emphasized the need for a free and fair media at a time when the internet is flooded with “entertainment” and “fake news” and when just about anyone can spread information.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577180/watchdogs-walk-out-hit-senate-judas-capitulation",
-   "title": "Watchdogs walk out, hit Senate ‘Judas’ capitulation",
-   "source": "Philstar",
-   "summary": "Budget watchdogs walked out of the bicameral conference committee deliberations on the proposed 2027 national budget early yesterday, protesting the restoration of billions of pesos in patronage-driven aid programs.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577186/ca-confirms-appointment-dict-chief",
-   "title": "CA confirms appointment of DICT chief",
-   "source": "Philstar",
-   "summary": "The Commission on Appointments yesterday confirmed the ad interim appointment of Department of Information and Communications Technology Secretary Robert Joseph Montes de Claro.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577192/bicam-restores-p4233-billion-soft-pork-2027-budget",
-   "title": "Bicam restores P42.33 billion ‘soft pork’ in 2027 budget",
-   "source": "Philstar",
-   "summary": "The pork barrel allocations in the 2027 national budget – particularly in public works – will remain after all, as agreed upon by Senate and House leaders during their bicameral conference that they touted as the most transparent so far, a…",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577199/nbi-arrest-bato-if-he-appears-trial",
-   "title": "NBI to arrest Bato if he appears at trial",
-   "source": "Philstar",
-   "summary": "The National Bureau of Investigation will arrest Sen. Ronald “Bato” dela Rosa if he appears at the Senate on Dec. 17 for the voting on Vice President Sara Duterte’s impeachment case, NBI Director Melvin Matibag said yesterday.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/16/2577201/simbang-gabi-more-remembrance-christs-birth",
-   "title": "‘Simbang Gabi more than a remembrance of Christ’s birth’",
-   "source": "Philstar",
-   "summary": "The nine-day Simbang Gabi is not only a preparation for the coming of Jesus Christ, but it is also a time to enter into “the mystery of the divine presence,” Antipolo Bishop Ruperto Santos said yesterday.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577033/yuchengco-center-unveils-toym-imao-sculptures",
-   "title": "Yuchengco Center unveils Toym Imao sculptures",
-   "source": "Philstar",
-   "summary": "The Yuchengco Center has unveiled three bronze sculptural tableaux of Dr. Jose Rizal, created by multi-awarded artist Abdulmari “Toym” Imao Jr., as part of its cultural showcase, A Celebration of Art, History and Heritage.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577034/palay-harvest-likely-slump-q4",
-   "title": "Palay harvest likely to slump in Q4",
-   "source": "Philstar",
-   "summary": "The country’s palay or unmilled rice production is projected to decline by at least seven percent in the fourth quarter of 2026, as El Ni&ntilde;o continues to place downward pressure on local farm production.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577035/early-rate-pause-may-hurt-bsp-credibility",
-   "title": "‘Early rate pause may hurt BSP credibility’",
-   "source": "Philstar",
-   "summary": "A premature pause in interest rate hikes could undermine the credibility of the Bangko Sentral ng Pilipinas and make inflation more difficult and costly to contain, according to GlobalSource Partners.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577036/exports-affected-port-congestion-continues",
-   "title": "Exports affected as port congestion continues",
-   "source": "Philstar",
-   "summary": "We all know that our ability to increase our exports is one of our main revenue earners, although in our island country that is rich in almost all resources — from agriculture, marine and farmed fishery, minerals, timber, natural gas,…",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577037/forgotten-legs",
-   "title": "Forgotten legs",
-   "source": "Philstar",
-   "summary": "Economies, like tables, need four legs.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577039/erc-cuts-green-energy-charge-2027",
-   "title": "ERC cuts green energy charge for 2027",
-   "source": "Philstar",
-   "summary": "The Energy Regulatory Commission has reduced by more than half the green energy auction allowance that electricity consumers will shoulder next year.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577040/supermarkets-gear-lower-holiday-sales",
-   "title": "Supermarkets gear up for lower holiday sales",
-   "source": "Philstar",
-   "summary": "Despite the traditional strong demand during the Christmas season, supermarkets are bracing for lower holiday sales and will consider matching last year’s sales as a victory amid stretched household budgets.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577041/ppp-eyed-buildup-dairy-stock-farms",
-   "title": "PPP eyed for buildup of dairy stock farms",
-   "source": "Philstar",
-   "summary": "The National Dairy Authority is eyeing potential public-private partnerships to construct more dairy stock farms, enabling the country to increase its milk self-sufficiency.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577042/sm-investments-makes-sustainability-count-rain-or-shine",
-   "title": "SM Investments makes sustainability count, rain or shine",
-   "source": "Philstar",
-   "summary": "The skies may be clear for now, but who knows what will happen tomorrow.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577043/acen-moves-exit-areit",
-   "title": "ACEN moves to exit AREIT",
-   "source": "Philstar",
-   "summary": "As part of a broader business restructuring, ACEN Corp. is moving to sell its entire stake in sister company AREIT Inc., the Ayala Group’s real estate investment trust arm.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577044/ayala-taps-foreign-banks-p7-billion-private-placement",
-   "title": "Ayala taps foreign banks for P7 billion private placement",
-   "source": "Philstar",
-   "summary": "Ayala Corp., the country’s oldest conglomerate, has signed its first floating-rate private placement with seven international banks, securing up to P7 billion to refinance maturing debt and support general corporate requirements.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577045/psei-inches-last-minute-bargain-hunting",
-   "title": "PSEi inches up on last-minute bargain hunting",
-   "source": "Philstar",
-   "summary": "Last-minute bargain hunting lifted the local stock market to a positive finish for a second straight session.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/16/2577046/ofw-remittances-hit-363-billion-october",
-   "title": "OFW remittances hit $3.63 billion in October",
-   "source": "Philstar",
-   "summary": "Remittances from overseas Filipinos climbed to a 10-month high in October, with inflows expected to gain further momentum toward the Christmas season despite lingering global economic uncertainties.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577126/can-burton-end-rhjs-streak",
-   "title": "Can Burton end RHJ’s streak?",
-   "source": "Philstar",
-   "summary": "Justin Brownlee couldn’t do it in three tries as Rondae Hollis-Jefferson outdueled the Ginebra legend thrice in the PBA Finals. Now, RHJ is looking to add a fourth crown to his collection and Deontae Burton stands in the way of keeping his…",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577135/lady-falcons-soar-ssl-unity-cup-glory",
-   "title": "Lady Falcons soar to SSL Unity Cup glory",
-   "source": "Philstar",
-   "summary": "Adamson U thwarted Far Eastern U, 25-23, 18-25, 25-23, 25-23, to complete a sweep and net its breakthrough title in the 2026 Shakey’s Super League Unity Cup over the weekend at the Philsports Arena in Pasig City.",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577140/baguio-archers-dominate-rivals",
-   "title": "Baguio archers dominate rivals",
-   "source": "Philstar",
-   "summary": "Hawk-eyed archers from Baguio headed by Jeptha Caleb Fernandez and Jan Precious Laking emerged as two of the Batang Pinoy’s six quadruple gold medalists in an event that saw the participation of Zheena Baterbonia – cousin of the late…",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577144/maroons-go-clincher",
-   "title": "Maroons go for clincher",
-   "source": "Philstar",
-   "summary": "University of the Philippines won the UAAP men’s basketball only twice in 84 years. Now, the Fighting Maroons sport a chance to win a third in six seasons.",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577147/bombers-end-agony",
-   "title": "Bombers end agony",
-   "source": "Philstar",
-   "summary": "For more than half a century, the Jose Rizal Bombers lived with the agony of waiting.",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/16/2577148/tropa-road-warriors-fire-first-salvo",
-   "title": "Tropa, Road Warriors fire first salvo",
-   "source": "Philstar",
-   "summary": "The battle lines are drawn.",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-15T16:00:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-   "title": "More than 50 injured in explosion at concert in Colombia",
-   "source": "Al Jazeera",
-   "summary": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T15:53:26.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://radyopilipinas.ph/2026/12/15/pagpapanatiling-world-class-ng-picc-para-sa-mga-susunod-pang-henerasyon-ng-pilipino-ipinangako-ng-marcos-administration/",
-   "title": "Pagpapanatiling world-class ng PICC para sa mga susunod pang henerasyon ng Pilipino, ipinangako ng Marcos Administration",
-   "source": "Radyo Pilipinas",
-   "summary": "Pinangunahan ni Pangulong Ferdinand Marcos Jr. at First Lady Liza Araneta Marcos ang selebrasyon ng ika-50 aniberdaryo ng",
-   "feed": "Radyo Pilipinas",
-   "published_at": "2026-12-15T15:43:36.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/what-russias-classified-information-pact-with-north-korea-reveals/",
-   "title": "What Russia’s Classified Information Pact With North Korea Reveals",
-   "source": "The Diplomat",
-   "summary": "A little-noticed agreement provides a legal foundation for intelligence cooperation that could outlast the war in Ukraine.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-15T15:39:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2023/09/thediplomat_2023-09-15-122858.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
-   "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-   "source": "Al Jazeera",
-   "summary": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T15:37:36.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012759/southwestern-university-grad-tops-november-2026-dentists-licensure-exam/story/",
-   "title": "Southwestern University grad tops November 2026 dentists licensure exam",
-   "source": "GMA News",
-   "summary": "A graduate of Southwestern University (SWU) topped the November licensure examination for dentists.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-15T15:34:58.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/05/dentist_prc_2026_05_20_21_09_36.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://business.inquirer.net/626791/philratings-pdex-verify-vista-land-bond-payment",
-   "title": "PhilRatings, PDEx verify Vista Land bond payment",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — PhilRatings has yet to receive confirmation whether or not Vista Land and Lifescapes Inc. has fully paid its P3.17 billion in matured bonds. PhilRatings said it was coordinating closely with the Philippine Dealing &…",
-   "feed": "Inquirer Business",
-   "published_at": "2026-12-15T15:24:48.000Z",
-   "image": "https://business.inquirer.net/files/2026/11/PhilRatings-16November2026.png",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
-   "title": "Woman and child narrowly escape oncoming train in Australia",
-   "source": "Al Jazeera",
-   "summary": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T15:24:36.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://radyopilipinas.ph/2026/12/15/senate-president-sherwin-gatchalian-nangakong-paiigtingin-ang-pagbabantay-sa-pondo-ng-bayan-matapos-ang-bicam-sa-2027-budget/",
-   "title": "Senate President Sherwin Gatchalian, nangakong paiigtingin ang pagbabantay sa pondo ng bayan matapos ang BICAM sa 2027 budget",
-   "source": "Radyo Pilipinas",
-   "summary": "Nangako si Senate President Sherwin Gatchalian na mahigpit na babantayan ng Senado ang paggamit ng pondo ng bayan",
-   "feed": "Radyo Pilipinas",
-   "published_at": "2026-12-15T15:23:06.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/photo-of-the-day/2026/12/preparing-the-boats/",
-   "title": "Preparing the Boats",
-   "source": "MindaNews",
-   "summary": "Fisherfolk prepare their boats at the onset of the high tide in Barangay Batulaki, Glan, Sarangani on Monday afternoon (14 December 2026). They can only go out to sea during high tide due to the coastal uplift that has blocked a long…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-15T15:22:09.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/15batulaki.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012758/toby-tiangco-i-received-p5-m-to-impeach-vp-sara/story/",
-   "title": "Toby Tiangco: I received P5-M to impeach VP Sara",
-   "source": "GMA News",
-   "summary": "Navotas City Representative Toby Tiangco said he received P5 million in checks after voting to have Vice President Sara Duterte impeached, however, he claimed that he did not deposit them.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-15T15:22:01.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/11/rep_toby_tiangco_2026_11_10_19_06_41.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/bulletin-board/examination-results/dentists-licensure-november-202626/",
-   "title": "RESULTS: November 2026 Dentists Licensure Examination",
-   "source": "Rappler",
-   "summary": "PRESS RELEASE: The Professional Regulation Commission announces that 1,465 out of 1,567 passed the November 2026 Licensure Examination for Dentists",
-   "feed": "Rappler",
-   "published_at": "2026-12-15T15:21:41.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://radyopilipinas.ph/2026/12/15/kampo-nina-sen-bong-go-at-robinhood-padilla-naghain-ng-motion-for-reconsideration-sa-korte-suprema-kaugnay-ng-ibinasurang-petisyon-sa-isyu-ng-impeachment-threshold/",
-   "title": "Kampo nina Sen. Bong Go at Robinhood Padilla, naghain ng motion for reconsideration sa Korte Suprema kaugnay ng ibinasurang petisyon sa isyu ng impeachment threshold",
-   "source": "Radyo Pilipinas",
-   "summary": "Kinumpirma ng Korte Suprema ang paghahain ng motion for reconsideration ng kampo nina Senator Bong Go at Robinhood",
-   "feed": "Radyo Pilipinas",
-   "published_at": "2026-12-15T15:17:53.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/bulletin-board/examination-results/dental-technologist-computer-based-licensure-december-2026/",
-   "title": "RESULTS: December 2026 Dental Technologists Computer-Based Licensure Examination",
-   "source": "Rappler",
-   "summary": "PRESS RELEASE: 134 out of 135 passed the December 2026 Dental Technologists Computer-Based Licensure Examination",
-   "feed": "Rappler",
-   "published_at": "2026-12-15T15:12:44.000Z",
-   "image": "https://www.rappler.com/tachyon/2026/12/image-7.png",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
-   "title": "Israeli FM tells EU settler violence should be stopped",
-   "source": "Al Jazeera",
-   "summary": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-15T15:06:34.000Z",
-   "image": null,
-   "section": "World"
   }
  ]
 }
