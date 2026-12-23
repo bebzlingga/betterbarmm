@@ -12,6 +12,9 @@ toll, an outlet's own address, a photo — lives in `enrichment/*.json` as
 patches keyed by the record's id, applied after the merge so the research
 passes stay as they were written.
 
+reports/auto.json is not a research pass but the news read by rule (auto_incidents.py). Its records are marked `auto`
+until an editor's patch touches them, and give way to a record made by hand of the same incident.
+
     python3 -I datasets/accidents/scripts/build_accidents.py [--no-geocode]
 """
 import glob, json, os, re, sys, time, math, urllib.parse, urllib.request, unicodedata
@@ -144,7 +147,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'reports', '*.json'))):
         if not sources: dropped.append((os.path.basename(path), raw.get('date'), municipality, 'no source', raw.get('title'))); continue
         records.append({'date': raw['date'], 'type': GROUP.get(fine, 'other'), 'kind': KIND.get(fine, 'Other'), 'title': (raw.get('title') or '').strip(), 'summary': (raw.get('summary') or '').strip(),
                         'province': province, 'municipality': municipality, 'barangay': barangay, 'deaths': raw.get('deaths'), 'injured': raw.get('injured'), 'missing': raw.get('missing'),
-                        'vehicles': raw.get('vehicles') or [], 'lat': lat, 'lon': lon, 'placed': placed, 'sources': sources, '_file': os.path.basename(path)})
+                        'vehicles': raw.get('vehicles') or [], 'lat': lat, 'lon': lon, 'placed': placed, 'sources': sources, '_file': os.path.basename(path),
+                        **({'auto': True, '_dated': raw.get('dated')} if os.path.basename(path) == 'auto.json' else {})})
 
 # One incident once: same town, same group, dates within two days, and either a similar headline or the same death toll —
 # except for shootings, where one dead is the usual toll and only the headline can tell two apart.
@@ -154,7 +158,7 @@ def day(d):
 def near(a, b): return a[:7] == b[:7] if len(a) == 7 or len(b) == 7 else abs(day(a) - day(b)) <= 2
 def latest(r): return max((s['date'] or '') for s in r['sources'])
 merged = []
-for r in sorted(records, key=lambda r: r['date']):
+for r in sorted((r for r in records if not r.get('auto')), key=lambda r: r['date']):
     for m in merged:
         if m['province'] == r['province'] and m['municipality'] == r['municipality'] and m['type'] == r['type'] and near(m['date'], r['date']) and (similar(m, r) or (m['deaths'] and m['deaths'] == r['deaths'] and r['type'] != 'shooting')):
             print('merge:', r['date'], r['municipality'], '|', r['title'][:60], '<=', m['title'][:60], file=sys.stderr)
@@ -171,6 +175,9 @@ for r in sorted(records, key=lambda r: r['date']):
     else:
         merged.append(r)
 
+# The news read by rule comes last, so where a day, a town and a kind are shared the record made by hand keeps its id.
+merged += [r for r in records if r.get('auto')]
+
 def assign_ids(rows):
     counts = {}
     for r in sorted(rows, key=lambda r: r['date'], reverse=True):
@@ -185,6 +192,7 @@ assign_ids(merged)
 for r in merged: r['_ids'] = {r['id']}
 patched, dropped_by_patch = 0, []
 def apply(r, patch):
+    r.pop('auto', None)  # an editor has looked at it
     if patch.get('municipality'):
         town = resolve_town(patch['municipality'], patch.get('province') or r['province'])
         if town:
@@ -234,7 +242,18 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'enrichment', '*.json'))):
     for pid in patches: print('  patch matches no record:', pid, 'in', os.path.basename(path), file=sys.stderr)
     assign_ids(merged)
     for r in merged: r['_ids'].add(r['id'])
-for r in merged: r.pop('_ids', None); r.pop('_file', None)
+# A record read by rule gives way to one made by hand: the same kind in the same town, within 2 days, or within 10 after
+# it when the story gave no day and may be a follow-up. The same story or a like headline adds its report to that
+# record; anything else is left to an editor, who can tell two shootings apart.
+for r in [r for r in merged if r.get('auto')]:
+    urls = {s['url'] for s in r['sources']}
+    for m in merged:
+        if m.get('auto') or (m['municipality'], m['type']) != (r['municipality'], r['type']): continue
+        shared = urls & {s['url'] for s in m['sources']}
+        if shared or -2 <= day(r['date']) - day(m['date']) <= (2 if r['_dated'] else 10):
+            if shared or similar(m, r): m['sources'] += [s for s in r['sources'] if s['url'] not in {x['url'] for x in m['sources']}]
+            merged.remove(r); dropped.append(('auto.json', r['date'], r['municipality'], 'covered by ' + m['id'], r['title'])); break
+for r in merged: r.pop('_ids', None); r.pop('_file', None); r.pop('_dated', None)
 # A Google News link to an article the record also carries at the outlet's own address is the same source twice.
 for r in merged:
     direct = {(s['outlet'], s['title'].strip().lower()) for s in r['sources'] if 'news.google.com' not in s['url']}
@@ -250,7 +269,7 @@ out = {
     'name': 'Accidents in BARMM, as reported',
     'generatedAt': date.today().isoformat(),
     'since': min(r['date'][:4] for r in merged) if merged else '2019',
-    'note': 'Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.',
+    'note': 'Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted. Since 23 December 2026 the clearest reports are added by rule as the news comes in, and say so until an editor has checked them.',
     'sources': {'reports': 'datasets/accidents/reports/', 'enrichment': 'datasets/accidents/enrichment/', 'centres': 'datasets/accidents/municipality-centres.json', 'barangays': 'datasets/accidents/barangay-centres.json'},
     'incidents': merged,
 }

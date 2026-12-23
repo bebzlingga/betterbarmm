@@ -648,6 +648,7 @@ const datasets = [
 		caveats: [
 			'Nobody publishes a register of incidents in the region: this is what was reported and indexed, and only that.',
 			'Summaries are BetterBARMM’s; the reports they rest on are the outlets’.',
+			'Since 23 December 2026 the clearest reports are added by rule from their headlines. Until an editor has read them, “checked” is false and the summary quotes the outlet.',
 		],
 		tables: [
 			{
@@ -669,6 +670,7 @@ const datasets = [
 					['latitude', 'number', 'Latitude of the place it is pinned to'],
 					['longitude', 'number', 'Longitude'],
 					['placed_at', 'text', 'What the pin marks: the barangay, the town centre or the province centre'],
+					['checked', 'boolean', 'False when added by rule from a headline and not yet read by an editor'],
 					['sources', 'list', 'The reports, semicolon-separated'],
 				],
 				rows: () =>
@@ -687,6 +689,7 @@ const datasets = [
 						latitude: r.lat,
 						longitude: r.lon,
 						placed_at: r.placed,
+						checked: !r.auto,
 						sources: list(r.sources?.map((s) => s.url)),
 					})),
 			},

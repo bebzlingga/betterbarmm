@@ -1,8 +1,8 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-23",
  "since": "2019",
- "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted.",
+ "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted. Since 23 December 2026 the clearest reports are added by rule as the news comes in, and say so until an editor has checked them.",
  "sources": {
   "reports": "datasets/accidents/reports/",
   "enrichment": "datasets/accidents/enrichment/",
@@ -11,11 +11,259 @@
  },
  "incidents": [
   {
+   "date": "2026-12-18",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "7 BIFF members and a soldier killed in clashes across 3 municipalities of Maguindanao del Sur; more than 1,000 families flee",
+   "summary": "Troops of the Army's 601st Infantry Brigade fought members of the Bangsamoro Islamic Freedom Fighters and Dawlah Islamiyah from early Friday, 18 December 2026, until early Saturday in Barangay Pikeg, Shariff Saydona Mustapha, then Barangay Malingao, Shariff Aguak, and Barangay Malangog, Datu Unsay, all in Maguindanao del Sur. The Army first counted 3 gunmen and 1 soldier killed; by Saturday residents and local executives had reported 7 BIFF members dead. Maj. Gen. Edgar Catu of the 6th Infantry Division said 2 more soldiers were wounded. More than 1,000 families fled. The Army said it was after the group of BIFF sub-leader Khadaffy Abdulatif, which it blames for the shooting that hit an ambulance in Shariff Aguak on 11 December and the killing of a militiaman in Datu Saudi Ampatuan on 13 December. The dot stands at the first of the 3 municipalities.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Shariff Saydona Mustapha",
+   "barangay": "Pikeg",
+   "deaths": 8,
+   "injured": 2,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.8816,
+   "lon": 124.4844,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2360097/3-terrorists-one-soldier-killed-in-maguindanao-del-sur-clashes",
+     "title": "3 terrorists, one soldier killed in Maguindanao del Sur clashes",
+     "date": "2026-12-18"
+    },
+    {
+     "outlet": "Manila Standard",
+     "url": "https://manilastandard.net/news/314832579/hi-way-closed-amid-army-clashes-with-guerrillas.html",
+     "title": "Hi-way closed amid Army clashes with guerrillas",
+     "date": "2026-12-18"
+    },
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/2376173429887714/",
+     "title": "Tatlong kasapi ng teroristang grupo at isang sundalo, nasawi sa military operations sa Maguindanao del Sur",
+     "date": "2026-12-19"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/19/2577917/7-biff-members-soldier-killed-maguindanao-gunfights",
+     "title": "7 BIFF members, soldier killed in Maguindanao gunfights",
+     "date": "2026-12-19"
+    },
+    {
+     "outlet": "PhilNews",
+     "url": "https://philnews.ph/2026/12/20/7-biff-members-1-soldier-killed-in-maguindanao-del-sur-clashes-1000-families-flee-three-towns/",
+     "title": "7 BIFF Members, 1 Soldier Killed In Maguindanao Del Sur Clashes — 1,000+ Families Flee Three Towns",
+     "date": "2026-12-20"
+    },
+    {
+     "outlet": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/21/army-suspected-biff-clashes-displace-1000-in-maguindanao-del-sur",
+     "title": "Army, suspected BIFF clashes displace 1,000 in Maguindanao del Sur",
+     "date": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-18-shariff-saydona-mustapha-shooting"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "fire",
+   "kind": "Fire",
+   "title": "Exhaust pipe of an eatery burns on Parang Road, Rosary Heights 2, Cotabato City",
+   "summary": "The exhaust pipe of an eatery on Parang Road, Barangay Rosary Heights 2, Cotabato City, caught fire on Wednesday, 16 December 2026. SFO1 Rolly Sulaiman of the Cotabato City Fire Station said it is connected to the eatery's grilling area, that only the pipe outside was burned, and that damage was put at about ₱2,000. No one was hurt.",
+   "province": "Cotabato City",
+   "municipality": "Cotabato City",
+   "barangay": "Rosary Heights 2",
+   "deaths": 0,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.2104,
+   "lon": 124.2437,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid08aNFytHVAYdVXMFURzvdguxkr4CVTfiDgAXB9LD3cS6tdhhmrHvq6vNt8XWTrfhyl&id=100068735708353",
+     "title": "LOOK: Exhaust pipe ng carinderia sa Cotabato City, nasunog",
+     "date": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-cotabato-fire"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Shooting reported in Ungap, Sultan Kudarat",
+   "summary": "DXMS Radyo Bida reported a shooting in Sitio Project, Barangay Ungap, Sultan Kudarat, Maguindanao del Norte, on the evening of Tuesday, 15 December 2026. Its post, at 7:43 p.m., gave no details, and no later report of who was hit was found.",
+   "province": "Maguindanao del Norte",
+   "municipality": "Sultan Kudarat",
+   "barangay": "Ungap",
+   "deaths": null,
+   "injured": null,
+   "missing": null,
+   "vehicles": [],
+   "lat": 7.2358,
+   "lon": 124.2737,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "DXMS Radyo Bida (Facebook)",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nBBYJW3kWENJT4bQ63jx6HovW58KUasw2oYoF7TAYmDN2rxCgUsf1mVeRtzXzgg9l&id=100068735708353",
+     "title": "JUST IN: Kaso ng pamamaril, naitala ngayong Gabi sa Sitio Project, Barangay Ungap, Sultan Kudarat, Maguindanao del Norte.",
+     "date": "2026-12-15"
+    }
+   ],
+   "id": "2026-12-15-sultan-kudarat-shooting"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "7 men wounded as gunmen fire on a group by the road in Dunguan, Nabalawag",
+   "summary": "Unidentified gunmen shot and wounded 7 men gathered along the barangay road in Sitio Tangkapa, Barangay Dunguan, Nabalawag, Special Geographic Area, at about 8 p.m. on Tuesday, 15 December 2026. The Bangsamoro police spokesperson, Capt. Steffi Salanguit, said they were using their mobile phones when they were fired on from behind without apparent provocation. Hud Matialam Mamantal, 33, was taken to the Aleosan District Hospital and the 6 others, named only by alias, to the Cotabato Regional and Medical Center. The attackers and the motive were not known.",
+   "province": "Special Geographic Area",
+   "municipality": "Nabalawag",
+   "barangay": "Dunguan",
+   "deaths": 0,
+   "injured": 7,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.1065,
+   "lon": 124.5636,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2358579/7-people-hurt-in-barmm-gun-attack",
+     "title": "7 people hurt in BARMM gun attack",
+     "date": "2026-12-16"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/16/2577250/7-hurt-cotabato-town-gun-attack",
+     "title": "7 hurt in Cotabato town gun attack",
+     "date": "2026-12-16"
+    },
+    {
+     "outlet": "DXMS Radyo Bida",
+     "url": "https://www.facebook.com/reel/1144729558397409/",
+     "title": "SUGATAN ang pito katao makaraang sila ay basta na lang pagbabarilin sa BARMM Special Geographic Area nitong Martes ng gabi",
+     "date": "2026-12-17"
+    },
+    {
+     "outlet": "The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/18/regions/gunmen-attack-group-in-nabalawag-7-wounded/2493768",
+     "title": "Gunmen attack group in Nabalawag, 7 wounded",
+     "date": "2026-12-18"
+    }
+   ],
+   "id": "2026-12-15-nabalawag-shooting"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Father and 13-year-old son shot dead in their home in Meta, Datu Unsay",
+   "summary": "Unidentified gunmen opened fire on a family in their home in Barangay Meta, Datu Unsay, Maguindanao del Sur, on the night of Tuesday, 15 December 2026, killing Nakan Muslimin, 39, a farmer, and his 13-year-old son. The provincial police director, Col. Michael John Mangahis, said his wife, Umaira Mohammad, and 2 daughters, aged 5 and 13, were wounded and taken to a hospital; Philstar, which dates the attack to Wednesday, reported that the wife was not harmed. The gunmen and the motive were not known.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Datu Unsay",
+   "barangay": "Meta",
+   "deaths": 2,
+   "injured": 3,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.8813,
+   "lon": 124.4356,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2358810/father-son-killed-in-maguindanao-del-sur-shooting",
+     "title": "Father, son killed in Maguindanao del Sur shooting",
+     "date": "2026-12-16"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/17/2577471/farmer-son-killed-2-children-wounded-maguindanao-del-sur-shooting",
+     "title": "Farmer, son killed; 2 children wounded in Maguindanao del Sur shooting",
+     "date": "2026-12-17"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/18/2577537/2-killed-maguindanao-gun-attack",
+     "title": "2 killed in Maguindanao gun attack",
+     "date": "2026-12-18"
+    }
+   ],
+   "id": "2026-12-15-datu-unsay-shooting"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Former barangay chairman and his wife killed in ambush at the edge of Gen. S. K. Pendatun",
+   "summary": "Gunmen positioned beside the highway ambushed and killed Datu Tikboy Cali and his wife, Bai Sara Jane Cali, in their vehicle on the afternoon of Tuesday, 15 December 2026, at the boundary of General S. K. Pendatun, Maguindanao del Sur, and President Quirino, Sultan Kudarat, which is outside the region. Cali was a former chairman of Barangay Ramcor in General S. K. Pendatun and had led the municipality's Association of Barangay Captains. The gunmen fled before barangay leaders and volunteer watchmen could reach the scene.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Gen. S. K. Pendatun",
+   "barangay": null,
+   "deaths": 2,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.7841,
+   "lon": 124.7469,
+   "placed": "municipality",
+   "sources": [
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/16/2577249/ex-village-chief-wife-killed-maguindanao-del-sur-ambush",
+     "title": "Ex-village chief, wife killed in Maguindanao del Sur ambush",
+     "date": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-15-gen-s-k-pendatun-shooting"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "shooting",
+   "kind": "Shooting",
+   "title": "Militiaman shot dead at a roadside store in Salbu, Datu Saudi Ampatuan",
+   "summary": "A gunman shot dead a 23-year-old militiaman of the CAFGU Active Auxiliary, a Teduray whom Inquirer names as JL Dacan and Philstar as Jay-El Dakan, on Sunday, 13 December 2026, as he was buying from a roadside store in Barangay Salbu, Datu Saudi Ampatuan, Maguindanao del Sur. He was in civilian clothes and assigned to the 90th Infantry Battalion. The acting town police chief, Maj. Amil Andungan, said a man came up behind him and shot him in the head with a pistol; the provincial police director, Col. Michael John Mangahis, said the gunman fled on a motorcycle. Brig. Gen. Gremel Brual of the Army's 601st Infantry Brigade blamed local terrorist groups, and on 18 December named the group of BIFF sub-leader Khadaffy Abdulatif as the primary suspects. MP Leticio Datuwata said he was the 108th Indigenous person killed in the region since 2019.",
+   "province": "Maguindanao del Sur",
+   "municipality": "Datu Saudi-Ampatuan",
+   "barangay": "Salbu",
+   "deaths": 1,
+   "injured": 0,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 6.9391,
+   "lon": 124.4318,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2358183/army-condemns-killing-of-ip-paramilitary-in-maguindanao-del-sur",
+     "title": "Army condemns killing of IP paramilitary in Maguindanao del Sur",
+     "date": "2026-12-15"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/15/2577089/militiaman-involved-army-anti-terror-operations-shot-dead",
+     "title": "Militiaman involved in Army anti-terror operations shot dead",
+     "date": "2026-12-15"
+    }
+   ],
+   "id": "2026-12-13-datu-saudi-ampatuan-shooting"
+  },
+  {
    "date": "2026-12-11",
    "type": "shooting",
    "kind": "Shooting",
    "title": "Ambulance caught in gunfire on an Army detachment in Timbangan, Shariff Aguak; 4 on board hurt",
-   "summary": "At about 10 p.m. on Friday, 11 December 2026, unidentified gunmen fired on the roadside detachment of the Army's 90th Infantry Battalion in Barangay Timbangan, Shariff Aguak, Maguindanao del Sur, as a Mamasapano municipal ambulance passed on the national highway; PNA reported it was on its way to pick up a patient, Philstar that it was taking one from a hospital to a barangay of Mamasapano. The 4 people in it, the driver, Theng Agak Kalon, and Jamil Agak, Datu Ali Agak and Yasser Mobpon, all of Mamasapano, were hurt, 1 critically, and were taken to a government hospital in Shariff Aguak. No soldiers were hurt. The provincial police director, Col. John Michael Mangahis, said police and Army investigators had identified persons of interest and were looking into whether the ambulance was targeted. On Sunday, 13 December, the Army's 6th Infantry Division condemned the attack; its commander, Maj. Gen. Edgar Catu, said the Army and police were working to identify, find and charge the gunmen. No group has claimed the attack. Philstar, citing police, names Dawlah Islamiya gunmen, and local officials told it the attack was staged to show the group still exists and keep villagers paying protection money; the village is a known area of operation of the Bangsamoro Islamic Armed Forces and Dawlah Islamiya.",
+   "summary": "At about 10 p.m. on Friday, 11 December 2026, unidentified gunmen fired on the roadside detachment of the Army's 90th Infantry Battalion in Barangay Timbangan, Shariff Aguak, Maguindanao del Sur, as a Mamasapano municipal ambulance passed on the national highway; PNA reported it was on its way to pick up a patient, Philstar that it was taking one from a hospital to a barangay of Mamasapano. The 4 people in it, the driver, Theng Agak Kalon, and Jamil Agak, Datu Ali Agak and Yasser Mobpon, all of Mamasapano, were hurt, 1 critically, and were taken to a government hospital in Shariff Aguak. No soldiers were hurt. The provincial police director, Col. John Michael Mangahis, said police and Army investigators had identified persons of interest and were looking into whether the ambulance was targeted. On Sunday, 13 December, the Army's 6th Infantry Division condemned the attack; its commander, Maj. Gen. Edgar Catu, said the Army and police were working to identify, find and charge the gunmen. No group has claimed the attack. Philstar, citing police, names Dawlah Islamiya gunmen, and local officials told it the attack was staged to show the group still exists and keep villagers paying protection money; the village is a known area of operation of the Bangsamoro Islamic Armed Forces and Dawlah Islamiya. On 18 December the Army's 601st Infantry Brigade blamed the group of BIFF sub-leader Khadaffy Abdulatif, alias Mokayam.",
    "province": "Maguindanao del Sur",
    "municipality": "Shariff Aguak",
    "barangay": "Timbangan",
@@ -82,6 +330,12 @@
      "outlet": "Philstar",
      "title": "4 ambulance staff wounded in gun attack",
      "url": "https://www.philstar.com/nation/2026/12/14/2576622/4-ambulance-staff-wounded-gun-attack"
+    },
+    {
+     "date": "2026-12-18",
+     "outlet": "Inquirer",
+     "title": "3 terrorists, one soldier killed in Maguindanao del Sur clashes",
+     "url": "https://newsinfo.inquirer.net/2360097/3-terrorists-one-soldier-killed-in-maguindanao-del-sur-clashes"
     }
    ],
    "id": "2026-12-11-shariff-aguak-shooting"

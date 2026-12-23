@@ -1,8 +1,10 @@
 # Four times a day, or when an editor presses Run now in the admin: read the
 # news feeds, strike what the rules say is not about the region, check each
 # story's date on its outlet's own page, find its picture, and commit
-# datasets/news to main. Vercel then rebuilds the site. No AI, no database and no
-# secrets: `bun news:update` is plain scripts, the same ones run at a desk.
+# datasets/news to main. Then add to Incident Watch what the clearest of those
+# stories report (datasets/accidents/scripts/auto_incidents.py), marked as not
+# yet checked. Vercel then rebuilds the site. No AI, no database and no secrets:
+# `bun news:update` is plain scripts, the same ones run at a desk.
 #
 # A run that finds nothing new commits nothing, so it deploys nothing.
 
@@ -38,6 +40,7 @@ jobs:
         with:
           bun-version: '1.3.9'
       # No install: the readers use nothing but Bun and Python.
+      - run: python3 -I datasets/accidents/scripts/auto_incidents.py check
       - run: bun news:update
       # Each try starts from the newest main and adds the stories it does not have, so an editor's strike or anyone's push
       # while this ran is kept (store.py, `add`).
@@ -49,11 +52,20 @@ jobs:
           for try in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
-            git clean -fdq datasets/news
+            git clean -fdq datasets/news datasets/accidents
             python3 -I datasets/news/scripts/store.py add "$RUNNER_TEMP/fetched"
             python3 -I datasets/news/scripts/store.py
-            git add -A datasets/news packages/ai/src/news-weeks.ts
-            if git diff --cached --quiet -- datasets/news/weeks; then
+            # The map is built again only when the rules find something new. If that fails, the news still goes out.
+            python3 -I datasets/accidents/scripts/auto_incidents.py || echo "::warning::The incident rules failed"
+            if [ -n "$(git status --porcelain datasets/accidents)" ]; then
+              if ! { python3 -I datasets/accidents/scripts/build_accidents.py && python3 -I datasets/accidents/scripts/build_accidents.check.py; }; then
+                echo "::warning::Incident Watch did not build; its files are left as they were"
+                git checkout -- datasets/accidents
+                git clean -fdq datasets/accidents
+              fi
+            fi
+            git add -A datasets/news datasets/accidents packages/ai/src/news-weeks.ts
+            if git diff --cached --quiet -- datasets/news/weeks datasets/accidents; then
               echo "Nothing new" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

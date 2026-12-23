@@ -709,6 +709,12 @@
    "lon": 124.6235,
    "matched": "Lagunde, Tugunan, Special Geographic Area, Bangsamoro, 9409, Philippines"
   },
-  "Kiladap|Talitay|Maguindanao del Norte": null
+  "Kiladap|Talitay|Maguindanao del Norte": null,
+  "Dunguan|Nabalawag|Special Geographic Area": {
+   "lat": 7.1065,
+   "lon": 124.5636,
+   "matched": "Dungguan, Nabalawag, Special Geographic Area, Bangsamoro, 9415, Philippines"
+  },
+  "Pikeg|Shariff Saydona Mustapha|Maguindanao del Sur": null
  }
 }

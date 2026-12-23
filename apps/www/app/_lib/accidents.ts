@@ -43,6 +43,8 @@ export type Accident = {
 	sources: { outlet: string; url: string; title: string; date: string | null }[]
 	/** An outlet's photo of the incident, shown small and credited; the outlet's, not ours. */
 	image?: { url: string; outlet: string; href: string } | null
+	/** Read from a headline by rule (datasets/accidents/scripts/auto_incidents.py), and no editor has checked it yet. */
+	auto?: true
 }
 
 export const ACCIDENT_TYPES: { id: AccidentType; label: string; color: string; colorDark: string }[] = [

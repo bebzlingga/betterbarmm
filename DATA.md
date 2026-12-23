@@ -40,7 +40,7 @@ spent is not published by anyone, and is not here. See [Gaps](#what-is-not-here)
 | Budget | `datasets/budget/` | 86 MB, 25 files | Seven enacted GAABs, FY 2020–2026 |
 | Election | `datasets/election/` | 432 KB, 5 files | September 2026 parliamentary result |
 | Local government | `datasets/lgu/` | 79 MB, 16 files | Provinces, towns, barangays, officials |
-| Accidents | `datasets/accidents/` | small | Accidents and shootings, from news reports; 2019 on |
+| Accidents | `datasets/accidents/` | small | Accidents and shootings, from news reports; 2019 on. Since 23 December 2026 each news fetch adds the clearest reports by rule (`scripts/auto_incidents.py`), marked `auto` until an editor checks them |
 | Programs & services | `datasets/services/` | small | 35 offices' programs and Citizen's Charter services |
 | Directory | `datasets/directory/` | small | Heads, past heads, field offices and phones of the 35 regional offices; emergency lines by town |
 | Crafts | `datasets/crafts/` | small | 60 crafts of the region in 11 kinds, from research, the BCPCH's Pusaka and the CCP Encyclopedia, with makers and honours, heritage status, places to buy, dated prices, festivals and free-licence photos |

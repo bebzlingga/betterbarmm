@@ -23,6 +23,7 @@ for a in incidents:
     assert len({s['url'] for s in a['sources']}) == len(a['sources']), f"{a['id']} repeats a source"
     for k in ('deaths', 'injured', 'missing'):
         assert a[k] is None or (isinstance(a[k], int) and a[k] >= 0), f"{a['id']} {k}"
+    assert a.get('auto') in (None, True) and not any(k.startswith('_') for k in a), a['id']
     assert a['title'] and a['summary'] and a['province'], a['id']
     assert 'Sulu' != a['province'], a['id']
     # An outlet's photo, linked where it lives; or, where its address would not last (a Facebook image), a copy the www

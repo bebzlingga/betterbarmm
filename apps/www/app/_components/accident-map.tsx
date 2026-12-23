@@ -103,6 +103,11 @@ function Sources({ a, sep = ' · ' }: { a: Accident; sep?: string }) {
 	)
 }
 
+/** Said of a record the rules added from the news, until an editor has read the story. */
+function Unchecked({ a }: { a: Accident }) {
+	return a.auto ? <p className='mt-2 text-[0.75rem] font-semibold leading-[1.6] text-[var(--ink-2)]'>Added automatically from the news. Not yet checked by an editor, so open the report for the details.</p> : null
+}
+
 /** The chosen incident, in the dialog's left column. */
 function Details({ a, onClose }: { a: Accident; onClose: () => void }) {
 	const t = typeOf(a.type)
@@ -140,6 +145,7 @@ function Details({ a, onClose }: { a: Accident; onClose: () => void }) {
 				{a.sources.length === 1 ? 'Source: ' : 'Sources: '}
 				<Sources a={a} sep=', ' />
 			</p>
+			<Unchecked a={a} />
 			{a.placed !== 'barangay' ? (
 				<p className='mt-2 text-[0.65625rem] leading-[1.6] text-[var(--ink-mute)]'>
 					{a.municipality ? `Placed at the centre of ${a.municipality}; the report names no closer spot.` : `The report names no town, so the dot stands faintly at ${a.province}'s main town.`}
@@ -458,6 +464,7 @@ export function AccidentMap({ incidents }: { incidents: Accident[] }) {
 								<p className='mt-1.5 text-[0.75rem] leading-[1.7] text-[var(--ink-3)]'>
 									<Sources a={a} />
 								</p>
+								<Unchecked a={a} />
 							</th>
 							{(['deaths', 'injured', 'missing'] as const).map((key) => (
 								<td key={key} className='num hidden w-px whitespace-nowrap py-3.5 pl-6 text-right text-[0.8125rem] tabular-nums text-[var(--ink)] sm:table-cell sm:pl-10'>
