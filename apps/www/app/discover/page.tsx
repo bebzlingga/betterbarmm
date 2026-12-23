@@ -189,7 +189,7 @@ export default function DiscoverBarmmPage() {
 					/>
 				</div>
 
-				<div>
+				<div className='mt-10'>
 					<DiscoverGallery photos={discoverIndexGallery.map((key) => discoverPhotos[key])} />
 				</div>
 			</section>

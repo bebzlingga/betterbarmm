@@ -37,9 +37,11 @@
   --paper-2: #fbfbfa;
   --paper-3: #efefed;
 
-  /* Lines — deliberately faint; structure comes from spacing. */
-  --rule: #e7e7e3;
-  --rule-soft: #f1f1ee;
+  /* Lines — light, a step paler than the first cut (user decision, December
+     2026); structure comes from spacing. Kept equal to the editorial
+     package's. */
+  --rule: #ededea;
+  --rule-soft: #f4f4f2;
 
   /* Text. Quiet is not the same as faint — every step below still clears
      WCAG AA on the white canvas, including the muted labels at 12px. */
