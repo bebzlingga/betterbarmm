@@ -33,6 +33,8 @@ const nextConfig: NextConfig = {
 		'/this-week/**': ['../../datasets/procurement/philgeps.json'],
 		'/this-week': ['../../datasets/procurement/philgeps.json'],
 		'/api/search': ['../../datasets/procurement/philgeps.json'],
+		// The public API's tables, written by scripts/build-open-data.mjs.
+		'/api/v1/**': ['./public/data/files/**/*.json'],
 		// Explainers written as Markdown in the repo, read from disk.
 		'/explainers': ['./app/explainers/articles/**'],
 		'/explainers/**': ['./app/explainers/articles/**'],
@@ -42,6 +44,7 @@ const nextConfig: NextConfig = {
 	   past Vercel's 250 MB. Nothing it reads is in public/, which Vercel serves statically anyway. */
 	outputFileTracingExcludes: {
 		'/api/ask': ['./public/**'],
+		'/api/v1/**': ['./public/!(data)/**', './public/data/files/**/*.csv'],
 	},
 }
 

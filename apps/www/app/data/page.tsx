@@ -60,6 +60,22 @@ const uses = [
 	{ Icon: ScalesIcon, title: 'Free to reuse', detail: 'Copy it, change it, publish it, even commercially. Say it came from BetterBARMM.' },
 ]
 
+/** The API by example: what to ask for, and the address that asks it. */
+const calls = [
+	{ ask: 'Every table, with its columns', path: '/api/v1' },
+	{ ask: 'The 20 latest headlines', path: '/api/v1/news/headlines?sort=-published_at&limit=20' },
+	{ ask: 'The municipalities of Lanao del Sur, largest first', path: '/api/v1/local-government/municipalities?province=Lanao del Sur&sort=-population_2024' },
+	{ ask: 'Bid notices of ₱50 million or more, posted in 2025', path: '/api/v1/procurement/notices?approved_budget.gte=50000000&date_posted=2025' },
+	{ ask: 'Bills with the word “fisheries” anywhere in the record', path: '/api/v1/legislation/bills?q=fisheries' },
+]
+const rules = [
+	['column=value', 'Rows with that value. Capitals do not matter; a date can be a year or a month.'],
+	['column.gte, column.lte', 'At least and at most, for numbers, pesos and dates.'],
+	['q', 'Words found anywhere in the row.'],
+	['sort', 'A column to sort by; put a minus before it for the largest or newest first.'],
+	['limit, offset', 'The page: 50 rows unless you ask, 500 at most. Each answer gives the total and the address of the next page.'],
+]
+
 export default function CataloguePage() {
 	return (
 		<main className='min-h-screen bg-[var(--paper)] text-[var(--ink)]'>
@@ -165,6 +181,34 @@ export default function CataloguePage() {
 							The licence in full <ArrowRightIcon size={14} weight='bold' aria-hidden='true' />
 						</Link>
 					</div>
+				</div>
+			</section>
+
+			<section id='api' className='bb-container dv-section scroll-mt-4'>
+				<p className='eyebrow'>For apps and websites</p>
+				<h2 className='section-title mt-4 max-w-3xl'>The same tables, as an API.</h2>
+				<p className='mt-4 max-w-2xl bb-body text-[var(--ink-2)]'>
+					Ask for only the rows you need, as JSON. It is free and read-only, needs no key, and works from any website or app.
+				</p>
+				<div className='mt-10 grid gap-10 lg:grid-cols-[3fr_2fr] lg:gap-14'>
+					<ul className='min-w-0 divide-y divide-[var(--rule-soft)] border-y border-[var(--rule-soft)]'>
+						{calls.map((c) => (
+							<li key={c.path} className='py-4'>
+								<p className='bb-body text-[var(--ink)]'>{c.ask}</p>
+								<a href={encodeURI(c.path)} className='mt-1 block break-words font-mono text-[0.8125rem] leading-6 text-[var(--ink-2)] underline decoration-[var(--rule)] underline-offset-4 hover:decoration-[var(--accent)]'>
+									{c.path}
+								</a>
+							</li>
+						))}
+					</ul>
+					<dl className='space-y-4'>
+						{rules.map(([name, detail]) => (
+							<div key={name}>
+								<dt className='font-mono text-[0.8125rem] font-semibold text-[var(--ink)]'>{name}</dt>
+								<dd className='mt-1 text-[0.875rem] leading-6 text-[var(--ink-2)]'>{detail}</dd>
+							</div>
+						))}
+					</dl>
 				</div>
 			</section>
 
