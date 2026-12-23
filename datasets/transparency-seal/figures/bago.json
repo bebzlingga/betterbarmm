@@ -1,0 +1,32 @@
+{
+ "spending": [],
+ "expenses": [],
+ "read": 1,
+ "unreadable": [
+  {
+   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_as_of_SEPTEMBER_Redacted.pdf",
+   "label": "BFARs as of September 30, 2026 (F.Y. 2026)",
+   "why": "scan"
+  },
+  {
+   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARs_2nd_Quarter_FY.2026_Redacted.pdf",
+   "label": "BFARs for the Quarter Ending June 30, 2026 (F.Y. 2026)",
+   "why": "scan"
+  },
+  {
+   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFAR_2025.pdf",
+   "label": "BFARs for FY 2025",
+   "why": "scan"
+  },
+  {
+   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_EXTENDED_FUNDS_2024_cHaw4mY.pdf",
+   "label": "BFARs for 2024 Extended Funds (F.Y. 2024)",
+   "why": "scan"
+  },
+  {
+   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/Audited_Financial_Statement_for_FY_2025.pdf",
+   "label": "Financial Statements F.Y. 2025 — Audited Financial Statements",
+   "why": "scan"
+  }
+ ]
+}

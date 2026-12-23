@@ -15,7 +15,8 @@ import logos from '../../../../datasets/directory/logos.json'
    has been read twice and the two readings merged into
    `offices/<acronym>.json` (scripts/merge_passes.py); MFBM's is read
    in full, the figures in its reports too, into `mfbm.json`
-   (scripts/fetch_seal.py).
+   (scripts/fetch_seal.py), and every other office's financial
+   reports into `figures/<acronym>.json` (scripts/fetch_figures.py).
    ============================================================ */
 
 export type Status = 'read' | 'empty' | 'posted' | 'broken' | 'none' | 'building' | 'no-site'
@@ -93,6 +94,14 @@ for (const file of fs.existsSync(DIR) ? fs.readdirSync(DIR) : []) {
 	if (!file.endsWith('.json')) continue
 	const data = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'))
 	READ[file.slice(0, -5)] = { spending: [], expenses: [], treasury: null, ...data }
+}
+/* The figures in every other office's reports (scripts/fetch_figures.py), on top of its merged reading. */
+const FIGURES = path.join(process.cwd(), '../../datasets/transparency-seal/figures')
+for (const file of fs.existsSync(FIGURES) ? fs.readdirSync(FIGURES) : []) {
+	const slug = file.slice(0, -5)
+	if (!READ[slug] || !file.endsWith('.json')) continue
+	const { spending, expenses } = JSON.parse(fs.readFileSync(path.join(FIGURES, file), 'utf8'))
+	READ[slug] = { ...READ[slug]!, spending, expenses }
 }
 // MFBM's full reading, with the reports it keeps elsewhere on its site from its merged file.
 READ.mfbm = { ...(mfbm as Seal), sections: [...(mfbm as Seal).sections, ...(READ.mfbm?.sections.filter((x) => x.no === 'E') ?? [])] }

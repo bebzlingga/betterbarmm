@@ -1,0 +1,60 @@
+{
+ "spending": [
+  {
+   "fy": 2021,
+   "asOf": "2021-12-31",
+   "kind": "current",
+   "appropriations": 33022030.8,
+   "allotments": 30001589.8,
+   "obligations": 20395614.73,
+   "disbursements": 19397748.07,
+   "unpaid": 997866.66,
+   "unobligated": 9605975.07,
+   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2021-APPROPIATIONS-BFARs.pdf"
+  }
+ ],
+ "expenses": [],
+ "read": 1,
+ "unreadable": [
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+   "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+   "why": "no PDF"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2020-Continuing-Appropriations-BFARs.pdf",
+   "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2020-continuing-Appropriations-BFARs.pdf",
+   "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BICTO-F.Y2021-APPROPRIATIONS-BFARs.pdf",
+   "label": "BFAR F.Y. 2021 — Bangsamoro Information and Communications Office (file named BICTO; not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
+   "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 5",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2020-Continuing-Appro-FARs.pdf",
+   "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.-2020-APPROPRIATIONS-BFARs.pdf",
+   "label": "BFAR F.Y. 2020: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
+   "why": "no FAR No. 1 total"
+  },
+  {
+   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y-2019-APPROPRIATIONS-BFARs.pdf",
+   "label": "BFAR F.Y. 2019: FAR No. 1, FAR No. 1-A",
+   "why": "no FAR No. 1 total"
+  }
+ ]
+}

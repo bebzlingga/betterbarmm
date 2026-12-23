@@ -1,0 +1,22 @@
+{
+ "spending": [],
+ "expenses": [],
+ "read": 0,
+ "unreadable": [
+  {
+   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf",
+   "label": "BFAR 3RD QUARTER FY 2026",
+   "why": "scan"
+  },
+  {
+   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf",
+   "label": "BFAR 3RD QUARTER EXTENDED FY 2025",
+   "why": "scan"
+  },
+  {
+   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf",
+   "label": "BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025",
+   "why": "scan"
+  }
+ ]
+}

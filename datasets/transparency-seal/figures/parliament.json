@@ -1,0 +1,22 @@
+{
+ "spending": [],
+ "expenses": [],
+ "read": 0,
+ "unreadable": [
+  {
+   "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2021.pdf",
+   "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2021",
+   "why": "scan"
+  },
+  {
+   "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2020.pdf",
+   "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2020",
+   "why": "scan"
+  },
+  {
+   "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2019.pdf",
+   "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2019",
+   "why": "scan"
+  }
+ ]
+}
