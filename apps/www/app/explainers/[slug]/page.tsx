@@ -9,6 +9,7 @@ import { Markdown } from '@betterbarmm/ui'
 import { PhotoHero } from '../../_components/photo-hero'
 import { SiteHeader } from '../../_components/site-header'
 import { getExplainer } from '../../_lib/explainers'
+import { AI_GOVERNANCE_FIGURES } from '../figures/ai-governance'
 import { AI_READINESS_FIGURES } from '../figures/ai-readiness'
 import { DATA_PLANNING_FIGURES } from '../figures/data-planning'
 import { CADENA_FIGURES } from '../figures/cadena'
@@ -27,6 +28,7 @@ const FIGURES: Record<string, Record<string, React.ReactNode>> = {
 	'bangsamoro-priority-codes': REVENUE_CODE_FIGURES,
 	'how-barmm-can-use-ai-in-service-delivery': AI_READINESS_FIGURES,
 	'why-data-matters-for-planning': DATA_PLANNING_FIGURES,
+	'ai-governance-in-barmm': AI_GOVERNANCE_FIGURES,
 	'if-no-budget-is-passed': NO_BUDGET_FIGURES,
 }
 
