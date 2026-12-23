@@ -32,6 +32,7 @@ import exposureFile from '../../../datasets/preparedness/exposure.json'
 import philgepsFile from '../../../datasets/procurement/philgeps.json'
 import blacklistFile from '../../../datasets/procurement/gppb-blacklist.json'
 import dpwhFile from '../../../datasets/public-works/dpwh.json'
+import mpwFile from '../../../datasets/public-works/mpw.json'
 import { ordinanceCategories, ordinances as ordinanceList } from '@betterbarmm/lgu-data/ordinances'
 import type { Entry } from './corpus'
 
@@ -492,6 +493,42 @@ function works(): Entry[] {
 	return rows
 }
 
+/* ---- The Ministry of Public Works' own projects, from its tracker E-BARMM: a row a project, and a row a town ---- */
+function mpw(): Entry[] {
+	const { columns, rows: raw } = mpwFile as unknown as { columns: string[]; rows: unknown[][] }
+	const c = Object.fromEntries(columns.map((k, i) => [k, i])) as Record<string, number>
+	type P = { id: string; title: string; town: string | null; area: string | null; year: number | null; fund: string | null; cost: number; status: string; contractor: string | null; length: string | null }
+	const all: P[] = raw.map((r) => ({ id: r[c.id!] as string, title: (r[c.title!] as string | null) ?? '', town: r[c.townName!] as string | null, area: r[c.areaName!] as string | null, year: r[c.year!] as number | null, fund: r[c.fund!] as string | null, cost: (r[c.cost!] as number) ?? 0, status: r[c.status!] as string, contractor: r[c.contractor!] as string | null, length: r[c.length!] as string | null }))
+	const href = (id: string) => `https://public-works.betterbarmm.com/projects/${id}`
+	const rows: Entry[] = all.map((p) => ({
+		space: 'works',
+		kind: 'Ministry project',
+		title: p.title.length > 140 ? `${p.title.slice(0, 139)}…` : p.title,
+		note: joined([
+			`Ministry of Public Works, funded ${p.year ?? 'in a year not given'}${p.fund ? ` (${p.fund})` : ''}, in ${[p.town, p.area].filter(Boolean).join(', ') || 'a place not given'}.`,
+			`${p.status === 'completed' ? 'Completed' : 'Ongoing'}, per the ministry's tracker E-BARMM.`,
+			`Cost ${peso(p.cost)}.`,
+			p.length ? `Length or size: ${p.length}.` : '',
+			p.contractor ? `Contractor: ${p.contractor}.` : '',
+		]),
+		href: href(p.id),
+		text: joined([p.title, p.town, p.area, p.contractor, 'ministry of public works mpw e-barmm']).toLowerCase(),
+	}))
+	for (const [town, list] of groupBy(all.filter((p) => p.town), (p) => `${p.town}|${p.area}`)) {
+		const [name, province] = town.split('|')
+		rows.push({
+			space: 'works',
+			kind: 'Ministry projects',
+			title: `Ministry of Public Works projects in ${name}, ${province}`,
+			note: `${list.length} projects in the ministry's tracker E-BARMM placed here, ${peso(list.reduce((s, p) => s + p.cost, 0))} in all: ${tally(count(list, (p) => p.status))}.`,
+			href: `https://public-works.betterbarmm.com/?area=${encodeURIComponent(province ?? '')}&q=${encodeURIComponent(name ?? '')}`,
+			text: joined([name, province, 'ministry of public works mpw projects infrastructure']).toLowerCase(),
+			rollup: true,
+		})
+	}
+	return rows
+}
+
 /* ---- Ordinances from other LGUs, the LGU workspace's reference library ----
    One row an ordinance, carrying its summary and the provisions a drafter
    looks for, so "explain Davao's halal ordinance" is answered off the
@@ -526,8 +563,23 @@ function ordinances(): Entry[] {
 	return rows
 }
 
+/** Where to file a grievance: one row, so "where do I complain about a road" finds the board. */
+function grievances(): Entry[] {
+	return [
+		{
+			space: 'services' as const,
+			kind: 'Grievances',
+			title: 'File a grievance',
+			note: 'Tell the region what is wrong where you live and needs fixing: a road, water, a clinic, a school, an office that never answers. An editor reads it, puts it on the board for others to say “me too”, then sums it up and forwards it to the office responsible.',
+			href: 'https://grievance.betterbarmm.com/new',
+			text: 'grievance grievances complaint complaints complain report problem fix broken road water power clinic school office upvote board file',
+			rollup: true,
+		},
+	]
+}
+
 export function workspaces(): Entry[] {
-	return [...audits(), ...plan(), ...schools(), ...ministry(), ...explainers(), ...health(), ...news(), ...opportunities(), ...preparedness(), ...procurement(), ...works(), ...ordinances()]
+	return [...grievances(), ...audits(), ...plan(), ...schools(), ...ministry(), ...explainers(), ...health(), ...news(), ...opportunities(), ...preparedness(), ...procurement(), ...works(), ...mpw(), ...ordinances()]
 }
 
 /** The words a question uses for each kind of row here. */
@@ -553,9 +605,12 @@ export const WORKSPACES_ASKED: Record<string, string> = {
 	// Not "road" or "bridge": those summoned two thousand DPWH roads onto "road crashes in Tawi-Tawi".
 	'DPWH project': 'dpwh national contract contractor contractors',
 	'DPWH projects': 'dpwh national contracts contractors',
+	'Ministry project': 'ministry of public works mpw infrastructure project contractor built completed ongoing',
+	'Ministry projects': 'ministry of public works mpw infrastructure projects built how many',
 	Ordinance: 'ordinance ordinances code local law sample model template example draft adopt copy explain',
 	'Ordinance library': 'ordinances ordinance library sample model template example draft other lgus',
+	Grievances: 'grievance grievances complaint complaints complain report problem file fix not fixed upvote petition',
 }
 
 /** Rows that come up only when a question uses their own words: a town's name should not summon its schools, hazards, news or DPWH roads. */
-export const WORKSPACES_ASKED_ONLY = ['School', 'Schools count', 'Ministry figure', 'Health facilities', 'Hospital', 'News', 'Job', 'Emergency facilities', 'Hazard exposure', 'Procurement', 'Blacklisted', 'DPWH project', 'DPWH projects', 'Audit report', 'Ordinance']
+export const WORKSPACES_ASKED_ONLY = ['Grievances', 'School', 'Schools count', 'Ministry figure', 'Health facilities', 'Hospital', 'News', 'Job', 'Emergency facilities', 'Hazard exposure', 'Procurement', 'Blacklisted', 'DPWH project', 'DPWH projects', 'Ministry project', 'Ministry projects', 'Audit report', 'Ordinance']

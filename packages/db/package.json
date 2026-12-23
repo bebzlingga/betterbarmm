@@ -5,7 +5,8 @@
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts",
-		"./needs": "./src/needs.ts"
+		"./needs": "./src/needs.ts",
+		"./grievances": "./src/grievances.ts"
 	},
 	"dependencies": {
 		"@supabase/ssr": "^0.12.7",

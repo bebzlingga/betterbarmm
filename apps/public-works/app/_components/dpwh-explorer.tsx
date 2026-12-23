@@ -1,10 +1,12 @@
 'use client'
 
 import { RowsSkeleton, SkeletonLine } from '@betterbarmm/editorial'
-import { CaretLeftIcon, CaretRightIcon } from '@phosphor-icons/react'
+import { FileTextIcon, MapPinIcon, TrophyIcon, VideoCameraIcon } from '@phosphor-icons/react/ssr'
 import { useEffect, useState } from 'react'
 import type { NationalWork } from '../_lib/dpwh'
 import { SearchField, Select } from './controls'
+import { KIND_TILE, KindTile } from './kind-icon'
+import { LIST_CARD, ListBar, Pager } from './parts'
 
 /* Every DPWH project in the region, filtered on the server and fetched a page at a time.
    A row opens onto its contract: who bid, who won, for how much against the budget, the dates and the papers. */
@@ -26,76 +28,134 @@ const DOCS: [keyof NationalWork['docs'], string][] = [
 ]
 const PLACED = { coordinates: 'its map point', name: 'the town its description names', both: 'its map point and its description' }
 
+/* An opened row: the money as three figures, how far along it is, who it is and when, who bid, and its papers as chips —
+   on a tinted card set in under the row's words, so it reads as the row opened rather than as the next row. */
 function Detail({ w }: { w: NationalWork }) {
-	const DT = 'text-[0.71875rem] uppercase tracking-[0.06em] text-[var(--ink-3)]'
-	const DD = 'mt-0.5 text-[0.84375rem] leading-6 text-[var(--ink-2)]'
+	const LBL = 'font-[family-name:var(--font-display)] text-[0.6875rem] font-semibold uppercase tracking-[0.1em] text-[var(--ink-3)]'
+	const CHIP =
+		'inline-flex items-center gap-1.5 rounded-full border border-[var(--rule)] bg-[var(--paper)] px-3 py-1.5 text-[0.8125rem] font-semibold text-[var(--ink)] no-underline transition hover:border-[color-mix(in_srgb,var(--ink)_45%,var(--rule))]'
+	// The cost now shows only where it moved from the award by a peso or more: a centavo's rounding is not a change.
+	const moved = w.cost != null && w.award != null && Math.abs(w.cost - w.award) >= 1
+	const money = [
+		w.abc != null ? { label: 'Approved budget', value: w.abc, note: null } : null,
+		w.award != null ? { label: 'Awarded', value: w.award, note: w.abc ? `${((w.award / w.abc) * 100).toFixed(1)}% of the budget` : null } : null,
+		moved || (w.award == null && w.cost)
+			? { label: 'Contract cost now', value: w.cost!, note: moved ? `${peso(Math.abs(w.cost! - w.award!))} ${w.cost! > w.award! ? 'more' : 'less'} than awarded` : null }
+			: null,
+	].filter((m) => m !== null)
+	const dates = (
+		[
+			['Advertised', w.advertised],
+			['Started', w.start],
+			[w.status === 'Completed' ? 'Completed' : 'Due', w.end],
+		] as const
+	).filter(([, d]) => d)
+	const bidders = [...w.bidders].sort((x, y) => Number(y.won) - Number(x.won))
+	const papers = DOCS.filter(([k]) => w.docs[k])
 	return (
-		<div className='mt-4 grid gap-x-10 gap-y-4 border-t border-[var(--rule-soft)] pt-4 sm:grid-cols-2'>
-			<div>
-				<p className={DT}>Contract</p>
-				<p className={DD}>
-					<span className='num font-semibold text-[var(--ink)]'>{w.id}</span>
-					{w.funds ? ` · ${w.funds}` : ''}
-				</p>
+		<div className='mt-5 rounded-2xl border border-[var(--rule-soft)] bg-[var(--paper-2)] p-4 sm:ml-16 sm:p-6'>
+			{money.length ? (
+				<dl className={`grid gap-3 ${money.length === 3 ? 'sm:grid-cols-3' : money.length === 2 ? 'sm:grid-cols-2' : ''}`}>
+					{money.map((m) => (
+						<div key={m.label} className='rounded-xl border border-[var(--rule-soft)] bg-[var(--paper)] p-4'>
+							<dt className={LBL}>{m.label}</dt>
+							<dd className='num mt-1.5 font-[family-name:var(--font-display)] text-[1.125rem] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)]'>{full(m.value)}</dd>
+							{m.note ? <dd className='mt-1 text-[0.75rem] leading-5 text-[var(--ink-3)]'>{m.note}</dd> : null}
+						</div>
+					))}
+				</dl>
+			) : null}
+
+			{w.status === 'On-Going' && w.progress != null ? (
+				<div className='mt-5'>
+					<div className='flex items-baseline justify-between'>
+						<p className={LBL}>Progress</p>
+						<p className='num text-[0.8125rem] font-semibold text-[var(--ink)]'>{Math.round(w.progress)}% done</p>
+					</div>
+					<div className='mt-2 h-2 overflow-hidden rounded-full bg-[var(--rule-soft)]' role='img' aria-label={`${Math.round(w.progress)}% done`}>
+						<div className='h-full rounded-full bg-[var(--accent)]' style={{ width: `${Math.min(100, Math.max(0, w.progress))}%` }} />
+					</div>
+				</div>
+			) : null}
+
+			<div className='mt-6 grid gap-6 sm:grid-cols-2'>
+				<dl className='space-y-4'>
+					<div>
+						<dt className={LBL}>Contract</dt>
+						<dd className='mt-1 text-[0.875rem] leading-6 text-[var(--ink-2)]'>
+							<span className='num font-semibold text-[var(--ink)]'>{w.id}</span>
+							{w.funds ? <span className='block text-[0.8125rem] text-[var(--ink-3)]'>{w.funds}</span> : null}
+						</dd>
+					</div>
+					<div>
+						<dt className={LBL}>Implemented by</dt>
+						<dd className='mt-1 text-[0.875rem] leading-6 text-[var(--ink)]'>
+							{w.office}
+							{w.region && w.region !== w.office ? `, ${w.region}` : ''}
+						</dd>
+					</div>
+				</dl>
+				{dates.length ? (
+					<div>
+						<p className={LBL}>Dates</p>
+						{/* A short timeline: a dot a step, joined by a rule. */}
+						<ol className='mt-2'>
+							{dates.map(([label, d], i) => (
+								<li key={label} className='relative flex gap-3 pb-3 last:pb-0'>
+									{i < dates.length - 1 ? <span aria-hidden='true' className='absolute left-[5px] top-4 h-full w-px bg-[var(--rule)]' /> : null}
+									<span aria-hidden='true' className={`relative mt-1.5 size-[11px] shrink-0 rounded-full border-2 ${i === dates.length - 1 ? 'border-[var(--accent)] bg-[var(--paper)]' : 'border-[var(--ink-3)] bg-[var(--ink-3)]'}`} />
+									<p className='text-[0.875rem] leading-6 text-[var(--ink-2)]'>
+										<span className='text-[var(--ink-3)]'>{label}</span> <span className='font-semibold text-[var(--ink)]'>{longDate(d!)}</span>
+									</p>
+								</li>
+							))}
+						</ol>
+					</div>
+				) : null}
 			</div>
-			<div>
-				<p className={DT}>Implemented by</p>
-				<p className={DD}>
-					{w.office}
-					{w.region && w.region !== w.office ? `, ${w.region}` : ''}
-				</p>
-			</div>
-			<div>
-				<p className={DT}>Money</p>
-				<p className={DD}>
-					{w.abc != null ? <>Approved budget {full(w.abc)}<br /></> : null}
-					{w.award != null ? <>Awarded {full(w.award)}{w.abc ? ` (${((w.award / w.abc) * 100).toFixed(1)}% of the budget)` : ''}<br /></> : null}
-					{w.cost && w.cost !== w.award ? <>Contract cost now {full(w.cost)}</> : null}
-				</p>
-			</div>
-			<div>
-				<p className={DT}>Dates</p>
-				<p className={DD}>
-					{w.advertised ? <>Advertised {longDate(w.advertised)}<br /></> : null}
-					{w.start ? <>Started {longDate(w.start)}<br /></> : null}
-					{w.end ? <>{w.status === 'Completed' ? 'Completed' : 'Due'} {longDate(w.end)}</> : null}
-				</p>
-			</div>
-			{w.bidders.length ? (
-				<div className='sm:col-span-2'>
-					<p className={DT}>
-						{w.bidders.length === 1 ? 'One bidder' : `${w.bidders.length} bidders`}
-					</p>
-					<ul className={`${DD} mt-1`}>
-						{w.bidders.map((b) => (
-							<li key={b.name} className={b.won ? 'font-semibold text-[var(--ink)]' : ''}>
-								{b.name}
-								{b.won ? ' — won' : ''}
+
+			{bidders.length ? (
+				<div className='mt-6'>
+					<p className={LBL}>{bidders.length === 1 ? 'One bidder' : `${bidders.length} bidders`}</p>
+					<ul className='mt-2 divide-y divide-[var(--rule-soft)] overflow-hidden rounded-xl border border-[var(--rule-soft)] bg-[var(--paper)]'>
+						{bidders.map((b) => (
+							<li key={b.name} className='flex items-start gap-3 px-4 py-3 text-[0.8125rem] leading-5'>
+								{b.won ? (
+									<TrophyIcon size={16} weight='duotone' aria-hidden='true' className='mt-0.5 shrink-0 text-[var(--accent)]' />
+								) : (
+									<span aria-hidden='true' className='mt-[7px] ml-[5px] mr-[5px] size-1.5 shrink-0 rounded-full bg-[var(--rule)]' />
+								)}
+								<span className={`min-w-0 flex-1 ${b.won ? 'font-semibold text-[var(--ink)]' : 'text-[var(--ink-2)]'}`}>{b.name}</span>
+								{b.won ? <span className='shrink-0 rounded-full bg-[var(--accent-fill)] px-2.5 py-0.5 text-[0.6875rem] font-semibold text-white'>Won</span> : null}
 							</li>
 						))}
 					</ul>
 				</div>
 			) : null}
-			<div className='sm:col-span-2'>
-				<p className={DT}>Papers and place</p>
-				<p className={`${DD} flex flex-wrap gap-x-4 gap-y-1`}>
-					{DOCS.filter(([k]) => w.docs[k]).map(([k, label]) => (
-						<a key={k} href={w.docs[k]} target='_blank' rel='noreferrer' className='rule-link font-semibold'>
+
+			<div className='mt-6'>
+				<p className={LBL}>Papers and place</p>
+				<div className='mt-2 flex flex-wrap gap-2'>
+					{papers.map(([k, label]) => (
+						<a key={k} href={w.docs[k]} target='_blank' rel='noreferrer' className={CHIP}>
+							<FileTextIcon size={15} weight='duotone' aria-hidden='true' className='text-[var(--accent)]' />
 							{label}
 						</a>
 					))}
 					{w.lat != null && w.lon != null ? (
-						<a href={`https://www.openstreetmap.org/?mlat=${w.lat}&mlon=${w.lon}#map=16/${w.lat}/${w.lon}`} target='_blank' rel='noreferrer' className='rule-link'>
+						<a href={`https://www.openstreetmap.org/?mlat=${w.lat}&mlon=${w.lon}#map=16/${w.lat}/${w.lon}`} target='_blank' rel='noreferrer' className={CHIP}>
+							<MapPinIcon size={15} weight='duotone' aria-hidden='true' className='text-[var(--accent)]' />
 							On the map
 						</a>
 					) : null}
 					{w.live ? (
-						<a href={w.live} target='_blank' rel='noreferrer' className='rule-link'>
+						<a href={w.live} target='_blank' rel='noreferrer' className={CHIP}>
+							<VideoCameraIcon size={15} weight='duotone' aria-hidden='true' className='text-[var(--accent)]' />
 							Live camera
 						</a>
 					) : null}
-				</p>
-				<p className='mt-2 text-[0.75rem] leading-5 text-[var(--ink-3)]'>
+				</div>
+				<p className='mt-3 text-[0.75rem] leading-5 text-[var(--ink-3)]'>
 					Placed in {w.town.name} by {PLACED[w.located]}. Look the contract ID up on the{' '}
 					<a href='https://transparency.dpwh.gov.ph/' target='_blank' rel='noreferrer' className='rule-link'>
 						DPWH Transparency Portal
@@ -106,6 +166,16 @@ function Detail({ w }: { w: NationalWork }) {
 		</div>
 	)
 }
+
+/* DPWH's categories as the kinds that have an icon; a few name only a fund ("GAA 2025 SSP"), so then the project's name. */
+const KINDS: [string, RegExp][] = [
+	['Bridge', /bridge/i],
+	['Flood control', /flood|drainage|revetment|riverbank|seawall|slope protection/i],
+	['Water', /water/i],
+	['Road', /road|highway|street/i],
+	['Building', /building|school|hall|center/i],
+]
+const kindOf = (w: NationalWork) => [w.category, w.name].map((s) => KINDS.find(([, re]) => re.test(s ?? ''))?.[0]).find(Boolean)
 
 export function DpwhExplorer({
 	years,
@@ -168,9 +238,9 @@ export function DpwhExplorer({
 
 	return (
 		<div className='@container'>
-			<div className='grid grid-cols-2 items-end gap-3 pb-6 @2xl:grid-cols-3 @2xl:gap-4 @5xl:grid-cols-[minmax(0,1fr)_repeat(6,9rem)] lg:pb-8'>
-				<div className='col-span-full @5xl:col-span-1'>
-					<SearchField value={typed} onChange={setTyped} placeholder='Project, barangay, town, contractor or contract ID' />
+			<div className='grid grid-cols-2 items-end gap-3 pb-6 @2xl:grid-cols-3 @2xl:gap-4 @5xl:grid-cols-[minmax(0,1fr)_repeat(6,9.5rem)] lg:pb-8'>
+				<div className='col-span-full sm:max-w-80 @5xl:col-span-1'>
+					<SearchField value={typed} onChange={setTyped} placeholder='Project, town, contractor or ID' />
 				</div>
 				<Select label='Year' value={year} onChange={(v) => reset(() => setYear(v))} options={[['', 'All years'], ...[...years].reverse().map((y): [string, string] => [String(y), String(y)])]} />
 				<Select label='Where' value={area} onChange={(v) => reset(() => setArea(v))} options={[['', 'Everywhere'], ...areas.map((a): [string, string] => [a, a])]} />
@@ -180,45 +250,42 @@ export function DpwhExplorer({
 				<Select label='Sort' value={sort} onChange={(v) => reset(() => setSort(v))} options={[['year', 'Newest first'], ['cost', 'Largest first']]} />
 			</div>
 
-			<div className='mb-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-y border-[var(--rule-soft)] py-3 text-[0.8125rem] text-[var(--ink-3)]'>
-				<a href={`/api/dpwh/csv?${params}`} className='rule-link font-semibold text-[var(--ink)]' download>
-					Download CSV
-				</a>
-				<p className='text-right'>
-					{data && !pending ? (
-						<>
-							<span className='num font-semibold text-[var(--ink)]'>{data.count.toLocaleString('en-PH')}</span> projects ·{' '}
-							<span className='num font-semibold text-[var(--ink)]'>{peso(data.total)}</span> in contracts ·{' '}
-							<span className='num font-semibold text-[var(--ink)]'>{data.ongoing.toLocaleString('en-PH')}</span> ongoing
-						</>
-					) : (
-						<SkeletonLine width='18rem' />
-					)}
-				</p>
-			</div>
+			<ListBar csv={`/api/dpwh/csv?${params}`}>
+				{data && !pending ? (
+					<>
+						<span className='num font-semibold text-[var(--ink)]'>{data.count.toLocaleString('en-PH')}</span> projects ·{' '}
+						<span className='num font-semibold text-[var(--ink)]'>{peso(data.total)}</span> in contracts ·{' '}
+						<span className='num font-semibold text-[var(--ink)]'>{data.ongoing.toLocaleString('en-PH')}</span> ongoing
+					</>
+				) : (
+					<SkeletonLine width='18rem' />
+				)}
+			</ListBar>
 
 			{data && !pending ? null : (
-				<div role='status'>
+				<div role='status' className={LIST_CARD}>
 					<span className='sr-only'>Loading…</span>
 					<RowsSkeleton
 						rows={10}
-						row='grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 border-b border-[var(--rule)] py-4 sm:gap-x-16'
-						lines={[{ className: 'font-[family-name:var(--font-display)] text-[0.59375rem] uppercase tracking-[0.14em]', scale: 0.25 }, 'mt-1 text-[0.90625rem] leading-6', { className: 'mt-1 text-[0.75rem] leading-5', scale: 0.55 }]}
-						figure={['text-[1rem]']}
+						row='grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-3 border-b border-[var(--rule-soft)] py-6 last:border-b-0 sm:gap-x-5'
+						lines={[{ className: 'font-[family-name:var(--font-display)] text-[0.625rem] uppercase tracking-[0.12em]', scale: 0.25 }, 'mt-1 text-[0.9375rem] leading-6', { className: 'mt-1 text-[0.8125rem] leading-5', scale: 0.55 }]}
+						figure={['text-[0.9375rem]']}
+						lead={KIND_TILE}
 					/>
 				</div>
 			)}
-			<ul className={data && !pending ? '' : 'hidden'}>
+			<ul className={data && !pending ? LIST_CARD : 'hidden'}>
 				{data?.rows.map((w) => (
-					<li key={w.id} className='border-b border-[var(--rule)]'>
-						<details className='group py-4'>
-							<summary className='grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 sm:gap-x-16 [&::-webkit-details-marker]:hidden'>
+					<li key={w.id} className='border-b border-[var(--rule-soft)] last:border-b-0'>
+						<details className='group py-6'>
+							<summary className='grid cursor-pointer list-none grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-3 sm:gap-x-5 [&::-webkit-details-marker]:hidden'>
+								<KindTile kind={kindOf(w)} />
 								<div className='min-w-0'>
-									<p className='font-[family-name:var(--font-display)] text-[0.59375rem] font-semibold uppercase tracking-[0.14em] text-[var(--brass)]'>
+									<p className='font-[family-name:var(--font-display)] text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>
 										{[w.category, w.status].filter(Boolean).join(' · ')}
 									</p>
-									<p className='mt-1 text-[0.90625rem] font-semibold leading-6 text-[var(--ink)] group-hover:text-[var(--accent)]'>{w.name}</p>
-									<p className='mt-1 text-[0.75rem] leading-5 text-[var(--ink-3)]'>
+									<p className='mt-1 text-[0.9375rem] font-semibold leading-6 text-[var(--ink)] group-hover:text-[var(--accent)]'>{w.name}</p>
+									<p className='mt-1 text-[0.8125rem] leading-5 text-[var(--ink-3)]'>
 										{w.year ? `${w.year} · ` : ''}
 										<a href={`${LGU}/${w.area}/${w.town.slug}`} className='rule-link' onClick={(e) => e.stopPropagation()}>
 											{w.town.name}
@@ -228,7 +295,7 @@ export function DpwhExplorer({
 										{w.status === 'On-Going' && w.progress != null ? ` · ${Math.round(w.progress)}% done` : ''}
 									</p>
 								</div>
-								<p className='num text-right text-[1rem] font-semibold text-[var(--ink)]'>{w.cost ? peso(w.cost) : '—'}</p>
+								<p className='num whitespace-nowrap text-right text-[0.9375rem] font-bold text-[var(--ink)] sm:pl-11'>{w.cost ? peso(w.cost) : '—'}</p>
 							</summary>
 							<Detail w={w} />
 						</details>
@@ -236,19 +303,7 @@ export function DpwhExplorer({
 				))}
 			</ul>
 
-			{data && data.pages > 1 ? (
-				<div className='mt-6 flex items-center justify-end gap-3 text-[0.8125rem] text-[var(--ink-3)]'>
-					<button type='button' disabled={page <= 1} onClick={() => setPage((p) => p - 1)} className='inline-flex size-9 cursor-pointer items-center justify-center border border-[var(--rule)] disabled:cursor-default disabled:opacity-40' aria-label='Previous page'>
-						<CaretLeftIcon size={14} />
-					</button>
-					<span className='num'>
-						Page {data.page.toLocaleString('en-PH')} of {data.pages.toLocaleString('en-PH')}
-					</span>
-					<button type='button' disabled={page >= data.pages} onClick={() => setPage((p) => p + 1)} className='inline-flex size-9 cursor-pointer items-center justify-center border border-[var(--rule)] disabled:cursor-default disabled:opacity-40' aria-label='Next page'>
-						<CaretRightIcon size={14} />
-					</button>
-				</div>
-			) : null}
+			{data && data.pages > 1 ? <Pager page={data.page} pages={data.pages} onPage={setPage} /> : null}
 		</div>
 	)
 }

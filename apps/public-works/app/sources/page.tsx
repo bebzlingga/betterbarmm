@@ -1,15 +1,18 @@
 import type { Metadata } from 'next'
 import { Masthead } from '../_components/parts'
 import { dpwh, nationalWorks, nationalYears } from '../_lib/dpwh'
+import { mpw, mpwByAct, mpwData, mpwYears } from '../_lib/mpw'
 import { works, workYears } from '../_lib/works'
 
 export const metadata: Metadata = {
 	title: 'Sources',
-	description: 'Where the public works come from — the Bangsamoro budget and DPWH’s Transparency Portal — how each is placed, and how a likely bid notice is found.',
+	description: 'Where the public works come from — the Ministry of Public Works’ tracker, the Bangsamoro budget and DPWH’s Transparency Portal — how each is placed and joined, and how a likely bid notice is found.',
 }
 
-const H2 = 'text-[1.5rem] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)]'
+const H2 = 'font-[family-name:var(--font-display)] text-[1.375rem] font-extrabold leading-tight tracking-[-0.025em] text-[var(--ink)]'
 const P = 'mt-4 text-[0.9375rem] leading-7 text-[var(--ink-2)]'
+// one source a row, down one column, a rule between them (user decision)
+const SECTION = 'border-t border-[var(--rule)] py-10 first:border-t-0 first:pt-0 last:pb-0 sm:py-12 [&>p:first-of-type]:mt-3'
 
 export default function SourcesPage() {
 	return (
@@ -17,11 +20,53 @@ export default function SourcesPage() {
 			<Masthead
 				kicker='Public works · Bangsamoro'
 				name='Sources'
-				note={`${works.length.toLocaleString('en-PH')} projects from ${workYears.length} General Appropriations Acts of the Bangsamoro, FY ${workYears[0]} to FY ${workYears.at(-1)}, and ${nationalWorks.length.toLocaleString('en-PH')} DPWH contracts inside the region, ${nationalYears[0]} to ${nationalYears.at(-1)}.`}
+				note={`${mpw.length.toLocaleString('en-PH')} projects from the Ministry of Public Works’ own tracker, funded ${mpwYears[0]} to ${mpwYears.at(-1)}; ${works.length.toLocaleString('en-PH')} projects from ${workYears.length} General Appropriations Acts of the Bangsamoro, FY ${workYears[0]} to FY ${workYears.at(-1)}, and ${nationalWorks.length.toLocaleString('en-PH')} DPWH contracts inside the region, ${nationalYears[0]} to ${nationalYears.at(-1)}.`}
 			/>
-			<div className='bb-container bb-section max-w-[52rem] [&>section+section]:mt-14'>
-				<section>
-					<h2 className={H2}>The region&rsquo;s own projects</h2>
+			{/* Each source a row of its own, one column, parted by a rule (user decision). */}
+			<div className='bb-container bb-section'>
+				<section className={SECTION}>
+					<h2 className={H2}>The ministry&rsquo;s tracker</h2>
+					<p className={P}>
+						<a href={mpwData.source.href} className='rule-link'>
+							E-BARMM
+						</a>
+						, the Expanded Bangsamoro Advanced Road Mapping and Management System, is where the Ministry of Public Works&rsquo;
+						district offices file their projects: title, place, fund and year, cost, contractor, status, and for about half of
+						them a drawing on a map, the road as a line, a bridge or water system as points. Its public portal reads from an open
+						API, which this workspace reads in full ({mpwData.source.api}), last on{' '}
+						{new Date(`${mpwData.generatedAt}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}.
+						It reaches back to 2012, the ARMM years, when the ministry was DPWH-ARMM. The portal&rsquo;s photos and progress
+						reports stay there; each project links to its page.
+					</p>
+					<p className={P}>
+						Costs are the tracker&rsquo;s. A few look mis-entered (₱28 for a riverbank wall the Act funds with ₱28 million); they
+						are counted as given, and a project&rsquo;s page says so where its cost is under
+						₱10,000 or more than three times off the Act&rsquo;s amount for it ({mpw.filter((p) => p.costNote).length} projects).
+					</p>
+				</section>
+				<section className={SECTION}>
+					<h2 className={H2}>How a ministry project is placed and joined</h2>
+					<p className={P}>
+						Its municipality is the last one its location field names (&ldquo;Brgy. Libutan, Mamasapano, Maguindanao del
+						Sur&rdquo; is Mamasapano), matched against the local government directory with the tracker&rsquo;s other
+						spellings and former names (Ditsa-an Ramain, Pagagawan, Bumbaran); failing that, the one its title names last;
+						failing that, the one whose PSGC outline its mapped point falls in. Where the location and the map point both
+						place it, they agree for six projects in seven; the others are mostly roads that cross a border, and the
+						location is kept. Sulu&rsquo;s projects are filed under Sulu, which left the region in 2024.
+					</p>
+					<p className={P}>
+						A project funded as regular infrastructure in FY 2020 or later is joined to the line of that year&rsquo;s General
+						Appropriations Act that funded it when the two share their distinctive words and the amount, or the tracker&rsquo;s
+						amount is up to 40% under the Act&rsquo;s (bids bring a cost down, never up) and the work is of the same kind. Each
+						Act line goes to one project at most. {mpwByAct.size.toLocaleString('en-PH')} of the Acts&rsquo;{' '}
+						{`${works.length.toLocaleString('en-PH')} lines`} are joined. Projects from the Transitional Development Impact Fund, the
+						Special Development Fund and the ARMM-era funds are not in the Acts&rsquo; lists and have no line. Through its
+						Act line a project gets that line&rsquo;s likely bid notice; its contractor links to the Procurement
+						workspace where PhilGEPS has awarded a contract to that exact name.
+					</p>
+				</section>
+				<section className={SECTION}>
+					<h2 className={H2}>The region&rsquo;s own projects in the budget</h2>
 					<p className={P}>
 						Each year&rsquo;s General Appropriations Act of the Bangsamoro lists, under the Ministry of Public Works, the
 						infrastructure projects it funds one by one, grouped by province or district, each with its amount. These are
@@ -32,7 +77,7 @@ export default function SourcesPage() {
 						of the Acts, with the page each is printed on. Nothing is re-totalled: the amounts are the Acts&rsquo;.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>What it cannot tell you</h2>
 					<p className={P}>
 						An appropriation is money set aside, not money spent, and not a road built. Whether a project was bid out,
@@ -40,7 +85,7 @@ export default function SourcesPage() {
 						offices build, are not itemised and so are not here.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>How each project is placed and typed</h2>
 					<p className={P}>
 						A project&rsquo;s municipality is the one its own name gives as its location, matched against the local
@@ -54,7 +99,7 @@ export default function SourcesPage() {
 						its name.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>How a likely bid notice is found</h2>
 					<p className={P}>
 						From the{' '}
@@ -70,7 +115,7 @@ export default function SourcesPage() {
 						match here. A match is a lead to check against the notice itself.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>DPWH&rsquo;s projects in the region</h2>
 					<p className={P}>
 						Public works in the Bangsamoro are the Ministry of Public Works&rsquo;, and the Department of Public Works and
@@ -87,7 +132,7 @@ export default function SourcesPage() {
 						({dpwh.source.via}). What the portal shows today may be newer.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>How a DPWH project is placed</h2>
 					<p className={P}>
 						The portal&rsquo;s &ldquo;province&rdquo; is the office that built a project, not where it is. A project is placed
@@ -103,7 +148,7 @@ export default function SourcesPage() {
 						municipality is left out even though it also says &ldquo;Basilan&rdquo;. Each project says which way it was placed.
 					</p>
 				</section>
-				<section>
+				<section className={SECTION}>
 					<h2 className={H2}>What the DPWH record cannot tell you</h2>
 					<p className={P}>
 						A contract&rsquo;s cost is what it was let for, as the portal shows it now. What has actually been paid is empty in

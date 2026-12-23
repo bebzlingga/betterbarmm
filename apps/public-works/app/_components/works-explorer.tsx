@@ -1,14 +1,15 @@
 'use client'
 
 import { RowsSkeleton, SkeletonLine } from '@betterbarmm/editorial'
-import { CaretLeftIcon, CaretRightIcon } from '@phosphor-icons/react'
 import { useEffect, useState } from 'react'
 import type { Work } from '../_lib/works'
 import { SearchField, Select } from './controls'
+import { KIND_TILE, KindTile } from './kind-icon'
+import { LIST_CARD, ListBar, Pager } from './parts'
 
 /* Every project, filtered on the server and fetched a page at a time. */
 
-type Page = { count: number; total: number; withNotice: number; page: number; pages: number; rows: Work[] }
+type Page = { count: number; total: number; withNotice: number; page: number; pages: number; rows: (Work & { tracker: { id: string; status: string; cost: number } | null })[] }
 
 const peso = (n: number) => (n >= 1e9 ? `₱${(n / 1e9).toFixed(2)}B` : n >= 1e6 ? `₱${(n / 1e6).toFixed(1)}M` : `₱${Math.round(n).toLocaleString('en-PH')}`)
 const longDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
@@ -21,7 +22,10 @@ export function WorksExplorer({
 	areas,
 	kinds,
 	initial = {},
+	tabs,
 }: {
+	/** The page's two lists, as tabs: the left of the bar. */
+	tabs?: React.ReactNode
 	years: number[]
 	areas: string[]
 	kinds: string[]
@@ -75,8 +79,8 @@ export function WorksExplorer({
 	return (
 		<div className='@container'>
 			<div className='grid grid-cols-2 items-end gap-3 pb-6 @2xl:grid-cols-5 @2xl:gap-4 @5xl:grid-cols-[minmax(0,1fr)_repeat(5,10rem)] lg:pb-8'>
-				<div className='col-span-full @5xl:col-span-1'>
-					<SearchField value={typed} onChange={setTyped} placeholder='Project, barangay, town or notice number' />
+				<div className='col-span-full sm:max-w-80 @5xl:col-span-1'>
+					<SearchField value={typed} onChange={setTyped} placeholder='Project, town or notice number' />
 				</div>
 				<Select label='Year' value={year} onChange={(v) => reset(() => setYear(v))} options={[['', 'All years'], ...[...years].reverse().map((y): [string, string] => [String(y), `FY ${y}`])]} />
 				<Select label='Where' value={area} onChange={(v) => reset(() => setArea(v))} options={[['', 'Everywhere'], ...areas.map((a): [string, string] => [a, a])]} />
@@ -85,45 +89,43 @@ export function WorksExplorer({
 				<Select label='Sort' value={sort} onChange={(v) => reset(() => setSort(v))} options={[['amount', 'Largest first'], ['year', 'Newest first']]} />
 			</div>
 
-			<div className='mb-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-y border-[var(--rule-soft)] py-3 text-[0.8125rem] text-[var(--ink-3)]'>
-				<a href={`/api/works/csv?${params}`} className='rule-link font-semibold text-[var(--ink)]' download>
-					Download CSV
-				</a>
-				<p className='text-right'>
-					{data && !pending ? (
-						<>
-							<span className='num font-semibold text-[var(--ink)]'>{data.count.toLocaleString('en-PH')}</span> projects ·{' '}
-							<span className='num font-semibold text-[var(--ink)]'>{peso(data.total)}</span> appropriated ·{' '}
-							<span className='num font-semibold text-[var(--ink)]'>{data.withNotice.toLocaleString('en-PH')}</span> with a likely bid notice
-						</>
-					) : (
-						<SkeletonLine width='18rem' />
-					)}
-				</p>
-			</div>
+			<ListBar tabs={tabs} csv={`/api/works/csv?${params}`}>
+				{data && !pending ? (
+					<>
+						<span className='num font-semibold text-[var(--ink)]'>{data.count.toLocaleString('en-PH')}</span> projects ·{' '}
+						<span className='num font-semibold text-[var(--ink)]'>{peso(data.total)}</span> appropriated ·{' '}
+						<span className='num font-semibold text-[var(--ink)]'>{data.withNotice.toLocaleString('en-PH')}</span> with a likely bid notice
+					</>
+				) : (
+					<SkeletonLine width='18rem' />
+				)}
+			</ListBar>
 
 			{/* While the newest query is out, the list's shape in grey (user decision: skeletons). */}
 			{data && !pending ? null : (
-				<div role='status'>
+				<div role='status' className={LIST_CARD}>
 					<span className='sr-only'>Loading…</span>
 					{/* Each row as the real one is built: its grid, padding and rule, the label, name and detail lines, the amount. */}
 					<RowsSkeleton
 						rows={10}
-						row='grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 border-b border-[var(--rule)] py-4 sm:gap-x-16'
-						lines={[{ className: 'font-[family-name:var(--font-display)] text-[0.59375rem] uppercase tracking-[0.14em]', scale: 0.25 }, 'mt-1 text-[0.90625rem] leading-6', { className: 'mt-1 text-[0.75rem] leading-5', scale: 0.55 }]}
-						figure={['text-[1rem]']}
+						row='grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-3 border-b border-[var(--rule-soft)] py-6 last:border-b-0 sm:gap-x-5'
+						lines={[{ className: 'font-[family-name:var(--font-display)] text-[0.625rem] uppercase tracking-[0.12em]', scale: 0.25 }, 'mt-1 text-[0.9375rem] leading-6', { className: 'mt-1 text-[0.8125rem] leading-5', scale: 0.55 }]}
+						figure={['text-[0.9375rem]']}
+						lead={KIND_TILE}
 					/>
 				</div>
 			)}
-			<ul className={data && !pending ? '' : 'hidden'}>
+			<ul className={data && !pending ? LIST_CARD : 'hidden'}>
 				{data?.rows.map((w) => (
-					<li key={w.id} className='grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 border-b border-[var(--rule)] py-4 sm:gap-x-16'>
+					<li key={w.id} className='grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-3 border-b border-[var(--rule-soft)] py-6 last:border-b-0 sm:gap-x-5'>
+						{/* a solar street light also reads as a road, by its "street" */}
+						<KindTile kind={w.kinds.includes('Lighting') ? 'Lighting' : w.kinds[0]} />
 						<div className='min-w-0'>
-							<p className='font-[family-name:var(--font-display)] text-[0.59375rem] font-semibold uppercase tracking-[0.14em] text-[var(--brass)]'>
+							<p className='font-[family-name:var(--font-display)] text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]'>
 								{w.kinds.join(' · ') || 'Works'}
 							</p>
-							<p className='mt-1 text-[0.90625rem] font-semibold leading-6 text-[var(--ink)]'>{w.name}</p>
-							<p className='mt-1 text-[0.75rem] leading-5 text-[var(--ink-3)]'>
+							<p className='mt-1 text-[0.9375rem] font-semibold leading-6 text-[var(--ink)]'>{w.name}</p>
+							<p className='mt-1 text-[0.8125rem] leading-5 text-[var(--ink-3)]'>
 								{`FY ${w.year} · `}
 								{w.town && w.area ? (
 									<a href={`${LGU}/${w.area}/${w.town.slug}`} className='rule-link'>
@@ -135,6 +137,15 @@ export function WorksExplorer({
 								{w.sourcePage ? ` · page ${w.sourcePage} of the Act’s PDF` : ''}
 							</p>
 							{w.note ? <p className='mt-1 text-[0.75rem] leading-5 text-[var(--ink-2)]'>{w.note}</p> : null}
+							{w.tracker ? (
+								<p className='mt-2 text-[0.78125rem] leading-5 text-[var(--ink-2)]'>
+									In the ministry&rsquo;s tracker:{' '}
+									<a href={`/projects/${w.tracker.id}`} className='rule-link font-semibold'>
+										{w.tracker.status === 'completed' ? 'completed' : 'ongoing'}
+									</a>
+									{w.tracker.cost && Math.abs(w.tracker.cost - w.amount) > w.amount * 0.005 && w.tracker.cost < w.amount ? ` · ${peso(w.tracker.cost)} after bidding` : ''}
+								</p>
+							) : null}
 							{w.notice ? (
 								<p className='mt-2 text-[0.78125rem] leading-5 text-[var(--ink-2)]'>
 									Likely bid notice{' '}
@@ -145,24 +156,12 @@ export function WorksExplorer({
 								</p>
 							) : null}
 						</div>
-						<p className='num text-right text-[1rem] font-semibold text-[var(--ink)]'>{peso(w.amount)}</p>
+						<p className='num whitespace-nowrap text-right text-[0.9375rem] font-bold text-[var(--ink)] sm:pl-11'>{peso(w.amount)}</p>
 					</li>
 				))}
 			</ul>
 
-			{data && data.pages > 1 ? (
-				<div className='mt-6 flex items-center justify-end gap-3 text-[0.8125rem] text-[var(--ink-3)]'>
-					<button type='button' disabled={page <= 1} onClick={() => setPage((p) => p - 1)} className='inline-flex size-9 cursor-pointer items-center justify-center border border-[var(--rule)] disabled:cursor-default disabled:opacity-40' aria-label='Previous page'>
-						<CaretLeftIcon size={14} />
-					</button>
-					<span className='num'>
-						Page {data.page.toLocaleString('en-PH')} of {data.pages.toLocaleString('en-PH')}
-					</span>
-					<button type='button' disabled={page >= data.pages} onClick={() => setPage((p) => p + 1)} className='inline-flex size-9 cursor-pointer items-center justify-center border border-[var(--rule)] disabled:cursor-default disabled:opacity-40' aria-label='Next page'>
-						<CaretRightIcon size={14} />
-					</button>
-				</div>
-			) : null}
+			{data && data.pages > 1 ? <Pager page={data.page} pages={data.pages} onPage={setPage} /> : null}
 		</div>
 	)
 }

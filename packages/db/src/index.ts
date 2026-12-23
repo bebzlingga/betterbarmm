@@ -174,3 +174,54 @@ export async function listSchoolNeeds(opts: { school?: string; limit?: number } 
 	return (data ?? []) as unknown as SchoolNeed[]
 }
 export { getAnalytics, type AnalyticsReport, type Tally } from './analytics'
+
+export * from './grievances'
+import { GRIEVANCE_PHOTO_BUCKET, PUBLIC_COMMENT_COLUMNS, PUBLIC_GRIEVANCE_COLUMNS, PUBLIC_STATUSES, type Grievance, type GrievanceComment, type GrievanceEvent } from './grievances'
+
+/**
+ * Every grievance on the board, newest first. Empty while the project's keys are not configured or
+ * 0009_grievances.sql has not been run, so a page shows its empty state instead of failing.
+ */
+export async function listGrievances(limit = 2000): Promise<Grievance[]> {
+	const db = createPublicClient()
+	if (!db) return []
+	const { data, error } = await db.from('grievances').select(PUBLIC_GRIEVANCE_COLUMNS).in('status', PUBLIC_STATUSES).order('created_at', { ascending: false }).limit(limit)
+	if (error) return []
+	return (data ?? []) as unknown as Grievance[]
+}
+
+/** One grievance by its number, with its timeline, approved comments and photos (links good for an hour). */
+export async function getGrievance(ref: number): Promise<{ grievance: Grievance; events: GrievanceEvent[]; comments: GrievanceComment[]; photos: string[] } | null> {
+	const db = createPublicClient()
+	if (!db || !Number.isInteger(ref)) return null
+	const { data, error } = await db.from('grievances').select(PUBLIC_GRIEVANCE_COLUMNS).eq('ref', ref).in('status', PUBLIC_STATUSES).maybeSingle()
+	if (error || !data) return null
+	const grievance = data as unknown as Grievance
+	const [events, comments, photos] = await Promise.all([
+		db.from('grievance_events').select('*').eq('grievance_id', grievance.id).order('created_at'),
+		db.from('grievance_comments').select(PUBLIC_COMMENT_COLUMNS).eq('grievance_id', grievance.id).eq('status', 'approved').order('created_at'),
+		grievancePhotos(db, grievance.id),
+	])
+	return { grievance, events: (events.data ?? []) as GrievanceEvent[], comments: (comments.data ?? []) as unknown as GrievanceComment[], photos }
+}
+
+/** A grievance's photos as links good for an hour: none where storage is not set up or the rules hide them. */
+export async function grievancePhotos(db: NonNullable<ReturnType<typeof createPublicClient>>, id: string): Promise<string[]> {
+	try {
+		const { data: files } = await db.storage.from(GRIEVANCE_PHOTO_BUCKET).list(id)
+		const paths = (files ?? []).filter((f) => f.name && !f.name.startsWith('.')).map((f) => `${id}/${f.name}`)
+		if (!paths.length) return []
+		const { data } = await db.storage.from(GRIEVANCE_PHOTO_BUCKET).createSignedUrls(paths, 3600)
+		return (data ?? []).map((d) => d.signedUrl).filter(Boolean) as string[]
+	} catch {
+		return []
+	}
+}
+
+/** Every timeline entry on the board, for response times. */
+export async function listGrievanceEvents(): Promise<GrievanceEvent[]> {
+	const db = createPublicClient()
+	if (!db) return []
+	const { data, error } = await db.from('grievance_events').select('*').order('created_at').limit(10000)
+	return error ? [] : ((data ?? []) as GrievanceEvent[])
+}

@@ -53,7 +53,7 @@ export default async function DpwhPage({ searchParams }: { searchParams: Promise
 					offices={nationalOffices}
 					initial={{ area, q }}
 				/>
-				<p className='mt-10 max-w-[48rem] text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
+				<p className='mt-10 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
 					From the{' '}
 					<a href={dpwh.source.href} className='rule-link'>
 						{dpwh.source.label}
@@ -64,11 +64,15 @@ export default async function DpwhPage({ searchParams }: { searchParams: Promise
 					</a>{' '}
 					because the portal blocks automated reading. A project is placed in the town its description names, or where its map
 					point falls; open a project to see which. These are DPWH&rsquo;s contracts, not the Ministry of Public Works&rsquo;:
-					those are on the{' '}
+					those are on{' '}
 					<a href='/' className='rule-link'>
-						Bangsamoro budget
-					</a>{' '}
-					page.
+						the home page
+					</a>
+					, and both are on{' '}
+					<a href='#map' className='rule-link'>
+						the map
+					</a>
+					.
 				</p>
 			</section>
 		</>

@@ -3,6 +3,7 @@ import { DM_Sans, Outfit } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { AskDock } from '@betterbarmm/ai/dock'
 import { MotionProvider, PageBeacon } from '@betterbarmm/editorial'
+import { MapDialog } from './_components/map-dialog'
 import { Shell } from './_components/shell'
 import { themeInitScript } from './_components/theme-toggle'
 import './globals.css'
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 		template: '%s / BetterBARMM Public Works',
 	},
 	description:
-		'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
+		'Every project the Ministry of Public Works files in its own tracker, on a map: where it is, what it cost, who built it and whether it is finished, with the budget line and the bid notice behind it.',
 	/* Absolute, because everything below it is relative. Without a
 	   `metadataBase` the generated card resolves to a path rather than a URL,
 	   and a platform scraping the page has nothing to fetch — which is why a
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
 		locale: 'en_PH',
 		title: 'BetterBARMM Public Works',
 		description:
-			'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
+			'Every project the Ministry of Public Works files in its own tracker, on a map: where it is, what it cost, who built it and whether it is finished, with the budget line and the bid notice behind it.',
 	},
 
 	/* No canonical address here: anything the layout sets is inherited by
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
 		card: 'summary_large_image',
 		title: 'BetterBARMM Public Works',
 		description:
-			'Every road, bridge, water system and building the Bangsamoro budget has funded the Ministry of Public Works to build since FY 2020: where it is, what was appropriated for it, and the bid notice that is likely it.',
+			'Every project the Ministry of Public Works files in its own tracker, on a map: where it is, what it cost, who built it and whether it is finished, with the budget line and the bid notice behind it.',
 	},
 }
 
@@ -85,6 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 			<body className='min-h-full bg-[var(--paper)] antialiased'>
 				<MotionProvider>
 					<Shell>{children}</Shell>
+					<MapDialog />
 				</MotionProvider>
 				<Analytics />
 				<PageBeacon />
