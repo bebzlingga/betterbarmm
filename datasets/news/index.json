@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-24T15:17:47.734Z",
+ "generatedAt": "2026-12-24T21:14:02.093Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -751,6 +751,16 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVG9iSllkdUl1bVhwOG9KS19HTTdBVUhSVkYxa0VoaTJTQXdUakV0dGRscWtaOV91X29PMTBYakVpd0lxRnN4c0QzdnlnTU9QM0w1bUZhWXFlRzJ6QW41SnBaT0RoS3BMYS1NM1o0emJseXdBWDJUNXY1anMtQ09qYm9VNEFXcjRuTlFHMFE0UExDT1FUNUNTRXd1SWZKeEtET0tCQjhscVhkb01CNGc?oc=5",
    "reason": "published 2021-09-06"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2363222/tacurong-village-chief-gunned-down-outside-chapel-on-christmas-eve",
+   "title": "Tacurong village chief gunned down outside chapel on Christmas Eve",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY, BARMM, Philippines — Two unidentified gunmen shot dead a village official in front of a chapel on the eve of Christmas in Tacurong City, Sultan Kudarat province. The Tacurong City Police Office identified the slain official…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-24T19:04:07.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2021/06/map-sultan-kudarat.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -767,6 +777,7 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Malaya: Malaya: HTTP 403",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
