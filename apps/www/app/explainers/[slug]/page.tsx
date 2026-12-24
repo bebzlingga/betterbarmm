@@ -16,6 +16,7 @@ import { CADENA_FIGURES } from '../figures/cadena'
 import { HOW_FIGURES } from '../figures/how-betterbarmm'
 import { NO_BUDGET_FIGURES } from '../figures/no-budget'
 import { REVENUE_CODE_FIGURES } from '../figures/revenue-code'
+import { ROAD_WARRANTY_FIGURES } from '../figures/road-warranty'
 
 export const revalidate = 60
 
@@ -30,6 +31,7 @@ const FIGURES: Record<string, Record<string, React.ReactNode>> = {
 	'why-data-matters-for-planning': DATA_PLANNING_FIGURES,
 	'ai-governance-in-barmm': AI_GOVERNANCE_FIGURES,
 	'if-no-budget-is-passed': NO_BUDGET_FIGURES,
+	'what-a-failed-road-costs-barmm': ROAD_WARRANTY_FIGURES,
 }
 
 const longDate = (iso: string) => new Date(iso).toLocaleDateString('en-PH', { day: 'numeric', month: 'long', year: 'numeric' })
@@ -53,6 +55,7 @@ export default async function ExplainerPage({ params }: Props) {
 			<PhotoHero
 				photos={[]}
 				center
+				wideLede
 				kicker={
 					<Link href={`/explainers?category=${explainer.category}`} className='hover:underline'>
 						Explainer · {categoryLabel(explainer.category)}
@@ -68,7 +71,7 @@ export default async function ExplainerPage({ params }: Props) {
 				) : null}
 			</PhotoHero>
 
-			<article className='bb-container bb-section !pt-[clamp(2.5rem,5vw,4rem)]'>
+			<article className='bb-container bb-section !pt-[clamp(3rem,6.5vw,5.25rem)]'>
 				{/* Text, graphics and tables share the full 60rem (.bb-article in globals.css). */}
 				<Markdown source={explainer.body} figures={FIGURES[explainer.slug]} className='bb-prose bb-article mx-auto !max-w-[60rem]' />
 

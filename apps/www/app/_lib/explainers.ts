@@ -12,7 +12,8 @@ import { type Explainer, type ExplainerCategory, getPublishedExplainer, listPubl
 
    An article's front matter: title, summary, category, tags (comma
    separated), date (YYYY-MM-DD) and author; `status: draft` keeps it
-   off the site until it is ready.
+   off the site until it is ready (`next dev` still shows it, to read it
+   in place).
    ============================================================ */
 
 /** `cover`: the card's illustration, public/explainers/<slug>.jpg, where one has been made. */
@@ -51,7 +52,7 @@ function parse(file: string): Article {
 
 function fileArticles(): Article[] {
 	try {
-		return fs.readdirSync(DIR).filter((file) => file.endsWith('.md')).map(parse).filter((article) => article.status === 'published')
+		return fs.readdirSync(DIR).filter((file) => file.endsWith('.md')).map(parse).filter((article) => article.status === 'published' || process.env.NODE_ENV === 'development')
 	} catch {
 		return []
 	}

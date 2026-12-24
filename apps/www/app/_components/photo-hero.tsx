@@ -63,6 +63,7 @@ export function PhotoHero({
 	center = false,
 	tall = false,
 	short = false,
+	wideLede = false,
 	aside,
 	showPhotos = false,
 	side,
@@ -82,6 +83,8 @@ export function PhotoHero({
 	tall?: boolean
 	/** Only as tall as its words. */
 	short?: boolean
+	/** The lede as wide as an article's column (60rem), for a long summary. */
+	wideLede?: boolean
 	/** Beside the kicker and title, on their left: a seal or a logo. */
 	aside?: React.ReactNode
 	children?: React.ReactNode
@@ -135,7 +138,7 @@ export function PhotoHero({
 							<h1 className={`pg-hero-title mt-4 ${center ? 'mx-auto' : ''} ${side ? '!max-w-none' : ''}`}>{title}</h1>
 						</div>
 					</div>
-					{lede ? <p className={`mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-white/85 md:text-[1.125rem] ${center ? 'mx-auto' : ''}`}>{lede}</p> : null}
+					{lede ? <p className={`mt-5 ${wideLede ? 'max-w-[60rem]' : 'max-w-2xl'} text-[1.0625rem] leading-relaxed text-white/85 md:text-[1.125rem] ${center ? 'mx-auto' : ''}`}>{lede}</p> : null}
 					{children}
 				</div>
 				{side ? <div className='mt-10 min-w-0 lg:mt-0'>{side}</div> : null}
