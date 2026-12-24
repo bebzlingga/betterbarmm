@@ -31,12 +31,10 @@ export const metadata: Metadata = {
 	   `opengraph-image` beside this file fills it in — naming it here would
 	   override the per-route cards a page can bring of its own. */
 	openGraph: {
+		// No title or description here: every page under this would share with them in place of its own.
 		type: 'website',
 		siteName: 'BetterBARMM',
 		locale: 'en_PH',
-		title: 'BetterBARMM Library',
-		description:
-			'Every book written about the Bangsamoro and its peoples, with the people who wrote and published them, where each can be bought, borrowed or read free, and the magazines the region’s own offices put out.',
 	},
 
 	/* No canonical address here: anything the layout sets is inherited by
@@ -52,9 +50,6 @@ export const metadata: Metadata = {
 
 	twitter: {
 		card: 'summary_large_image',
-		title: 'BetterBARMM Library',
-		description:
-			'Every book written about the Bangsamoro and its peoples, with the people who wrote and published them, where each can be bought, borrowed or read free, and the magazines the region’s own offices put out.',
 	},
 }
 

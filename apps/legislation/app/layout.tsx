@@ -36,11 +36,10 @@ export const metadata: Metadata = {
 	   generated `opengraph-image` beside this file fills it in, and naming it
 	   here as well would override the per-route cards a page can bring. */
 	openGraph: {
+		// No title or description here: every page under this would share with them in place of its own.
 		type: 'website',
 		siteName: 'BetterBARMM',
 		locale: 'en_PH',
-		title: 'BetterBARMM Legislation',
-		description: DESCRIPTION,
 	},
 
 	/* No canonical address here: anything the layout sets is inherited by
@@ -56,8 +55,6 @@ export const metadata: Metadata = {
 
 	twitter: {
 		card: 'summary_large_image',
-		title: 'BetterBARMM Legislation',
-		description: DESCRIPTION,
 	},
 }
 

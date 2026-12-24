@@ -11,9 +11,9 @@ import type { Metadata } from 'next'
 
 export const SITE = 'https://betterbarmm.com'
 
-/** The site's generated card. A page that sets its own social card drops the
+/** The site's card, app/opengraph-image.jpg. A page that sets its own social card drops the
     layout's image, so every page names it again. */
-export const CARD = { url: '/opengraph-image', width: 1200, height: 630, alt: 'BetterBARMM' }
+export const CARD = { url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'BetterBARMM: public records, in one place' }
 
 export function pageMeta({
 	title,
