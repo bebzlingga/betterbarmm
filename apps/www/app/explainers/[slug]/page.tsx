@@ -39,7 +39,13 @@ const longDate = (iso: string) => new Date(iso).toLocaleDateString('en-PH', { da
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
 	const explainer = await getExplainer((await params).slug)
 	if (!explainer) return { title: 'Explainer not found', robots: { index: false, follow: true } }
-	return pageMeta({ title: explainer.title, description: explainer.summary || 'A plain-language explainer from BetterBARMM.', path: `/explainers/${explainer.slug}` })
+	return pageMeta({
+		title: explainer.title,
+		description: explainer.summary || 'A plain-language explainer from BetterBARMM.',
+		path: `/explainers/${explainer.slug}`,
+		// Every cover is drawn at 1200x622.
+		image: explainer.cover ? { url: explainer.cover, width: 1200, height: 622, alt: explainer.title } : undefined,
+	})
 }
 
 export default async function ExplainerPage({ params }: Props) {

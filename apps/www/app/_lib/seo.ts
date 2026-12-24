@@ -20,6 +20,7 @@ export function pageMeta({
 	description,
 	path,
 	index = true,
+	image = CARD,
 }: {
 	/** Without the site name; the layout's template adds it. */
 	title: string
@@ -28,13 +29,15 @@ export function pageMeta({
 	path: string
 	/** False for pages that should not appear in search results. */
 	index?: boolean
+	/** The page's own social card, where it has one. */
+	image?: typeof CARD
 }): Metadata {
 	return {
 		title,
 		description,
 		alternates: { canonical: path },
-		openGraph: { type: 'website', siteName: 'BetterBARMM', locale: 'en_PH', url: path, title: `${title} — BetterBARMM`, description, images: [CARD] },
-		twitter: { card: 'summary_large_image', title: `${title} — BetterBARMM`, description, images: [CARD.url] },
+		openGraph: { type: 'website', siteName: 'BetterBARMM', locale: 'en_PH', url: path, title: `${title} — BetterBARMM`, description, images: [image] },
+		twitter: { card: 'summary_large_image', title: `${title} — BetterBARMM`, description, images: [image.url] },
 		...(index ? {} : { robots: { index: false, follow: true } }),
 	}
 }

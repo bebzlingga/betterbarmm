@@ -301,7 +301,7 @@ function Front({ paper, go }: { paper: Paper; go: (tab: string) => void }) {
 
 			{/* The national pages, after the region's. */}
 			{paper.national.length ? (
-				<div className='mt-20 border-t-4 border-double border-[var(--ink)] pt-10'>
+				<div className='mt-20 border-t-4 border-double border-[var(--ink)] pt-25'>
 					<h2 className='font-[family-name:var(--font-display)] text-[clamp(1.375rem,2.2vw,1.75rem)] font-extrabold tracking-[-0.03em]'>The nation and the world</h2>
 					<p className='mt-1 text-[0.875rem] text-[var(--ink-3)]'>From the outlets’ own pages, the past 2 days.</p>
 					<div className='mt-8 grid gap-x-12 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5'>
