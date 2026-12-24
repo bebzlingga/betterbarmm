@@ -5,7 +5,6 @@ category: budget
 tags: roads, substandard roads, infrastructure, public works, warranty, defects, unfinished projects, procurement
 date: 2026-12-24
 author: betterbarmm
-status: draft
 ---
 
 A contractor may have 90 days to repair a defective road once the government issues a repair order.
@@ -102,6 +101,10 @@ Some records may simply be outdated. Others may have encountered legitimate chal
 For the family waiting at the end of that road, the reason changes little. They are still waiting for the road they were promised.
 
 In December 2026, the Basilan District Engineering Office reported approximately 40 unfinished infrastructure projects worth about ₱200 million, most involving roads. The public works minister [directed the office to finish them](https://www.manilatimes.net/2026/12/18/regions/bdeo-told-to-finish-40-delayed-projects/2493750).
+
+National projects can keep people waiting too. Quirino Bridge in Cotabato City has been closed to traffic since 2019. It is being repaired by the national Department of Public Works and Highways (DPWH), not by BARMM, and is due to reopen in June 2027. On the night of December 22, 2026, [a steel span slid into the river](https://www.gmanetwork.com/news/topstories/regions/1013522/steel-span-slides-into-river-during-bridge-retrofit-in-cotabato-city-5-hurt/story/) during the work, and 5 workers were hurt.
+
+The DPWH said the bridge itself did not collapse. A temporary connector gave way, and why it did is not yet known. The department [ordered an investigation](https://newsinfo.inquirer.net/2362574/dpwh-to-probe-quirino-bridge-collapse-in-cotabato-city) and told the contractor to pay the workers' medical costs. Those are the right first steps. The public should also see what the investigation finds.
 
 But even if every single project were marked completed tomorrow, another question would remain.
 
@@ -245,4 +248,5 @@ The government can order the contractor to come back.
 - [Bangsamoro Information Office](https://bangsamoro.gov.ph/news/latest-news/barmm-posts-biggest-drop-in-family-poverty-incidence-nationwide-psa-says/), on the 2025 poverty and income figures of the Philippine Statistics Authority, September 3, 2026
 - [Bangsamoro Information Office](https://bangsamoro.gov.ph/news/latest-news/barmms-public-works-earns-coa-nod-vows-for-transparency-integrity-in-projects/), on COA and the Ministry of Public Works, November 10, 2025
 - [The Manila Times](https://www.manilatimes.net/2026/12/18/regions/bdeo-told-to-finish-40-delayed-projects/2493750), on Basilan's delayed projects, December 18, 2026
+- [GMA News](https://www.gmanetwork.com/news/topstories/regions/1013522/steel-span-slides-into-river-during-bridge-retrofit-in-cotabato-city-5-hurt/story/) and [Inquirer](https://newsinfo.inquirer.net/2362370/cotabato-city-bridge-collapses-amid-ongoing-repairs-5-hurt), on the Quirino Bridge accident, December 23, 2026
 - [Commission on Audit](https://www.coa.gov.ph/reports/annual-audit-reports/), 2020 audit reports of local governments, read from archived copies
