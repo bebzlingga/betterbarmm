@@ -1,6 +1,6 @@
 {
  "name": "Accidents in BARMM, as reported",
- "generatedAt": "2026-12-23",
+ "generatedAt": "2026-12-24",
  "since": "2019",
  "note": "Compiled from news reports: the outlets’ own sites, Google News’s index of them, public Facebook posts that index carried, and the Facebook page of DXMS Radyo Bida, NDBC’s station in Cotabato City. One record per incident, every report linked. Nobody publishes a register of accidents in the region, so this is what was reported in English or Filipino and indexed, and only that: a crash nobody wrote up is not here, and a town whose news lives only on Facebook is under-counted. Since 23 December 2026 the clearest reports are added by rule as the news comes in, and say so until an editor has checked them.",
  "sources": {
@@ -11,11 +11,61 @@
  },
  "incidents": [
   {
+   "date": "2026-12-22",
+   "type": "other",
+   "kind": "Workplace accident",
+   "title": "5 workers hurt when a steel span of Quirino Bridge slides into the river during repairs in Cotabato City",
+   "summary": "5 construction workers fell into the Rio Grande de Mindanao on the night of Tuesday, 22 December 2026, when a steel span they were joining to Quirino Bridge gave way in Barangay Poblacion 1, Cotabato City. Police put it at about 8:30 p.m.; Inquirer reported 6:30 p.m. Police and rescuers pulled them out and took them to the Cotabato Regional and Medical Center. The city government said 3 were later discharged and 2 were to go to Davao City to see a spine specialist. First reports said the bridge had collapsed. The Department of Public Works and Highways (DPWH) said it had not: a temporary connector holding the new span failed when the span was about half a meter from its place, and the span slid into the river. Why the connector failed was not yet known. The bridge, built in the 1950s, has been closed to traffic since 2019 for retrofitting, a national project. Public Works Secretary Banoy Lopez ordered an investigation, suspended the work in the affected area and told the contractor to pay the workers' medical costs.",
+   "province": "Cotabato City",
+   "municipality": "Cotabato City",
+   "barangay": "Poblacion I",
+   "deaths": 0,
+   "injured": 5,
+   "missing": 0,
+   "vehicles": [],
+   "lat": 7.225,
+   "lon": 124.2556,
+   "placed": "barangay",
+   "sources": [
+    {
+     "outlet": "MindaNews",
+     "url": "https://mindanews.com/top-stories/2026/12/5-workers-injured-in-cotabato-bridge-collapse/",
+     "title": "5 workers injured in Cotabato bridge collapse",
+     "date": "2026-12-23"
+    },
+    {
+     "outlet": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/regions/1013522/steel-span-slides-into-river-during-bridge-retrofit-in-cotabato-city-5-hurt/story/",
+     "title": "Steel span slides into river during bridge retrofit in Cotabato City; 5 hurt",
+     "date": "2026-12-23"
+    },
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2362370/cotabato-city-bridge-collapses-amid-ongoing-repairs-5-hurt",
+     "title": "Cotabato City bridge collapses amid ongoing repairs; 5 hurt",
+     "date": "2026-12-23"
+    },
+    {
+     "outlet": "Inquirer",
+     "url": "https://newsinfo.inquirer.net/2362574/dpwh-to-probe-quirino-bridge-collapse-in-cotabato-city",
+     "title": "DPWH to probe Quirino Bridge collapse in Cotabato City",
+     "date": "2026-12-23"
+    },
+    {
+     "outlet": "Philstar",
+     "url": "https://www.philstar.com/nation/2026/12/23/2578727/5-injured-historic-cotabato-steel-bridge-under-repair-collapses",
+     "title": "5 injured as historic Cotabato steel bridge under repair collapses",
+     "date": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-22-cotabato-other"
+  },
+  {
    "date": "2026-12-18",
    "type": "shooting",
    "kind": "Shooting",
    "title": "7 BIFF members and a soldier killed in clashes across 3 municipalities of Maguindanao del Sur; more than 1,000 families flee",
-   "summary": "Troops of the Army's 601st Infantry Brigade fought members of the Bangsamoro Islamic Freedom Fighters and Dawlah Islamiyah from early Friday, 18 December 2026, until early Saturday in Barangay Pikeg, Shariff Saydona Mustapha, then Barangay Malingao, Shariff Aguak, and Barangay Malangog, Datu Unsay, all in Maguindanao del Sur. The Army first counted 3 gunmen and 1 soldier killed; by Saturday residents and local executives had reported 7 BIFF members dead. Maj. Gen. Edgar Catu of the 6th Infantry Division said 2 more soldiers were wounded. More than 1,000 families fled. The Army said it was after the group of BIFF sub-leader Khadaffy Abdulatif, which it blames for the shooting that hit an ambulance in Shariff Aguak on 11 December and the killing of a militiaman in Datu Saudi Ampatuan on 13 December. The dot stands at the first of the 3 municipalities.",
+   "summary": "Troops of the Army's 601st Infantry Brigade fought members of the Bangsamoro Islamic Freedom Fighters and Dawlah Islamiyah from early Friday, 18 December 2026, until early Saturday in Barangay Pikeg, Shariff Saydona Mustapha, then Barangay Malingao, Shariff Aguak, and Barangay Malangog, Datu Unsay, all in Maguindanao del Sur. The Army first counted 3 gunmen and 1 soldier killed; by Saturday residents and local executives had reported 7 BIFF members dead. Maj. Gen. Edgar Catu of the 6th Infantry Division said 2 more soldiers were wounded. More than 1,000 families fled. The Army said it was after the group of BIFF sub-leader Khadaffy Abdulatif, which it blames for the shooting that hit an ambulance in Shariff Aguak on 11 December and the killing of a militiaman in Datu Saudi Ampatuan on 13 December. On 23 December the Army said the operations had ended, with 7 BIFF members and 1 soldier killed. Checkpoints and patrols continued, and displaced residents had not yet been cleared to go home. The dot stands at the first of the 3 municipalities.",
    "province": "Maguindanao del Sur",
    "municipality": "Shariff Saydona Mustapha",
    "barangay": "Pikeg",
@@ -62,6 +112,12 @@
      "url": "https://tribune.net.ph/2026/12/21/army-suspected-biff-clashes-displace-1000-in-maguindanao-del-sur",
      "title": "Army, suspected BIFF clashes displace 1,000 in Maguindanao del Sur",
      "date": "2026-12-21"
+    },
+    {
+     "date": "2026-12-23",
+     "outlet": "Bilyonaryo News Channel",
+     "title": "Army ends weeklong Maguindanao clashes that killed 7 BIFF fighters, soldier",
+     "url": "https://bnc.bilyonaryo.com/army-ends-weeklong-maguindanao-clashes-that-killed-7-biff-fighters-soldier/news/"
     }
    ],
    "id": "2026-12-18-shariff-saydona-mustapha-shooting"

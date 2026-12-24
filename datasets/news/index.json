@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-24T15:15:46.225Z",
+ "generatedAt": "2026-12-24T15:17:47.734Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -740,6 +740,17 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjFTSllpV29zekN3QWZWbE9rcTVmRUU2cENSdVpYLVU4bHBQcGd6d3k0czhUOEpmS0pnT0xWME1WV3luTVBaUlNqQXBHbi1GVE5uRXlOUnRjWWRudWlXNzVrUHY1VnVrVTkycnY0UF9JRnhjcWxaSnBBMWUyQVFQdE5oYlNEbGc1VFVCdDZDeXA3MWt2dUE?oc=5",
    "reason": "published 2017-09-02"
+  },
+  {
+   "url": "https://en.yenisafak.com/world/philippine-senate-passes-bill-seeking-to-postpone-bangsamoro-elections-3579796",
+   "title": "Philippine Senate passes bill seeking to postpone Bangsamoro elections",
+   "source": "Yeni Safak English",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-24T01:24:44.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVG9iSllkdUl1bVhwOG9KS19HTTdBVUhSVkYxa0VoaTJTQXdUakV0dGRscWtaOV91X29PMTBYakVpd0lxRnN4c0QzdnlnTU9QM0w1bUZhWXFlRzJ6QW41SnBaT0RoS3BMYS1NM1o0emJseXdBWDJUNXY1anMtQ09qYm9VNEFXcjRuTlFHMFE0UExDT1FUNUNTRXd1SWZKeEtET0tCQjhscVhkb01CNGc?oc=5",
+   "reason": "published 2021-09-06"
   }
  ],
  "weeks": [
@@ -756,7 +767,6 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Malaya: Malaya: HTTP 403",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }

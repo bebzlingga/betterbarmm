@@ -715,6 +715,11 @@
    "lon": 124.5636,
    "matched": "Dungguan, Nabalawag, Special Geographic Area, Bangsamoro, 9415, Philippines"
   },
-  "Pikeg|Shariff Saydona Mustapha|Maguindanao del Sur": null
+  "Pikeg|Shariff Saydona Mustapha|Maguindanao del Sur": null,
+  "Poblacion I|Cotabato City|Cotabato City": {
+   "lat": 7.225,
+   "lon": 124.2556,
+   "matched": "Poblacion 1, Poblacion, Bulalo, Cotabato City, Bangsamoro, 9600, Philippines"
+  }
  }
 }

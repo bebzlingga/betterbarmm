@@ -153,7 +153,12 @@
    "slug": "office-of-the-deputy-chief-minister-island-provinces",
    "name": "Office of the Deputy Chief Minister for the Island Provinces",
    "acronym": null,
-   "head": null,
+   "head": {
+    "name": "MP Hadjimar S. Matba",
+    "title": "Deputy Chief Minister for the Island Provinces",
+    "as_of": "2026-12-20",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-advances-climate-resilient-child-responsive-planning-at-6th-planners-congress/"
+   },
    "address": "Office of the Chief Minister Building, BARMM Compound, Gov. Gutierrez Avenue, Cotabato City 9600",
    "phones": [],
    "emails": [],
@@ -171,13 +176,16 @@
     {
      "label": "Manila Times, MNLF loses representation in new BARMM government (Hassan among the MNLF candidates who lost), 2026-11-07",
      "url": "https://www.manilatimes.net/2026/11/07/regions/mnlf-loses-representation-in-new-barmm-government/2464287"
+    },
+    {
+     "label": "BIO, 6th Planners Congress (Deputy Chief Minister for the Island Provinces Hadjimar Matba), 2026-12-20",
+     "url": "https://bangsamoro.gov.ph/news/latest-news/barmm-advances-climate-resilient-child-responsive-planning-at-6th-planners-congress/"
     }
    ],
    "checked": null,
    "kind": "unit",
    "parent": "office-of-the-chief-minister",
-   "budget_of": "office-of-the-chief-minister",
-   "head_note": "The new government has not yet named a Deputy Chief Minister for the Island Provinces. The last on record was Hatimil E. Hassan, as of June 2026; he did not win a seat in the September 2026 parliamentary election."
+   "budget_of": "office-of-the-chief-minister"
   },
   {
    "slug": "office-of-the-deputy-chief-minister-mainland-provinces",
@@ -967,7 +975,12 @@
    "slug": "bangsamoro-pilgrimage-authority",
    "name": "Bangsamoro Pilgrimage Authority",
    "acronym": "BPA",
-   "head": null,
+   "head": {
+    "name": "Sheikh Ibrahim Ali",
+    "title": "Executive Director",
+    "as_of": "2026-12-23",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/bpa-reviews-umrah-program-prepares-for-2027-hajj/"
+   },
    "address": null,
    "phones": [],
    "emails": [
@@ -991,10 +1004,13 @@
     {
      "label": "Bangsamoro Pilgrimage Authority Facebook page intro, read through a web search on 2026-10-23",
      "url": "https://www.facebook.com/bpabarmm/"
+    },
+    {
+     "label": "BIO, BPA reviews Umrah program (Executive Director Ibrahim Ali), 2026-12-23",
+     "url": "https://bangsamoro.gov.ph/news/latest-news/bpa-reviews-umrah-program-prepares-for-2027-hajj/"
     }
    ],
-   "checked": null,
-   "head_note": "The new government has not yet named this office’s head. The last on record was Sheikh Ibrahim Ali, Executive Director, as of August 2026."
+   "checked": null
   },
   {
    "slug": "bangsamoro-darul-ifta",
@@ -1148,7 +1164,12 @@
    "slug": "bangsamoro-youth-commission",
    "name": "Bangsamoro Youth Commission",
    "acronym": "BYC",
-   "head": null,
+   "head": {
+    "name": "Nasserudin D. Dunding, MA",
+    "title": "Chairperson",
+    "as_of": "2026-12-21",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/young-peacebuilders-set-7-point-policy-agenda-for-jobs-peace-roles-in-barmm/"
+   },
    "address": "#003 Albert Einstein Road, Rosary Heights 7, Cotabato City, Philippines, 9600",
    "phones": [
     "(064) 421-7776"
@@ -1170,10 +1191,13 @@
     {
      "label": "BARMM news, 7th SOBYA (Chairperson Dunding), 2026-08-18",
      "url": "https://bangsamoro.gov.ph/news/latest-news/youth-gains-development-priorities-outlined-in-7th-sobya/"
+    },
+    {
+     "label": "BIO, Young peacebuilders’ 7-point agenda (Chairperson Nasserudin Dunding), 2026-12-21",
+     "url": "https://bangsamoro.gov.ph/news/latest-news/young-peacebuilders-set-7-point-policy-agenda-for-jobs-peace-roles-in-barmm/"
     }
    ],
-   "checked": null,
-   "head_note": "The new government has not yet named this office’s head. The last on record was Nasserudin D. Dunding, MA, Chairperson, as of August 2026."
+   "checked": null
   },
   {
    "slug": "bangsamoro-sports-commission",
@@ -1361,7 +1385,12 @@
    "slug": "bangsamoro-information-and-communications-technology-office",
    "name": "Bangsamoro Information and Communications Technology Office",
    "acronym": "BICTO",
-   "head": null,
+   "head": {
+    "name": "Jonathan M. Mantikayan, Ph.D.IT",
+    "title": "Executive Director II",
+    "as_of": "2026-11-12",
+    "source": "https://bangsamoro.gov.ph/news/latest-news/safer-barmm-digital-space-highlight-of-pioneering-cybersecurity-conference/"
+   },
    "address": "Bangsamoro Government Center, Gov. Gutierrez Ave., Cotabato City, Philippines",
    "phones": [],
    "emails": [
@@ -1385,10 +1414,13 @@
     {
      "label": "bicto.bangsamoro.gov.ph, read 2026-10-23",
      "url": "https://bicto.bangsamoro.gov.ph/"
+    },
+    {
+     "label": "BIO, cybersecurity conference (Executive Director Jonathan Mantikayan), 2026-11-12",
+     "url": "https://bangsamoro.gov.ph/news/latest-news/safer-barmm-digital-space-highlight-of-pioneering-cybersecurity-conference/"
     }
    ],
-   "checked": null,
-   "head_note": "The new government has not yet named this office’s head. The last on record was Jonathan M. Mantikayan, Ph.D.IT, Executive Director II, as of June 2026."
+   "checked": null
   },
   {
    "slug": "bangsamoro-board-of-investments",
