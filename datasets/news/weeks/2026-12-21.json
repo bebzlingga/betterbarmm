@@ -2,6 +2,27 @@
  "week": "2026-12-21",
  "items": [
   {
+   "url": "https://newsinfo.inquirer.net/2363036/ph-army-ramps-up-security-in-marawi-city",
+   "title": "PH Army ramps up security in Marawi City",
+   "source": "Inquirer",
+   "summary": "MARAWI CITY – The Philippine Army’s 4th Mechanized Infantry Battalion (IB), also known as “Kalasag,” through the Task Force Marawi, has intensified military visibility in a bid to prevent efforts to spoil the stable peace and order…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-24T08:26:09.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/marawi-sarimanok.jpg",
+   "checked": "2026-12-24"
+  },
+  {
+   "url": "https://newsline.ph/maguindanao-del-sur-security-stabilizes-8000-food-packs-reach-displaced-families/",
+   "title": "Maguindanao del Sur security stabilizes; 8,000 food packs reach displaced families",
+   "source": "NewsLine Philippines",
+   "summary": "DATU ODIN SINSUAT (December 24) — Security has stabilized in conflict-affected communities in Maguindanao del Sur, but military troops remain on heightened alert as thousands of displaced residents begin recovering from the recent armed…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-24T06:38:41.000Z",
+   "image": "https://newsline.ph/wp-content/uploads/2026/12/RELIEF.jpg",
+   "checked": "2026-12-24",
+   "pictured": true
+  },
+  {
    "url": "https://newsinfo.inquirer.net/2362849/westmincom-chief-honors-4-wounded-soldiers-in-maguindanao-del-sur",
    "title": "Westmincom chief honors 4 wounded soldiers in Maguindanao del Sur",
    "source": "Inquirer",
@@ -21,6 +42,16 @@
    "image": null,
    "checked": "2026-12-24",
    "pictured": true
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013583/ph-marine-corps-working-with-pnp-other-agencies-for-cotabato-blast-probe/story/",
+   "title": "PH Marine Corps working with PNP, other agencies for Cotabato blast probe",
+   "source": "GMA News",
+   "summary": "The Philippine Marine Corps (PMC) said it is working closely with the Philippine National Police (PNP) and other security agencies to investigate the recent explosion in Cotabato City, which resulted in the death of one of its servicemen.",
+   "feed": "GMA Regions",
+   "published_at": "2026-12-24T02:18:52.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/04/heat-index_2026_03_11_19_09_07_2026_04_12_20_35_22.jpeg",
+   "checked": "2026-12-24"
   },
   {
    "url": "https://www.brigadanews.ph/dpwh-probes-quirino-bridge-collapse-that-injured-five-workers/",
