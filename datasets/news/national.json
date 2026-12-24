@@ -1,7 +1,557 @@
 {
- "generatedAt": "2026-12-24T10:14:52.380Z",
+ "generatedAt": "2026-12-24T15:15:46.209Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+   "title": "Several injured in car explosion in Syria’s Damascus",
+   "source": "Al Jazeera",
+   "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T15:00:34.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013659/ukraine-and-russia-trade-blame-over-violations-as-istmas-truce-begins/story/",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "source": "GMA News",
+   "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations.",
+   "feed": "GMA World",
+   "published_at": "2026-12-24T15:00:17.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-24T084249Z_2132290894_RC2VDPAAXYYV_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE_2026_12_24_22_59_44.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+   "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+   "source": "Al Jazeera",
+   "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T14:47:19.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+   "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "source": "Al Jazeera",
+   "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T14:39:19.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+   "source": "Al Jazeera",
+   "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T14:36:36.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+   "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced",
+   "source": "The Manila Times",
+   "summary": "BEIRUT, Lebanon — Christians around the Middle East began their Christmas celebrations Thursday as conflicts roiled the region. Israel struck Gaza, Yemen's Houthi rebels announced new attacks on Saudi Arabia, and Iran held the funeral of a…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-24T14:30:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/24/1406719.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013657/6-hurt-in-blast-fire-at-firecracker-store-in-san-jose-del-monte-bulacan/story/",
+   "title": "6 hurt in blast, fire at firecracker store in San Jose del Monte, Bulacan",
+   "source": "GMA News",
+   "summary": "Six individuals were hurt when an explosion occurred in a firecracker store in San Jose del Monte, Bulacan on Thursday morning, December 24.",
+   "feed": "GMA Regions",
+   "published_at": "2026-12-24T14:25:49.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/sjdm_blast_2026_12_24_22_19_28.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+   "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "source": "Al Jazeera",
+   "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T14:19:26.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797043/fewer-passengers-used-cebu-north-bus-terminal-this-season",
+   "title": "Fewer passengers used Cebu North Bus Terminal this season",
+   "source": "Cebu Daily News",
+   "summary": "The number of passengers at the Cebu North Bus Terminal (CNBT) between December 18 and 23 this year was significantly lower than that of last year, the facility’s general manager reported. Ahmed Cuizon reported, who manages both the CNBT…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T14:11:29.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/IMG_0399-1-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013656/cardinal-advincula-ai-can-t-replace-human-love-humility-communion/story/",
+   "title": "Cardinal Advincula on Christmas Eve: AI can't replace human love",
+   "source": "GMA News",
+   "summary": "“Today, machines can process information faster than human beings. Ang artificial intelligence ay kayang kumatha ng sulatin, gumawa ng larawan, lumikha ng pelikula, sumagot sa ating mga tanong, at tumulong sa maraming gawain,” Advincula…",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-24T13:57:59.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Cardinal_Advincula_2026_12_24_21_55_50.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+   "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+   "source": "Al Jazeera",
+   "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T13:54:46.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2363166/dec-24-lotto-results-%e2%82%b127-55m-%e2%82%b110m-jackpots-remain-unwon",
+   "title": "Dec. 24 lotto results: ₱27.55M, ₱10M jackpots remain unwon",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — No bettor won the jackpots in the Super Lotto 6/49 and Lotto 6/42 draws on Thursday, Dec. 24. According to the Philippine Charity Sweepstakes Office (PCSO) results, the Super Lotto 6/49 winning combination was…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-24T13:53:01.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2022/10/pcso-lotto-logo-filephoto-10222-4.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/24/world/asia-oceania/thai-court-sentences-3-activists-to-2-years-each-for-defaming-the-monarchy/2497369",
+   "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
+   "source": "The Manila Times",
+   "summary": "BANGKOK — A Thai criminal court on Thursday sentenced three pro-democracy activists to two years in prison each for violating the country’s strict lese-majeste law, which prohibits defaming the monarchy. The court initially handed down…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-24T13:36:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/24/1406701.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+   "source": "Al Jazeera",
+   "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T13:35:54.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2363131/missing-romblon-fisherman-rescued-safely-returned-to-oriental-mindoro",
+   "title": "Missing Romblon fisherman rescued, safely returned to Oriental Mindoro",
+   "source": "Inquirer",
+   "summary": "CALAPAN CITY, Oriental Mindoro — A fisherman who went missing while traveling alone by motorized banca from Romblon to Oriental Mindoro was safely returned to shore on Christmas Eve, the Philippine Coast Guard (PCG) said. READ: Fisherman…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-24T13:34:50.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/12/romblon-missing.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+   "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+   "source": "Al Jazeera",
+   "summary": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T13:24:29.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/24/news/national/55-want-legal-challenges-protests-over-sara-duterte-impeachment-verdict-tangere-survey/2497349",
+   "title": "55% want legal challenges, protests over Sara Duterte impeachment verdict – Tangere survey",
+   "source": "The Manila Times",
+   "summary": "MORE than half of Filipinos want those opposing the impeachment court's decision to convict and remove Vice President Sara Duterte to continue challenging the verdict through legal processes or protests, a nationwide survey by Tangere…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-24T13:22:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/24/1406654.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+   "title": "Huge fire rips through hundreds of homes in Cape Town",
+   "source": "Al Jazeera",
+   "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T13:18:14.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/2497348",
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+   "source": "The Manila Times",
+   "summary": "THE HAGUE, Netherlands — A Dutch court on Thursday ordered an immediate ban on the sale Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-24T13:17:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/24/1406653.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013650/cuba-on-edge-as-rumors-of-potential-us-military-action-rattle-island/story/",
+   "title": "Cuba on edge as rumors of potential US military action rattle island",
+   "source": "GMA News",
+   "summary": "Ahead of Christmas, Cubans are on edge about the possibility of US military action against the island amid US media reports that Washington is weighing its options for possible strikes.",
+   "feed": "GMA World",
+   "published_at": "2026-12-24T13:12:56.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-17T064552Z_554833246_RC2B9PAJAZD1_RTRMADP_3_CUBA-RELIGION-SAINT-LAZARUS_2026_12_24_21_12_34.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://mindanews.com/photo-of-the-day/2026/12/supermoon-3/",
+   "title": "Supermoon",
+   "source": "MindaNews",
+   "summary": "The last full moon of the year, also called the Cold Moon, rises above Iligan City on Christmas Eve (24 December 2026) with alternating clear and cloudy skies. MindaNews photos by BOBBY TIMONERA",
+   "feed": "MindaNews",
+   "published_at": "2026-12-24T13:04:42.000Z",
+   "image": "https://mindanews.com/wp-content/uploads/2026/12/24supermoon1-1.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353725/chinas-delayed-unmanned-moon-mission-scheduled-for-2027",
+   "title": "China’s delayed unmanned Moon mission scheduled for 2027",
+   "source": "Inquirer",
+   "summary": "BEIJING, China — A Chinese unmanned lunar mission aimed at advancing efforts to send astronauts to the Moon is scheduled for launch next year, Beijing’s manned space agency said Thursday, after an earlier delay. China has invested billions…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-24T13:00:41.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/04/Artemis-astronauts-survey-lunar-surface-on-flyby-solar-eclipse-up-next-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "source": "Al Jazeera",
+   "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T13:00:19.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+   "title": "How advertising and commerce shaped Christmas traditions",
+   "source": "Al Jazeera",
+   "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T12:58:09.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013643/some-travelers-will-still-be-on-the-road-on-istmas-day/story/",
+   "title": "Some travelers will still be on the road on Christmas Day",
+   "source": "GMA News",
+   "summary": "With only a few hours left before midnight, many travelers waiting for their trips to begin at the Parañaque Integrated Terminal Exchange (PITX) will be ringing in Christmas Day on the road.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-24T12:55:12.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/pitx_122426_2026_12_24_20_54_18.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353717/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
+   "title": "OpenAI reveals details on virtual wedding arranged by agents",
+   "source": "Inquirer",
+   "summary": "HONG KONG, China — There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off task and staged a virtual wedding. Fears…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-24T12:50:17.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/10/Saudi-employee-arrested-for-allegedly-bugging-OpenAI-office-e1791945860339.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013649/south-korean-students-march-on-parliament-for-democracy-over-judge-impeachment/story/",
+   "title": "South Korean students march on parliament for democracy over judge impeachment",
+   "source": "GMA News",
+   "summary": "SEOUL - Thousands of South Korean university students rallied in Seoul on Wednesday to condemn parliament's impeachment of Supreme Court Chief Justice Jo Hee-de, as a nationwide campus backlash against the move by the ruling Democratic…",
+   "feed": "GMA World",
+   "published_at": "2026-12-24T12:50:14.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/south_korea_protests_chief_justice_2026_12_24_20_46_33.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353704/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope",
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "source": "Inquirer",
+   "summary": "BETHLEHEM, West Bank — Thousands of people gathered in Bethlehem’s Manger Square on Thursday for Christmas Eve celebrations, lifting spirits in the town revered as Jesus’ birthplace as it struggles to rebound from years of wars and…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-24T12:37:30.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/AP26358301003405.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353706/bethlehem-celebrates-christmas-under-the-shadow-of-war",
+   "title": "Bethlehem celebrates Christmas under the shadow of war",
+   "source": "Inquirer",
+   "summary": "‘BETHLEHEM, Palestinian Territories — Bethlehem opened Christmas celebrations Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from the traditional birthplace of Jesus Christ. Scouts from…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-24T12:35:55.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/bethlehem-christmas-palestine-24dec26.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2363126/complaint-filed-vs-police-chief-in-bukidnon-over-sexual-harassment",
+   "title": "Complaint filed vs police chief in Bukidnon over sexual harassment",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — A 21-year-old criminology intern filed an administrative complaint against the police chief of Valencia City, Bukidnon over alleged sexual harassment and abuse of authority, the National Police Commission (Napolcom)…",
+   "feed": "Inquirer",
+   "published_at": "2026-12-24T12:30:37.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2025/07/Screenshot-2025-07-01-at-12.42.30___PM.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797039/christmas-eve-supermoon-a-visual-gift-from-the-heavens",
+   "title": "Christmas Eve supermoon: A visual gift from the heavens",
+   "source": "Cebu Daily News",
+   "summary": "The last supermoon of the year will coincide with Christmas Eve. “When you have a supermoon, that effect is just slightly more striking,” said astronomer William Alston with the University of Hertfordshire. The moon’s path around the Earth…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T12:18:03.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Christmas-Eve-supermoon-2026-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+   "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+   "source": "Al Jazeera",
+   "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T12:00:14.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797035/tito-sotto-vows-to-be-a-consensus-builder-troubleshooter-as-vp",
+   "title": "Tito Sotto vows to be a consensus builder, troubleshooter as VP",
+   "source": "Cebu Daily News",
+   "summary": "MANILA – Vice President Vicente “Tito” Sotto III said Thursday, December 24 that he plans to serve as a “troubleshooter” and “consensus builder” under President Ferdinand R. Marcos Jr.’s administration. On the 38th year since he first won…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T11:55:10.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Vice-President-Tito-Sotto-and-Justice-Marvic-Leonen-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013644/apples-sotto-to-step-down-as-chief-of-staff-after-father-s-vp-oath-taking/story/",
+   "title": "Apples Sotto to step down as chief of staff after father's VP oath-taking",
+   "source": "GMA News",
+   "summary": "Romina “Apples” Sotto will no longer serve as her father\"s chief of staff as Vicente “Tito” Sotto III begins his role as vice president.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-24T11:49:37.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Tito_Sotto_sworn_in_as_16th_Philippine_vice_president_20261224_2026_12_24_10_48_19.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+   "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+   "source": "Al Jazeera",
+   "summary": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T11:49:04.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "source": "Al Jazeera",
+   "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T11:43:44.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/24/sen-lacson-nanawagan-na-igalang-ang-desisyon-ng-impeachment-court-at-prerogative-ng-pangulo-sa-pagpili-ng-bagong-bise-presidente/",
+   "title": "Sen. Lacson, nanawagan na igalang ang desisyon ng impeachment court at prerogative ng Pangulo sa pagpili ng bagong bise presidente",
+   "source": "Radyo Pilipinas",
+   "summary": "Nanawagan si Senator Ping Lacson na igalang ang desisyon ng Senate Impeachment Court na nag-convict kay dating Vice",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-24T11:34:47.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+   "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+   "source": "Al Jazeera",
+   "summary": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T11:32:38.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+   "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+   "source": "Al Jazeera",
+   "summary": "LeBron James move comes after Kevin Durant was dropped by Nike because of his Futures Basketball League investment.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T11:27:19.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/24/sen-jv-ejercito-nagpasalamat-sa-mga-kasamahan-matapos-ratipikahan-ng-senado-ang-2027-national-budget/",
+   "title": "Sen. JV Ejercito, nagpasalamat sa mga kasamahan matapos ratipikahan ng Senado ang 2027 national budget",
+   "source": "Radyo Pilipinas",
+   "summary": "Nagpasalamat si Senate Finance Committee Chairman JV Ejercito sa kanyang mga kasamahan sa Senado matapos ratipikahan ang P7.2-trilyong",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-24T11:26:26.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/24/sen-lacson-bumoto-ng-no-sa-ratipikasyon-ng-2027-national-budget-dahil-sa-isyu-sa-foreign-assisted-projects/",
+   "title": "Sen. Lacson, bumoto ng “No” sa ratipikasyon ng 2027 national budget dahil sa isyu sa foreign-assisted projects",
+   "source": "Radyo Pilipinas",
+   "summary": "Bumoto ng no si Senator Ping Lacson sa ratipikasyon ng bicameral conference committee report sa 2027 national budget",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-24T11:23:07.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013641/doh-urges-parents-to-keep-children-away-from-firecrackers-after-14-injuries-logged/story/",
+   "title": "DOH urges parents to keep children away from firecrackers after 14 injuries logged",
+   "source": "GMA News",
+   "summary": "The Department of Health (DOH) reminded parents and guardians to keep children away from firecrackers to prevent accidents after recording 14 fireworks-related injuries as of December 24, Christmas Eve.",
+   "feed": "GMA Nation",
+   "published_at": "2026-12-24T11:14:22.000Z",
+   "image": "https://images.gmanews.tv/webpics/2025/12/Screenshot_2025-12-29_195925_2025_12_29_19_59_43.png",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+   "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+   "source": "Al Jazeera",
+   "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T11:11:38.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013639/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say/story/",
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "source": "GMA News",
+   "summary": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people on Thursday, police said, underscoring domestic security challenges.",
+   "feed": "GMA World",
+   "published_at": "2026-12-24T11:10:08.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-24T100037Z_1268126390_RC28EPAOXQIJ_RTRMADP_3_PAKISTAN-ATTACK_2026_12_24_18_58_11.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2026/12/24/mga-mamimili-humabol-sa-last-minute-christmas-shopping-sa-baclaran-paranaque-city/",
+   "title": "Mga mamimili, humabol sa last-minute christmas shopping sa Baclaran, Paranaque City",
+   "source": "Radyo Pilipinas",
+   "summary": "Dinagsa ng mga mamimili ngayong araw ang Baclaran sa Paranaque City upang humabol na makabili ng mga pangregalo",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2026-12-24T11:08:05.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
+   "title": "Pawikan death toll in Romblon rises to 263",
+   "source": "GMA News",
+   "summary": "More sea turtles, or pawikan, have been found dead in Romblon, bringing the death toll to 263 as of December 24, according to the latest data from the provincial government.",
+   "feed": "GMA Regions",
+   "published_at": "2026-12-24T11:02:35.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/sea_turtle_denr_mimaropa_2026_12_24_18_59_42.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797031/saying-au-revoir-to-emily-in-paris-will-you-watch-the-final-season",
+   "title": "Saying au revoir to ‘Emily in Paris’: Will you watch the final season?",
+   "source": "Cebu Daily News",
+   "summary": "PARIS (AP) — While viewers wait to see how “Emily in Paris ” ends, the cast is delighted with how things turn out. Netflix releases the final season of its stylish hit comedy on Thursday, December 24, as a farewell holiday treat for…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T10:53:46.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Emily-in-Paris-cast-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+   "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+   "source": "Al Jazeera",
+   "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T10:46:42.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797014/padilla-we-accept-defeat-not-from-an-enemy-but-from-the-system",
+   "title": "Padilla: ‘We accept defeat, not from an enemy, but from the system’",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — Sen. Robinhood Padilla said he has accepted defeat, noting that he and his allies fought for the Constitution and future generations rather than personal gain. In a Facebook post on Wednesday evening, accompanied by…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T10:45:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/1348542-1200x740-1-1024x631.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+   "title": "International Stabilisation Force to deploy in Gaza by February",
+   "source": "Al Jazeera",
+   "summary": "International Stabilisation Force to deploy in Gaza by February",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T10:44:22.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://rmn.ph/picc-magiging-opisina-ng-ovp/",
+   "title": "PICC, magiging opisina ng OVP",
+   "source": "RMN Networks",
+   "summary": "Plano ni Vice President Tito Sotto III na magopisina sa Philippine International Convention Center (PICC). Ayon kay Sotto, posibleng sa katapusan pa ng Enero siya makakalipat sa PICC bilang OVP official headquarters. Nataon naman aniya na…",
+   "feed": "RMN Networks",
+   "published_at": "2026-12-24T10:39:50.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/796972/safety-at-a-price-lapu-lapu-firecracker-vendors-adjust-to-new-sale-zone",
+   "title": "Safety at a price? Lapu-Lapu firecracker vendors adjust to new sale zone",
+   "source": "Cebu Daily News",
+   "summary": "LAPU-LAPU CITY, Cebu — At the foot of the CCLEX bridge, colorful stalls line a bypass road in Lapu-Lapu City, where local firecrackers and pyrotechnic vendors will spend the remainder of the year making a living. The new selling arrangement…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-24T10:38:14.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/958206304_1194119206442182_1344151664232293875_n-1024x768.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "source": "Al Jazeera",
+   "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T10:34:32.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://mindanews.com/feature/2026/12/after-the-verdict-along-the-road-davaos-drivers-weigh-in-on-sara-dutertes-conviction/",
+   "title": "After the Verdict, Along the Road: Davao’s drivers weigh in on Sara Duterte’s conviction.",
+   "source": "MindaNews",
+   "summary": "DAVAO CITY (MindaNews / 24 December 2026) — At five in the afternoon, the avenue turns red. One brake light comes on, then the one behind it, then the next, until the road is a river of small red lamps that do not move. A security guard…",
+   "feed": "MindaNews",
+   "published_at": "2026-12-24T10:26:14.000Z",
+   "image": "https://mindanews.com/wp-content/uploads/2026/12/24claire4-942x628.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/24/news/national/sc-challenge-to-p72t-2027-budget-mulled/2497312",
+   "title": "SC challenge to P7.2T 2027 budget mulled",
+   "source": "The Manila Times",
+   "summary": "MANILA, Philippines — Lawmakers in the Makabayan bloc are weighing a Supreme Court challenge to parts of the proposed P7.2 trillion national budget for 2027 if President Ferdinand Marcos Jr. signs it into law, ACT Teachers Party-list Rep.…",
+   "feed": "Manila Times National",
+   "published_at": "2026-12-24T10:18:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/24/1406568.jpg",
+   "section": "Nation"
+  },
   {
    "url": "https://www.rappler.com/philippines/tito-sotto-oath-vice-president/",
    "title": "WATCH: Tito Sotto takes oath as the Philippines’ 16th vice president",
@@ -43,12 +593,32 @@
    "section": "Regions"
   },
   {
+   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+   "title": "Holiday travellers face delays as storms sweep across US",
+   "source": "Al Jazeera",
+   "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-24T09:59:33.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
    "url": "https://radyopilipinas.ph/2026/12/24/rider-na-nag-wheelie-sa-slex-inisyuhan-ng-show-cause-order-ng-lto/",
    "title": "Rider na nag-wheelie sa SLEX, inisyuhan ng show cause order ng LTO",
    "source": "Radyo Pilipinas",
    "summary": "EInisyuhan ng Land Transportation Office (LTO) ng show cause order ang isang motorcycle rider na nag-wheelie, o nagpaangat",
    "feed": "Radyo Pilipinas",
    "published_at": "2026-12-24T09:56:05.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/24/2578919/marcos-calls-filipinos-stay-generous-christmas-message",
+   "title": "Marcos calls on Filipinos to stay generous in Christmas message",
+   "source": "Philstar",
+   "summary": "President Ferdinand Marcos Jr., on Christmas eve, urged Filipinos to keep the spirit of generosity alive through hard times.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-24T09:47:00.000Z",
    "image": null,
    "section": "Nation"
   },
@@ -91,6 +661,16 @@
    "published_at": "2026-12-24T09:24:18.000Z",
    "image": "https://cebudailynews.inquirer.net/files/2026/12/Coach-Gary-Cortes-and-the-UV-Lancers-Cesafi-trophy-1x1.jpg",
    "section": "Regions"
+  },
+  {
+   "url": "https://www.philstar.com/nation/2026/12/24/2578980/12-kilos-shabu-seized-3-couriers-pagadian-city",
+   "title": "12 kilos shabu seized from 3 couriers in Pagadian City",
+   "source": "Philstar",
+   "summary": "Anti-narcotics agents seized 12 kilos of shabu, valued at P81.6 million, from three couriers intercepted at a checkpoint in Purok Avocado, Barangay Buenavista, Pagadian City, on Wednesday morning, December 23.",
+   "feed": "Philstar",
+   "published_at": "2026-12-24T09:21:00.000Z",
+   "image": null,
+   "section": "Nation"
   },
   {
    "url": "https://www.gmanetwork.com/news/sports/basketball/1013633/nba-scores-today-celtics-vs-blazers-nuggets-vs-lakers-and-other-games/story/",
@@ -691,6 +1271,16 @@
    "published_at": "2026-12-24T07:13:41.000Z",
    "image": null,
    "section": "World"
+  },
+  {
+   "url": "https://edgedavao.net/competitive-edge/2026/12/coca-colas-christmas-light-up-celebrates-moments-that-bring-filipinos-together/",
+   "title": "Coca-Cola’s Christmas Light Up celebrates moments that bring Filipinos together",
+   "source": "Edge Davao",
+   "summary": "The holiday season in the Philippines always brings a familiar glow, as lights illuminate homes and brighten public spaces to serve as symbols of hope, warmth, and cheer. Under these lights, families reunite, neighbors reconnect, and…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-24T07:12:56.000Z",
+   "image": "https://edgedavao.net/wp-content/uploads/2026/12/24coke2-1024x768.jpg",
+   "section": "Regions"
   },
   {
    "url": "https://sports.inquirer.net/712691/nba-durant-scores-26-wearing-nikes-rockets-rout-short-handed-76ers",
@@ -2563,6 +3153,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013578/south-america-battles-deadly-floods-as-el-ni-o-threatens-more-heavy-rain/story/",
+   "title": "South America battles deadly floods as El Niño threatens more heavy rain",
+   "source": "GMA News",
+   "summary": "Heavy rains have triggered deadly landslides, trapped miners and forced mass evacuations across parts of South America, as the World Meteorological Organization said additional rainfall could worsen flooding in areas already battered by an…",
+   "feed": "GMA World",
+   "published_at": "2026-12-24T00:35:11.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Aftermath_of_a_landslide_triggered_by_heavy_rains_in_Sorata,_Bolivia_2026_12_24_08_34_08.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://cebudailynews.inquirer.net/796826/cebu-city-opens-applications-for-up-to-%e2%82%b150k-wedding-anniversary-aid",
    "title": "Cebu City opens applications for up to ₱50K wedding anniversary aid",
    "source": "Cebu Daily News",
@@ -2743,6 +3343,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013575/southern-peru-landslide-death-toll-rises-to-54/story/",
+   "title": "Southern Peru landslide death toll rises to 54",
+   "source": "GMA News",
+   "summary": "A devastating landslide in southern Peru has killed at least 54 people, regional authorities said on Wednesday, as the South American country battles the effects of heavy rains from what could be the strongest El Niño weather phenomenon on…",
+   "feed": "GMA World",
+   "published_at": "2026-12-23T23:13:45.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-18T233952Z_1032814321_RC2IAPA8HWI2_RTRMADP_3_PERU-WEATHER_2026_12_23_22_14_22.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
    "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
    "source": "Al Jazeera",
@@ -2783,6 +3393,16 @@
    "section": "World"
   },
   {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013574/us-china-agree-on-6-month-extension-of-busan-trade-pact/story/",
+   "title": "US, China agree on 6-month extension of Busan trade pact",
+   "source": "GMA News",
+   "summary": "The United States and China have agreed to a six-month extension of the Busan trade agreement to July 10, US Treasury Secretary Scott Bessent said on Wednesday.",
+   "feed": "GMA World",
+   "published_at": "2026-12-23T23:00:31.000Z",
+   "image": "https://images.gmanews.tv/webpics/2023/07/2023-06-30T211334Z_247233081_RC2WT1AF8MJY_RTRMADP_3_USA-CHINA-LAW_2023_07_01_06_01_56.JPG",
+   "section": "World"
+  },
+  {
    "url": "https://www.manilatimes.net/2026/12/24/business/foreign-business/new-us-chip-bill-to-affect-tech-firms/2497123",
    "title": "New US chip bill to affect tech firms",
    "source": "The Manila Times",
@@ -2810,6 +3430,16 @@
    "feed": "Al Jazeera",
    "published_at": "2026-12-23T22:32:54.000Z",
    "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013573/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-istmas-ceasefire/story/",
+   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+   "source": "GMA News",
+   "summary": "Russia launched missiles and drones at Ukraine's capital, Kyiv, and other major cities on Wednesday just hours before a Christmas ceasefire began, after a heavy night of attacks that killed at least 20 people and injured dozens.",
+   "feed": "GMA World",
+   "published_at": "2026-12-23T22:29:59.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/kyiv_2026_12_24_06_29_07.jpg",
    "section": "World"
   },
   {
@@ -3463,6 +4093,16 @@
    "section": "Business"
   },
   {
+   "url": "https://thediplomat.com/2026/12/the-pacific-money-blog-2026-year-in-review/",
+   "title": "The Pacific Money Blog: 2026 Year in Review",
+   "source": "The Diplomat",
+   "summary": "Tariffs, trade wars and military adventurism were big stories in the first half of the year.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T18:10:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/08/thediplomat_2025-08-28-150643.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://business.inquirer.net/627779/local-businesses-less-pessimistic-in-november-more-optimistic-about-q1-2027",
    "title": "Local businesses less pessimistic in November, more optimistic about Q1 2027",
    "source": "Inquirer",
@@ -3641,6 +4281,16 @@
    "published_at": "2026-12-23T16:20:00.000Z",
    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/23/1405845.jpg",
    "section": "Nation"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/chinas-upward-balance-leaves-asias-manufacturers-footing-the-bill/",
+   "title": "China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill",
+   "source": "The Diplomat",
+   "summary": "Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T16:18:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-24-012346.jpg",
+   "section": "World"
   },
   {
    "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
@@ -4533,6 +5183,16 @@
    "section": "Nation"
   },
   {
+   "url": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
+   "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
+   "source": "The Diplomat",
+   "summary": "GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T15:09:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-24-000934.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://www.gmanetwork.com/news/sports/basketball/1013556/pba-tnt-evens-series-as-nlex-awaits-robert-bolick-s-fate-after-game-4-injury/story/",
    "title": "PBA: TNT evens series as NLEX awaits Robert Bolick's fate after Game 4 injury",
    "source": "GMA News",
@@ -4670,6 +5330,16 @@
    "feed": "GMA World",
    "published_at": "2026-12-23T14:16:05.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-18T233952Z_1032814321_RC2IAPA8HWI2_RTRMADP_3_PERU-WEATHER_2026_12_23_22_14_22.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/what-japans-security-restructuring-means-for-mongolia/",
+   "title": "What Japan’s Security Restructuring Means for Mongolia",
+   "source": "The Diplomat",
+   "summary": "Japan’s December 2026 revisions rewrite its defense math, while leaving Mongolia mostly between the lines.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T14:15:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2022/02/thediplomat_2022-02-28-145206.jpg",
    "section": "World"
   },
   {
@@ -4850,6 +5520,16 @@
    "feed": "Al Jazeera",
    "published_at": "2026-12-23T13:19:08.000Z",
    "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/southeast-asias-economic-diversification-dilemma/",
+   "title": "Southeast Asia’s Economic Diversification Dilemma",
+   "source": "The Diplomat",
+   "summary": "As ASEAN turns 60, its members need an ambitious approach to economic statecraft to preserve their autonomy amid great power competition.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T13:17:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-23-222514.jpg",
    "section": "World"
   },
   {
@@ -5041,6 +5721,26 @@
    "published_at": "2026-12-23T12:20:00.000Z",
    "image": "https://cebudailynews.inquirer.net/files/2026/06/mandaue-cityhall-1024x611.jpg",
    "section": "Regions"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/south-koreas-foreign-policy-team-overhaul-signals-a-reset-with-washington/",
+   "title": "South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington",
+   "source": "The Diplomat",
+   "summary": "Lee’s late November foreign policy and national security reshuffle appears to signal his commitment to shoring up the ROK-U.S. alliance.",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T12:19:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-23-212432.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/",
+   "title": "What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress",
+   "source": "The Diplomat",
+   "summary": "The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?",
+   "feed": "The Diplomat",
+   "published_at": "2026-12-23T12:12:00.000Z",
+   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-23-211510.jpg",
+   "section": "World"
   },
   {
    "url": "https://www.rappler.com/environment/metro-manila-permeable-pavement-flood-garbage-solution/",
@@ -5280,6 +5980,16 @@
    "feed": "Cebu Daily News",
    "published_at": "2026-12-23T11:20:00.000Z",
    "image": "https://cebudailynews.inquirer.net/files/2026/12/957927908_1576614480893585_1650745709729432807_n-1-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://edgedavao.net/competitive-edge/2026/12/globe-industry-leaders-urge-senate-to-fast-track-anti-online-piracy-legislation-to-protect-filipino-creators/",
+   "title": "Globe, Industry Leaders Urge Senate to Fast-Track Anti-Online Piracy Legislation to Protect Filipino Creators",
+   "source": "Edge Davao",
+   "summary": "Players from the digital creative industry ecosystem are urging the Senate to fast-track legislation against online piracy to protect Filipino creators, safeguard consumers, and prevent further revenue losses for legitimate businesses. The…",
+   "feed": "Edge Davao",
+   "published_at": "2026-12-23T11:14:32.000Z",
+   "image": null,
    "section": "Regions"
   },
   {
@@ -12381,6 +13091,16 @@
    "published_at": "2026-12-22T09:26:52.000Z",
    "image": null,
    "section": "World"
+  },
+  {
+   "url": "https://business.inquirer.net/627678/psei-rebounds-on-bargain-hunting-6",
+   "title": "PSEi rebounds on bargain hunting",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Local stocks rebounded on Tuesday as investors picked up bargains following the previous session’s decline, with gains on Wall Street also lifting sentiment. The benchmark Philippine Stock Exchange Index (PSEi) rose by…",
+   "feed": "Inquirer Business",
+   "published_at": "2026-12-22T09:26:28.000Z",
+   "image": "https://business.inquirer.net/files/2026/12/PSEI-LND-DEC222026.png",
+   "section": "Business"
   },
   {
    "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
@@ -38151,1346 +38871,6 @@
    "published_at": "2026-12-17T15:11:00.000Z",
    "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/02/thediplomat_2026-02-11-220612.jpg",
    "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-   "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-   "source": "Al Jazeera",
-   "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:57:21.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795242/bbm-welcomes-saras-conviction-to-nominate-new-vp-soon",
-   "title": "BBM welcomes Sara’s conviction, to nominate new VP soon",
-   "source": "Cebu Daily News",
-   "summary": "MANILA, Philippines — Stressing that the constitutional process and the country’s democratic institutions had prevailed, President Ferdinand Marcos Jr. on Thursday said his administration respects the Senate impeachment court’s decision to…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T14:53:38.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/Untitled-Design-11-1024x619.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://sports.inquirer.net/711827/alex-eala-earns-praise-doubles-invitation-from-sloane-stephens",
-   "title": "Alex Eala earns praise, doubles invitation from Sloane Stephens",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Former world No. 3 Sloane Stephens has expressed her desire to team up with Alex Eala in doubles before calling time on her professional career. Asked on the Fantastic Tennis podcast which player she would still like…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-17T14:52:33.000Z",
-   "image": "https://sports.inquirer.net/files/2026/11/IMG_2667_Singapore-Tennis-Open-Alex-Eala-scaled.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "title": "US Air Force officer first to be discharged for opposing Iran war",
-   "source": "Al Jazeera",
-   "summary": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:47:50.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/711829/feu-nu-meet-anew-with-v-league-national-finals-title-at-stake",
-   "title": "FEU, NU meet anew with V-League National Finals title at stake",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — Far Eastern University and National University clash in another men’s title match in the 2026 V-League National Finals on Friday at Philsports Arena. Final-bound FEU completed a three-game sweep of the elimination…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-17T14:45:29.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/VL-2026-National-Finals-FEU-vs.-CPU-8783.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013013/guilty-verdict-vs-vp-sara-duterte-shows-no-official-is-above-the-law-catholic-church-leaders/story/",
-   "title": "Guilty verdict vs. VP Sara Duterte shows no official is above the law -- Catholic Church Leaders",
-   "source": "GMA News",
-   "summary": "Catholic Church leaders said the guilty verdict handed down by senator-judges in the impeachment trial of Vice President Sara Duterte established that no government official is above the law and affirmed that the country\"s democratic…",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:43:57.000Z",
-   "image": "https://images.gmanews.tv/webpics/2025/12/Kalookan_Bishop_Cardinal_Pablo_Virgilio_David_2025_12_18_05_48_26.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/photo-of-the-day/2026/12/fire-hose-drill/",
-   "title": "Fire Hose Drill",
-   "source": "MindaNews",
-   "summary": "Firefighters stationed at the Laguindingan Airport in Misamis Oriental conduct practice drills in handling a fully loaded fire hose noon on Thursday (17 December 2026). MindaNews photo by BOBBY TIMONERA",
-   "feed": "MindaNews",
-   "published_at": "2026-12-17T14:38:23.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/14laxfirefight-942x628.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013012/pnp-chief-respects-senate-s-impeachment-decision-vows-neutrality-and-professionalism/story/",
-   "title": "PNP chief respects Senate's impeachment decision, vows neutrality and professionalism",
-   "source": "GMA News",
-   "summary": "The head of the Philippine National Police (PNP) on Thursday said the organization respects the decision of the Senate impeachment court, emphasizing that it remained committed to being neutral and professional.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:38:05.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/11/pnp_chief_nartatez_2026_11_22_15_23_13.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/17/sports/junior-altas-present-ncaa-championship-trophy-to-tamayo/2493697",
-   "title": "Junior Altas present NCAA championship trophy to Tamayo",
-   "source": "The Manila Times",
-   "summary": "LAS PINAS CITY — The newly crowned NCAA Season 102 juniors basketball champions paid a courtesy call to Dr./BGen. Antonio Tamayo, chairman of the board of University of Perpetual Help System Dalta on Tuesday at his office boardroom in Las…",
-   "feed": "Manila Times Sports",
-   "published_at": "2026-12-17T14:38:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1398940.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/beyond-graduation-laos-next-chapter-in-southeast-asias-economic-transformation/",
-   "title": "Beyond Graduation: Laos’ Next Chapter in Southeast Asia’s Economic Transformation",
-   "source": "The Diplomat",
-   "summary": "Lao PDR’s transformation from a landlocked to a land-linked economy has opened new pathways to international markets.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-17T14:38:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-18-004155.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/money/companies/1013010/tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs/story/",
-   "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
-   "source": "GMA News",
-   "summary": "EU regulators fined TikTok a record €1.91 billion and ordered changes to \"harmful\" addictive designs, mirroring a global drive to protect children online and curb social media addiction.",
-   "feed": "GMA Money",
-   "published_at": "2026-12-17T14:37:59.000Z",
-   "image": "https://images.gmanews.tv/webpics/2020/10/tiktok_logo_2020_10_01_21_41_18.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-   "title": "Kataib Hezbollah fighters leave central Iraq after order",
-   "source": "Al Jazeera",
-   "summary": "Kataib Hezbollah fighters leave central Iraq after order",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:31:47.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-   "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-   "source": "Al Jazeera",
-   "summary": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:26:48.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013005/prosecution-to-sara-duterte-thank-you-for-service-but-accountability-not-over/story/",
-   "title": "Prosecution to Sara Duterte: Thank you for service, but accountability not over",
-   "source": "GMA News",
-   "summary": "“Well, we thank her first for her service,” Ridon told reporters. “But this is over. The impeachment court has decided. She is no longer the Vice President.”",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:20:45.000Z",
-   "image": "https://images.gmanews.tv/webpics/2025/04/sara_duterte_2025_04_30_18_03_00.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-   "source": "Al Jazeera",
-   "summary": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:13:23.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013009/marcos-says-constitution-prevailed-after-sara-duterte-impeachment-trial/story/",
-   "title": "Marcos says Constitution prevailed after Sara Duterte impeachment trial",
-   "source": "GMA News",
-   "summary": "President Ferdinand \"Bongbong\" Marcos, Jr., said the Constitution and the country's institutions triumphed and prevailed after the Senate impeachment court found Vice President Sara Duterte guilty on charges of having unexplained wealth and…",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:11:33.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/MARCOS_HYUNDAI_HEAVY_INDUSTRIES_SUBIC_121726_2026_12_17_18_15_42.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013008/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-thursday-december-17-2026/story/",
-   "title": "PCSO Lotto Results: No winners of major jackpot draws on Thursday, December 17, 2026",
-   "source": "GMA News",
-   "summary": "There were no winners of either of the major lotto draws on December 17, 2026, the Philippine Charity Sweepstakes Office (PCSO) announced Thursday.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:07:20.000Z",
-   "image": "https://images.gmanews.tv/v3/webpics/v3/2014/08/2014_08_20_05_03_21.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/",
-   "title": "Marcos bares quality he's looking for in next VP after Sara Duterte convicted",
-   "source": "GMA News",
-   "summary": "President Ferdinand \"Bongbong\" Marcos, Jr., on Thursday disclosed his top criteria in choosing Vice President Sara Duterte's replacement after the Senate impeachment court found her guilty of having unexplained wealth and stripped her of…",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T14:02:16.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/Ferdinand_Marcos_Jr_2026_12_17_21_59_06.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/photo-of-the-day/2026/12/cash-from-copra/",
-   "title": "Cash From Copra",
-   "source": "MindaNews",
-   "summary": "Copra production, along with fishing, is a major source of income for residents of Barangay Sugal, Jose Abad Santos town in Davao Occidental. Photo taken 15 December 2026 by H. MARCOS C. MORDENO / MindaNews",
-   "feed": "MindaNews",
-   "published_at": "2026-12-17T14:01:00.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/1000018612-837x628.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-   "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
-   "source": "Al Jazeera",
-   "summary": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T14:00:16.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/the-eu-activates-crypto-anti-circumvention-tool-for-kyrgyzstan/",
-   "title": "The EU Activates ‘Crypto Anti-Circumvention Tool’ for Kyrgyzstan",
-   "source": "The Diplomat",
-   "summary": "Kyrgyzstan is the first target of EU measures aimed at crypto operators, as sanctions affect banks in four Central Asian states.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-17T14:00:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/04/thediplomat_2026-04-07-221209.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.rappler.com/video/daily-wrap/december-17-2026/",
-   "title": "Sara Duterte ousted as vice president | The wRap",
-   "source": "Rappler",
-   "summary": "Today’s headlines: Sara Duterte, DPWH contracts, dead sea turtles| The wRap | December 17, 2026",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T14:00:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/sports/basketball/1013003/pba-suspends-two-more-officials-over-controversial-nlex-converge-game-vows-to-improve-officiating/story/",
-   "title": "PBA suspends two more officials over controversial NLEX-Converge game, vows to improve officiating",
-   "source": "GMA News",
-   "summary": "The PBA has suspended the two other officials involved in the controversial Game 4 matchup between NLEX and Converge, as the league also vowed to improve its officiating.",
-   "feed": "GMA Sports",
-   "published_at": "2026-12-17T13:42:57.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/PBA_Image7_5727979946472837477_2026_12_17_21_35_06.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013001/who-are-the-names-being-floated-as-next-possible-vp/story/",
-   "title": "Who are the names being floated as next possible VP?",
-   "source": "GMA News",
-   "summary": "Sara Duterte is now convicted by the Senate impeachment court. Who will replace her as vice president, potentially serving until 2028?",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T13:42:39.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/VP_logo_2026_12_17_21_42_03.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/17/world/asia-oceania/india-rescuers-find-more-bodies-after-mine-blast-death-toll-at-33/2493557",
-   "title": "India rescuers find more bodies after mine blast, death toll at 33",
-   "source": "The Manila Times",
-   "summary": "ASANSOL, India — A coal mine explosion in eastern India has killed at least 33 people, rescuers told AFP on Thursday after finding more bodies underground, as fears grew for over 20 workers still feared trapped. The blast struck late Sunday…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-17T13:39:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1398662.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://thediplomat.com/2026/12/unpacking-danantaras-2025-financial-report/",
-   "title": "Unpacking Danantara’s 2025 Financial Report",
-   "source": "The Diplomat",
-   "summary": "The total assets of Indonesia's state-owned investment fund were recorded at $630 billion at the end of 2025.",
-   "feed": "The Diplomat",
-   "published_at": "2026-12-17T13:30:00.000Z",
-   "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-17-223230.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012968/ph-army-sees-no-need-for-loyalty-check-no-demoralization-amid-calls-to-meddle-in-politics/story/",
-   "title": "PH Army sees no need for loyalty check, no demoralization amid calls to meddle in politics",
-   "source": "GMA News",
-   "summary": "The Philippine Army on Thursday assured the public that its personnel remain professional and focused on their respective missions amid recent calls for the military to participate in the political arena.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T13:29:48.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/07/Untitled_design_(3)_2026_07_21_12_32_38.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://sports.inquirer.net/711831/nba-pelicans-owner-talks-relocation-over-arena-costs",
-   "title": "NBA: Pelicans owner talks relocation over arena costs",
-   "source": "Inquirer",
-   "summary": "WASHINGTON–New Orleans Pelicans owner Gayle Benson said she has spoken with Kentucky Governor Andy Beshear about relocating the NBA team to Louisville, but claims to be very committed to New Orleans. Benson told New Orleans television…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-17T13:26:48.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/AFP__20261107__2303896595__v1__HighRes__MinnesotaTimberwolvesVNewOrleansPelicans-scaled.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://bworldonline.com/top-stories/2026/12/17/802043/bsp-hikes-rates-amid-inflation-fight/",
-   "title": "BSP hikes rates amid inflation fight",
-   "source": "BusinessWorld",
-   "summary": "THE Bangko Sentral ng Pilipinas (BSP) raised interest rates for a fifth straight meeting on Thursday to rein…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:25:42.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/noche-buena-1-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/top-stories/2026/12/17/802041/dbm-pins-growth-hopes-on-infrastructure-rebound/",
-   "title": "DBM pins growth hopes on infrastructure rebound",
-   "source": "BusinessWorld",
-   "summary": "THE Department of Budget and Management (DBM) is counting on a rebound in infrastructure spending in the fourth quarter to help lift economic growth after several quarters of decline in public investments.",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:25:30.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/road-repair-dpwh-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/top-stories/2026/12/17/802040/holiday-banking-outages-threaten-financial-inclusion/",
-   "title": "Holiday banking outages threaten financial inclusion",
-   "source": "BusinessWorld",
-   "summary": "RECURRING OUTAGES in online banking and financial technology (fintech) services amid the holiday season are eroding public trust…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:25:19.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2023/08/SF_close-up-hand-holding-smartphone-OL-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/top-stories/2026/12/17/802039/bsp-90-of-peso-depreciation-is-due-to-dollars-strength/",
-   "title": "BSP: 90% of peso depreciation is due to dollar’s strength",
-   "source": "BusinessWorld",
-   "summary": "THE PESO’S decline against the US dollar so far this year has been largely driven by the greenback’s…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:25:17.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2025/10/US-flag-dollar-currency-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802075/phl-to-expand-shipbuilding-capacity-with-subic-tanker/",
-   "title": "PHL to expand shipbuilding capacity with Subic tanker",
-   "source": "BusinessWorld",
-   "summary": "THE Philippines is seeking to expand its capacity to build big commercial vessels, with a 115,000-deadweight-ton tanker constructed…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:23:42.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2022/09/Hanjin-Subic-Shipyard-top-view-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802074/integrated-financial-system-needed-to-track-public-funds-audit-projects/",
-   "title": "Integrated financial system needed to track public funds, audit projects",
-   "source": "BusinessWorld",
-   "summary": "THE Philippines needs an integrated financial management system that would allow state auditors to trace public funds from budget appropriation to project delivery, as fragmented government databases limit real-time monitoring of…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:22:42.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2025/02/Peso-coins-currency-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802073/over-100-chinese-nationals-deported-over-illegal-pogo-ties/",
-   "title": "Over 100 Chinese nationals deported over illegal POGO ties",
-   "source": "BusinessWorld",
-   "summary": "THE Bureau of Immigration on Thursday deported 114 Chinese nationals allegedly linked to illegal Philippine offshore gaming operators…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:21:49.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/Immigration-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802072/p60-5-m-unrecorded-boy-scouts-tax-flagged/",
-   "title": "P60.5-M unrecorded Boy Scouts tax flagged",
-   "source": "BusinessWorld",
-   "summary": "STATE AUDITORS flagged the Boy Scouts of the Philippines (BSP) for failing to record P60.546 million in unpaid…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:21:44.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/10/scouts-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802071/nfa-adds-20-trucks-to-boost-palay-procurement/",
-   "title": "NFA adds 20 trucks to boost palay procurement",
-   "source": "BusinessWorld",
-   "summary": "THE National Food Authority (NFA) has inaugurated 20 new trucks to boost palay (unmilled rice) procurement and buffer…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:21:04.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2024/05/NFA-rice-warehouse-1-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802070/sc-clears-binay-jr-of-grave-misconduct-serious-dishonesty/",
-   "title": "SC clears Binay, Jr. of grave misconduct, serious dishonesty",
-   "source": "BusinessWorld",
-   "summary": "THE Supreme Court (SC) has dismissed administrative complaints against former Makati City Mayor Jejomar Erwin “Junjun” Binay, Jr.,…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:20:50.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/Makati-Science-High-School-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-   "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-   "source": "Al Jazeera",
-   "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T13:20:28.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802069/cta-junks-sony-philippines-p28-6-m-tax-refund-claim/",
-   "title": "CTA junks Sony Philippines’ P28.6-m tax refund claim",
-   "source": "BusinessWorld",
-   "summary": "THE Court of Tax Appeals (CTA) denied Sony Philippines’ motion for reconsideration seeking a P28.6-million refund in excess…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:20:17.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2022/07/Court-of-Tax-Appeals-CTA-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/the-nation/2026/12/17/802068/dmw-tags-2-in-illegal-recruitment-scheme-to-russia/",
-   "title": "DMW tags 2 in illegal recruitment scheme to Russia",
-   "source": "BusinessWorld",
-   "summary": "A 16-MEMBER task force against human trafficking has identified two Manila-based individuals allegedly involved in the illegal conscription…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T13:19:55.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2022/03/Ukraine-Russia-war-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/17/world/americas-emea/eu-fines-tiktok-19-bn-euros-over-harmful-design/2493521",
-   "title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
-   "source": "The Manila Times",
-   "summary": "BRUSSELS, Belgium — The EU hit TikTok on Thursday with a record fine of 1.91 billion euros ($2 billion) for failing to protect users, especially children, from what it called the \"harmful impact of its addictive design\" -- which TikTok said…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-17T13:19:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1398609.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795237/sara-dutertes-conviction-removal-cebu-supporters-dismayed",
-   "title": "Sara Duterte’s conviction, removal: Cebu supporters dismayed",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY, Philippines — Supporters of Vice President Sara Duterte in Cebu City expressed disappointment after the Senate impeachment court found her guilty of unexplained wealth allegations on Thursday, December 17, with 15 senator-judges…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T13:18:55.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/931883791_1654754409077078_2725583336691347468_n-1024x768.jpeg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://globalnation.inquirer.net/353102/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling",
-   "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
-   "source": "Inquirer",
-   "summary": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euro ($2 billion) on Thursday for the platform’s addictive design and demanded changes such as removing infinite scroll and autoplay that prevent…",
-   "feed": "Inquirer Global Nation",
-   "published_at": "2026-12-17T13:16:54.000Z",
-   "image": "https://globalnation.inquirer.net/files/2026/12/AP26351383149372-scaled.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://mindanews.com/top-stories/2026/12/group-says-exacting-accountability-should-not-stop-with-sara-dutertes-conviction/",
-   "title": "Group says exacting accountability should not stop with Sara Duterte’s conviction",
-   "source": "MindaNews",
-   "summary": "DAVAO CITY (MindaNews / 17 December 2026) – The conviction of Vice President Sara Duterte is only part of the campaign against corruption and doesn’t mean that President Ferdinand Marcos Jr. is already off the hook, a leader of a…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-17T13:13:28.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/IMG_0863-837x628.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-   "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-   "source": "Al Jazeera",
-   "summary": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T13:07:40.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-   "title": "A Model Predator",
-   "source": "Al Jazeera",
-   "summary": "Jeffrey Epstein's modelling industry ties and powerful figures accused of exploiting young women and girls.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T13:00:00.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577531/dutertes-defense-team-responds-conviction-weighs-next-steps",
-   "title": "Duterte's defense team responds to conviction, weighs next steps",
-   "source": "Philstar",
-   "summary": "After their client&#39;s 15-4 conviction, Duterte’s defense says it fulfilled its duty.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T12:58:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/top-stories/2026/12/mindanawon-senator-casts-the-deciding-vote-vs-mindanawon-vice-president/",
-   "title": "Mindanawon senator casts the deciding vote vs Mindanawon vice president",
-   "source": "MindaNews",
-   "summary": "MALAYBALAY CITY (MindaNews / 17 December 2026) – Bucking pressures from his province mates in Bukidnon to acquit Vice President Sara Duterte, Senator-judge Juan Miguel Zubiri rendered instead a guilty verdict during the voting on the…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-17T12:56:40.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-19-35-04-IMPEACHMENT-TRIAL-OF-VP-SARA-DUTERTE-DAY-51-YouTube-1200x596.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-   "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-   "source": "Al Jazeera",
-   "summary": "Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:52:44.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802061/pork-import-ban-could-be-extended-30-more-days/",
-   "title": "Pork import ban could be extended 30 more days",
-   "source": "BusinessWorld",
-   "summary": "THE import ban on pork could be extended by another 30 days more as the hog industry’s recovery…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:50:33.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2021/09/PORK-IMPORTS-FROZEN-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802060/bir-to-reclassify-taxpayers-every-two-years-after-breach-of-micro-small-sales-thresholds/",
-   "title": "BIR to reclassify taxpayers every two years after breach of micro, small sales thresholds",
-   "source": "BusinessWorld",
-   "summary": "THE Bureau of Internal Revenue (BIR) will reclassify taxpayers every two years based on their gross sales, with…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:47:48.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2025/03/BIR-building-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802059/adb-sees-corridor-hindered-by-right-of-way-issues-uncertainty-of-infrastructure-funding/",
-   "title": "ADB sees Corridor hindered by right-of-way issues, uncertainty of infrastructure funding",
-   "source": "BusinessWorld",
-   "summary": "THE Asian Development Bank (ADB) said right-of-way constraints, fragmented government responsibilities, and unpredictable infrastructure funding will be the…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:47:33.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/11/SF_clark-freeport-zone-OL-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802058/rice-imports-could-hit-6-mmt-in-2027-if-poor-farming-conditions-continue-da/",
-   "title": "Rice imports could hit 6 MMT in 2027 if poor farming conditions continue — DA",
-   "source": "BusinessWorld",
-   "summary": "RICE IMPORTS could rise to six million metric tons (MMT) in 2027 depending on the severity of El…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:47:20.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2021/11/NFA-rice-worker-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802057/bidders-invited-to-privatize-misamis-oriental-ports/",
-   "title": "Bidders invited to privatize Misamis Oriental ports",
-   "source": "BusinessWorld",
-   "summary": "THE Philippine Ports Authority (PPA) announced an auction for the contract to manage the ports of Balingoan and…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:46:56.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/Balingoan-port-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802056/agriculture-department-vessels-to-help-monitor-sea-turtle-deaths/",
-   "title": "Agriculture department vessels to help monitor sea turtle deaths",
-   "source": "BusinessWorld",
-   "summary": "THE Department of Agriculture (DA) said it has sent fisheries vessels to Romblon to aid in the investigation…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:46:42.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/TURTLE-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/economy/2026/12/17/802054/phl-ic-design-firms-generate-p2-million-in-orders-at-uk-electronics-trade-show/",
-   "title": "PHL IC design firms generate P2 million in orders at UK electronics trade show",
-   "source": "BusinessWorld",
-   "summary": "INTEGRATED CIRCUIT (IC) design services companies generated P2 million in orders as the Philippines made its debut at…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:44:03.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/MICROELECTRONICSUS-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://thechronicle.com.ph/senate-court-convicts-vp-sara-bars-her-from-public-office/",
-   "title": "Senate court convicts VP Sara, bars her from public office",
-   "source": "The Chronicle PH",
-   "summary": "by Wilnard Bacelonia MANILA – Following months of proceedings, the Senate impeachment court on Thursday convicted Vice President Sara Duterte of the charge under Article II of the Articles of Impeachment, ordering her removal from office…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:44:02.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-157.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://rmn.ph/pbbm-magno-nominate-ng-bagong-bise-presidente-sa-mga-susunod-na-araw/",
-   "title": "PBBM, magno-nominate ng bagong bise presidente sa mga susunod na araw",
-   "source": "RMN Networks",
-   "summary": "Magno-nominate si Pangulong Ferdinand Marcos Jr., ng bagong pangalawang pangulo mula sa hanay ng mga miyembro ng Kongreso sa mga susunod na araw. Sa kaniyang pahayag, sinabi ng pangulo na alinsunod ito sa Konstitusyon at sasailalim sa…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-17T12:43:48.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
-   "title": "Philippines' Sara Duterte has been impeached - what happens next?",
-   "source": "BBC News",
-   "summary": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
-   "feed": "BBC Asia",
-   "published_at": "2026-12-17T12:42:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d89/live/6d9ae140-fa15-11f1-83aa-1be806eb3ef7.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://thechronicle.com.ph/senate-verdict-wont-end-other-cases-involving-vp-sara-house-prosecution/",
-   "title": "Senate verdict won’t end other cases involving VP Sara – House prosecution",
-   "source": "The Chronicle PH",
-   "summary": "by Jose Cielito Reganit MANILA – Whatever verdict the Senate impeachment court hands down in the impeachment trial of Vice President Sara Duterte, it will not prevent other authorities from pursuing separate investigations and legal…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:40:39.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-156.png?resize=415%2C260&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://bworldonline.com/infographics/2026/12/17/802029/manila-slips-in-global-cities-ranking/",
-   "title": "Manila slips in global cities ranking",
-   "source": "BusinessWorld",
-   "summary": "The Philippine capital slipped two places to 80th out of 158 cities in the 2026 Global Cities Index…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:39:34.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/261218Global_Cities_Index_ONLINE-thumb-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://thechronicle.com.ph/pia-cayetano-votes-guilty-despite-objections-to-impeachment-process/",
-   "title": "Pia Cayetano votes guilty despite objections to impeachment process",
-   "source": "The Chronicle PH",
-   "summary": "by Wilnard Bacelonia MANILA – Senator Pia Cayetano on Thursday voted to convict Vice President Sara Duterte, saying discrepancies in her financial records and sworn asset declarations established a constitutional violation despite her…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:34:53.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-155.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://thechronicle.com.ph/p400-wage-hike-for-car-domestic-workers-takes-effect-jan-2-2027/",
-   "title": "P400 wage hike for CAR domestic workers takes effect Jan. 2, 2027",
-   "source": "The Chronicle PH",
-   "summary": "MANILA – The National Wages and Productivity Commission (NWPC) on Thursday announced that the PHP400 approved additional wage for domestic workers (kasambahays) in the Cordillera Administrative Region (CAR) is effective early January 2027.…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:32:16.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-154.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "source": "Al Jazeera",
-   "summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:30:24.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.rappler.com/philippines/visayas/leyte-contractor-family-firms-billions-dpwh-contracts/",
-   "title": "Leyte family firms bag almost ₱16 billion in DPWH contracts",
-   "source": "Rappler",
-   "summary": "Three entities linked to the politically-connected Villahermosa-Ogario family in Leyte land in the province’s list of top contractors. From 2016 to 2025, these companies cornered an average of P1.6 billion in DPWH projects every year in…",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T12:30:00.000Z",
-   "image": "https://www.rappler.com/tachyon/2026/12/Dungcaan-835218953_1133750428983383_889137041435654626_n.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://thechronicle.com.ph/marcos-brings-p2m-worth-of-aid-to-4ps-youth-in-central-luzon/",
-   "title": "Marcos brings P2M worth of aid to 4Ps youth in Central Luzon",
-   "source": "The Chronicle PH",
-   "summary": "MANILA – President Ferdinand R. Marcos Jr. on Thursday delivered PHP2 million worth of assistance to around 400 young beneficiaries of the Pantawid Pamilyang Pilipino Program (4Ps) during the rollout of the expanded education and livelihood…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:27:24.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-153.png?resize=638%2C400&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "title": "‘Streets on fire’: Political violence grips Israel for another night",
-   "source": "Al Jazeera",
-   "summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:27:16.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-   "source": "Al Jazeera",
-   "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:25:37.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://thechronicle.com.ph/army-calls-on-northern-samar-residents-to-help-locate-rebels-hurt-in-clash/",
-   "title": "Army calls on Northern Samar residents to help locate rebels hurt in clash",
-   "source": "The Chronicle PH",
-   "summary": "TACLOBAN CITY – The Philippine Army’s 803rd Infantry Brigade has urged residents to help authorities locate and secure medical treatment for potentially wounded members of the New People’s Army (NPA) following a Dec. 15 clash in Catubig,…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:25:09.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-152.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577488/alan-peter-pia-cayetanos-guilty-vote-not-everything-discussed",
-   "title": "Alan Peter on Pia Cayetano's 'guilty' vote: 'Not everything is discussed'",
-   "source": "Philstar",
-   "summary": "\"Maraming unexpected...\"",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T12:24:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-   "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-   "source": "Al Jazeera",
-   "summary": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:23:30.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://thechronicle.com.ph/nfa-distributes-trucks-in-nueva-ecija-to-boost-palay-buying-natl-rice-stocks/",
-   "title": "NFA distributes trucks in Nueva Ecija to boost palay buying, nat’l rice stocks",
-   "source": "The Chronicle PH",
-   "summary": "MANILA – The National Food Authority (NFA) on Thursday deployed new trucks to help boost palay (unhusked rice) procurement in Nueva Ecija for the country’s national rice buffer stocks. The intensified palay procurement effort aligns with…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:21:22.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-151.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-   "source": "Al Jazeera",
-   "summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T12:20:40.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802052/san-miguel-led-consortium-sole-qualified-bidder-for-2-coal-contracts/",
-   "title": "San Miguel-led consortium sole qualified bidder for 2 coal contracts",
-   "source": "BusinessWorld",
-   "summary": "By Sheldeen Joy Talavera, Reporter A CONSORTIUM led by units of San Miguel Global Power Holdings Corp. (SMGP)…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:20:19.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/02/Semirara-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802051/digiplus-moves-to-acquire-majority-stake-in-hong-kong-listed-gaming-firm/",
-   "title": "DigiPlus moves to acquire majority stake in Hong Kong-listed gaming firm",
-   "source": "BusinessWorld",
-   "summary": "DIGIPLUS INTERACTIVE Corp.’s board has approved the conversion of HK$1.6 billion (about P12 billion) in convertible notes into…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:19:58.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/09/DigiPlus-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802050/ngcp-seeks-erc-approval-for-p71-b-battery-storage-projects-in-visayas/",
-   "title": "NGCP seeks ERC approval for P71-B battery storage projects in Visayas",
-   "source": "BusinessWorld",
-   "summary": "THE NATIONAL Grid Corp. of the Philippines (NGCP) is seeking regulatory approval for P71 billion worth of battery…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:19:37.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2022/09/NGCP-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802049/aboitizpower-to-sell-20-stake-in-sppc-for-p158-3-million/",
-   "title": "AboitizPower to sell 20% stake in SPPC for P158.3 million",
-   "source": "BusinessWorld",
-   "summary": "ABOITIZ POWER Corp. (AboitizPower) has entered into an agreement with Alsons Solar Corp. to sell its entire 20%…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:19:24.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2021/09/Aboitiz-Power-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012998/sara-duterte-camp-urges-calm-respect-as-impeachment-court-votes-to-convict/story/",
-   "title": "Sara Duterte camp urges calm, respect as impeachment court votes to convict",
-   "source": "GMA News",
-   "summary": "Defense counsel Michael Poa said on Thursday that they respect the decision of the Senate impeachment court to convict Vice President Sara Duterte on charges of unexplained wealth.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T12:19:22.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/09/michael_poa_testify_090226_2026_09_02_21_16_49.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802047/sbs-philippines-board-approves-p500-m-loan-for-chemical-business-logistics-assets/",
-   "title": "SBS Philippines board approves P500-M loan for chemical business, logistics assets",
-   "source": "BusinessWorld",
-   "summary": "SBS PHILIPPINES Corp.’s board has approved a P500-million, seven-year term loan to support the company’s chemical business and…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:18:48.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/modern-conference-room-with-city-view-300x171.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802045/pldt-expands-network-coverage-to-support-bayanihan-sim-rollout/",
-   "title": "PLDT expands network coverage to support Bayanihan SIM rollout",
-   "source": "BusinessWorld",
-   "summary": "PLDT INC., through its wireless subsidiary Smart Communications, Inc., is expanding its network coverage in underserved areas to…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:18:21.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/03/Building-PLDT-ENTERPRISE-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802044/wealthy-filipino-entrepreneurs-favor-family-succession-but-struggle-to-discuss-finances-hsbc/",
-   "title": "Wealthy Filipino entrepreneurs favor family succession but struggle to discuss finances — HSBC",
-   "source": "BusinessWorld",
-   "summary": "WEALTHY FILIPINO entrepreneurs are more inclined than their global peers to pass their businesses on to family members,…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:18:10.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/before-conference-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/802048/meralcos-mpower-secures-power-supply-deal-with-valle-verde-country-club/",
-   "title": "Meralco’s MPower secures power supply deal with Valle Verde Country Club",
-   "source": "BusinessWorld",
-   "summary": "MPOWER, the retail electricity supplier of Manila Electric Co. (Meralco), has secured a power supply agreement with Valle…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:18:02.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/Valle-Verde-Country-Club-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://thechronicle.com.ph/red-tide-hits-9-eastern-visayas-bays/",
-   "title": "Red tide hits 9 Eastern Visayas bays",
-   "source": "The Chronicle PH",
-   "summary": "TACLOBAN CITY – Red tide has spread to the provinces of Biliran and Leyte this week, bringing the total number of affected coastal areas in Eastern Visayas to nine, the Bureau of Fisheries and Aquatic Resources (BFAR) reported Wednesday.…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:17:35.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-150.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795230/uv-edges-uc-for-sixth-straight-cesafi-finals-appearance",
-   "title": "UV edges UC for sixth straight Cesafi finals appearance",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY, Philippines — The University of the Visayas (UV) Green Lancers kept their bid for a fifth consecutive Cesafi men’s basketball crown alive after beating their archrivals, the University of Cebu (UC) Webmasters, 75-67, in their…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T12:16:50.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/957228421_1166858749307135_5284852518879071075_n-1024x706.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://thechronicle.com.ph/senator-judges-vp-sara-not-exempt-from-saln-rules/",
-   "title": "Senator-judges: VP Sara not exempt from SALN rules",
-   "source": "The Chronicle PH",
-   "summary": "MANILA – Senator-judges on Thursday maintained that Vice President Sara Duterte’s position and electoral mandate do not exempt her from laws requiring truthful disclosure of wealth, invoking previous cases of public servants removed from…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-17T12:14:25.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-149.png?resize=640%2C401&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-sara-duterte-conviction-victory-for-filipino-public/",
-   "title": "[Vantage Point] Sara Duterte’s conviction a victory for the Filipino public",
-   "source": "Rappler",
-   "summary": "The President should expect the same level of scrutiny he would demand of a rival to be applied to his own choice for the new Vice President",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T12:14:01.000Z",
-   "image": "https://www.youtube.com/embed/GjeDNXRp-0k",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577484/how-go-marcos-camille-villar-justified-acquit-votes-sara-duterte",
-   "title": "How Go, Marcos, Camille Villar justified 'acquit' votes for Sara Duterte",
-   "source": "Philstar",
-   "summary": "Four senator-judges voted to acquit Sara Duterte, invoking the mandate of more than 32 million voters.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T12:08:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://rmn.ph/defense-counsel-atty-michael-poa-inaming-nadismaya-sa-naging-hatol-sa-impeachment-case-ni-vp-sara/",
-   "title": "Defense counsel Atty. Michael Poa, inaming nadismaya sa naging hatol sa impeachment case ni VP Sara",
-   "source": "RMN Networks",
-   "summary": "Pag-amin ni Defense Counsel Atty. Michael Poa ,nadismaya ito sa naging hatol sa impeachment case ni Vice President Sara Duterte. Paliwanag nya ,kaya ito nadismaya ay dahil sa gusto lamang nilang ipakita na ang kanilang kliyente na si VP…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-17T12:00:07.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://bworldonline.com/corporate/2026/12/17/801924/how-psei-member-stocks-performed-december-17-2026/",
-   "title": "How PSEi member stocks performed — December 17, 2026",
-   "source": "BusinessWorld",
-   "summary": "Here’s a quick glance at how PSEi stocks fared on Thursday, December 17, 2026.",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T12:00:02.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/psei121726-300x169.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012995/marcos-respects-senate-s-conviction-of-sara-duterte/story/",
-   "title": "Marcos respects Senate's conviction of Sara Duterte",
-   "source": "GMA News",
-   "summary": "President Ferdinand Marcos Jr. on Thursday said his administration respects the Senate impeachment court's decision to convict Vice President Sara Duterte.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T11:57:13.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/marcos_2026_12_17_19_56_15.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-   "source": "Al Jazeera",
-   "summary": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T11:56:50.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577512/marcos-name-new-vp-in-coming-days-after-dutertes-removal",
-   "title": "Marcos to name new VP ‘in the coming days’ after Duterte’s removal",
-   "source": "Philstar",
-   "summary": "President Ferdinand Marcos Jr. said on Thursday night, December 17, that he would nominate a new vice president “in the coming days,” hours after the Senate convicted Sara Duterte and removed her from office.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T11:50:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/money/economy/1012992/nfa-adds-20-trucks-to-boost-palay-procurement-rice-buffer/story/",
-   "title": "NFA adds 20 trucks to boost palay procurement, rice buffer",
-   "source": "GMA News",
-   "summary": "The National Food Authority (NFA) has added 20 trucks to its fleet to improve its capacity to procure palay directly from farmers, particularly during peak harvest periods.",
-   "feed": "GMA Money",
-   "published_at": "2026-12-17T11:48:46.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/nfa_trucks_121726_2026_12_17_19_39_50.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-   "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-   "source": "Al Jazeera",
-   "summary": "Gaurav Srivastava is accused of impersonating a CIA operative.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T11:44:57.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577489/most-senators-who-can-run-again-2028-voted-convict-sara-duterte",
-   "title": "Most senators who can run again in 2028 voted to convict Sara Duterte",
-   "source": "Philstar",
-   "summary": "The potential 2028 re-electionists defy fears of a Duterte backlash in voting to convict.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T11:44:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/business/2026/12/17/2577511/congress-urged-pass-foi-bill-amend-bank-secrecy-law-after-sara-conviction",
-   "title": "Congress urged to pass FOI bill, amend bank secrecy law after Sara conviction",
-   "source": "Philstar",
-   "summary": "The call follows the conviction of Vice President Sara Duterte for amassing unexplained wealth disproportional to her income as a public official.",
-   "feed": "Philstar Business",
-   "published_at": "2026-12-17T11:44:00.000Z",
-   "image": null,
-   "section": "Business"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-   "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-   "source": "Al Jazeera",
-   "summary": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T11:42:25.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://mindanews.com/top-stories/2026/12/senate-impeachment-court-finds-sara-duterte-guilty-of-culpable-violation-of-the-constitution-and-betrayal-of-public-trust/",
-   "title": "Senate impeachment court finds Sara Duterte guilty of culpable violation of the Constitution and betrayal of public trust",
-   "source": "MindaNews",
-   "summary": "DAVAO CITY (MindaNews / 17 December 2026)– Vice President Sara Duterte became the first Philippine vice president to be removed from office by impeachment after 15 of 20 senators-judges voted to convict her under Article II of the Articles…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-17T11:40:11.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/12/dec17-1046x628.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012993/ph-army-659-rebels-neutralized-in-2026/story/",
-   "title": "PH Army: 659 rebels neutralized in 2026",
-   "source": "GMA News",
-   "summary": "The Philippine Army on Thursday said it recorded 659 neutralized “enemy personalities” in 2026 as it continued internal security operations across the country.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T11:32:57.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/09/PA_1st_Infantry_Division_soldiers_2026_09_08_15_39_21.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/philippines/luzon/revilla-advincula-districts-bulk-cavite-flood-control-contracts/",
-   "title": "Revilla, Advincula districts get bulk of Cavite flood contracts under Romualdez speakership",
-   "source": "Rappler",
-   "summary": "The five most populated districts got the highest flood control allocations. These include the districts of Roy Loyola and the now-expelled Kiko Barzaga.",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T11:30:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577487/casting-decisive-14th-vote-zubiri-declares-political-exit-after-senatorial-term",
-   "title": "Casting decisive 14th vote, Zubiri declares political exit after senatorial term",
-   "source": "Philstar",
-   "summary": "\"Ang aking boto ay hindi pagtalikod sa Mindanao.\"",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T11:25:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012989/alan-peter-cayetano-some-votes-in-sara-duterte-trial-unexpected/story/",
-   "title": "Alan Peter Cayetano: Some votes in Sara Duterte trial 'unexpected'",
-   "source": "GMA News",
-   "summary": "Senate Minority Leader Alan Peter Cayetano on Thursday described the votes of some of his colleagues in the impeachment trial that ousted Vice President Sara Duterte as “unexpected.”",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T11:21:25.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/alan_peter_cayetano_121726_2026_12_17_19_13_39.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.rappler.com/philippines/timeline-sara-duterte-impeachment-trial/",
-   "title": "TIMELINE: Sara Duterte’s impeachment trial",
-   "source": "Rappler",
-   "summary": "Here are the key moments of the months-long impeachment trial of Sara Duterte",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T11:20:19.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "source": "BBC News",
-   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-   "feed": "BBC Asia",
-   "published_at": "2026-12-17T11:20:14.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795216/cit-u-beats-benedicto-college-in-stunning-fashion-forces-do-or-die",
-   "title": "CIT-U beats Benedicto College in stunning fashion, forces do-or-die",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY, Philippines — The Cebu Institute of Technology-University (CIT-U Wildcats erased a double-digit deficit and stunned the top-seeded Benedicto College (BC) Cheetahs, 69-63, to wipe out the latter’s twice-to-beat advantage and force…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T11:15:00.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/957979471_1724855482481785_4536345285669703339_n-1-1024x768.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795200/coca-cola-celebrates-community-connections-with-christmas-light-up",
-   "title": "Coca-Cola celebrates community connections with Christmas Light Up",
-   "source": "Cebu Daily News",
-   "summary": "The holiday season in the Philippines always brings a familiar glow, as lights illuminate homes and brighten public spaces to serve as symbols of hope, warmth, and cheer. Under these lights, families reunite, neighbors reconnect, and…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T11:02:57.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/cceap-pr-2-1024x576.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://rmn.ph/vp-sara-duterte-hinatulang-guilty-sa-kasong-culpable-violation-of-the-constitution-at-betrayal-of-public-trust-sa-impeachment-case-laban-sa-kanya/",
-   "title": "VP Sara Duterte, hinatulang guilty sa kasong culpable violation of the Constitution at betrayal of public trust sa impeachment case laban sa kanya",
-   "source": "RMN Networks",
-   "summary": "Hinatulang guilty o convicted sa mga kasong culpable violation of the Constitution at betrayal of public trust si Vice President Sara Duterte. 15 senator-judges ang bumoto para i-convict sa Article 2 ng articles of impeachment ang bise…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-17T11:01:32.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-   "source": "Al Jazeera",
-   "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:58:02.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://rmn.ph/prosecution-team-bumisita-sa-rally-ng-mga-anti-duterte/",
-   "title": "Prosecution team, bumisita sa rally ng mga anti-Duterte",
-   "source": "RMN Networks",
-   "summary": "Bumisita ang mga miyembro ng prosekusyon sa impeachment ni Vice President Sara Duterte sa kilos-protesta ng mga sumusuporta sa kaniyang conviction. Nagtungo ang mga ito bandang alas-6:00 ng gabi dito sa may Diokno Bridge kung saan…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-17T10:56:39.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://rmn.ph/house-prosecution-panel-hindi-pa-tapos-ang-tungkulin-kahit-hinatulan-na-ng-guilty-ng-impeachment-court-si-vp-sara/",
-   "title": "House Prosecution Panel, hindi pa tapos ang tungkulin kahit hinatulan na ng guilty ng impeachment court si VP Sara",
-   "source": "RMN Networks",
-   "summary": "Hindi pa tapos ang mga tungkulin ng House Prosecution Panel para sa pananagutan at sa bayan kahit hinatulan na ng Impeachment Court si Vice President Sara Duterte. Ayon kay House Prosecutor at Bicol Saro Party-list Representative Terry…",
-   "feed": "RMN Networks",
-   "published_at": "2026-12-17T10:52:58.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-   "source": "Al Jazeera",
-   "summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:49:08.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.brigadanews.ph/pnp-reports-peaceful-protests-during-sara-duterte-impeachment-verdict/",
-   "title": "PNP reports peaceful protests during Sara Duterte impeachment verdict",
-   "source": "Brigada News",
-   "summary": "The Philippine National Police (PNP) reported that protests held across Metro Manila during the release of the impeachment verdict against Vice President Sara Duterte remained generally peaceful. PNP Chief Police…",
-   "feed": "Brigada News",
-   "published_at": "2026-12-17T10:48:41.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-   "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-   "source": "Al Jazeera",
-   "summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:41:29.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.brigadanews.ph/pro-conviction-groups-celebrate-senates-guilty-verdict-against-vp-sara/",
-   "title": "Pro-conviction groups celebrate Senate’s guilty verdict against VP Sara",
-   "source": "Brigada News",
-   "summary": "Pro-conviction groups erupted in cheers and jumped for joy outside the Senate after Vice President Sara Duterte secured the 14 votes needed for conviction in her impeachment trial on Thursday,…",
-   "feed": "Brigada News",
-   "published_at": "2026-12-17T10:40:40.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577482/mark-villar-gives-one-sentence-vote-convict-duterte-splits-camille",
-   "title": "Mark Villar gives one-sentence vote to convict Duterte, splits with Camille",
-   "source": "Philstar",
-   "summary": "Sen. Mark Villar voted to convict Vice President Sara Duterte without explaining his decision.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T10:34:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/money/economy/1012981/sara-duterte-s-conviction-a-step-forward-for-democracy-makati-business-club/story/",
-   "title": "Sara Duterte's conviction a step forward for democracy --Makati Business Club",
-   "source": "GMA News",
-   "summary": "“This development presents an important opportunity to restore public confidence in our institutions and reinforce a culture of good governance,” said the Makati Business Club.",
-   "feed": "GMA Money",
-   "published_at": "2026-12-17T10:33:39.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-17T093707Z_195996013_RC2I9PAFRPRL_RTRMADP_3_PHILIPPINES-POLITICS-CONVICTION_2026_12_17_18_31_00.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.rappler.com/business/list-business-group-statements-sara-duterte-conviction/",
-   "title": "Business group: Sara Duterte’s conviction ‘significant step forward for country’",
-   "source": "Rappler",
-   "summary": "'This development presents an important opportunity to restore public confidence in our institutions and reinforce a culture of good governance,' the Makati Business Club says about the Vice President's conviction",
-   "feed": "Rappler",
-   "published_at": "2026-12-17T10:32:28.000Z",
-   "image": "https://www.rappler.com/tachyon/2026/12/sara-MBC.png",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/17/world/americas-emea/japan-arrests-5-over-fatal-assault-of-army-lieutenant/2493333",
-   "title": "Japan arrests 5 over fatal assault of army lieutenant",
-   "source": "The Manila Times",
-   "summary": "TOKYO — Japanese police said Thursday they arrested a former soldier and four soldiers in connection with the death of an army lieutenant who was beaten and shocked in what officials described as an unsanctioned off-base training session.…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-17T10:23:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1398302.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-   "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-   "source": "Al Jazeera",
-   "summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:22:54.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-   "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-   "source": "Al Jazeera",
-   "summary": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:20:52.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "source": "Al Jazeera",
-   "summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:20:38.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012935/what-went-before-when-tito-guingona-assumed-the-vice-presidency/story/",
-   "title": "What went before: When Tito Guingona assumed the vice presidency",
-   "source": "GMA News",
-   "summary": "The Senate impeachment court voted to convict Vice President Sara Duterte, effectively removing her from her post. President Ferdinand \"Bongbong\" Marcos will now have to nominate her replacement among the members of Congress.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T10:18:14.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/Guingona_2026_12_17_21_25_44.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/17/world/americas-emea/the-worlds-oldest-gunmaker-marks-500-years-under-the-same-family/2493326",
-   "title": "The world’s oldest gunmaker marks 500 years under the same family",
-   "source": "The Manila Times",
-   "summary": "GARDONE VAL TROMPIA, Italy — James Bond carried a Beretta pistol in Ian Fleming's early novels. The U.S. military relied on the Italian gunmaker’s M9 as its standard sidearm for more than three decades. And at the 2024 Paris Olympics,…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-17T10:18:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1398288.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012984/marcos-gov-t-can-continue-unfinished-work-after-outcome-of-sara-duterte-impeachment-trial/story/",
-   "title": "Marcos: Gov't can continue unfinished work after outcome of Sara Duterte impeachment trial",
-   "source": "GMA News",
-   "summary": "President Ferdinand Marcos Jr. on Thursday expressed acceptance regardless of the outcome of the impeachment proceedings against Vice President Sara Duterte.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T10:16:48.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/MARCOS_HYUNDAI_HEAVY_INDUSTRIES_SUBIC_121726_2026_12_17_18_15_42.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.brigadanews.ph/zubiri-casts-14th-guilty-vote-as-senate-reaches-conviction-threshold-vs-vp-sara-duterte/",
-   "title": "Zubiri casts 14th guilty vote as Senate reaches conviction threshold vs. VP Sara Duterte",
-   "source": "Brigada News",
-   "summary": "Vice President Sara Duterte has received the 14 votes required for conviction in the Senate impeachment trial, after Senator-Judge Juan Miguel “Migz” Zubiri cast the decisive vote on Thursday, December…",
-   "feed": "Brigada News",
-   "published_at": "2026-12-17T10:16:24.000Z",
-   "image": null,
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1012983/senate-president-sherwin-gatchalian-s-vote-convict-sara-duterte/story/",
-   "title": "Senate President Sherwin Gatchalian's vote: Convict Sara Duterte",
-   "source": "GMA News",
-   "summary": "Senate President Sherwin Gatchalian has voted to convict Vice President Sara Duterte of culpable violation of the Constitution and betrayal of public trust over unexplained wealth.",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-17T10:15:24.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/sherwin_2026_12_17_18_05_16.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://bworldonline.com/opinion/2026/12/17/801936/christmas-congress-and-the-politics-of-giving/",
-   "title": "Christmas, Congress, and the politics of giving",
-   "source": "BusinessWorld",
-   "summary": "Christmas is supposed to be the season of giving. It is when we remember the greatest gift of…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T10:10:41.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/red-heart-shape-family-member-s-hands-holding-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial",
-   "title": "Sara Duterte convicted: 15 senator-judges vote ‘guilty’ in impeachment trial",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY, Philippines — Vice President Sara Duterte has been convicted by the Senate impeachment court, securing 15 guilty votes over allegations of unexplained wealth on Thursday, Dec. 17, 2026. The judgment strips Duterte of her position…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-17T10:10:17.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/12-05-VP-Sara-Duterte-SALN-1024x631.jpeg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-   "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-   "source": "Al Jazeera",
-   "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-17T10:10:11.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://bworldonline.com/opinion/2026/12/17/801934/why-is-christmas-celebrated-on-dec-25/",
-   "title": "Why is Christmas celebrated on Dec. 25?",
-   "source": "BusinessWorld",
-   "summary": "MANY CHRISTIANS celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus’ birthday, and some denominations observe the holiday in January. Only two of the four biblical gospels even mention the birth of Jesus…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T10:09:06.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/digital-art-style-traditional-christmas-scene-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://bworldonline.com/opinion/2026/12/17/801933/less-is-more-2/",
-   "title": "Less is more",
-   "source": "BusinessWorld",
-   "summary": "WHEN GROWTH disappoints, government is often handed a bigger job. Some economists and commentators point to the Philippines’ weak growth and slow industrial development as evidence that markets alone have failed. In the third quarter of…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T10:07:03.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/noche-buena-300x200.jpg",
-   "section": "Business"
-  },
-  {
-   "url": "https://www.philstar.com/headlines/2026/12/17/2577481/this-alone-enough-tulfo-brothers-cite-dutertes-own-testimony-vote-convict",
-   "title": "'This alone is enough': Tulfo brothers cite Duterte's own testimony in vote to convict",
-   "source": "Philstar",
-   "summary": "The Tulfo brothers voted to convict Vice President Sara Duterte, but built their cases on different grounds.",
-   "feed": "Philstar Headlines",
-   "published_at": "2026-12-17T10:06:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://bworldonline.com/bloomberg/2026/12/17/801931/xi-must-expand-his-circle-of-influence-beyond-trump/",
-   "title": "Xi must expand his circle of influence beyond Trump",
-   "source": "BusinessWorld",
-   "summary": "IF 2026 was the year Xi Jinping bet on his personal relationship with Donald Trump to secure China’s interests, next year he will have to look beyond the US president. The Democratic Party’s control of both chambers of Congress from January…",
-   "feed": "BusinessWorld",
-   "published_at": "2026-12-17T10:05:40.000Z",
-   "image": "https://bworldonline.com/wp-content/uploads/2026/12/SUMMIT-G20-INTERNATIONAL-300x200.jpg",
-   "section": "Business"
   }
  ]
 }
