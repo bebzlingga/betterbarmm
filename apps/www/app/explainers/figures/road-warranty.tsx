@@ -19,6 +19,7 @@ import {
 	TruckIcon,
 	WarningCircleIcon,
 } from '@phosphor-icons/react/ssr'
+import Image from 'next/image'
 import type { ReactNode } from 'react'
 
 /* ============================================================
@@ -85,6 +86,33 @@ function People() {
 						</div>
 					</div>
 				))}
+			</div>
+		</Fig>
+	)
+}
+
+/* ---- One street, 2 roads: the ages come from BetterBARMM, which took the photo ---- */
+
+const AGE = 'absolute left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full px-4 py-1.5 text-[0.8125rem] font-bold shadow-[0_2px_10px_rgb(0_0_0/.35)] sm:text-[0.9375rem]'
+
+function Worn() {
+	return (
+		<Fig
+			kicker='One street, 2 roads'
+			title='The older road has lasted about 10 years. The new one, less than a year old, is already down to its stones.'
+			caption='Photo and ages of the roads: BetterBARMM. A photo alone cannot show why the new one wore out first; that takes an inspection. The van’s plate is blurred.'
+		>
+			<div className='relative'>
+				<Image
+					src='/explainers/what-a-failed-road-costs-barmm-worn-road.jpg'
+					alt='A concrete street. The older stretch, farther away, is still smooth. The newer stretch, in front, has lost its surface, and round stones show through the concrete.'
+					width={1800}
+					height={1582}
+					sizes='(min-width: 1000px) 836px, 100vw'
+					className='h-auto w-full rounded-xl'
+				/>
+				<span className={`${AGE} top-[24%] bg-white text-[#1c1a17]`}>About 10 years old</span>
+				<span className={`${AGE} top-[80%] bg-[var(--accent-fill)] text-white`}>Less than 1 year old</span>
 			</div>
 		</Fig>
 	)
@@ -532,6 +560,7 @@ function Check() {
 export const ROAD_WARRANTY_FIGURES = {
 	people: <People />,
 	layers: <Layers />,
+	worn: <Worn />,
 	delay: <Delay />,
 	families: <Families />,
 	budget: <Budget />,

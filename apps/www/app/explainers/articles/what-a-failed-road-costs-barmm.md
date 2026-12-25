@@ -120,6 +120,8 @@ Understandably so. Public money spent on something that allegedly never existed 
 
 But there is another problem that deserves just as much attention. A road can be physically present, fully documented, officially accepted and completely paid for, yet still fall short of the quality the government purchased.
 
+{{figure:worn}}
+
 You cannot see most of it. The top may look smooth on opening day. What decides how long a road lasts is how thick the concrete is, what lies under it, and where the water goes.
 
 {{figure:layers}}
