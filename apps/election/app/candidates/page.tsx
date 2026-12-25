@@ -12,7 +12,7 @@ import {
 import { displayName } from '../_lib/names'
 
 export const metadata: Metadata = {
-	title: 'Candidates & parties — BetterBARMM Election',
+	title: 'Candidates & parties',
 	description:
 		'Everyone who stood in the 2026 Bangsamoro Parliamentary Election: the 13 parties on the regional ballot and every sectoral nominee and district filer on record, searchable by name, party, and place.',
 }

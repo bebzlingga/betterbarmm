@@ -27,9 +27,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
 	const { id } = await params
 	const party = getPartyById(id)
-	if (!party) return { title: 'Party not found — BetterBARMM Election' }
+	if (!party) return { title: 'Party not found' }
 	return {
-		title: `${party.ballot_name} — BetterBARMM Election`,
+		title: party.ballot_name,
 		description: party.description ?? party.full_name,
 	}
 }

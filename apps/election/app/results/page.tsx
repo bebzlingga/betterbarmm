@@ -16,7 +16,7 @@ import {
 import { partyColor } from '../_lib/party-color'
 
 export const metadata: Metadata = {
-	title: 'The result — BetterBARMM Election',
+	title: 'The result',
 	description:
 		'How the Bangsamoro voted on 14 September 2026: the 80 seats of the first elected Parliament, every district and reserved seat, the party vote, and the 41-seat line nobody crossed.',
 }

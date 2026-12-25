@@ -6,7 +6,7 @@ import { Masthead } from '../_components/masthead'
 import { getElectionViewModel } from '../_lib/election-data'
 
 export const metadata: Metadata = {
-	title: 'What the job is — BetterBARMM Election',
+	title: 'What the job is',
 	description:
 		'What a member of the Bangsamoro Parliament is elected to do: the work, the duties the rulebook sets, what a member may not do, and what the ballot does not decide.',
 }
