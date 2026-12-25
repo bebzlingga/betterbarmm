@@ -507,7 +507,16 @@
    "accredited": false,
    "source": "https://www.facebook.com/rockforthotel/",
    "as_of": "2026-10",
-   "image": null
+   "image": {
+    "url": "/places/stays/stay-rockfort-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=1004030169185032",
+    "author": "Rockfort Hotel (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 1440,
+    "height": 1080,
+    "caption": "Rockfort Hotel, Cotabato City: the courtyard and its rows of rooms"
+   }
   },
   {
    "name": "Cotabato Diamond Hotel",
@@ -519,7 +528,16 @@
    "accredited": false,
    "source": "https://www.facebook.com/p/Cotabato-Diamond-Hotel-100087459216830/",
    "as_of": "2026-12",
-   "image": null
+   "image": {
+    "url": "/places/stays/stay-cotabato-diamond-hotel.jpg",
+    "page": "https://www.facebook.com/photo/?fbid=108426622082645",
+    "author": "Cotabato Diamond Hotel (Facebook)",
+    "license": "Used with credit",
+    "license_url": null,
+    "width": 960,
+    "height": 768,
+    "caption": "Cotabato Diamond Hotel, Cotabato City, from the street"
+   }
   },
   {
    "name": "Vanz Haven Travellers Home",
@@ -708,6 +726,27 @@
     "width": 1280,
     "height": 960,
     "caption": "Yalus Beach House, Bongao: the pool and the house, with Bud Bongao behind"
+   }
+  },
+  {
+   "name": "A Cabin by JADsibs",
+   "kind": "resort",
+   "area": "lanao-del-sur",
+   "municipality": "Saguiaran",
+   "address": "Saguiaran, Lanao del Sur",
+   "note": "A private resort with a pool, named by the Lanao del Sur Provincial Tourism Office among places to spend the holidays, December 2026",
+   "accredited": false,
+   "source": "https://www.facebook.com/photo.php?fbid=1173475981733737",
+   "as_of": "2026-12",
+   "image": {
+    "url": "/places/stays/stay-a-cabin-by-jadsibs.jpg",
+    "page": "https://www.facebook.com/photo.php?fbid=1173475981733737",
+    "author": "Lanao del Sur Provincial Tourism Office (Facebook)",
+    "license": "Philippine government work",
+    "license_url": null,
+    "width": 1440,
+    "height": 1440,
+    "caption": "A Cabin by JADsibs, Saguiaran, on a provincial tourism office poster of December 2026"
    }
   }
  ]

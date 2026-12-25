@@ -795,5 +795,150 @@
   "photos": [],
   "kind": "memory",
   "model": null
+ },
+ {
+  "slug": "masjid-a-tatong",
+  "name": "Masjid a Tatong",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.048,
+  "lon": 124.314,
+  "precision": "area",
+  "coordSource": "https://www.philatlas.com/mindanao/barmm/maguindanao/datu-odin-sinsuat/makir.html",
+  "line": "A 1952 wooden mosque with a pagoda-style roof and a drum that once called people to prayer.",
+  "history": [
+   {
+    "year": "1932",
+    "text": "The Walay a Tatong, a wooden house near the mosque, was built.",
+    "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   },
+   {
+    "year": "1952",
+    "text": "The year etched on the mosque’s mimbar.",
+    "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   },
+   {
+    "year": "1970s",
+    "text": "The mosque served as a school, a madrasah and an evacuation center.",
+    "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   },
+   {
+    "year": "2024",
+    "text": "The heritage commission identified the mosque and the house as historical sites on 8 February.",
+    "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   }
+  ],
+  "conflicts": "The report names Barangays Makir and Kurintem without saying which; the point is halfway between their centers.",
+  "photos": [],
+  "kind": "mosque",
+  "model": null
+ },
+ {
+  "slug": "masjid-sheikh-abas-hamza",
+  "name": "Masjid of Sheikh Abas Hamza",
+  "area": "maguindanao-del-norte",
+  "municipality": "Datu Odin Sinsuat",
+  "lat": 7.0475,
+  "lon": 124.3155,
+  "precision": "area",
+  "coordSource": "https://www.philatlas.com/mindanao/barmm/maguindanao/datu-odin-sinsuat/makir.html",
+  "line": "A pagoda-style wooden mosque put up without nails, founded by Sheikh Abas Hamza.",
+  "history": [
+   {
+    "year": "2024",
+    "text": "The heritage commission identified the mosque, built without nails, as a historical site on 8 February.",
+    "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   }
+  ],
+  "conflicts": "The report names Barangays Makir and Kurintem without saying which; the point is halfway between their centers.",
+  "photos": [],
+  "kind": "mosque",
+  "model": null
+ },
+ {
+  "slug": "kota-marawi-markers",
+  "name": "Kota Marawi markers",
+  "area": "lanao-del-sur",
+  "municipality": "Marawi",
+  "lat": 8.001027,
+  "lon": 124.284741,
+  "precision": "near",
+  "coordSource": "overture:e703ba54-9809-41fe-a05f-bc4363f72828",
+  "line": "4 markers to Amai Pakpak and the defenders of Marawi against Spain in 1891 and 1895.",
+  "history": [
+   {
+    "year": "1891",
+    "text": "Amai Pakpak and his men held off a Spanish attack on Marawi in August.",
+    "source": "https://en.wikipedia.org/wiki/Amai_Pakpak"
+   },
+   {
+    "year": "1895",
+    "text": "Amai Pakpak was killed on 10 March when the Spanish took the fort.",
+    "source": "https://en.wikipedia.org/wiki/Amai_Pakpak"
+   },
+   {
+    "year": "2024",
+    "text": "4 historical markers were unveiled in the city on 18 August.",
+    "source": "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   }
+  ],
+  "conflicts": "4 markers at 3 sites; the point is the city hall, where the fort’s marker is.",
+  "photos": [],
+  "kind": "memory",
+  "model": null
+ },
+ {
+  "slug": "sampinit-complex",
+  "name": "Sampinit Complex",
+  "area": "basilan",
+  "municipality": "Sumisip",
+  "lat": 6.545,
+  "lon": 122.0315,
+  "precision": "area",
+  "coordSource": "https://www.philatlas.com/mindanao/barmm/basilan/sumisip/mahatalang.html",
+  "line": "A forested mountain in the middle of Basilan, closed off for decades by conflict and now open to hikers and bikers.",
+  "history": [
+   {
+    "year": "2019",
+    "text": "Bikers toured the new concrete road through the complex in March.",
+    "source": "https://www.philstar.com/nation/2019/03/18/1902488/bikers-tour-former-abu-sayyaf-stronghold-basilan"
+   },
+   {
+    "year": "2025",
+    "text": "The governor declared the complex open to responsible tourism after an executive order to protect the forest.",
+    "source": "https://www.philstar.com/nation/2025/12/04/2491721/ex-sayyaf-camp-basilan-turned-tourist-site"
+   },
+   {
+    "year": "2025",
+    "text": "1,200 trees were planted in Barangay Mahatalang on 3 December.",
+    "source": "https://www.sunstar.com.ph/zamboanga/basilan-holds-tree-growing-activity-in-former-rebel-bandits-stronghold"
+   }
+  ],
+  "conflicts": "The complex straddles Lamitan, Sumisip and Maluso; the point is Barangay Mahatalang.",
+  "photos": [],
+  "kind": "nature",
+  "model": null
+ },
+ {
+  "slug": "butig-natures-view",
+  "name": "Butig Nature’s View",
+  "area": "lanao-del-sur",
+  "municipality": "Butig",
+  "lat": 7.7188,
+  "lon": 124.3098,
+  "precision": "area",
+  "coordSource": "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/butig/sandab-madaya.html",
+  "line": "A small park with a fish pond and cottages, built in a valley that was once a militant training camp.",
+  "history": [
+   {
+    "year": "2018",
+    "text": "The army and local officials began the park at Camp Darul-Iman in February.",
+    "source": "https://www.gmanetwork.com/news/news/nation/687655/maute-group-s-haven-in-lanao-del-sur-now-a-tourist-attraction/story/"
+   }
+  ],
+  "conflicts": "Camp Darul-Iman is not mapped; the point is Barangay Sandab Madaya.",
+  "photos": [],
+  "kind": "nature",
+  "model": null
  }
 ]

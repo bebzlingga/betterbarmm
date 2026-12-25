@@ -1,6 +1,6 @@
 {
  "name": "Places of the Bangsamoro",
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-25",
  "note": "Places worth the journey in BARMM: the travel guide’s own 21, and more each traced to its sources. Photos are Wikimedia Commons files, or English Wikipedia files where a building cannot go to Commons, under free licences; Philippine government works; and, where neither exists, a photographer's or publisher's own photograph used with credit and a link to its source (licence 'All rights reserved').",
  "items": [
   {
@@ -5412,6 +5412,17 @@
       34,
       0.36
      ]
+    },
+    {
+     "url": "/places/mount-matampor__2.jpg",
+     "page": "https://www.facebook.com/photo.php?fbid=1173475968400405",
+     "author": "Lanao del Sur Provincial Tourism Office (Facebook)",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1440,
+     "height": 1440,
+     "caption": "Tents on Mount Matampor in the Gurain Range, on a provincial tourism office poster of December 2026.",
+     "tone": null
     }
    ],
    "slug": "mount-matampor",
@@ -5766,10 +5777,22 @@
    "before_you_go": [
     "Raft only with an organised operator, with helmets and life jackets."
    ],
-   "getting_there": null,
+   "getting_there": "The provincial tourism office places the rafting in Barangay Christian Village, Wao.",
    "best_time": null,
    "do": [],
-   "images": [],
+   "images": [
+    {
+     "url": "/places/maradugao-river-wao__1.jpg",
+     "page": "https://www.facebook.com/photo.php?fbid=1173475978400404",
+     "author": "Lanao del Sur Provincial Tourism Office (Facebook)",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1440,
+     "height": 1440,
+     "caption": "Rafting on the Maradugao River in Wao, on a provincial tourism office poster of December 2026.",
+     "tone": null
+    }
+   ],
    "slug": "maradugao-river-wao",
    "name": "Maradugao River",
    "kind": "nature",
@@ -5788,7 +5811,8 @@
    "sources": [
     "https://mirror.pia.gov.ph/features/2023/03/28/wow-wao-lanao-del-surs-newest-rising-tourist-attraction",
     "https://en.wikipedia.org/wiki/Wao,_Lanao_del_Sur",
-    "https://www.sunstar.com.ph/article/125205/lanao-del-sur-marks-high-tourist-visitors"
+    "https://www.sunstar.com.ph/article/125205/lanao-del-sur-marks-high-tourist-visitors",
+    "https://www.facebook.com/photo.php?fbid=1173475978400404"
    ],
    "eat": []
   },
@@ -9546,7 +9570,19 @@
     "https://www.philstar.com/nation/2023/09/09/2295084/coc-filing-seaside-town-most-peaceful-maguindanao-del-norte",
     "https://www.philstar.com/nation/2023/11/05/2309147/maguindanao-del-norte-seaside-towns-once-abused-territorial-seas-now-fully-protected"
    ],
-   "images": [],
+   "images": [
+    {
+     "url": "/places/puracay-beach__1.jpg",
+     "page": "https://www.philstar.com/nation/2023/11/05/2309147/maguindanao-del-norte-seaside-towns-once-abused-territorial-seas-now-fully-protected",
+     "author": "Philstar.com / John Unson",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 800,
+     "height": 533,
+     "caption": "A cove on the Datu Blah Sinsuat coast, 2023. The source does not say which beach it is.",
+     "tone": null
+    }
+   ],
    "do": [
     {
      "title": "Watch for dolphins and whale sharks",
@@ -9773,7 +9809,828 @@
     }
    ],
    "eat": []
+  },
+  {
+   "slug": "dansalan-bato-ali-mosque",
+   "name": "Dansalan Bato Ali Mosque",
+   "also_known_as": [
+    "Bato Mosque",
+    "Masjid Dansalan Bato Ali"
+   ],
+   "kind": "mosque",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "summary": "A mosque in central Marawi, rebuilt after the 2017 siege and opened again in 2023.",
+   "detail": [
+    "The first mosque here, the Bato Ali Mosque, went up in the 1950s. It was burned during the martial law years and rebuilt by 1980.",
+    "The 2017 siege left it too damaged to keep. It was taken down and built again with Maranao architects, with the consent of the Marawi Sultanate League that runs it, and opened on 17 May 2023."
+   ],
+   "before_you_go": [
+    "Dress modestly, take your shoes off at the door, and ask before taking photos inside."
+   ],
+   "getting_there": "On Gomisa Avenue in central Marawi.",
+   "best_time": null,
+   "colors": [
+    "#ffffff",
+    "#4f433c",
+    "#eff9fe",
+    "#9d9896"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dansalan_Bato_Ali_Mosque"
+   ],
+   "images": [
+    {
+     "url": "/places/dansalan-bato-ali-mosque__1.jpg",
+     "page": "https://en.wikipedia.org/wiki/File:Dansalan_Bato_Mosque_(Gomisa_Avenue,_Marawi,_Lanao_Del_Sur;_10-14-2023).jpg",
+     "author": "Patrickroque01",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "width": 1600,
+     "height": 1200,
+     "caption": "The rebuilt Dansalan Bato Ali Mosque on Gomisa Avenue, Marawi, in October 2023.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "msu-main-campus",
+   "name": "Mindanao State University main campus",
+   "also_known_as": [
+    "MSU Marawi",
+    "MSU Main"
+   ],
+   "kind": "heritage",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "summary": "Mindanao’s first state university, on a wide hill campus above Lake Lanao, with the Aga Khan Museum inside.",
+   "detail": [
+    "Republic Act No. 1387 created the university, and it was formally set up on 1 September 1961. The first 282 students, all scholars, enrolled on 13 June 1962.",
+    "It is now a system of campuses across Mindanao, and Marawi is the main one. The Aga Khan Museum, which began as the university’s Folk Arts Center in 1962, is on the grounds."
+   ],
+   "before_you_go": [
+    "It is a working campus: ask at the gate about visitor hours."
+   ],
+   "getting_there": "The arched gate is on Amai Pakpak Avenue, Marawi.",
+   "best_time": null,
+   "colors": [
+    "#a19583",
+    "#322c21",
+    "#635544",
+    "#d5dadb"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mindanao_State_University",
+    "https://langyaw.com/2013/08/14/the-aga-khan-museum-marawi-city/"
+   ],
+   "images": [
+    {
+     "url": "/places/msu-main-campus__1.jpg",
+     "page": "https://en.wikipedia.org/wiki/File:Mindanao_State_University_arch_(Amai_Pakpak_Avenue,_Marawi,_Lanao_Del_Sur;_10-14-2023).jpg",
+     "author": "Patrickroque01",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "width": 1600,
+     "height": 1200,
+     "caption": "The arched gate of the Mindanao State University main campus on Amai Pakpak Avenue, Marawi.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "Visit the Aga Khan Museum",
+     "detail": "The university’s museum grew out of the Folk Arts Center opened in 1962.",
+     "source": "https://langyaw.com/2013/08/14/the-aga-khan-museum-marawi-city/"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "st-peter-church-lamitan",
+   "name": "St. Peter’s Church",
+   "also_known_as": [],
+   "kind": "heritage",
+   "area": "basilan",
+   "municipality": "Lamitan",
+   "summary": "The oldest Catholic church in Lamitan, begun by the Pamaran clan in the 18th century.",
+   "detail": [
+    "The city says the church was set up in the 18th century by the Pamaran clan, cousins of Datu Kalun. It has a grotto of Saint Peter and the Immaculate Heart of Mary.",
+    "On 2 June 2001 the Abu Sayyaf took over the church compound during the siege of Lamitan. The church was renovated afterwards."
+   ],
+   "before_you_go": [
+    "It is a working church: avoid visiting for photos during Mass."
+   ],
+   "getting_there": "In Barangay Maganda, Lamitan City.",
+   "best_time": null,
+   "colors": [
+    "#eae8d6",
+    "#bdb194",
+    "#faf9f3",
+    "#655f4b"
+   ],
+   "sources": [
+    "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/",
+    "https://en.wikipedia.org/wiki/Siege_of_Lamitan"
+   ],
+   "images": [
+    {
+     "url": "/places/st-peter-church-lamitan__1.jpg",
+     "page": "https://newsinfo.inquirer.net/1604064/painful-memories-still-haunt-lamitan-siege-survivors",
+     "author": "Philippine Daily Inquirer",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1000,
+     "height": 750,
+     "caption": "A cream-coloured church with a cross on its gable, a round window and an arched porch, with Ten Commandments tablets beside it.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "See the grotto",
+     "detail": "The Grotto of Saint Peter and the Immaculate Heart of Mary is at the church.",
+     "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "lamitan-city-museum",
+   "name": "Lamitan City Museum",
+   "also_known_as": [
+    "Wee Siu Tuy Memorial Hall Library-Museum"
+   ],
+   "kind": "museum",
+   "area": "basilan",
+   "municipality": "Lamitan",
+   "summary": "A small museum and public library that keeps Lamitan’s historical and cultural objects.",
+   "detail": [
+    "The Wee Siu Tuy Memorial Hall was built in 1989 with funds from Lepeng Wee. It holds historical and cultural artifacts of Lamitan, and a library open to students, residents and visitors."
+   ],
+   "before_you_go": [],
+   "getting_there": "The city lists it in Barangay Malinis, Lamitan.",
+   "best_time": null,
+   "colors": [
+    "#707251",
+    "#20221f",
+    "#49473b",
+    "#a4afa0"
+   ],
+   "sources": [
+    "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+   ],
+   "images": [
+    {
+     "url": "/places/lamitan-city-museum__1.jpg",
+     "page": "https://www.realjourneytravels.com/places/museum-of-lamitan/",
+     "author": "Real Journey Travels",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 800,
+     "height": 450,
+     "caption": "A single-storey building with a peaked roof and the sign Wee Siu Tuy Memorial Hall Library-Museum, behind a garden path.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "Read up on Lamitan",
+     "detail": "The library keeps books and textbooks for anyone interested in the city’s history.",
+     "source": "https://www.lamitancity.gov.ph/lcw/tourism/tourist-attraction/"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "old-cotabato-provincial-capitol",
+   "name": "Old Cotabato Provincial Capitol",
+   "also_known_as": [],
+   "kind": "heritage",
+   "area": "cotabato-city",
+   "municipality": "Cotabato City",
+   "summary": "The 1950 capitol of the undivided Cotabato, once the largest province in the country.",
+   "detail": [
+    "The 2-storey building of concrete and wood was finished in 1950 under Governor Datu Duma Sinsuat, partly with United States funds. It mixes a neo-classical front with a veranda under a pointed roof typical of Moro building.",
+    "It was the seat of what was called the Empire Province for almost 2 decades. In January 1975 it was turned over to the armed forces as a headquarters."
+   ],
+   "before_you_go": [
+    "In 2011 a visit needed permission from the military, who were using the building. Ask first."
+   ],
+   "getting_there": "Beside PC Hill, above downtown Cotabato City.",
+   "best_time": null,
+   "colors": [
+    "#908466",
+    "#1e1c17",
+    "#d4d9db",
+    "#504735"
+   ],
+   "sources": [
+    "http://habagatcentral.com/2011/06/14/old-cotabato-provincial-capitol-seat-of-the-united-cotabato/"
+   ],
+   "images": [
+    {
+     "url": "/places/old-cotabato-provincial-capitol__1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cotabato_Empire_Provincial_Capitol.jpg",
+     "author": "PeterParker22",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1600,
+     "height": 1200,
+     "caption": "The front of a 2-storey yellow-and-white capitol building with columns, a balcony and the provincial seal.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "camp-salipada-pendatun",
+   "name": "Salipada K. Pendatun monument",
+   "also_known_as": [
+    "Camp Brigadier General Salipada K. Pendatun",
+    "Camp Parang"
+   ],
+   "kind": "memory",
+   "area": "maguindanao-del-norte",
+   "municipality": "Parang",
+   "summary": "The tomb, monument and historical markers of the guerrilla leader Salipada K. Pendatun, in the camp named after him.",
+   "detail": [
+    "With Datu Udtog Matalam, Pendatun founded a guerrilla force that fought the Japanese in Cotabato during the Second World War.",
+    "The national historical body marked the camp, formerly Camp Parang, on 29 January 1992. It unveiled a monument and marker to Pendatun there on 2 April 2014."
+   ],
+   "before_you_go": [
+    "The Bangsamoro regional police office is inside the camp. Ask at the gate before going in or taking photos."
+   ],
+   "getting_there": "In Parang, Maguindanao del Norte.",
+   "best_time": null,
+   "colors": [
+    "#ccc8be",
+    "#4f5843",
+    "#1d221b",
+    "#849199"
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q28942505",
+    "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   ],
+   "images": [
+    {
+     "url": "/places/camp-salipada-pendatun__1.jpg",
+     "page": "https://angparang.blogspot.com/2021/05/camp-salipadapendatun-parang-maguindanao.html",
+     "author": "Ang Parang (blog)",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1200,
+     "height": 805,
+     "caption": "The national historical marker and tomb of Salipada K. Pendatun at the camp named after him in Parang.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "notre-dame-archdiocesan-seminary",
+   "name": "Notre Dame Archdiocesan Seminary",
+   "also_known_as": [
+    "Nuling Seminary"
+   ],
+   "kind": "heritage",
+   "area": "maguindanao-del-norte",
+   "municipality": "Sultan Kudarat",
+   "summary": "A Catholic seminary with an A-frame chapel and a national historical marker, in Rebuken since 1963.",
+   "detail": [
+    "Archbishop Gerard Mongeau founded the seminary in Kidapawan in 1960. It moved to Rebuken in 1963 and became known as the Nuling Seminary; Rufino Cardinal Santos blessed it in 1964.",
+    "The National Historical Commission of the Philippines unveiled its marker on 12 December 2010."
+   ],
+   "before_you_go": [
+    "It is a working seminary: ask before going in."
+   ],
+   "getting_there": "In Rebuken, Sultan Kudarat, Maguindanao del Norte.",
+   "best_time": null,
+   "colors": [
+    "#edf2f6",
+    "#647d5e",
+    "#435749",
+    "#8fb0b9"
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q28937549",
+    "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   ],
+   "images": [
+    {
+     "url": "/places/notre-dame-archdiocesan-seminary__1.jpg",
+     "page": "https://www.facebook.com/photo/?fbid=5251556031555888",
+     "author": "Notre Dame Archdiocesan Seminary (Facebook)",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1440,
+     "height": 1440,
+     "caption": "The A-frame chapel of Notre Dame Archdiocesan Seminary in Rebuken, with its historical marker, on a misty morning.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "simunul-island",
+   "name": "Simunul Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Simunul",
+   "summary": "A low Sama island south of Bongao, home of the country’s first mosque and ringed by beaches.",
+   "detail": [
+    "Muslim missionaries reached these waters in the 14th century and built the first mosque in the Philippines here. The Sheikh Karimul Makhdum Mosque in Tubig Indangan stands on that site.",
+    "Simunul is a municipality of 2 islands, Simunul and Manuk Mangkaw, with 15 barangays, 12 of them on this island. It has 6 beaches."
+   ],
+   "before_you_go": [
+    "Dress modestly in the villages and at the mosque."
+   ],
+   "getting_there": "By boat from Bongao.",
+   "best_time": null,
+   "colors": [
+    "#536658",
+    "#677e70",
+    "#a6b4b3",
+    "#3c4434"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Simunul",
+    "https://en.wikipedia.org/wiki/Bongao",
+    "https://simunul.gov.ph/tourism/"
+   ],
+   "images": [
+    {
+     "url": "/places/simunul-island__1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Simunul_Island.jpg",
+     "author": "Department of Tourism",
+     "license": "Public domain",
+     "license_url": null,
+     "width": 1600,
+     "height": 900,
+     "caption": "An aerial view of Simunul Island's stilt-house town and long pier over clear shallows.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "Visit the first mosque",
+     "detail": "The Sheikh Karimul Makhdum Mosque at Tubig Indangan is a National Historical Landmark.",
+     "source": "https://en.wikipedia.org/wiki/Simunul"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "baguan-island",
+   "name": "Baguan Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Turtle Islands",
+   "summary": "An uninhabited forested islet where most of the turtles of the Turtle Islands come ashore to nest.",
+   "detail": [
+    "Baguan is a bell-shaped volcanic islet of 29.1 hectares, 40 metres at its highest, kept for nesting green sea turtles. About 63% of the nests in the sanctuary are on it.",
+    "The Philippines and Malaysia declared the islands a shared protected area in 1996. The sanctuary is protected by law under Republic Act No. 11038."
+   ],
+   "before_you_go": [
+    "Get clearance from the protected area office before going. Nobody lives on the island.",
+    "Keep lights off and keep your distance from nesting turtles."
+   ],
+   "getting_there": "By boat from Taganak, in the Turtle Islands.",
+   "best_time": null,
+   "colors": [
+    "#67a5c6",
+    "#dae8ee",
+    "#12394f",
+    "#4387b0"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi",
+    "https://en.wikipedia.org/wiki/Turtle_Islands_Wildlife_Sanctuary",
+    "https://www.aseanbiodiversity.org/asean-heritage-parks/turtle-islands-wildlife-sanctuary/"
+   ],
+   "images": [
+    {
+     "url": "/places/baguan-island__1.jpg",
+     "page": "https://www.aseanbiodiversity.org/asean-heritage-parks/turtle-islands-wildlife-sanctuary/",
+     "author": "ASEAN Centre for Biodiversity",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 1443,
+     "height": 962,
+     "caption": "Baguan Island, a small forested islet ringed by white sand and reef in the Turtle Islands Wildlife Sanctuary.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "lihiman-island",
+   "name": "Lihiman Island",
+   "also_known_as": [],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Turtle Islands",
+   "summary": "A lived-in coral island with the most active mud volcanoes in the Philippines.",
+   "detail": [
+    "Lihiman is about 29 hectares of mud and coral. Its mud volcano throws out mud mixed with large rocks, and has made a crater 20 metres wide on the hill. In the Philippines, mud volcanoes are known only on the Turtle Islands.",
+    "The British North Borneo government handed Lihiman and its neighbours to the Philippines on 16 October 1947."
+   ],
+   "before_you_go": [
+    "Eruptions of mud and rock come with small earthquakes. Go up only with a resident, and stay back from the crater."
+   ],
+   "getting_there": "By boat from Taganak, in the Turtle Islands.",
+   "best_time": null,
+   "colors": [
+    "#6eaaf5",
+    "#548ebf",
+    "#98cbfc",
+    "#366777"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+   ],
+   "images": [
+    {
+     "url": "/places/lihiman-island__1.jpg",
+     "page": "https://newsinfo.inquirer.net/1156141/turtle-islands-hundreds-of-nautical-miles-away-from-justice",
+     "author": "Philippine Daily Inquirer",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 720,
+     "height": 540,
+     "caption": "Lihiman Island in the Turtle Islands seen from the sea, its village of stilt houses under coconut palms.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "great-bakkungaan-island",
+   "name": "Great Bakkungaan Island",
+   "also_known_as": [
+    "Great Bakkungan"
+   ],
+   "kind": "island",
+   "area": "tawi-tawi",
+   "municipality": "Turtle Islands",
+   "summary": "A 51-hectare Turtle Islands island with a gentle mud volcano, beside the border with Malaysia.",
+   "detail": [
+    "Great Bakkungaan is the third largest of the Philippine Turtle Islands and rises to 58 metres. Grey mud flows quietly from a vent here, with bubbles of gas.",
+    "A 1930 treaty drew the border between it and Little Bakkungaan, less than 2 kilometres away on the Malaysian side. The Philippines took over the island on 16 October 1947."
+   ],
+   "before_you_go": [
+    "It is part of the Turtle Islands Wildlife Sanctuary: ask the protected area office before going."
+   ],
+   "getting_there": "By boat from Taganak, in the Turtle Islands.",
+   "best_time": null,
+   "colors": [
+    "#0f0f0d",
+    "#ced6d2",
+    "#8f9293",
+    "#2e2f2f"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Bakkungaan_Island",
+    "https://en.wikipedia.org/wiki/Turtle_Islands,_Tawi-Tawi"
+   ],
+   "images": [
+    {
+     "url": "/places/great-bakkungaan-island__1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bakkungaan_islands.jpg",
+     "author": "Negaraku",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1280,
+     "height": 720,
+     "caption": "Great Bakkungaan Island (left) and Malaysia’s Little Bakkungaan (right), seen from Selingan Island.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "mapun-magellan-elcano-marker",
+   "name": "Magellan–Elcano expedition marker, Mapun",
+   "also_known_as": [],
+   "kind": "heritage",
+   "area": "tawi-tawi",
+   "municipality": "Mapun",
+   "summary": "A national marker where the first voyage around the world stopped to rest in May 1521.",
+   "detail": [
+    "Crossing the Sulu Sea in search of the Maluku spice islands, the expedition rested at Cagayan, now Mapun, in May 1521. The marker says it described the people as Muslims and brave fighters, who advised the crew to go to Palawan to trade.",
+    "The marker was unveiled in September 2021 for the 500th anniversary of the voyage."
+   ],
+   "before_you_go": [],
+   "getting_there": "At Isla Keana, Barangay Iruk-Iruk, Mapun.",
+   "best_time": null,
+   "colors": [
+    "#c2c0af",
+    "#888575",
+    "#f2f4e8",
+    "#49453d"
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q108434545",
+    "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   ],
+   "images": [
+    {
+     "url": "/places/mapun-magellan-elcano-marker__1.jpg",
+     "page": "https://nhcphistoricsites.blogspot.com/2021/10/cagayan-mapun-ruta-ng-ekspedisyon_27.html",
+     "author": "National Historical Commission of the Philippines, via the NHCP Historic Sites blog",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 407,
+     "height": 626,
+     "caption": "The Cagayan (Mapun) Quincentennial historical marker, topped by a globe, at its unveiling in 2021.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "bantayog-ng-kalayaan-tawi-tawi",
+   "name": "Tawi-Tawi Freedom Monument",
+   "also_known_as": [
+    "Bantayog ng Kalayaan sa Tawi-Tawi"
+   ],
+   "kind": "memory",
+   "area": "tawi-tawi",
+   "municipality": "Bongao",
+   "summary": "A monument to the Sama people’s part in the fight for freedom, designed by National Artist Abdulmari Asia Imao.",
+   "detail": [
+    "Its 3 figures are a Sama fisherman, a Sama guerrilla of the Second World War and an archer. The national historical body built it for the 1998 centennial of independence, to a design by Imao with the historian Samuel K. Tan.",
+    "The National Historical Commission of the Philippines added a marker on 3 November 2026."
+   ],
+   "before_you_go": [],
+   "getting_there": "In Bongao.",
+   "best_time": null,
+   "colors": [
+    "#2f6f73",
+    "#b9a98a",
+    "#5b6b52"
+   ],
+   "sources": [
+    "https://www.wikidata.org/wiki/Q142065560",
+    "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "masjid-a-tatong",
+   "name": "Masjid a Tatong",
+   "also_known_as": [],
+   "kind": "mosque",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "summary": "A 1952 wooden mosque with a pagoda-style roof and a drum that once called people to prayer.",
+   "detail": [
+    "The year 1952 is etched on its mimbar. In the 1970s the mosque also served as a school, a madrasah and an evacuation center. It keeps a dabo-dabo, a long wooden drum with a cowhide head that called people to prayer and woke them during Ramadan.",
+    "The heritage commission listed it in February 2024 with the Walay a Tatong, a wooden house dated 1932. Tatong means roofing sheet: the house had the only corrugated roof in the area, thought to have come from Singapore. It leaned a little in the 1976 earthquake, and nobody lives in it now."
+   ],
+   "before_you_go": [
+    "Dress modestly, take your shoes off at the door, and ask before taking photos inside.",
+    "Ask in the barangay before going up to the house: it is uninhabited and old."
+   ],
+   "getting_there": "In the area of Barangays Makir and Kurintem, Datu Odin Sinsuat. The commission’s report does not say which of the 2.",
+   "best_time": null,
+   "colors": [
+    "#877e60",
+    "#292217",
+    "#605740",
+    "#bab6ad"
+   ],
+   "sources": [
+    "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   ],
+   "images": [
+    {
+     "url": "/places/masjid-a-tatong__1.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/",
+     "author": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1600,
+     "height": 1067,
+     "caption": "Masjid a Tatong in Datu Odin Sinsuat, February 2024.",
+     "tone": null
+    },
+    {
+     "url": "/places/masjid-a-tatong__2.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/",
+     "author": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1600,
+     "height": 1067,
+     "caption": "The dabo-dabo, the drum of Masjid a Tatong.",
+     "tone": null
+    },
+    {
+     "url": "/places/masjid-a-tatong__3.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/",
+     "author": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1600,
+     "height": 1067,
+     "caption": "Walay a Tatong, the 1932 wooden house.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "See the dabo-dabo",
+     "detail": "The big wooden drum still hangs in the mosque.",
+     "source": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "masjid-sheikh-abas-hamza",
+   "name": "Masjid of Sheikh Abas Hamza",
+   "also_known_as": [],
+   "kind": "mosque",
+   "area": "maguindanao-del-norte",
+   "municipality": "Datu Odin Sinsuat",
+   "summary": "A pagoda-style wooden mosque put up without nails, founded by Sheikh Abas Hamza.",
+   "detail": [
+    "The heritage commission recorded the mosque in February 2024 as one built without nails, in the pagoda style. The floor is now cement and the right side has been widened for more worshippers. The rest is unchanged."
+   ],
+   "before_you_go": [
+    "Dress modestly, take your shoes off at the door, and ask before taking photos inside."
+   ],
+   "getting_there": "In the area of Barangays Makir and Kurintem, Datu Odin Sinsuat. The commission’s report does not say which of the 2.",
+   "best_time": null,
+   "colors": [
+    "#8d8b72",
+    "#726e58",
+    "#b7bca5",
+    "#3e352b"
+   ],
+   "sources": [
+    "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/"
+   ],
+   "images": [
+    {
+     "url": "/places/masjid-sheikh-abas-hamza__1.jpg",
+     "page": "https://bcpch.bangsamoro.gov.ph/cultural-workers-identify-historical-sites-in-datu-odin-sinsuat-maguindanao-del-norte/",
+     "author": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+     "license": "Philippine government work",
+     "license_url": null,
+     "width": 1600,
+     "height": 1067,
+     "caption": "The mosque founded by Sheikh Abas Hamza in Datu Odin Sinsuat, February 2024.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "kota-marawi-markers",
+   "name": "Kota Marawi markers",
+   "also_known_as": [
+    "Fort Marawi",
+    "Amai Pakpak markers"
+   ],
+   "kind": "memory",
+   "area": "lanao-del-sur",
+   "municipality": "Marawi",
+   "summary": "4 markers to Amai Pakpak and the defenders of Marawi against Spain in 1891 and 1895.",
+   "detail": [
+    "Datu Akadir Akobar, known as Amai Pakpak, held Fort Marawi against a Spanish attack in August 1891. He was killed defending it on 10 March 1895 with most of his men.",
+    "4 markers were unveiled on 18 August 2024: for Amai Pakpak at the Amai Pakpak Central Elementary School, for the fort at the city gymnasium beside the city hall, and for the 2 battles at the Lanao People’s Park. The city chose the spots from research and testimonies; Wikipedia puts the fort nearer today’s Agus 2 dam."
+   ],
+   "before_you_go": [],
+   "getting_there": "At the city hall complex, the Lanao People’s Park and the Amai Pakpak Central Elementary School, Marawi.",
+   "best_time": null,
+   "colors": [
+    "#6b4f3a",
+    "#c9b48a",
+    "#4f6b57"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_historical_markers_of_the_Philippines_in_Bangsamoro",
+    "https://en.wikipedia.org/wiki/Amai_Pakpak",
+    "https://tribune.net.ph/2024/08/06/redeeming-a-place-in-history",
+    "https://tribune.net.ph/2024/08/23/national-heroes-day"
+   ],
+   "images": [],
+   "do": [],
+   "eat": []
+  },
+  {
+   "slug": "sampinit-complex",
+   "name": "Sampinit Complex",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "basilan",
+   "municipality": "Sumisip",
+   "summary": "A forested mountain in the middle of Basilan, closed off for decades by conflict and now open to hikers and bikers.",
+   "detail": [
+    "Sampinit is where Lamitan, Sumisip and Maluso meet, and is counted as the second highest peak in Basilan. For years it was an Abu Sayyaf camp. A concrete road now crosses it, and in late 2025 the governor declared it open to responsible tourism, with an executive order to protect its forest.",
+    "Tarsiers, deer and wild pigs live here. On 3 December 2025, 1,200 trees were planted in Barangay Mahatalang, and the province hopes to grow arabica coffee."
+   ],
+   "before_you_go": [
+    "Arrange the visit with the provincial government or the municipality, and go with a local guide."
+   ],
+   "getting_there": "By the road across Basilan between Lamitan, Sumisip and Maluso.",
+   "best_time": null,
+   "colors": [
+    "#f1debd",
+    "#88806f",
+    "#5a4b4a",
+    "#c6b39a"
+   ],
+   "sources": [
+    "https://www.philstar.com/nation/2025/12/04/2491721/ex-sayyaf-camp-basilan-turned-tourist-site",
+    "https://www.sunstar.com.ph/zamboanga/basilan-holds-tree-growing-activity-in-former-rebel-bandits-stronghold",
+    "https://www.philstar.com/nation/2019/03/18/1902488/bikers-tour-former-abu-sayyaf-stronghold-basilan"
+   ],
+   "images": [
+    {
+     "url": "/places/sampinit-complex__1.jpg",
+     "page": "https://www.philstar.com/nation/2019/03/18/1902488/bikers-tour-former-abu-sayyaf-stronghold-basilan",
+     "author": "Philstar.com",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 800,
+     "height": 425,
+     "caption": "Bikers on the road through the Sampinit Complex, March 2019.",
+     "tone": null
+    }
+   ],
+   "do": [
+    {
+     "title": "Climb at dawn",
+     "detail": "The governor led a dawn climb up Sampinit on 29 November 2025.",
+     "source": "https://www.sunstar.com.ph/zamboanga/basilan-holds-tree-growing-activity-in-former-rebel-bandits-stronghold"
+    },
+    {
+     "title": "Ride the peace highway",
+     "detail": "Bikers have toured the concrete road through the hills since 2019.",
+     "source": "https://www.philstar.com/nation/2019/03/18/1902488/bikers-tour-former-abu-sayyaf-stronghold-basilan"
+    }
+   ],
+   "eat": []
+  },
+  {
+   "slug": "butig-natures-view",
+   "name": "Butig Nature’s View",
+   "also_known_as": [],
+   "kind": "nature",
+   "area": "lanao-del-sur",
+   "municipality": "Butig",
+   "summary": "A small park with a fish pond and cottages, built in a valley that was once a militant training camp.",
+   "detail": [
+    "The army and local officials began the park in February 2018 at Camp Darul-Iman, after years of fighting in Butig. It has a pond full of fish, with cottages looking over it.",
+    "A bullet-marked mosque stands beside the pond. Elders asked for it to be left as it was, so that visitors can see what the conflict did."
+   ],
+   "before_you_go": [
+    "The report on the park is from March 2019. Ask the municipality if it is open before going."
+   ],
+   "getting_there": "At Camp Darul-Iman, Barangay Sandab, Butig.",
+   "best_time": null,
+   "colors": [
+    "#e5e8ea",
+    "#696f4f",
+    "#393f30",
+    "#b5b8b4"
+   ],
+   "sources": [
+    "https://www.gmanetwork.com/news/news/nation/687655/maute-group-s-haven-in-lanao-del-sur-now-a-tourist-attraction/story/"
+   ],
+   "images": [
+    {
+     "url": "/places/butig-natures-view__1.jpg",
+     "page": "https://www.gmanetwork.com/news/news/nation/687655/maute-group-s-haven-in-lanao-del-sur-now-a-tourist-attraction/story/",
+     "author": "GMA News",
+     "license": "Used with credit",
+     "license_url": null,
+     "width": 640,
+     "height": 480,
+     "caption": "The fish pond and cottages of Butig Nature’s View, March 2019.",
+     "tone": null
+    }
+   ],
+   "do": [],
+   "eat": []
   }
  ],
- "notes": "131 places: the 21 from places.ts (summary, detail and before_you_go first copied from it; kind, sources, images, getting_there and best_time added) and 110 traced to sources since. Where a source corrected a guide line, the line was changed here and in places.ts together. Sulu is excluded throughout.\n\nSecurity: the UK FCDO advice (gov.uk, updated 15 July 2026) advises against all travel to western and central Mindanao and the Sulu archipelago, which covers all of BARMM. No entry carries it in before_you_go: the place pages leave security warnings out (user decision), and the area guides state the security picture area by area. The US State Department advisory page refused plain fetches (HTTP 403) and is not used.\n\nSettled since: the Cotabato Grand Mosque is the second-largest in the Philippines, after the rebuilt Marawi Grand Mosque (15,000 capacity against 20,000), and the guide now says so; Bud Bongao is given by its 317 m view deck (Wikipedia) rather than 314 m; the Simunul pillars are dated to the 17th century (National Museum), not to 1380. Still open: the guide puts Kawayan Torogan in Marantao; the 2018 PRECUP registry puts it in Pompongan-a-Marantao, a barangay of Marawi City, and the matter is unsettled. It dates Tamontaka Church to the 1870s; Wikipedia says 1872, moved to its present site in 1879, and rebuilt after the 1976 earthquake.\n\nMunicipality notes: Malamawi Island is in Isabela City (Region IX), as places.ts itself says. Basilan National Park is listed under Lamitan, but the park spans Isabela City, Lamitan, Tipo-Tipo and Sumisip. Fort Pikit is listed under Malidegao (SGA, created 2024).\n\nNo usable photo yet, so the entry has none: Lake Butig, Pantuwaraya Lake National Park, Maradugao River, José Abad Santos execution site, Hashim and Mimbantas burial site, Maluso River, Bual Spring, Mado Hot Spring National Park, Kumalarang River, Punta Matangal, Takumi Butai Memorial Shrine, Salikata National Park, Rungkunan National Park. Photos rejected in the October 2026 pass: a TV frame of Bubuludtua with news banners over it (a cleaner frame was used instead); a waterfall on the Upi trails whose caption does not name it; the Maranao Collectibles founder weaving at an event venue rather than the centre; rafting photos not shown to be on the Maradugao; and the Commons photos of José Abad Santos markers, which are all in San Fernando, Pampanga, not Malabang.\n\nPhotos rejected: the Tugaya craft photos on Commons were taken at a trade fair at SM Megamall, not in Tugaya, and have no author. Liguasan Marsh from Mt. Akir Akir is 600px wide and taken from Cotabato province. Mount Makaturing's only photo has a named person as its subject. Sitangkai from Tumindao Channel has a navy machine gun filling the foreground. The Sitangkai water-taxi photo has a boatload of passengers as its subject. The Amaya Beach Resort photo shows a resort house, not Kusiong beach. Kutawato Cave 1 and 2 are small and uncategorised, so it cannot be confirmed they show Kutawato. Sights of Marawi (01) shows a smoke plume, not the ruins its caption describes. Nangi Upi 1 shows only a concrete road. Satellite images were left out. The Fort Pikit photos are public domain on Commons (NHCP) but carry an NHCP copyright watermark in the image.\n\nPlaces dropped for want of a text source beyond a Commons caption or a bare list entry: Biraddali Falls in Languyan (a Commons photo exists), Bongao public market and the Chinese Pier, Pahut beach, Sangay Siapo off Simunul (one blog only; it says the island is privately owned and being quarried for sand), Masjid Bacolod in Bacolod-Kalawi (its photo is used on Lake Lanao instead), the Marawi School of Living Traditions, the Balabagan spring, Rungkunan National Park, Mount Makaturing as its own entry, and the falls PhilAtlas lists by name only (Busay, Kanapnapan, Sifaran, Sumpitan, Rainbow). Kilantan and Bual springs, Boboguiron Falls and Mango Grove in Maguindanao del Sur are named in one Manila Times piece only. The SGA has only Fort Pikit; no other site there could be sourced.\n\nSources: MindaNews, the Tourism Promotions Board World Expo pages and travel.state.gov returned 403 to plain fetches and were not used. Mount Minandar's entry therefore rests only on Wikipedia. The Manila Times feature on Maguindanao del Sur (August 2026) was read through its Newswav copy. Colours are approximate dominant tones from 250px thumbnails of the first 1-2 photos.\n\nDecember 2026 pass, falls, beaches, islands and outdoor places (27 added): the Development Plan for the Bangsamoro (BTC, BDA and JICA, April 2016), whose annex on tourist spots describes each one, now gives a text source for Sumpitan, Kanapnapan and Biraddali Falls, so they are added; so are Iga-Bai Falls, Barurao Springs, Mabul Beach, Kiga Falls, Lake Balut, Limpongo Hot Spring, Manuk Mangkaw Island and the Tai-Tai, Tangu and Marlboro beaches from the same annex. The rest come from travel and news writing: Binaan Falls and Lapaken White Beach (VisMin.ph), Puracay (Manila Bulletin, Philstar), Langgas and Tinuse islands (Tara Lets Anywhere), Tabawan (BARMM, Daily Tribune), Papa Bull (SunStar, MindaNews), Lake Uyaan (PhilAtlas and an MSU study), Selangan Island, Andulinang Island, and 4 Sibutu places from a 2016 town-by-town blog. Where the annex's location column does not line up with its rows (Tumingay Lake, Punta Beach, Gusong Reef, Tahing-Tahing Beach, Sukarno Beach, Block 35 Falls), the place is left out; its Kaban-Kaban pool is not tied to the Kaban-Kaban Cave of Sibutu for the same reason. The annex's Sleeping Lady is Mount Ragang (MTIT), already listed. Still dropped as bare list entries: Boboguiron Falls, Lake Pitian and the other PhilAtlas-only lakes and falls (Barao, Busay, Sifaran, Sapala, Tabuan, Garlayan, Mahayahay), and Luksumbang Beach (a list mention and Commons captions). Not BARMM: Tabiawan, Busay and Balagtasan Falls, Lampinigan Island (Isabela City), Timpuok Lake and Tambuang Falls (Sulu). Photos rejected: the edmaration.com photos of Sibutu (title banners and a watermark across each), the VisMin.ph photos of Binaan and Lapaken (the site refuses image downloads), and the Manila Bulletin photo of Puracay (no longer served)."
+ "notes": "131 places: the 21 from places.ts (summary, detail and before_you_go first copied from it; kind, sources, images, getting_there and best_time added) and 110 traced to sources since. Where a source corrected a guide line, the line was changed here and in places.ts together. Sulu is excluded throughout.\n\nSecurity: the UK FCDO advice (gov.uk, updated 15 July 2026) advises against all travel to western and central Mindanao and the Sulu archipelago, which covers all of BARMM. No entry carries it in before_you_go: the place pages leave security warnings out (user decision), and the area guides state the security picture area by area. The US State Department advisory page refused plain fetches (HTTP 403) and is not used.\n\nSettled since: the Cotabato Grand Mosque is the second-largest in the Philippines, after the rebuilt Marawi Grand Mosque (15,000 capacity against 20,000), and the guide now says so; Bud Bongao is given by its 317 m view deck (Wikipedia) rather than 314 m; the Simunul pillars are dated to the 17th century (National Museum), not to 1380. Still open: the guide puts Kawayan Torogan in Marantao; the 2018 PRECUP registry puts it in Pompongan-a-Marantao, a barangay of Marawi City, and the matter is unsettled. It dates Tamontaka Church to the 1870s; Wikipedia says 1872, moved to its present site in 1879, and rebuilt after the 1976 earthquake.\n\nMunicipality notes: Malamawi Island is in Isabela City (Region IX), as places.ts itself says. Basilan National Park is listed under Lamitan, but the park spans Isabela City, Lamitan, Tipo-Tipo and Sumisip. Fort Pikit is listed under Malidegao (SGA, created 2024).\n\nNo usable photo yet, so the entry has none: Lake Butig, Pantuwaraya Lake National Park, Maradugao River, José Abad Santos execution site, Hashim and Mimbantas burial site, Maluso River, Bual Spring, Mado Hot Spring National Park, Kumalarang River, Punta Matangal, Takumi Butai Memorial Shrine, Salikata National Park, Rungkunan National Park. Photos rejected in the October 2026 pass: a TV frame of Bubuludtua with news banners over it (a cleaner frame was used instead); a waterfall on the Upi trails whose caption does not name it; the Maranao Collectibles founder weaving at an event venue rather than the centre; rafting photos not shown to be on the Maradugao; and the Commons photos of José Abad Santos markers, which are all in San Fernando, Pampanga, not Malabang.\n\nPhotos rejected: the Tugaya craft photos on Commons were taken at a trade fair at SM Megamall, not in Tugaya, and have no author. Liguasan Marsh from Mt. Akir Akir is 600px wide and taken from Cotabato province. Mount Makaturing's only photo has a named person as its subject. Sitangkai from Tumindao Channel has a navy machine gun filling the foreground. The Sitangkai water-taxi photo has a boatload of passengers as its subject. The Amaya Beach Resort photo shows a resort house, not Kusiong beach. Kutawato Cave 1 and 2 are small and uncategorised, so it cannot be confirmed they show Kutawato. Sights of Marawi (01) shows a smoke plume, not the ruins its caption describes. Nangi Upi 1 shows only a concrete road. Satellite images were left out. The Fort Pikit photos are public domain on Commons (NHCP) but carry an NHCP copyright watermark in the image.\n\nPlaces dropped for want of a text source beyond a Commons caption or a bare list entry: Biraddali Falls in Languyan (a Commons photo exists), Bongao public market and the Chinese Pier, Pahut beach, Sangay Siapo off Simunul (one blog only; it says the island is privately owned and being quarried for sand), Masjid Bacolod in Bacolod-Kalawi (its photo is used on Lake Lanao instead), the Marawi School of Living Traditions, the Balabagan spring, Rungkunan National Park, Mount Makaturing as its own entry, and the falls PhilAtlas lists by name only (Busay, Kanapnapan, Sifaran, Sumpitan, Rainbow). Kilantan and Bual springs, Boboguiron Falls and Mango Grove in Maguindanao del Sur are named in one Manila Times piece only. The SGA has only Fort Pikit; no other site there could be sourced.\n\nSources: MindaNews, the Tourism Promotions Board World Expo pages and travel.state.gov returned 403 to plain fetches and were not used. Mount Minandar's entry therefore rests only on Wikipedia. The Manila Times feature on Maguindanao del Sur (August 2026) was read through its Newswav copy. Colours are approximate dominant tones from 250px thumbnails of the first 1-2 photos.\n\nDecember 2026 pass, falls, beaches, islands and outdoor places (27 added): the Development Plan for the Bangsamoro (BTC, BDA and JICA, April 2016), whose annex on tourist spots describes each one, now gives a text source for Sumpitan, Kanapnapan and Biraddali Falls, so they are added; so are Iga-Bai Falls, Barurao Springs, Mabul Beach, Kiga Falls, Lake Balut, Limpongo Hot Spring, Manuk Mangkaw Island and the Tai-Tai, Tangu and Marlboro beaches from the same annex. The rest come from travel and news writing: Binaan Falls and Lapaken White Beach (VisMin.ph), Puracay (Manila Bulletin, Philstar), Langgas and Tinuse islands (Tara Lets Anywhere), Tabawan (BARMM, Daily Tribune), Papa Bull (SunStar, MindaNews), Lake Uyaan (PhilAtlas and an MSU study), Selangan Island, Andulinang Island, and 4 Sibutu places from a 2016 town-by-town blog. Where the annex's location column does not line up with its rows (Tumingay Lake, Punta Beach, Gusong Reef, Tahing-Tahing Beach, Sukarno Beach, Block 35 Falls), the place is left out; its Kaban-Kaban pool is not tied to the Kaban-Kaban Cave of Sibutu for the same reason. The annex's Sleeping Lady is Mount Ragang (MTIT), already listed. Still dropped as bare list entries: Boboguiron Falls, Lake Pitian and the other PhilAtlas-only lakes and falls (Barao, Busay, Sifaran, Sapala, Tabuan, Garlayan, Mahayahay), and Luksumbang Beach (a list mention and Commons captions). Not BARMM: Tabiawan, Busay and Balagtasan Falls, Lampinigan Island (Isabela City), Timpuok Lake and Tambuang Falls (Sulu). Photos rejected: the edmaration.com photos of Sibutu (title banners and a watermark across each), the VisMin.ph photos of Binaan and Lapaken (the site refuses image downloads), and the Manila Bulletin photo of Puracay (no longer served). 25 December 2026: 18 places added, 13 of them already on the map and 5 new (Masjid a Tatong, the mosque of Sheikh Abas Hamza, the Kota Marawi markers, Sampinit Complex, Butig Nature’s View). Kept on the map only: St. Mary’s Cathedral in Marawi (due for demolition, present state unconfirmed), Nalapaan, Batu-Batu (its barter market is already listed), the Buluan capitol, Jamiatu Muslim Mindanao, Dansalan College, Quirino Bridge. Left out for want of a second source: Dulayap Falls, Boboguiron Falls, Mango Grove @ the South, Ramba Park, As-Salam Mosque, Simalak Island, Ambal River."
 }

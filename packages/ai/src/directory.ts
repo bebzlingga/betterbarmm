@@ -245,7 +245,7 @@ const AREA: Record<string, string> = {
 	'special-geographic-area': 'Special Geographic Area',
 }
 
-/** The 131 places of the www catalogue, with how to get there and when. */
+/** The 149 places of the www catalogue, with how to get there and when. */
 export function catalogue(): Entry[] {
 	return (placesFile as { items: Place[] }).items.map((p) => ({
 		space: 'travel',
