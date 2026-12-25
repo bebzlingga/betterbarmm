@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
-import { budgetFor, percent, pesoTight } from '@betterbarmm/budget-data'
+import { LATEST_YEAR, budgetFor, percent } from '@betterbarmm/budget-data'
 import { Masthead } from '../_components/budget-parts'
 import { OfficeList } from '../_components/office-list'
-import { FigureCards, SectionTitle, WholeActBar } from '../_components/page-figures'
+import { SectionTitle } from '../_components/page-figures'
+import { officeTrend, regionTrend } from '../_components/budget-trend'
+import { GREY, TONES, YearHero, type HeroPart } from '../_components/year-hero'
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ fy?: string }> }): Promise<Metadata> {
 	const { budget, offices } = budgetFor((await searchParams).fy)
@@ -28,43 +30,37 @@ export default async function OfficesPage({ searchParams }: { searchParams: Prom
 		if (running >= budget.total / 2) break
 	}
 
+	// The year's 4 largest, each followed by name through every Act; the rest of each Act is one grey.
+	const leads = offices.slice(0, 4)
+	const parts: HeroPart[] = [
+		...leads.map((o, i) => ({ key: o.slug, label: o.name.replace(/^Ministry of (the )?/, ''), tone: TONES[i]!, href: `/offices/${o.slug}` })),
+		{ key: 'other', label: 'Everything else', tone: GREY },
+	]
+	const years = regionTrend.map(([year, total]) => {
+		const amounts: Record<string, number> = Object.fromEntries(leads.map((o) => [o.slug, year === budget.fiscalYear ? o.totals.total : (officeTrend(o.slug)?.find(([y]) => y === year)?.[1] ?? 0)]))
+		return { year, amounts: { ...amounts, other: total - Object.values(amounts).reduce((a, b) => a + b, 0) } }
+	})
+
 	return (
 		<>
-			{/* The sources page's header, which is the estate's pattern for an index:
-			    a kicker, a claim in two tones, and the figures under it as a row of
-			    counted stats. It was a paragraph of prose carrying six figures inside
-			    it — the same facts, but read as reading rather than as a dashboard,
-			    and none of them findable without finishing the sentence. */}
 			<Masthead
 				kicker={`Fiscal year ${budget.fiscalYear}`}
 				title='Offices'
-				lead={`Every ministry, office, commission and special purpose fund the Act gives money to, largest first. ${toHalf} of them hold half the whole budget.`}
+				lead={`Every ministry, office, commission and special purpose fund the Act gives money to, largest first.`}
 			>
-				<WholeActBar
-					title='The whole Act, an office at a time'
-					total={budget.total}
-					parts={offices.map((office) => ({ name: office.name, amount: office.totals.total }))}
-					fmt={pesoTight}
-					pct={(share) => percent(share * 100, 1)}
-				/>
-
-				<FigureCards
-					band
-					items={[
-						{ label: 'In the Act', value: String(offices.length), note: 'Ministries, offices, commissions and funds' },
-						{ label: 'Hold half', value: String(toHalf), note: `The largest ${toHalf}: ${percent((running / budget.total) * 100, 1)} of the Act` },
-						{ label: 'Largest', value: pesoTight(offices[0]!.totals.total), note: offices[0]!.name },
-					]}
-				/>
+				<YearHero path='/offices' fy={budget.fiscalYear} standard={LATEST_YEAR} label={`The region’s Act by office, FY ${budget.fiscalYear}`} parts={parts} years={years}>
+					<p>
+						{offices.length} ministries, offices, commissions and funds are in this Act, and the largest {toHalf} hold {percent((running / budget.total) * 100, 0)} of it. The columns follow the
+						4 largest of FY {budget.fiscalYear} through every other year.
+					</p>
+				</YearHero>
 			</Masthead>
 
-			{/* The estate's section rhythm opens a block of reading. What opens here
-			    is a control, and at 9rem of air the search field a reader came for
-			    sits below the fold on a laptop. Held off the masthead, not spaced
-			    away from it. */}
-			<section className='bb-container section-band'>
-				<SectionTitle title='Every office, by what it holds' lead='How each splits its money between people, running costs and capital outlay.' className='mb-8' />
-				<OfficeList offices={offices} />
+			<section className='tv-wash'>
+				<div className='bb-container section-band'>
+					<SectionTitle title='Every office, by what it holds' lead='How each splits its money between people, running costs and capital outlay.' className='mb-8' />
+					<OfficeList offices={offices} />
+				</div>
 			</section>
 		</>
 	)

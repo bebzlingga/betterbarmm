@@ -1,16 +1,17 @@
 import { ArrowUpRightIcon } from '@phosphor-icons/react/ssr'
 import type { Metadata } from 'next'
 import { Rise } from '@betterbarmm/editorial'
-import { SectionHead } from '../../_components/section-head'
-import { budgetFor, percent } from '@betterbarmm/budget-data'
+import { SectionTitle } from '../../_components/page-figures'
+import { TONES, YearHero } from '../../_components/year-hero'
+import { LATEST_YEAR, budgetFor, percent, peso } from '@betterbarmm/budget-data'
 import { YearLink } from '../../_components/year-link'
 import { notFound } from 'next/navigation'
-import { Masthead, StatRow } from '../../_components/budget-parts'
+import { Masthead } from '../../_components/budget-parts'
 import { ProvisionList } from '../../_components/provision-list'
 import { SectorIcon } from '../../_components/sector-icon'
 import { Money } from '../../_components/money'
 import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from '../../_components/table'
-import { BudgetTrend, sectorTrend } from '../../_components/budget-trend'
+import { sectorTrend } from '../../_components/budget-trend'
 
 /* No `generateStaticParams`. These pages read `?fy=`, so what they render
    depends on the query string and there is no one page to prerender — an
@@ -50,7 +51,7 @@ export default async function SectorPage({
 	/* A sub-program under a row of this sector is already inside that row, so
 	   its money is counted once, through the parent. */
 	const once = new Set(counted.map((program) => program.id))
-	const trend = sectorTrend(sector.slug)
+	const years = (sectorTrend(sector.slug) ?? [[budget.fiscalYear, sector.total]]).map(([year, all]) => ({ year, amounts: { all } }))
 
 	// Which offices spend on this, largest first. The point of the page: a
 	// sector is almost never one ministry's business.
@@ -89,46 +90,27 @@ export default async function SectorPage({
 					</>
 				}
 			>
-				<StatRow
-					stats={[
-						...(sector.total > 0
-							? [{ value: sector.total, label: 'In program rows', money: true }]
-							: []),
-						{ value: programs.length, label: 'Programs' },
-						{ value: provisions.length, label: 'Rules in the Act' },
-						{ value: byOffice.length, label: 'Offices involved' },
-					].slice(0, 4)}
-				/>
+				<YearHero
+					path={`/sectors/${sector.slug}`}
+					fy={budget.fiscalYear}
+					standard={LATEST_YEAR}
+					label={`In lines about ${sector.name}, FY ${budget.fiscalYear}`}
+					parts={[{ key: 'all', label: sector.name, tone: TONES[0]! }]}
+					years={years}
+				>
+					<p>
+						{peso(sector.total)} exactly, {percent((sector.total / budget.total) * 100, 1)} of the Act: {programs.length} {programs.length === 1 ? 'program' : 'programs'} in{' '}
+						{byOffice.length} {byOffice.length === 1 ? 'office' : 'offices'}, and {provisions.length} {provisions.length === 1 ? 'rule' : 'rules'} in the Act. A line can be about more than one
+						sector, so sectors are never added together.
+					</p>
+				</YearHero>
 			</Masthead>
-
-			{/* ---- Year on year ---- */}
-			{trend && trend.length > 1 ? (
-				<section className='bb-container section-band'>
-					<SectionHead
-						index='01'
-						eyebrow='Year on year'
-						size='sm'
-						title={`${trend.length} Acts,`}
-						titleMuted='one line.'
-						lead={`What each General Appropriations Act put under this sector, FY ${trend[0]![0]} to FY ${trend[trend.length - 1]![0]}. Sectors overlap, so these are never added across sectors.`}
-					/>
-					<div className='mt-8'>
-						<BudgetTrend series={trend} label='What each Act put under this sector' active={budget.fiscalYear} />
-					</div>
-				</section>
-			) : null}
 
 			{/* ---- Who spends it ---- */}
 			{byOffice.length > 0 ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						index='02'
-						eyebrow='Who spends it'
-						size='sm'
-						title={
-							byOffice.length === 1 ? 'One office' : `${byOffice.length} offices`
-						}
-						titleMuted='spend on this.'
+					<SectionTitle
+						title={byOffice.length === 1 ? 'One office spends on this' : `${byOffice.length} offices spend on this`}
 						lead='The Act files money by office, so a sector is scattered through it. This is the scatter, gathered.'
 					/>
 
@@ -173,13 +155,9 @@ export default async function SectorPage({
 
 			{/* ---- The programs ---- */}
 			{programs.length > 0 ? (
-				<section className='bb-container border-t border-[var(--rule)] section-band-bottom'>
-					<SectionHead
-						index='03'
-						eyebrow='The lines themselves'
-						size='sm'
-						title={`${programs.length} ${programs.length === 1 ? 'program' : 'programs'},`}
-						titleMuted='largest first.'
+				<section className='bb-container section-band'>
+					<SectionTitle
+						title={`${programs.length} ${programs.length === 1 ? 'program' : 'programs'}, largest first`}
 						lead={`Each is a row the Act prints against an office, tagged to this sector. Amounts are exactly as printed — ${percent(
 							(sector.total / budget.total) * 100,
 						)} of the region's total sits in these rows, a sub-program counted once, inside the program it is printed under. A line counted here may be counted under another sector too.`}
@@ -250,12 +228,8 @@ export default async function SectorPage({
 				   floating in the page rather than as a band across it. */
 				<section className='tv-wash'>
 					<div className='bb-container section-band'>
-						<SectionHead
-							index='04'
-							eyebrow='What the Act requires'
-							size='sm'
-							title={`${provisions.length} ${provisions.length === 1 ? 'rule' : 'rules'}`}
-							titleMuted='attached to this money.'
+						<SectionTitle
+							title={`${provisions.length} ${provisions.length === 1 ? 'rule' : 'rules'} attached to this money`}
 							lead='A special provision is the condition Parliament put on an appropriation — who it must reach, what it may not be spent on, what has to be reported and to whom. These are the ones about this sector, quoted in full.'
 						/>
 

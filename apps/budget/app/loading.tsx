@@ -5,11 +5,10 @@ import { usePathname } from 'next/navigation'
 
 /* What a page shows while it streams in, in its own shape (user decision: the travel look, as the registry's): the
    crimson header under the clear bars, its lines in white, then what sits under it at the same spacing the page uses
-   (`--bt-under`). The front page: the year chart on a card, the four figures, then a table. An office or a sector:
-   the way back, three figure cards (the peso figure wide), then its line chart. The lists (offices, sectors, programs,
-   projects, revenue): a chart, the filter pills and the table as a rounded card. The questions: the header centred with
+   (`--bt-under`). The front page, the lists and a single office or sector: the
+   opening block every one of them shares, then a table as a rounded card. The questions: the header centred with
    its search, then its groups. The guides (the process, the sources): panels. */
-const LIST = /^\/(offices|sectors|programs|projects|revenue)$/
+const LIST = /^\/(offices|sectors|programs|projects|revenue|gaa|nta)$/
 
 /** A table as the workspace draws it (`.bt-table`): a rounded card, its head on a warm tint, soft rules between rows. */
 function TableSkeleton({ rows = 7 }: { rows?: number }) {
@@ -20,7 +19,7 @@ function TableSkeleton({ rows = 7 }: { rows?: number }) {
 				<SkeletonLine className='text-[0.6875rem]' width='5rem' />
 			</div>
 			{Array.from({ length: rows }, (_, i) => (
-				<div key={i} className='flex items-center justify-between gap-6 border-b border-[var(--rule-soft)] px-6 py-4 last:border-b-0'>
+				<div key={i} className='flex items-center justify-between gap-6 border-b border-[var(--rule-soft)] px-6 py-5 last:border-b-0'>
 					<div className='min-w-0 flex-1'>
 						<SkeletonLine className='text-[1.0625rem]' width='min(22rem, 70%)' />
 						<SkeletonLine className='mt-1 text-[0.8125rem]' width='min(30rem, 85%)' />
@@ -32,12 +31,33 @@ function TableSkeleton({ rows = 7 }: { rows?: number }) {
 	)
 }
 
-function Cards({ n, wideFirst = false }: { n: number; wideFirst?: boolean }) {
+/** The opening block (year-hero.tsx): the label and the total, the year select, a column a year, the row of parts. */
+function HeroSkeleton() {
 	return (
-		<div className='grid grid-cols-2 gap-3 lg:flex'>
-			{Array.from({ length: n }, (_, i) => (
-				<Skeleton key={i} className={`h-28 rounded-[var(--dv-r)] lg:min-w-[12rem] lg:flex-1 ${wideFirst && i === 0 ? 'col-span-2 lg:flex-[2]' : ''}`} />
-			))}
+		<div>
+			<div className='flex flex-col gap-7 sm:flex-row sm:items-start sm:justify-between'>
+				<div>
+					<SkeletonLine className='text-[0.9375rem]' width='16rem' />
+					<SkeletonLine className='mt-4 text-[clamp(2.5rem,5.5vw,4.25rem)] leading-[0.9]' width='min(24rem, 80vw)' />
+				</div>
+				<Skeleton className='h-12 w-full rounded-full sm:mt-6 sm:w-[13.5rem]' />
+			</div>
+			<div className='mt-14 flex h-[18rem] items-end border-b border-[var(--rule)]'>
+				{[58, 66, 70, 75, 86, 83, 100].map((h, i) => (
+					<div key={i} className='flex h-full flex-1 items-end justify-center px-1 sm:px-4'>
+						<Skeleton className='w-full max-w-[6.5rem] rounded-t-lg' style={{ height: `${h * 0.84}%` }} />
+					</div>
+				))}
+			</div>
+			<div className='mt-20 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4 lg:gap-x-8'>
+				{Array.from({ length: 4 }, (_, i) => (
+					<div key={i} className='border-t-[3px] border-[var(--rule)] pt-4'>
+						<SkeletonLine className='text-[0.875rem]' width='70%' />
+						<SkeletonLine className='mt-3 text-[1.5rem]' width='85%' />
+						<SkeletonLine className='mt-2 text-[0.8125rem]' width='50%' />
+					</div>
+				))}
+			</div>
 		</div>
 	)
 }
@@ -69,39 +89,17 @@ export default function Loading() {
 				</div>
 			</header>
 
-			<div className='bb-container grid gap-[var(--bt-under)] pb-24 pt-[var(--bt-under)]'>
+			<div className='bb-container grid gap-[var(--bt-under)] pb-[var(--bt-under)] pt-[var(--bt-under)]'>
 				{faq ? (
 					<div className='mx-auto grid w-full max-w-[64rem] gap-8'>
 						{Array.from({ length: 3 }, (_, i) => (
 							<Skeleton key={i} className='h-64 w-full rounded-[var(--dv-r)]' />
 						))}
 					</div>
-				) : home ? (
+				) : home || record || list ? (
 					<>
-						<Skeleton className='h-72 w-full rounded-[var(--dv-r)]' />
-						<Cards n={4} />
-						<TableSkeleton rows={4} />
-					</>
-				) : record ? (
-					<>
-						<Cards n={3} wideFirst />
-						<div>
-							<SkeletonLine className='text-[0.6875rem]' width='7rem' />
-							<SkeletonLine className='dv-title mt-2' width='min(18rem, 60%)' />
-							<Skeleton className='mt-8 h-72 w-full rounded-[var(--dv-r)]' />
-						</div>
-					</>
-				) : list ? (
-					<>
-						<Skeleton className='h-64 w-full rounded-[var(--dv-r)]' />
-						<div>
-							<div className='mb-8 flex flex-wrap gap-3'>
-								<Skeleton className='h-12 min-w-0 flex-1 rounded-full' />
-								<Skeleton className='h-12 w-28 rounded-full' />
-								<Skeleton className='h-12 w-36 rounded-full' />
-							</div>
-							<TableSkeleton />
-						</div>
+						<HeroSkeleton />
+						<TableSkeleton />
 					</>
 				) : (
 					<div className='grid gap-5 md:grid-cols-2'>

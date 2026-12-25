@@ -30,6 +30,7 @@ import {
 	provisions,
 	sectors,
 } from '@betterbarmm/budget-data'
+import { LATEST_ENACTED, areaTotal, armmYears, barmmBySector, countryBySector, nationalAreas, nationalSectors, nationalYears, total as sumOf } from '@betterbarmm/budget-data/national'
 import { areaHref, lguIndex, lguProvinces } from '@betterbarmm/lgu-data'
 import { awards, finances, funds, incomeClass, latestYear, procurement, row, sglg } from '@betterbarmm/lgu-data/fiscal'
 import { auditsFor } from '@betterbarmm/lgu-data/coa'
@@ -500,6 +501,41 @@ function seal(): Entry[] {
 			href: `${href}/mfbm`, text: 'bangsamoro treasury office collections revenue block grant regional taxes contractor tax fees collected income',
 		})
 	return out
+}
+
+/** What the national budget gives national offices for work in the region: a row a year, a row a sector, a row a province, and the ARMM before 2020. */
+function national(): Entry[] {
+	const href = `${SITE.budget}/gaa`
+	const across = (at: (year: number) => number) => nationalYears.filter((y) => at(y)).map((y) => `FY ${y} ${peso(at(y))}`).join(', ')
+	const floor = 'Not in it: the block grant, tax share and development fund (see Revenue) and the local governments’ National Tax Allotment (budget.betterbarmm.com/nta). Only lines that name a place here, or an office here, are counted, so this is a minimum. Appropriations, not spending.'
+	const row = (title: string, note: string, text: string): Entry => ({ space: 'budget', kind: 'National budget', title, note, href, text: `national budget gaa general appropriations act manila ${text}`.toLowerCase() })
+	return [
+		...nationalYears.map((y) => {
+			const here = barmmBySector[y]!
+			return row(
+				`What the national budget gives national offices and projects in BARMM, FY ${y}`,
+				`Of the national budget of ${peso(sumOf(countryBySector[y]!))} for FY ${y}, at least ${peso(sumOf(here))} is for the work of national offices, hospitals, universities and projects in the Bangsamoro: ${nationalSectors.filter((s) => here[s.slug]).sort((a, b) => here[b.slug]! - here[a.slug]!).slice(0, 5).map((s) => `${s.name} ${peso(here[s.slug]!)}`).join(', ')}. ${y > LATEST_ENACTED ? 'Congress ratified it on 23 December 2026; it was not yet signed when read. ' : ''}${floor}`,
+				`fy ${y} ${y} whole country total`,
+			)
+		}),
+		...nationalSectors
+			.filter((s) => nationalYears.some((y) => barmmBySector[y]![s.slug]))
+			.map((s) => row(
+				`National government money in BARMM by year: ${s.name}`,
+				`${across((y) => barmmBySector[y]![s.slug] ?? 0)}. The whole country's in FY ${LATEST_ENACTED}: ${peso(countryBySector[LATEST_ENACTED]![s.slug] ?? 0)}. This is the national budget's own money, apart from what the region's budget sets aside. ${floor}`,
+				`${s.name} sector per year`,
+			)),
+		...nationalAreas.map((a) => row(
+			`National government money by year: ${a.name}`,
+			`${across((y) => areaTotal(a.slug, y))}. ${a.inBarmm ? '' : 'Not part of BARMM, so not in its totals. '}${floor}`,
+			`${a.name} province per year national projects`,
+		)),
+		row(
+			'The ARMM regional government’s budget, 2009 to 2019',
+			`What the national budget gave the Autonomous Region in Muslim Mindanao before BARMM: ${Object.entries(armmYears).map(([y, a]) => `FY ${y} ${peso(a.total)}`).join(', ')}.`,
+			'armm autonomous region in muslim mindanao before barmm old budget',
+		),
+	]
 }
 
 function budgetYears(): Entry[] {
@@ -1130,6 +1166,7 @@ const ASKED_FOR: Record<string, string> = {
 	'Proposed resolution': 'resolution measure proposed',
 	Sector: 'budget spend spending total how much sector subject area allocation funds',
 	Office: 'budget appropriation appropriations office agency ministry spending funds fund allocation',
+	'National budget': 'national budget gaa manila congress dbm national government spending allocation how much years sector province',
 	Rule: 'rule condition requirement provision allowed permitted must shall restriction report released conditions',
 	Program: 'budget appropriation appropriations program program spending funds fund allocation',
 	Project: 'project projects built building build construction road roads bridge infrastructure budget appropriation funds',
@@ -1355,6 +1392,7 @@ export function corpus(): Entry[] {
 			...budgetYears(),
 			...officeYears(),
 			...seal(),
+			...national(),
 			...budget(),
 			...election(),
 			...sittings(),
@@ -1480,6 +1518,8 @@ export function search(query: string, space?: Space, limit = 8): Entry[] {
 	const counting = COUNTING.test(asked)
 	const subject = SUBJECT.test(asked)
 	const who = WHO.test(asked)
+	// Asked of the national budget by name; "the budget for education" alone means the region's own.
+	const nation = /\bnational (?:budget|government|money|funds?)\b|\bgaa\b|\barmm\b/.test(asked)
 	const terms = [
 		...new Set(
 			(query.toLowerCase().match(WORD) ?? [])
@@ -1536,7 +1576,7 @@ export function search(query: string, space?: Space, limit = 8): Entry[] {
 		   history, its officials or its NTA, which all carry the name too. */
 		const exact = title === asked.trim().replace(/[?.!]+$/, '')
 		if (score > 0)
-			scored.push({ entry, score: score + (whole ? 3 : 0) + (lifted ? 4 : 0) + (seated ? 4 : 0) + (region ? 6 : 0) + (exact ? 2 : 0) })
+			scored.push({ entry, score: score + (whole ? 3 : 0) + (lifted ? 4 : 0) + (seated ? 4 : 0) + (region ? 6 : 0) + (exact ? 2 : 0) + (nation && whole && entry.kind === 'National budget' ? 10 : 0) })
 	}
 
 	return scored

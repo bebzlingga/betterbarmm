@@ -3,12 +3,13 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { byColumns } from '@betterbarmm/editorial'
 import { budgetFor, percent, peso, pesoShort } from '@betterbarmm/budget-data'
-import { Masthead, StatRow } from '../../_components/budget-parts'
-import { SectionHead } from '../../_components/section-head'
+import { Masthead } from '../../_components/budget-parts'
+import { SectionTitle } from '../../_components/page-figures'
+import { GREY, HeroHead, PartsRow, TONES } from '../../_components/year-hero'
 import { Money } from '../../_components/money'
 import { HEAD_ROW, ROW, TABLE, TD, TD_NUM, TH, TH_NUM } from '../../_components/table'
 import { Bars, Carried, Flow, Legend, Pace } from '../charts'
-import { asOfDate, carried, CHECKLIST, ITEM_TITLES, paceByYear, readSlugs, sealFor, sectionState, type Doc, type Seal, type Section } from '../seal'
+import { asOfDate, carried, CHECKLIST, hasPage, ITEM_TITLES, paceByYear, readSlugs, sealFor, sealOffices, sealSlug, sectionState, type Doc, type Seal, type Section } from '../seal'
 
 export const dynamicParams = false
 export const generateStaticParams = () => readSlugs.map((office) => ({ office }))
@@ -211,8 +212,8 @@ function Checklist({ seal }: { seal: Seal }) {
 				const away = live ? 0 : elsewhereFor(seal, no)
 				return (
 					<li key={no}>
-						<a href={live ? `#items-${no}` : away ? '#items-E' : undefined} className={`flex h-full gap-4 rounded-[var(--dv-r)] border p-4 ${live ? 'border-[var(--rule)] bg-[var(--paper)] transition hover:border-[var(--accent)]' : 'border-dashed border-[color-mix(in_srgb,var(--accent)_25%,transparent)]'}`}>
-							<span className='w-8 shrink-0 font-mono text-[0.75rem] font-semibold text-[var(--accent)]'>{no}</span>
+						<a href={live ? `#items-${no}` : away ? '#items-E' : undefined} className={`flex h-full items-baseline gap-2 rounded-[var(--dv-r)] border p-4 ${live ? 'border-[var(--rule)] bg-[var(--paper)] transition hover:border-[var(--accent)]' : 'border-dashed border-[color-mix(in_srgb,var(--accent)_25%,transparent)]'}`}>
+							<span className='w-5 shrink-0 font-mono text-[0.75rem] font-semibold text-[var(--accent)]'>{no}</span>
 							<span className='min-w-0'>
 								<span className='block text-[0.9375rem] font-semibold leading-snug text-[var(--ink)]'>{s?.title ?? ITEM_TITLES[no]}</span>
 								<span className={`mt-1.5 flex items-center gap-1.5 text-[0.78125rem] ${state.tone}`}>
@@ -225,8 +226,6 @@ function Checklist({ seal }: { seal: Seal }) {
 										{away} {no === 'I' ? (away === 1 ? 'page is' : 'pages are') : away === 1 ? 'report is' : 'reports are'} elsewhere on its site
 									</span>
 								) : null}
-								<span className='hidden'>
-								</span>
 							</span>
 						</a>
 					</li>
@@ -255,10 +254,8 @@ function Figures({ seal }: { seal: Seal }) {
 		<>
 			{/* ---- This year so far ---- */}
 			<section className='bb-container section-band'>
-				<SectionHead
-					eyebrow={`FY ${now.fy}, to ${asOfDate(now.asOf)}`}
-					title={`${percent(share(now, 'disbursements'), 0)} paid out,`}
-					titleMuted={['one quarter in.', 'half the year in.', 'three quarters in.', 'the year closed.'][Number(now.asOf.slice(5, 7)) / 3 - 1]}
+				<SectionTitle
+					title={`${percent(share(now, 'disbursements'), 0)} paid out, ${['one quarter in', 'half the year in', 'three quarters in', 'the year closed'][Number(now.asOf.slice(5, 7)) / 3 - 1]}`}
 					lead={`Money moves through four steps: the Act appropriates it, the budget office releases it, the office commits it, and then it is paid. Of the ${peso(now.appropriations)} for FY ${now.fy}, this is where it stood at the end of the latest report.`}
 				/>
 				<div className='mt-10'>
@@ -281,10 +278,8 @@ function Figures({ seal }: { seal: Seal }) {
 			{/* ---- Year against year ---- */}
 			<section className='tv-wash'>
 				<div className='bb-container section-band'>
-					<SectionHead
-						eyebrow='Quarter by quarter'
-						title='The same quarter,'
-						titleMuted='year against year.'
+					<SectionTitle
+						title='The same quarter, year against year'
 						lead={
 							lastYear
 								? `By ${asOfDate(now.asOf).replace(/ \d{4}$/, '')} this year the office had committed ${percent(share(now, 'obligations'), 0)} of its money and paid ${percent(share(now, 'disbursements'), 0)}. A year earlier, at the same point, it was ${percent(share(lastYear, 'obligations'), 0)} and ${percent(share(lastYear, 'disbursements'), 0)}.`
@@ -310,10 +305,8 @@ function Figures({ seal }: { seal: Seal }) {
 			{/* ---- Carried over ---- */}
 			{carry.length ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						eyebrow='Continuing appropriations'
-						title='What a year leaves,'
-						titleMuted='the next one spends.'
+					<SectionTitle
+						title='What a year leaves, the next one spends'
 						lead='Money a year committed to nothing by 31 December is not lost: it carries into the next year as a continuing appropriation, and the office reports on it separately. Each row is one year’s leftover, at the latest report on it.'
 					/>
 					<div className='mt-8'>
@@ -328,10 +321,8 @@ function Figures({ seal }: { seal: Seal }) {
 			{/* ---- What the money went on ---- */}
 			{spent ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						eyebrow={`What ${spent.year}’s money bought`}
-						title={`${pesoShort(spentTotal)} spent,`}
-						titleMuted='by what it bought.'
+					<SectionTitle
+						title={`${pesoShort(spentTotal)} spent, by what it bought`}
 						lead={`From the office’s year-end trial balance for ${spent.year}: every expense account, added up into kinds a reader would name. It received ${peso(spent.subsidy)} from the regional government that year.`}
 					/>
 					<div className='mt-10'>
@@ -380,13 +371,11 @@ function Figures({ seal }: { seal: Seal }) {
 			{t && (t.collections || t.transfers) ? (
 				<section className='tv-wash'>
 					<div className='bb-container section-band'>
-						<SectionHead
-							eyebrow='The Bangsamoro Treasury Office'
-							title='What came in,'
-							titleMuted='and where it went.'
+						<SectionTitle
+							title='What came in, and where it went'
 							lead={`The Treasury, under the ministry, keeps the region’s accounts. Its quarterly summaries are the only place the region’s own collections are published. ${t.missing.length} of its ${treasuryLinks} report links on the page lead nowhere; these are the ${treasuryLinks - t.missing.length} that open.`}
 						/>
-						<div className='mt-10 grid gap-14'>
+						<div className='mt-10 grid grid-cols-1 gap-14'>
 							{t.collections ? (
 								<div>
 									<h3 className='text-[1.0625rem] font-bold tracking-[-0.02em] text-[var(--ink)]'>
@@ -446,8 +435,11 @@ function Figures({ seal }: { seal: Seal }) {
 }
 
 export default async function SealPage({ params }: { params: Promise<{ office: string }> }) {
-	const seal = sealFor((await params).office)
+	const slug = (await params).office
+	const seal = sealFor(slug)
 	if (!seal) notFound()
+	// Interior and Settler Communities have documents on their sites but no working seal page.
+	const ownPage = sealOffices.some((o) => sealSlug(o) === slug && hasPage(o))
 
 	const docs = seal.sections.flatMap((s) => s.documents)
 	const dead = docs.filter((d) => d.dead).length
@@ -472,48 +464,48 @@ export default async function SealPage({ params }: { params: Promise<{ office: s
 				title={seal.office.name}
 				lead={
 					<p>
-						{seal.office.acronym === 'MFBM' ? 'The ministry that prepares the region’s budget and keeps its treasury. ' : ''}Its{' '}
-						{page ? (
-							<a href={page} target='_blank' rel='noreferrer' className='underline decoration-white/40 underline-offset-4 hover:decoration-white'>
-								Transparency Seal page
-							</a>
+						{seal.office.acronym === 'MFBM' ? 'The ministry that prepares the region’s budget and keeps its treasury. ' : ''}
+						{ownPage ? (
+							<>
+								Its{' '}
+								{page ? (
+									<a href={page} target='_blank' rel='noreferrer' className='underline decoration-white/40 underline-offset-4 hover:decoration-white'>
+										Transparency Seal page
+									</a>
+								) : (
+									'Transparency Seal page'
+								)}{' '}
+								links {docs.length - elsewhere} {docs.length - elsewhere === 1 ? 'document' : 'documents'}
+								{elsewhere ? `, and ${elsewhere} more sit elsewhere on its website` : ''}. {posted} of the 12 items have something posted
+								{pending ? `, ${pending} say “To be updated”` : ''}
+								{absent ? `, ${absent} are not on its page at all` : ''}.{now ? ` Its latest financial report runs to ${asOfDate(now.asOf)}.` : ''}
+							</>
 						) : (
-							'Transparency Seal page'
-						)}{' '}
-						links {docs.length - elsewhere} {docs.length - elsewhere === 1 ? 'document' : 'documents'}
-						{elsewhere ? `, and ${elsewhere} more sit elsewhere on its website` : ''}. {posted} of the 12 items have something posted
-						{pending ? `, ${pending} say “To be updated”` : ''}
-						{absent ? `, ${absent} are not on its page at all` : ''}.{now ? ` Its latest financial report runs to ${asOfDate(now.asOf)}.` : ''} Read on{' '}
+							`It has no working Transparency Seal page. The ${elsewhere} documents listed here sit elsewhere on its website.`
+						)} Read on{' '}
 						{asOfDate(seal.checked)}.
 					</p>
 				}
 			>
-				<StatRow
-					even
-					stats={
-						now
-							? [
-									{ value: now.disbursements, label: `Paid out of FY ${now.fy}’s budget by ${asOfDate(now.asOf)}`, money: true, grow: 1.1 },
-									{ value: share(now), label: `Of the ${pesoShort(now.appropriations)} it was given`, decimals: 1, suffix: '%' },
-									{ value: docs.length - dead, label: `Documents that open (${dead} links lead nowhere)` },
-									{ value: posted, label: 'Seal items posted', suffix: ' of 12', grow: 0.7 },
-								]
-							: [
-									{ value: docs.length - dead, label: 'Documents that open' },
-									{ value: posted, label: 'Seal items posted', suffix: ' of 12' },
-									{ value: dead, label: dead === 1 ? 'Link that leads nowhere' : 'Links that lead nowhere' },
-									{ value: login, label: login === 1 ? 'File that asks for a sign-in' : 'Files that ask for a sign-in' },
-								]
-					}
+				{now ? (
+					<HeroHead label={`Paid out of FY ${now.fy}’s budget by ${asOfDate(now.asOf)}`} value={pesoShort(now.disbursements)} title={peso(now.disbursements)} note={`${percent(share(now), 1)} of the ${pesoShort(now.appropriations)} it was given`} />
+				) : (
+					<HeroHead label='Documents that open' value={String(docs.length - dead)} note={`of the ${docs.length} it links`} />
+				)}
+				<PartsRow
+					items={[
+						...(now ? [{ key: 'open', label: 'Documents that open', tone: TONES[0]!, value: String(docs.length - dead), note: `Of the ${docs.length} it links` }] : []),
+						{ key: 'posted', label: 'Seal items posted', tone: TONES[1]!, value: `${posted} of 12`, note: pending ? `${pending} more say “To be updated”` : 'Of what the circular asks for' },
+						{ key: 'dead', label: 'Links that lead nowhere', tone: TONES[2]!, value: String(dead), note: 'Listed, but nothing opens' },
+						{ key: 'login', label: 'Files that ask for a sign-in', tone: GREY, value: String(login), note: 'They open only with an account' },
+					]}
 				/>
 			</Masthead>
 
 			{/* ---- The checklist ---- */}
 			<section className='bb-container section-band'>
-				<SectionHead
-					eyebrow='What is posted'
-					title={`${posted} of 12 items,`}
-					titleMuted={posted === 12 ? 'every one.' : 'the rest to come.'}
+				<SectionTitle
+					title={posted === 12 ? 'All 12 items posted' : `${posted} of 12 items posted`}
 					lead='The twelve items the Transparency Seal asks for. An item with documents opens their list below; the rest say what the office’s page shows for it, if it shows the item at all.'
 				/>
 				<div className='mt-8'>
@@ -525,10 +517,8 @@ export default async function SealPage({ params }: { params: Promise<{ office: s
 
 			{/* ---- Every document ---- */}
 			<section className='bb-container section-band'>
-				<SectionHead
-					eyebrow='Every document'
-					title={`${docs.length} ${docs.length === 1 ? 'link,' : 'links,'}`}
-					titleMuted='by what they are.'
+				<SectionTitle
+					title={`${docs.length} ${docs.length === 1 ? 'link,' : 'links,'} by what they are`}
 					lead='Each date or name opens the office’s own file. A struck-through one is a link on its page that leads nowhere, a lock marks a file that asks for a sign-in, and ×2 or more marks one file the page links under several names.'
 				/>
 				<div className='mt-10 grid gap-12'>

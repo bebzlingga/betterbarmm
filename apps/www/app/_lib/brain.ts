@@ -67,6 +67,7 @@ export function brain() {
 	const first =
 		read<{ bills: unknown[] }>('bills/bangsamoro_registry/bills/first_parliament_index.json').bills.length +
 		read<{ measures: unknown[] }>('bills/bangsamoro_registry/resolutions/proposed_first_parliament_index.json').measures.length
+	const national = read<{ generatedAt: string; lines: unknown[] }>('budget/national-budget.json')
 	const code = read<{ sections: unknown[] }>('bills/blgc.json').sections.length + read<{ articles: unknown[] }>('bills/blgc-irr.json').articles.length
 	const journals = read<{ journals: unknown[] }>('bills/bangsamoro_registry/journal/sessions.json').journals.length
 	const calendar = read<{ sittings: unknown[] }>('bills/session-calendar.json').sittings.length
@@ -139,6 +140,7 @@ export function brain() {
 		{ id: 'd-sittings', label: 'Sittings & attendance', kind: 'dataset', count: journals + calendar, unit: 'sittings', note: `${journals} published plenary journals, with who was absent or on leave at each roll call, and the First Parliament’s calendar of ${calendar} sittings for its first regular session.` },
 		{ id: 'd-code', label: 'Local Governance Code', kind: 'dataset', count: code, unit: 'rules', note: 'The 2023 Bangsamoro Local Governance Code section by section, and its 2025 implementing rules article by article.' },
 		{ id: 'd-appropriations', label: 'Appropriations acts', kind: 'dataset', count: appropriations, unit: 'budget years', note: 'Each year’s General Appropriations Act from FY 2020, transcribed line by line; each itemised project is placed under the province or district heading the Act prints it beneath.' },
+		{ id: 'd-national', label: 'National budget in BARMM', kind: 'dataset', count: national.lines.length, unit: 'lines', date: national.generatedAt, note: 'What national offices and projects in the region get from the national General Appropriations Act, FY 2020 to FY 2027, by sector and province, without the block grant or the local governments’ tax share, beside the whole country’s budget and the ARMM’s before 2020.' },
 		{ id: 'd-seal', label: 'Transparency Seal reports', kind: 'dataset', count: sealDocs, unit: 'documents', date: seal.checked, note: `Every document ${sealWith} of the region’s ${sealOffices.offices.length} offices post under their Transparency Seal or elsewhere on their websites, each office’s site read twice and the readings compared; MFBM’s also read for its figures: its ${seal.spending.length} quarterly statements of what it was given, committed and paid, its spending by kind for ${seal.expenses.length} years, and the Treasury’s collections and fund transfers.` },
 		{ id: 'd-election', label: '2026 election results', kind: 'dataset', count: seats, unit: 'seats', date: dated(election), note: 'The proclaimed result: party totals, the party-list count, all 32 district races and the reserved seats.' },
 		{ id: 'd-lgus', label: 'Provinces, towns & barangays', kind: 'dataset', count: barangays, unit: 'barangays', note: `${lguProvinces.length} provinces and areas, ${towns} towns and cities, each on its standard place code.` },
@@ -172,7 +174,8 @@ export function brain() {
 		{ id: 's-comelec', label: 'COMELEC', kind: 'source', note: 'Election canvasses and proclamations.' },
 		{ id: 's-dilg', label: 'DILG', kind: 'source', note: 'Directories of local officials and barangays.' },
 		{ id: 's-psa', label: 'PSA', kind: 'source', note: 'The standard code for every province, town and barangay.' },
-		{ id: 's-dbm', label: 'DBM', kind: 'source', note: 'National tax allotments and local budget data.' },
+		{ id: 's-dbm', label: 'DBM', kind: 'source', note: 'National tax allotments, the national budget and local budget data.' },
+		{ id: 's-bettergov', label: 'BetterGov.PH', kind: 'source', note: 'The national budgets as open data, encoded by the People’s Budget Coalition and BetterGov.PH.' },
 		{ id: 's-lgu-sites', label: 'LGU websites', kind: 'source', note: 'Ordinances that other LGUs publish on their own sites, and the Internet Archive’s copies of those taken down.' },
 		{ id: 's-coa', label: 'Commission on Audit', kind: 'source', note: 'Annual audit reports.' },
 		{ id: 's-philgeps', label: 'PhilGEPS', kind: 'source', note: 'The government’s procurement system: notices, bids and awards.' },
@@ -218,7 +221,8 @@ export function brain() {
 		['s-google-buildings', ['d-map']],
 		['s-noah', ['d-hazards']],
 		['s-osm', ['d-facilities']],
-		['s-dbm', ['d-finances']],
+		['s-dbm', ['d-finances', 'd-national']],
+		['s-bettergov', ['d-national']],
 		['s-coa', ['d-audits', 'd-finances']],
 		['s-lgu-sites', ['d-ordinances']],
 		['s-philgeps', ['d-notices', 'd-field']],
@@ -254,13 +258,14 @@ export function brain() {
 		['d-sittings', ['w-legislation']],
 		['d-code', ['w-legislation', 'w-lgu']],
 		['d-appropriations', ['w-budget', 'w-services', 'w-health']],
+		['d-national', ['w-budget']],
 		['d-seal', ['w-budget']],
 		['d-charters', ['w-services', 'w-directory', 'w-health']],
 		['d-lgu-charters', ['w-services', 'w-directory']],
 		['d-election', ['w-election']],
 		['d-lgus', ['w-lgu', 'w-directory']],
 		['d-officials', ['w-lgu', 'w-directory', 'w-services']],
-		['d-finances', ['w-lgu']],
+		['d-finances', ['w-lgu', 'w-budget']],
 		['d-audits', ['w-lgu', 'w-budget']],
 		['d-ordinances', ['w-lgu']],
 		['d-notices', ['w-procurement', 'w-health']],
@@ -281,7 +286,7 @@ export function brain() {
 		['d-plan', ['w-health', 'p-plan']],
 		['d-primer', ['w-discover']],
 		// Open data publishes these as tables (scripts/build-open-data.mjs).
-		...(['d-measures', 'd-sittings', 'd-election', 'd-appropriations', 'd-lgus', 'd-officials', 'd-notices', 'd-offices', 'd-charters', 'd-incidents', 'd-hazards', 'd-audits', 'd-crafts'] as const).map((d): [string, string[]] => [d, ['p-data']]),
+		...(['d-measures', 'd-sittings', 'd-election', 'd-appropriations', 'd-national', 'd-lgus', 'd-officials', 'd-notices', 'd-offices', 'd-charters', 'd-incidents', 'd-hazards', 'd-audits', 'd-crafts'] as const).map((d): [string, string[]] => [d, ['p-data']]),
 		['d-schools', ['w-education']],
 		['d-ministry', ['w-education']],
 		['d-charters', ['w-education']],

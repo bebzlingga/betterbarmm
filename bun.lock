@@ -48,6 +48,7 @@
         "@betterbarmm/ai": "workspace:*",
         "@betterbarmm/budget-data": "workspace:*",
         "@betterbarmm/editorial": "workspace:*",
+        "@betterbarmm/lgu-data": "workspace:*",
         "@betterbarmm/ui": "workspace:*",
         "@phosphor-icons/react": "^2.1.10",
         "@vercel/analytics": "^2.0.1",

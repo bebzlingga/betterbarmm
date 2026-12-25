@@ -144,7 +144,7 @@ const INSIDE: Record<WorkspaceKey, { intro: string; groups: Group[] }> = {
 		groups: [
 			{ links: [{ label: 'All years', path: '/', note: 'Each year’s budget at a glance', about: 'Every enacted Bangsamoro budget side by side, FY 2020 to FY 2026: what each Act gave to wages, running costs and capital outlay, the money in funds no ministry holds, and every office, sector and area year by year.' }] },
 			{
-				title: 'The budget',
+				title: 'GAAB, the regional budget',
 				links: [
 					{ label: 'Sectors', path: '/sectors', note: 'What the money is for', about: 'The budget sorted by what the money is for rather than who spends it: every line of the Act filed under the subject it pays for, ranked. Search a sector, or open one for every line under it.' },
 					{ label: 'Offices', path: '/offices', note: 'Who holds it', about: 'Every ministry, office, commission and special purpose fund the Act gives money to, largest first, with how each splits its money between people, running costs and capital outlay.' },
@@ -152,6 +152,18 @@ const INSIDE: Record<WorkspaceKey, { intro: string; groups: Group[] }> = {
 					{ label: 'Projects', path: '/projects', note: 'What is being built', about: 'Every road, bridge, flood control work and building the Act funds the Ministry of Public Works to build, on a map and in a list. Search a barangay, town or kind of work, filter by area, and see works funded across several Acts.' },
 					{ label: 'Revenue', path: '/revenue', note: 'Where it comes from', about: 'Where the money comes from: the annual block grant, the Special Development Fund and the share in national taxes the national budget sets aside for the region each year, beside what the region’s own Act spends.' },
 					{ label: 'Transparency', path: '/transparency', note: 'What offices report', about: 'Every Bangsamoro office’s Transparency Seal page, checked on its own website: which offices post financial reports, budgets and procurement plans, and what those reports say, read and charted. Open an office for its documents.' },
+				],
+			},
+			{
+				title: 'GAA, the national budget',
+				links: [
+					{ label: 'National budget', path: '/gaa', note: 'What Manila spends here', about: 'What national offices, hospitals, universities and projects in the Bangsamoro get from the national General Appropriations Act, FY 2020 to FY 2027: by sector, by province and line by line. The block grant and the local governments’ tax share are not in it. Choose a year, search the lines, filter by area and sector, or download them all.' },
+				],
+			},
+			{
+				title: 'NTA, the local governments’ share',
+				links: [
+					{ label: 'National Tax Allotment', path: '/nta', note: 'The LGUs’ share of national taxes', about: 'The share of national taxes set for BARMM’s provinces, cities, municipalities and barangays, FY 2022 to FY 2027: the regional total each year, the split by level, every local government’s share, and how the law divides it.' },
 				],
 			},
 			{

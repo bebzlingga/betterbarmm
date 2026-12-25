@@ -126,6 +126,9 @@ export const pageOf = (office: SealOffice) => READ[sealSlug(office)]?.page ?? of
 const LOGOS = (logos as { offices: Record<string, { src: string }> }).offices
 export const logoFor = (slug: string): string | undefined => (LOGOS[slug] ? `https://betterbarmm.com${LOGOS[slug]!.src}` : undefined)
 
+/** Whether its website has a Transparency Seal page at all. An office can be read here without one, from documents found elsewhere on its site. */
+export const hasPage = (office: SealOffice) => office.status === 'read' || office.status === 'posted'
+
 /** What each status means, said the same way on the grid and in its legend. */
 export const STATUS: Record<Status, { label: string; note: string }> = {
 	read: { label: 'Read', note: 'Every document listed' },
@@ -152,6 +155,9 @@ export const ITEM_TITLES: Record<string, string> = {
 /** A section's state: documents posted, a heading with nothing under it, marked "To be updated", or not on the page at all. */
 export const sectionState = (s: Section | undefined): 'posted' | 'pending' | 'empty' | 'absent' =>
 	!s ? 'absent' : s.documents.some((d) => !d.dead) ? 'posted' : s.pending ? 'pending' : 'empty'
+
+/** Which of the twelve items have a document that opens on the office's own seal page. */
+export const itemsPosted = (seal: Seal | undefined) => CHECKLIST.filter((no) => sectionState(seal?.sections.find((s) => s.no === no)) === 'posted')
 
 /** "2026-09-30" as "30 September 2026". */
 export const asOfDate = (iso: string) =>

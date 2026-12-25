@@ -37,7 +37,7 @@ spent is not published by anyone, and is not here. See [Gaps](#what-is-not-here)
 | --- | --- | --- | --- |
 | Legislation registry | `datasets/bills/` | 578 MB, 631 files | Acts, bills, resolutions, members, committees |
 | The two Codes | `datasets/bills/blgc*.json` | 262 KB | Local Governance Code + its IRR |
-| Budget | `datasets/budget/` | 86 MB, 25 files | Seven enacted GAABs, FY 2020–2026 |
+| Budget | `datasets/budget/` | 88 MB, 27 files | Seven enacted GAABs, FY 2020–2026; the national budget's lines for the region, FY 2020–2027 |
 | Election | `datasets/election/` | 432 KB, 5 files | September 2026 parliamentary result |
 | Local government | `datasets/lgu/` | 79 MB, 16 files | Provinces, towns, barangays, officials |
 | Accidents | `datasets/accidents/` | small | Accidents and shootings, from news reports; 2019 on. Since 23 December 2026 each news fetch adds the clearest reports by rule (`scripts/auto_incidents.py`), marked `auto` until an editor checks them |
@@ -114,6 +114,23 @@ And three derived:
   to write if any office's latest figure disagrees with the Act it was checked
   against.
 - **`trend.json`** — an older, narrower version of the same idea.
+
+And one that is not the region's own budget:
+
+- **`national-budget.json`** (1.5 MB) — every line of the national General
+  Appropriations Act held by a national office in the region or for a work that
+  names a place in it, FY 2020 to FY 2027 (4,046 lines), with one sector and one area each; sums by sector for BARMM, the whole
+  country, and the ARMM's regional government from 2009. Built by
+  `scripts/build_national_budget.py` from BetterGov.PH's open data (CC BY 4.0,
+  credit "People's Budget Coalition × BetterGov.PH"); it stops if a year does
+  not add up to its published total or an agency has no sector. Totals are a
+  minimum: money that names no place is not counted. Left out: the block grant,
+  tax share and Special Development Fund (`revenue.json`) and the National Tax
+  Allotment (`datasets/lgu/nta-shares.json`, shown at
+  budget.betterbarmm.com/nta). FY 2027 was ratified by
+  Congress on 23 December 2026 and not yet signed when read, so run the script
+  again once the Act is published. Unlike the region's sectors, these do not
+  overlap and can be summed. Shown at budget.betterbarmm.com/gaa.
 
 **FY 2026, the year now being spent** (`packages/budget-data` exports these as
 its top-level `offices`, `programs`, `projects`, `provisions`, `sectors`):

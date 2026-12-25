@@ -2,11 +2,13 @@ import { BrandLogo, FOOTER_FOLLOW, FOOTER_WORKSPACES } from '@betterbarmm/editor
 import type { Icon } from '@phosphor-icons/react'
 import {
 	ArrowRightIcon,
+	BankIcon,
 	BooksIcon,
 	BuildingsIcon,
 	ChartPieSliceIcon,
 	CheckSquareOffsetIcon,
 	CoinsIcon,
+	HandCoinsIcon,
 	CompassIcon,
 	DatabaseIcon,
 	EnvelopeSimpleIcon,
@@ -117,7 +119,7 @@ export function BudgetFooter() {
 	const columns: { title: string; links: Row[] }[][] = [
 		[
 			{
-				title: 'The budget',
+				title: 'GAAB, regional budget',
 				links: [
 					{ href: `${L}/sectors`, label: 'By sector', icon: ChartPieSliceIcon },
 					{ href: `${L}/offices`, label: 'All offices', icon: BuildingsIcon },
@@ -136,6 +138,13 @@ export function BudgetFooter() {
 					{ href: `${L}/faq`, label: 'Questions', icon: QuestionIcon },
 					{ href: `${L}/sources`, label: 'Sources and downloads', icon: DatabaseIcon },
 					{ href: 'https://betterbarmm.com/data/budget', label: 'Every line as data', icon: CoinsIcon },
+				],
+			},
+			{
+				title: 'GAA and NTA',
+				links: [
+					{ href: `${L}/gaa`, label: 'National budget', icon: BankIcon },
+					{ href: `${L}/nta`, label: 'National Tax Allotment', icon: HandCoinsIcon },
 				],
 			},
 		],

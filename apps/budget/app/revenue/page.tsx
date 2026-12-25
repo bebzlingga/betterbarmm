@@ -1,12 +1,12 @@
 import type { Metadata } from 'next'
 import { Rise } from '@betterbarmm/editorial'
-import { budgetFor, percent, peso, pesoTight } from '@betterbarmm/budget-data'
+import { budgetFor, percent, peso, pesoShort } from '@betterbarmm/budget-data'
 import { revenueYears } from '@betterbarmm/budget-data/revenue'
 import { Masthead } from '../_components/budget-parts'
-import { FigureCards, SectionTitle } from '../_components/page-figures'
+import { SectionTitle } from '../_components/page-figures'
+import { YearHero, type HeroPart } from '../_components/year-hero'
 import { Money } from '../_components/money'
 import { HEAD_ROW, ROW, TABLE, TD, TD_NUM, TH, TH_NUM } from '../_components/table'
-import { YearBands } from '../_components/year-bands'
 
 export const metadata: Metadata = {
 	title: 'Where the money comes from',
@@ -25,61 +25,45 @@ export const metadata: Metadata = {
    only one that can be printed to the peso.
    ============================================================ */
 
-const SOURCES = [
+const SOURCES: HeroPart[] = [
 	{ key: 'grant', label: 'Annual block grant', tone: 'var(--src-grant)' },
 	{ key: 'sdf', label: 'Special Development Fund', tone: 'var(--src-sdf)' },
 	{ key: 'tax', label: 'Share in national taxes', tone: 'var(--src-tax)' },
-] as const
+]
 
 const rows = revenueYears.map((year) => ({ ...year, act: budgetFor(year.year).budget }))
 const latest = rows[rows.length - 1]!
 const first = rows[0]!
 const grantShare = (row: (typeof rows)[number]) => (row.blockGrant / row.act.total) * 100
 
-export default function RevenuePage() {
+const YEARS = rows.map((row) => ({ year: row.year, amounts: { grant: row.blockGrant, sdf: row.specialDevelopmentFund, tax: row.taxShare } }))
+
+export default async function RevenuePage({ searchParams }: { searchParams: Promise<{ fy?: string }> }) {
+	const asked = Number((await searchParams).fy)
+	const now = rows.find((row) => row.year === asked) ?? latest
+	const fy = now.year
 	return (
 		<>
 			<Masthead
 				kicker='Where the money comes from'
 				title='Revenue'
-				lead={
-					<p>
-						Most of it from Manila, by formula. The national budget sets aside three amounts for the region each
-						year, and the largest, the annual block grant, alone came to {percent(grantShare(latest))} of what the FY{' '}
-						{latest.year} Act spends. It has grown {percent((latest.blockGrant / first.blockGrant - 1) * 100)} since FY{' '}
-						{first.year}.
-					</p>
-				}
+				lead='Most of it from Manila, by formula. The national budget sets aside 3 amounts for the region each year, and the largest is the annual block grant.'
 			>
+				<YearHero path='/revenue' fy={fy} standard={latest.year} label={`Set aside for the region in the national budget, FY ${fy}`} parts={SOURCES} years={YEARS}>
+					<p>
+						The block grant alone came to {percent(grantShare(now), 0)} of the {pesoShort(now.act.total)} the region’s own FY {fy} Act spends.
+						{fy > first.year ? ` It has grown ${percent((now.blockGrant / first.blockGrant - 1) * 100, 0)} since FY ${first.year}.` : ''}
+					</p>
+				</YearHero>
 			</Masthead>
 
-			<FigureCards
-				items={[
-					{ label: `Block grant, FY ${latest.year}`, value: pesoTight(latest.blockGrant), note: 'The largest of the three amounts' },
-					{ label: 'All three amounts', value: pesoTight(latest.national), note: `What Manila set aside for FY ${latest.year}` },
-					{ label: 'Of the Act, from the grant', value: percent(grantShare(latest)), note: `Up ${percent((latest.blockGrant / first.blockGrant - 1) * 100)} since FY ${first.year}` },
-				]}
-			/>
-
 			{/* ---- Year by year ---- */}
-			<section className='bb-container section-band'>
-				<SectionTitle title='Seven years, three amounts' lead='What the national budget set aside for the region each year, split by kind. The grant is most of it every year; the other two are a tenth or less.' />
-
-				<YearBands
-					legend={[...SOURCES]}
-					rows={[...rows].reverse().map((row) => ({
-						year: row.year,
-						bands: [
-							{ ...SOURCES[0], amount: row.blockGrant },
-							{ ...SOURCES[1], amount: row.specialDevelopmentFund },
-							{ ...SOURCES[2], amount: row.taxShare },
-						],
-						note: `Grant ${percent(grantShare(row))} of the Act`,
-					}))}
-				/>
+			<section className='tv-wash'>
+				<div className='bb-container section-band'>
+				<SectionTitle title='Every year, amount by amount' lead='What the national budget set aside each year beside what the region’s own Act spends. Each year opens the pages it was read from.' className='mb-8' />
 
 				{/* Exact figures (user decision: every amount as printed), each year linked to the pages it was read from. */}
-				<div className='mt-14 overflow-x-auto lg:-mx-8 lg:px-8'>
+				<div className='overflow-x-auto'>
 					<table className={`${TABLE} min-w-[52rem]`}>
 						<caption className='sr-only'>What the national budget set aside for the region, by year</caption>
 						<thead>
@@ -114,11 +98,11 @@ export default function RevenuePage() {
 					Each year links to DBM’s pages of that year’s national General Appropriations Act. In FY 2020 and FY 2021
 					Manila set aside more than the region’s Act spent: neither Act carries the Special Development Fund.
 				</p>
+				</div>
 			</section>
 
 			{/* ---- The three amounts ---- */}
-			<section className='tv-wash'>
-				<div className='bb-container section-band'>
+			<section className='bb-container section-band'>
 					<SectionTitle title='A formula, a fund and a share' />
 					<Rise distance={12}>
 						<dl className='mt-8 grid gap-x-14 gap-y-8 text-[0.9375rem] leading-8 text-[var(--ink-2)] lg:grid-cols-3'>
@@ -158,7 +142,6 @@ export default function RevenuePage() {
 						</a>
 						), so the gap between the last two columns above cannot be split year by year.
 					</p>
-				</div>
 			</section>
 		</>
 	)

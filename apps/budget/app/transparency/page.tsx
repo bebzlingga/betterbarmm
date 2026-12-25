@@ -3,8 +3,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { byColumns } from '@betterbarmm/editorial'
 import { Masthead } from '../_components/budget-parts'
-import { FigureCards, SectionTitle } from '../_components/page-figures'
-import { asOfDate, logoFor, officesChecked, pageOf, sealFor, sealOffices, sealSlug, STATUS, statusOf, type SealOffice, type Status } from './seal'
+import { SectionTitle } from '../_components/page-figures'
+import { GREY, HeroHead, HeroNote, PartsRow, TONES } from '../_components/year-hero'
+import { percent } from '@betterbarmm/budget-data'
+import { asOfDate, CHECKLIST, hasPage, ITEM_TITLES, itemsPosted, logoFor, officesChecked, pageOf, sealFor, sealOffices, sealSlug, STATUS, statusOf, type SealOffice, type Status } from './seal'
 
 export const metadata: Metadata = {
 	title: 'Transparency Seal',
@@ -23,6 +25,12 @@ export const metadata: Metadata = {
    ============================================================ */
 
 const ORDER: Status[] = ['read', 'empty', 'posted', 'broken', 'none', 'building', 'no-site']
+
+/** The 12 items, short enough to sit under a column. */
+const SHORT: Record<string, string> = {
+	I: 'Mandate and officials', II: 'Financial reports', III: 'Budgets and targets', IV: 'Major programs', V: 'Procurement plan', VI: 'Beneficiaries',
+	VII: 'Unit rankings', VIII: 'Statements of assets', IX: 'Freedom of Information', X: 'Report card', XI: 'Anti-Red Tape Act', XII: 'Action plan',
+}
 
 const CHIP: Record<Status, string> = {
 	read: 'bg-[var(--accent-fill)] text-white',
@@ -56,7 +64,7 @@ function Card({ office }: { office: SealOffice }) {
 	const seal = status === 'read' ? sealFor(sealSlug(office)) : undefined
 	const docs = seal ? seal.sections.reduce((n, s) => n + s.documents.length, 0) : 0
 	const page = pageOf(office)
-	const items = seal ? seal.sections.filter((s) => /^(I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)$/.test(s.no) && s.documents.some((d) => !d.dead)).length : 0
+	const items = itemsPosted(seal).length
 	const latest = seal?.spending.at(-1)
 	const body = (
 		<>
@@ -81,17 +89,29 @@ function Card({ office }: { office: SealOffice }) {
 			) : null}
 		</>
 	)
-	const card = `flex h-full flex-col rounded-[var(--dv-r)] border bg-[var(--paper)] p-5 sm:p-6 ${
-		seal ? 'border-[var(--accent)] shadow-[0_1px_0_var(--rule)]' : 'border-[var(--rule)]'
-	}`
-	if (seal) return <Link href={`/transparency/${sealSlug(office)}`} className={`${card} transition hover:-translate-y-0.5`}>{body}</Link>
-	if (page) return <a href={page} target='_blank' rel='noreferrer' className={`${card} transition hover:border-[var(--ink-3)]`}>{body}</a>
+	// No border: the white card on the tinted section is edge enough (user decision).
+	const card = 'flex h-full flex-col rounded-[var(--dv-r)] bg-[var(--paper)] p-5 sm:p-6'
+	const lift = `${card} transition hover:-translate-y-0.5`
+	if (seal) return <Link href={`/transparency/${sealSlug(office)}`} className={lift}>{body}</Link>
+	if (page) return <a href={page} target='_blank' rel='noreferrer' className={lift}>{body}</a>
 	return <div className={card}>{body}</div>
 }
 
 export default function TransparencyPage() {
-	const count = (status: Status) => sealOffices.filter((o) => statusOf(o) === status).length
-	const withPage = count('read') + count('empty') + count('posted')
+	const total = sealOffices.length
+	const items = new Map(sealOffices.map((o) => [o, itemsPosted(sealFor(sealSlug(o)))]))
+	const posting = sealOffices.filter((o) => items.get(o)!.length)
+	const withPage = sealOffices.filter(hasPage).length
+	const emptyPage = sealOffices.filter((o) => hasPage(o) && !items.get(o)!.length).length
+	const elsewhere = sealOffices.filter((o) => !hasPage(o) && statusOf(o) === 'read').length
+	// Each of the 12 items, with the offices that post it.
+	const columns = CHECKLIST.map((no) => ({ no, by: posting.filter((o) => items.get(o)!.includes(no)) }))
+	const parts = [
+		{ key: 'posting', label: 'Post at least 1 item', tone: TONES[0]!, n: posting.length, note: 'On their own Transparency Seal page' },
+		{ key: 'empty', label: 'Have a page with no items', tone: GREY, n: emptyPage, note: 'The page is up, with nothing posted under the 12' },
+		{ key: 'elsewhere', label: 'No page, but some documents', tone: GREY, n: elsewhere, note: 'Found elsewhere on their websites' },
+		{ key: 'none', label: 'Nothing found', tone: GREY, n: total - withPage - elsewhere, note: 'No page, a broken link, or no working website' },
+	].filter((p) => p.n)
 	const sorted = [...sealOffices].sort((a, b) => ORDER.indexOf(statusOf(a)) - ORDER.indexOf(statusOf(b)))
 
 	return (
@@ -105,24 +125,36 @@ export default function TransparencyPage() {
 						Every government office is asked to keep one page on its website with its mandate, its financial reports,
 						its budget and targets, its procurement plan and a set of compliance items: the Transparency Seal, under the
 						Department of Budget and Management’s National Budget Circular 542. {withPage} of the region’s{' '}
-						{sealOffices.length} offices have one, and {count('empty')} of those post nothing on it. Each office’s page was read twice,
+						{total} offices have one{emptyPage ? `, and ${emptyPage} of those have nothing posted under its 12 items` : ''}. Each office’s page was read twice,
 						separately, and the two readings compared, along with the reports it keeps elsewhere on its site; the Ministry of
 						Finance, and Budget and Management’s reports are also charted.
 					</p>
 				}
 			>
-				<FigureCards
-					band
-					items={[
-						{ label: 'Offices', value: String(sealOffices.length), note: 'Ministries, offices, commissions and Parliament' },
-						{ label: 'Have a page', value: String(withPage), note: 'A Transparency Seal page on their own website', share: withPage / sealOffices.length },
-						{ label: 'Read here', value: String(count('read')), note: 'Every document they post, listed' },
-						{ label: 'No page', value: String(sealOffices.length - withPage), note: 'None found, a broken link, or no working website' },
-					]}
-				/>
+				<HeroHead label='Offices that post at least 1 of the 12 items the seal asks for' value={`${posting.length} of ${total}`} note={`${withPage} have a Transparency Seal page`} />
+				<div role='region' aria-label={`How many of the ${total} offices post each item`} tabIndex={0} className='relative mt-10 overflow-x-auto [scrollbar-width:thin]'>
+					<ol className='flex min-w-[58rem] gap-2 sm:gap-3'>
+						{columns.map(({ no, by }, i) => (
+							<li key={no} title={by.length ? by.map((o) => o.acronym ?? 'Parliament').join(', ') : 'No office'} className='min-w-0 flex-1'>
+								<span className='sr-only'>{no}, {ITEM_TITLES[no]}: {by.length} of {total} offices</span>
+								<span aria-hidden='true' className='flex h-60 flex-col justify-end overflow-hidden rounded-xl bg-[var(--paper-2)]'>
+									<span className={`num pb-2 text-center text-[0.9375rem] font-black ${by.length ? 'text-[var(--ink)]' : 'text-[var(--ink-3)]'}`}>{by.length}</span>
+									<span className='bar-rise block shrink-0' style={{ height: `${(by.length / total) * 100}%`, background: TONES[0], '--bar-index': i } as React.CSSProperties} />
+								</span>
+								<span aria-hidden='true' className='block px-0.5 pt-3 text-center'>
+									<span className='block text-[0.875rem] font-black text-[var(--ink-2)]'>{no}</span>
+									<span className='mt-1 block text-[0.75rem] leading-snug text-[var(--ink-3)]'>{SHORT[no]}</span>
+								</span>
+							</li>
+						))}
+					</ol>
+				</div>
+				<PartsRow items={parts.map((p) => ({ ...p, value: String(p.n), right: percent((p.n / total) * 100, 0) }))} />
+				<HeroNote>Only what an office posts on its Transparency Seal page is counted in the columns. Some keep reports elsewhere on their websites; each office’s own page here lists those too.</HeroNote>
 			</Masthead>
 
-			<section className='bb-container section-band'>
+			<section className='tv-wash'>
+				<div className='bb-container section-band'>
 				<SectionTitle
 					title='Every office'
 					lead={`Each office’s page as found on its own website on ${asOfDate(officesChecked)}. The read ones open here; the rest link to the office’s own page.`}
@@ -135,9 +167,10 @@ export default function TransparencyPage() {
 						</li>
 					))}
 				</ul>
+				</div>
 			</section>
 
-			<section className='tv-wash'>
+			<section>
 				<div className='bb-container section-band'>
 					<div className='flex items-center gap-3 text-[var(--accent)]'>
 						<SealCheckIcon className='size-6' weight='fill' aria-hidden='true' />
@@ -158,8 +191,8 @@ export default function TransparencyPage() {
 							'Its compliance with the Anti-Red Tape Act',
 							'Its action plan and how far it has got',
 						].map((item, i) => (
-							<li key={item} className='flex gap-3'>
-								<span className='w-7 shrink-0 font-mono text-[0.75rem] font-semibold text-[var(--accent)]'>{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][i]}</span>
+							<li key={item} className='flex items-baseline gap-2'>
+								<span className='w-5 shrink-0 font-mono text-[0.75rem] font-semibold text-[var(--accent)]'>{CHECKLIST[i]}</span>
 								<span>{item}</span>
 							</li>
 						))}

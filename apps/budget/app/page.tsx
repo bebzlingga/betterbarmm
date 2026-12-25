@@ -4,12 +4,17 @@ import {
 	EXPENSE_CLASSES,
 	FISCAL_YEARS,
 	budgetFor,
+	LATEST_YEAR,
 	percent,
 	peso,
+	pesoShort,
 	pesoTight,
+	yearFrom,
 } from '@betterbarmm/budget-data'
 import { Masthead } from './_components/budget-parts'
 import { BudgetTabs } from './_components/budget-tabs'
+import { BarRows, SectionTitle } from './_components/page-figures'
+import { CLASSES, Change, GREY, PartsBar, PartsLegend, YearHero, type HeroPart } from './_components/year-hero'
 import {
 	joinRenames,
 	officeLines,
@@ -31,9 +36,8 @@ export const metadata: Metadata = {
    nothing until it sits beside the ₱65.9 billion the region
    started with.
 
-   It carries no `?fy=`. The year switch says which Act a page is
-   reading, and this page reads them all — a year parameter here
-   would answer a question the page does not ask.
+   Its `?fy=` picks which Act the opening block is read for; every
+   table under it reads them all.
 
    Three tables, one question: what kind of money is this.
 
@@ -78,15 +82,7 @@ const NEXT = { year: 2027, nep: 115_600_000_000 }
 const SPAN = ACTS.reduce((sum, act) => sum + act.total, 0)
 const FIRST = ACTS[0]!
 const LATEST = ACTS[ACTS.length - 1]!
-const MOST_FUNDS = Math.max(...ACTS.map((act) => act.funds))
 const TALLEST = Math.max(...ACTS.map((act) => act.total))
-/* The tallest bar, in pixels. A height in pixels rather than a percentage of
-   the row: a percentage height only means anything when the parent's height is
-   definite, and in a flex column whose own height is its content — which is
-   what a row of bars sitting on a baseline is — it resolves to `auto`, which
-   is nothing. The bars were in the markup with the right ratios and drew zero
-   pixels tall. */
-const BAR_H = 200
 /* The offices tab: every place someone works, and nothing else.
 
    The trend file is every line the Acts print, which is two different kinds of
@@ -98,7 +94,7 @@ const BAR_H = 200
    column those twelve sit among the ministries as though they were peers.
 
    So the funds come out and everything else stays. They are not lost — they
-   have the strip of their own above, which is the one place they can be shown
+   have the list of their own above, which is the one place they can be shown
    as what they are.
 
    Built from the Acts across every year rather than the latest: a fund that
@@ -152,7 +148,7 @@ function YearTable({
 			<p aria-hidden='true' className='mb-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)] lg:hidden'>
 				Swipe for every year &rarr;
 			</p>
-			<div className='overflow-x-auto'>
+			<div className='overflow-x-auto' role='region' aria-label={caption} tabIndex={0}>
 			<table className={`bt-table w-full text-[0.90625rem] ${wide ? 'min-w-[50rem] lg:min-w-[58rem]' : 'min-w-[46rem] lg:min-w-[54rem]'}`}>
 				<caption className='sr-only'>{caption}</caption>
 				<thead>
@@ -218,92 +214,15 @@ function YearTable({
 	)
 }
 
-/* The chart under the claim, full width (user decision).
+/** An Act as money for the offices and money held in funds. */
+const HELD: HeroPart[] = [
+	{ key: 'funds', label: 'Special purpose funds', tone: 'var(--accent)' },
+	{ key: 'offices', label: 'To the offices', tone: GREY },
+]
 
-   It sits on paper now, not the crimson band, so it can say more than seven
-   heights: a scale to read them against, each Act split into what it gave the
-   offices and what it held in special purpose funds (the lead's third claim),
-   and the change from the Act before.
-
-   Plain elements rather than an SVG — rectangles whose heights are a ratio is
-   a thing CSS already does, and it stays a server component. */
-const TICKS = [25e9, 50e9, 75e9, 100e9].filter((tick) => tick < TALLEST)
-const FUNDS_TONE = 'color-mix(in oklab, var(--accent) 38%, var(--paper))'
-
-function ActBars() {
-	return (
-		<figure
-			className='m-0 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-8'
-			role='img'
-			aria-label={`What each Act appropriated: ${ACTS.map((act) => `FY ${act.year}, ${peso(act.total)}, ${percent((act.funds / act.total) * 100, 0)} of it in special purpose funds`).join('; ')}.`}
-		>
-			<figcaption className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2'>
-				<p className='font-mono text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[var(--brass)]'>What each Act appropriated</p>
-				<div className='flex flex-wrap gap-x-5 gap-y-1.5'>
-					{[
-						{ label: 'To the offices', tone: 'var(--accent)' },
-						{ label: 'Special purpose funds', tone: FUNDS_TONE },
-					].map((key) => (
-						<span key={key.label} className='inline-flex items-center gap-2 text-[0.75rem] text-[var(--ink-2)]'>
-							<span aria-hidden='true' className='size-2.5 rounded-[2px]' style={{ background: key.tone }} />
-							{key.label}
-						</span>
-					))}
-				</div>
-			</figcaption>
-
-			{/* The plot: gridlines under the bars, their labels in a gutter on the left. */}
-			<div className='relative mt-10 ml-9 border-b border-[var(--ink-3)] sm:ml-12' style={{ height: BAR_H }}>
-				{TICKS.map((tick) => (
-					<div
-						key={tick}
-						aria-hidden='true'
-						className='absolute inset-x-0 border-t border-dashed border-[var(--rule)]'
-						style={{ bottom: Math.round((tick / TALLEST) * BAR_H) }}
-					>
-						<span className='num absolute right-full mr-2 -translate-y-1/2 text-[0.5625rem] tabular-nums text-[var(--ink-3)] sm:mr-3 sm:text-[0.6875rem]'>
-							₱{tick / 1e9}B
-						</span>
-					</div>
-				))}
-				<div className='absolute inset-0 flex items-end gap-1.5 sm:gap-4'>
-					{ACTS.map((act) => (
-						<div key={act.year} className='flex min-w-0 flex-1 flex-col items-center gap-2'>
-							<p
-								className={`num whitespace-nowrap text-center font-[family-name:var(--font-display)] text-[0.5625rem] font-bold tabular-nums sm:text-[0.8125rem] ${act === LATEST ? 'text-[var(--accent)]' : 'text-[var(--ink)]'}`}
-							>
-								{short(act.total)}
-							</p>
-							<div
-								className='flex w-full max-w-[6.5rem] flex-col gap-px overflow-hidden rounded-t-md transition hover:brightness-110'
-								style={{ height: Math.round((act.total / TALLEST) * BAR_H) }}
-							>
-								<div title={`Special purpose funds: ${peso(act.funds)}`} style={{ height: `${(act.funds / act.total) * 100}%`, background: FUNDS_TONE }} />
-								<div title={`To the offices: ${peso(act.total - act.funds)}`} className='flex-1' style={{ background: 'var(--accent)' }} />
-							</div>
-						</div>
-					))}
-				</div>
-			</div>
-
-			<div className='mt-3 ml-9 flex gap-1.5 sm:ml-12 sm:gap-4'>
-				{ACTS.map((act, i) => {
-					const change = i > 0 ? ((act.total - ACTS[i - 1]!.total) / ACTS[i - 1]!.total) * 100 : null
-					return (
-						<div key={act.year} className='min-w-0 flex-1 text-center'>
-							<p className={`num text-[0.625rem] font-semibold sm:text-[0.75rem] ${act === LATEST ? 'text-[var(--ink)]' : 'text-[var(--ink-3)]'}`}>FY {act.year}</p>
-							<p className={`num mt-0.5 text-[0.5625rem] tabular-nums sm:text-[0.6875rem] ${change !== null && change < 0 ? 'text-[var(--accent)]' : 'text-[var(--ink-3)]'}`}>
-								{change === null ? 'First Act' : `${change > 0 ? '+' : '−'}${percent(Math.abs(change), 0)}`}
-							</p>
-						</div>
-					)
-				})}
-			</div>
-		</figure>
-	)
-}
-
-export default function CompositionPage() {
+export default async function CompositionPage({ searchParams }: { searchParams: Promise<{ fy?: string }> }) {
+	const fy = yearFrom((await searchParams).fy)
+	const act = ACTS.find((one) => one.year === fy)!
 	return (
 		<>
 			{/* What the workspace is, before what it says (user decision).
@@ -324,77 +243,24 @@ export default function CompositionPage() {
 			<Masthead
 				kicker={`${YEARS.length} Acts · FY ${YEARS[0]} to FY ${YEARS[YEARS.length - 1]}`}
 				title='Every budget the region has passed'
-				lead={`${short(SPAN)} across ${YEARS.length} Acts, from the first Bangsamoro budget to this year's: what each one gave, to which office and sector, and how much sat in a fund no ministry holds.`}
+				lead={`${pesoShort(SPAN)} across ${YEARS.length} Acts, from the first Bangsamoro budget to this year's: what each one gave, to which office and sector, and how much sat in a fund no ministry holds.`}
 			>
-				{/* The span at a glance, as cards above the chart (user decision). */}
-				<dl className='grid grid-cols-2 gap-4 lg:grid-cols-4'>
-					{[
-						{ label: 'All seven Acts', value: short(SPAN), note: `FY ${YEARS[0]} to FY ${YEARS[YEARS.length - 1]}, together` },
-						{ label: `FY ${LATEST.year}`, value: short(LATEST.total), note: LATEST.total === TALLEST ? 'The newest Act, and the largest' : 'The newest Act' },
-						{ label: 'Since the first', value: `+${percent(((LATEST.total - FIRST.total) / FIRST.total) * 100, 0)}`, note: `From ${short(FIRST.total)} in FY ${FIRST.year}` },
-						{ label: 'In special funds', value: percent((LATEST.funds / LATEST.total) * 100, 0), note: `Of FY ${LATEST.year}, held outside every ministry` },
-					].map((card) => (
-						<div key={card.label} className='flex flex-col rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6'>
-							<dd className='num order-1 text-[2rem] font-extrabold leading-none tracking-[-0.04em] text-[var(--accent)]'>{card.value}</dd>
-							<dt className='order-2 mt-3 font-mono text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[var(--brass)]'>{card.label}</dt>
-							<dd className='order-3 mt-1.5 text-[0.78125rem] leading-snug text-[var(--ink-3)]'>{card.note}</dd>
-						</div>
-					))}
-				</dl>
-				<div className='mt-6'>
-					<ActBars />
-				</div>
+				<YearHero path='/' fy={fy} standard={LATEST_YEAR} label={`The region’s Act, FY ${fy}`} parts={CLASSES} years={ACTS.map((act) => ({ year: act.year, total: act.total, amounts: act.totals }))}>
+					<p>
+						{fy > FIRST.year ? `That is ${percent(((act.total - FIRST.total) / FIRST.total) * 100, 0)} more than the first Act gave in FY ${FIRST.year}. ` : 'The first Bangsamoro budget. '}
+						{percent((act.funds / act.total) * 100, 0)} of this Act is in special purpose funds, held outside every ministry.
+					</p>
+				</YearHero>
 			</Masthead>
 
-			{/* Out of the header and onto the paper above the funds strip (user
-			    decision). The header keeps the claim and the chart — one picture of
-			    seven years — and the detail behind it starts the page proper.
+			<section className='tv-wash'>
+				<div className='bb-container section-band'>
+				<SectionTitle title='Wages, running costs, and things you can point at' lead='3 buckets, and every peso in the Act sits in one. The first pays the people, the second keeps the lights on, the third buys what is still there next year.' className='mb-8' />
 
-			    The strip below is a tinted band, and that change of ground is the
-			    separator: a rule as well read as a third line in a row of them. */}
-			<section className='bb-container section-band-bottom pt-[var(--bt-under)]'>
-				<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1'>
-					<h2 className='dv-title'>Wages, running costs, and things you can point at</h2>
-					<p className='max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'>Three buckets, and every peso in the Act sits in one. The first pays the people, the second keeps the lights on, the third buys what is still there next year.</p>
-				</div>
-
-				{/* Each Act's split, as a share bar a year: the table under it has the pesos. */}
-				<div className='mt-8 rounded-[var(--dv-r)] border border-[var(--rule)] bg-[var(--paper)] p-5 sm:p-6'>
-					<div className='flex flex-wrap gap-x-5 gap-y-2'>
-						{EXPENSE_CLASSES.map((one) => (
-							<span key={one.key} className='inline-flex items-center gap-2 text-[0.8125rem] text-[var(--ink-2)]'>
-								<span aria-hidden='true' className='size-2.5 rounded-[2px]' style={{ background: one.tone }} />
-								{one.label}
-							</span>
-						))}
-					</div>
-					<ol className='mt-5 grid gap-2.5'>
-						{ACTS.map((act) => (
-							<li key={act.year} className='grid grid-cols-[4.5rem_minmax(0,1fr)] items-center gap-3'>
-								<span className='num font-mono text-[0.6875rem] font-semibold text-[var(--ink-3)]'>FY {act.year}</span>
-								<span
-									className='flex h-5 gap-[2px] overflow-hidden rounded-[3px]'
-									role='img'
-									aria-label={`FY ${act.year}: ${EXPENSE_CLASSES.map((one) => `${one.label} ${percent((act.totals[one.key] / act.total) * 100, 0)}`).join(', ')}`}
-								>
-									{EXPENSE_CLASSES.map((one) => (
-										<span
-											key={one.key}
-											title={`${one.label}: ${peso(act.totals[one.key])}, ${percent((act.totals[one.key] / act.total) * 100, 1)}`}
-											className='h-full'
-											style={{ flexGrow: act.totals[one.key], flexBasis: 0, background: one.tone }}
-										/>
-									))}
-								</span>
-							</li>
-						))}
-					</ol>
-				</div>
-
-				<p aria-hidden='true' className='mt-6 mb-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)] lg:hidden'>
+				<p aria-hidden='true' className='mb-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)] lg:hidden'>
 					Swipe for every year &rarr;
 				</p>
-				<div className='mt-4 overflow-x-auto'>
+				<div className='overflow-x-auto' role='region' aria-label='Each Act by kind of spending' tabIndex={0}>
 					<table className='bt-table w-full min-w-[52rem] text-[0.90625rem] lg:min-w-[60rem]'>
 						<caption className='sr-only'>
 							Each Bangsamoro Act by expense class
@@ -498,72 +364,39 @@ export default function CompositionPage() {
 					share in taxes collected in BARMM (MindaNews, 29 November 2026). It is not an Act, so it is left out of the total.
 					With 2 session days left in December, the region starts {NEXT.year} on the FY {LATEST.year} Act, reenacted.
 				</p>
+				</div>
 			</section>
 
 			{/* A fifth of an Act sitting outside every ministry qualifies every
 			    table below it, so a reader meets it before the first column of
 			    ministries rather than after. */}
-			<section className='tv-wash'>
-				<div className='bb-container section-band'>
-					<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1'>
-						<h2 className='dv-title'>Money without a ministry</h2>
-						<p className='max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'>Appropriated without naming the office that spends it, and released to one later: reserves for a typhoon or an outbreak, bills that land on every ministry at once, and, in the later Acts, large programs whose implementing office is not set when the Act is written.</p>
-					</div>
-					<dl className='mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7'>
-						{ACTS.map((act) => (
-							<div key={act.year} className={`rounded-[var(--dv-r)] border bg-[var(--paper)] p-5 ${act.funds === MOST_FUNDS ? 'border-[var(--accent)]' : 'border-[var(--rule)]'}`}>
-								<div
-									className='split-bar split-bar-xs'
-									role='img'
-									aria-label={`FY ${act.year}: ${percent((act.funds / act.total) * 100, 0)} in special purpose funds`}
-								>
-									<div
-										className='split-bar-seg'
-										style={{ width: `${(act.funds / act.total) * 100}%`, background: 'var(--accent)' }}
-									/>
-									<div
-										className='split-bar-seg'
-										style={{
-											width: `${100 - (act.funds / act.total) * 100}%`,
-											background: 'var(--rule)',
-										}}
-									/>
-								</div>
-								<dt className='money mt-3 font-mono text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)]'>
-									FY {act.year}
-								</dt>
-								<dd
-									className={`money money-stat-value mt-1.5 ${act.funds === MOST_FUNDS ? 'text-[var(--accent)]' : ''}`}
-									title={peso(act.funds)}
-								>
-									{short(act.funds)}
-								</dd>
-								<dd className='money mt-1 font-mono text-[0.65625rem] font-semibold tracking-[0.08em] text-[var(--accent)]'>
-									{percent((act.funds / act.total) * 100, 0)} of the Act
-								</dd>
-							</div>
-						))}
-					</dl>
-				</div>
+			<section className='bb-container section-band'>
+				<SectionTitle
+					title='Money without a ministry'
+					lead='Appropriated without naming the office that spends it, and released to one later: reserves for a typhoon or an outbreak, bills that land on every ministry at once, and, in the later Acts, large programs whose implementing office is not set when the Act is written.'
+					className='mb-8'
+				>
+					<PartsLegend parts={HELD} />
+				</SectionTitle>
+				<BarRows
+					rows={[...ACTS].reverse().map((one) => ({
+						key: String(one.year),
+						name: `FY ${one.year}`,
+						bar: <PartsBar parts={HELD} amounts={{ funds: one.funds, offices: one.total - one.funds }} of={TALLEST} />,
+						note: `${percent((one.funds / one.total) * 100, 0)} of the Act`,
+						value: pesoShort(one.funds),
+						title: peso(one.funds),
+						right: one === FIRST ? null : <Change now={one.funds} before={ACTS.find((a) => a.year === one.year - 1)?.funds} className='mt-0.5 block text-[0.75rem]' />,
+					}))}
+				/>
 			</section>
 
 			{/* ---- The two cuts ---- */}
-			{/* No head on this one. It was announcing a choice the tabs make
-			    plainly by existing, and a heading, a standfirst and two labels all
-			    saying "sector or office" is three of them too many. The strip pins
-			    under the nav once the reader is inside it. */}
-			{/* The rule belongs to the tab strip, not to this section. On the section
-			    it is drawn across the container's padding as well as its content, so
-			    it started a gutter's width left of the first tab and read as a line
-			    that had failed to line up with anything. */}
-			<section className='bb-container section-band'>
-				<div className='flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1'>
-					<h2 className='dv-title'>Every office, sector and area, year by year</h2>
-					<p className='max-w-xl text-[0.9375rem] leading-[1.7] text-[var(--ink-3)]'>Every ministry and office, every sector, and every area the Acts name for construction.</p>
-				</div>
-				<div className='mt-6'>
+			<section className='tv-wash'>
+				<div className='bb-container section-band'>
 				<BudgetTabs
-					label='The same span, cut three ways'
+					title='Every office, sector and area, year by year'
+					lead='Every ministry and office, every sector, and every area the Acts name for construction.'
 					tabs={[
 						{
 							id: 'offices',
@@ -583,7 +416,7 @@ export default function CompositionPage() {
 											total: line.series.reduce((sum, [, amount]) => sum + amount, 0),
 										}))
 										.sort((one, other) => other.total - one.total)}
-									foot={`Every place someone works: the ministries, the Chief Minister and the offices under him, and the commissions, authorities and the Wali filed under Other Executive Offices. The ${FUND_COUNT} special purpose funds the Acts have carried are left out — they are money without a ministry, and they have the strip of their own above — so this column does not sum to the Act.`}
+									foot={`Every place someone works: the ministries, the Chief Minister and the offices under him, and the commissions, authorities and the Wali filed under Other Executive Offices. The ${FUND_COUNT} special purpose funds the Acts have carried are left out — they are money without a ministry, and they have the list of their own above — so this column does not sum to the Act.`}
 								/>
 							),
 						},

@@ -1,15 +1,16 @@
 import { ArrowUpRightIcon } from '@phosphor-icons/react/ssr'
 import type { Metadata } from 'next'
-import { SectionHead } from '../../_components/section-head'
-import { budgetFor, percent, peso, pesoShort, type Office } from '@betterbarmm/budget-data'
+import { FISCAL_YEARS, LATEST_YEAR, budgetFor, percent, peso, pesoShort, type Office } from '@betterbarmm/budget-data'
 import { YearLink } from '../../_components/year-link'
 import { notFound } from 'next/navigation'
-import { ExpenseSplit, Masthead, SourceNote, StatRow } from '../../_components/budget-parts'
+import { Masthead, SourceNote } from '../../_components/budget-parts'
+import { SectionTitle } from '../../_components/page-figures'
+import { CLASSES, YearHero, type HeroYear } from '../../_components/year-hero'
 import { ObjectTree, ProgramTree } from '../../_components/budget-trees'
 import { ProvisionList } from '../../_components/provision-list'
 import { Money } from '../../_components/money'
 import { HEAD_ROW, ROW, TABLE, TD, TD_NUM, TH, TH_NUM } from '../../_components/table'
-import { BudgetTrend, officeTrend } from '../../_components/budget-trend'
+import { officeTrend } from '../../_components/budget-trend'
 
 /* No `generateStaticParams`. These pages read `?fy=`, so what they render
    depends on the query string and there is no one page to prerender — an
@@ -57,6 +58,15 @@ function whatItIs(office: Office): string {
 	return `${/^[aeiou]/.test(type) ? 'An' : 'A'} ${type} of the Bangsamoro Government, budgeted as Part ${office.code} of the Act.`
 }
 
+/** The office in every Act that has it, under whichever name that Act prints: its money by kind, and its own address that year. */
+const yearsOf = (office: Office): HeroYear[] => {
+	const line = officeTrend(office.slug)
+	return [...FISCAL_YEARS].reverse().flatMap((year) => {
+		const then = budgetFor(year).offices.find((o) => o.slug === office.slug || (line && officeTrend(o.slug) === line))
+		return then ? [{ year, amounts: then.totals, path: `/offices/${then.slug}` }] : []
+	})
+}
+
 export default async function OfficePage({
 	params,
 	searchParams,
@@ -71,16 +81,7 @@ export default async function OfficePage({
 
 
 	const rules = provisionsFor(office.slug)
-
-	// Section numbers as a running count rather than arithmetic over which
-	// blocks happen to be present. Most offices have no attached agencies and
-	// only one has a project list, so the numbering was a set of expressions
-	// like `3 + (rules.length ? 1 : 0) + ...` that each had to be re-derived by
-	// hand whenever a section moved. The ternaries below call this only when
-	// they actually render, so the count is what the reader sees.
-	let step = 0
-	const trend = officeTrend(office.slug)
-	const nextIndex = () => String(++step).padStart(2, '0')
+	const years = yearsOf(office)
 
 	// Where it sits among the offices that are budgeted in their own right.
 	const peers = offices.filter((one) => one.kind !== 'sub_office')
@@ -127,71 +128,28 @@ export default async function OfficePage({
 					</>
 				}
 			>
-				<StatRow
-					stats={[
-						{ value: office.totals.total, label: `Appropriated for ${budget.fiscalYear}`, money: true },
-						...(office.subOffices.length
-							? [
-									{
-										value: office.totalWithSubOffices,
-										label: 'With attached agencies',
-										money: true,
-									},
-								]
-							: []),
-						{ value: office.share, label: 'Of the whole budget', decimals: 1, suffix: '%' },
-						...(rank > 0 && !office.parent
-							? [{ value: rank, label: `Largest of ${peers.length} offices` }]
-							: []),
-					].slice(0, 4)}
-				/>
-
+				<YearHero
+					path={`/offices/${office.slug}`}
+					fy={budget.fiscalYear}
+					standard={LATEST_YEAR}
+					label={`Given to this office, FY ${budget.fiscalYear}`}
+					parts={CLASSES}
+					years={years}
+				>
+					<p>
+						{peso(office.totals.total)} exactly, {percent(office.share, 1)} of the whole budget{rank > 0 && !office.parent ? `, number ${rank} of ${peers.length} offices by size` : ''}.
+						{office.subOffices.length ? ` With its attached agencies it comes to ${pesoShort(office.totalWithSubOffices)}.` : ''} Personnel is salaries and benefits, operating is what
+						running the office costs day to day, and capital is what outlasts the year: roads, buildings, equipment.
+						{years.length === 1 ? ` Only the FY ${budget.fiscalYear} Act names it.` : years.length < FISCAL_YEARS.length ? ' A year with no column is one whose Act does not name this office.' : ''}
+					</p>
+				</YearHero>
 			</Masthead>
-
-			{/* ---- Year on year ---- */}
-			{trend && trend.length > 1 ? (
-				<section className='bb-container section-band'>
-					<SectionHead
-						index={nextIndex()}
-						eyebrow='Year on year'
-						size='sm'
-						title={`${trend.length} Acts,`}
-						titleMuted='one line.'
-						lead={`What each General Appropriations Act gave this office, FY ${trend[0]![0]} to FY ${trend[trend.length - 1]![0]}. An office the Acts renamed is followed under each of its names; a year before it existed has no point.`}
-					/>
-					<div className='mt-8'>
-						<BudgetTrend series={trend} label='What each Act gave this office' active={budget.fiscalYear} />
-					</div>
-				</section>
-			) : null}
-
-			{/* ---- The split ---- */}
-			<section className='bb-container section-band'>
-				<SectionHead
-					index={nextIndex()}
-					eyebrow='What kind of spending'
-					size='sm'
-					title='Salaries, running costs,'
-					titleMuted='and things built.'
-					lead={`Of the ${pesoShort(
-						office.totals.total,
-					)} this office was given, this is how the Act divides it.`}
-				/>
-
-				<div className='mt-6'>
-					<ExpenseSplit totals={office.totals} />
-				</div>
-			</section>
 
 			{/* ---- What it is funded to do ---- */}
 			{office.programs.length ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						index={nextIndex()}
-						eyebrow='What it is funded to do'
-						size='sm'
-						title='The programs'
-						titleMuted='the Act pays for.'
+					<SectionTitle
+						title='The programs the Act pays for'
 						lead='Every office is budgeted under the same three headings — running the office, supporting the work, and the work itself. What is under Operations is what this office actually does.'
 					/>
 
@@ -212,12 +170,8 @@ export default async function OfficePage({
 			{/* ---- What it is spent on ---- */}
 			{office.objects.length ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						index={nextIndex()}
-						eyebrow='What it is spent on'
-						size='sm'
-						title='Every object'
-						titleMuted='of expenditure.'
+					<SectionTitle
+						title='Every object of expenditure'
 						lead='The other half of the Act: the same money again, sorted by what it buys rather than by what it is for. Salaries by kind, then every running cost down to the fuel and the water bill, then whatever is being built or bought outright.'
 					/>
 
@@ -240,12 +194,8 @@ export default async function OfficePage({
 				   rule that every other section carries comes off. */
 				<section className='tv-wash'>
 					<div className='bb-container section-band'>
-						<SectionHead
-							index={nextIndex()}
-							eyebrow='What the Act requires'
-							size='sm'
-							title={`${rules.length} ${rules.length === 1 ? 'rule is' : 'rules are'} attached`}
-							titleMuted='to this money.'
+						<SectionTitle
+							title={`${rules.length} ${rules.length === 1 ? 'rule is' : 'rules are'} attached to this money`}
 							lead={`The special provisions for this office: the conditions Parliament put on the ${pesoShort(
 								office.totals.total,
 							)} above — who it must reach, what it may not be spent on, and what has to be reported. Quoted in full, because a paraphrase of a rule is a different rule.`}
@@ -261,14 +211,8 @@ export default async function OfficePage({
 			{/* ---- Attached agencies ---- */}
 			{office.subOffices.length ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						index={nextIndex()}
-						eyebrow='Attached agencies'
-						size='sm'
-						title={`${office.subOffices.length} ${
-							office.subOffices.length === 1 ? 'agency is' : 'agencies are'
-						} budgeted`}
-						titleMuted='under this office.'
+					<SectionTitle
+						title={`${office.subOffices.length} ${office.subOffices.length === 1 ? 'agency is' : 'agencies are'} budgeted under this office`}
 						lead={`Each has its own appropriation and its own pages in the Act. The ${pesoShort(
 							office.totals.total,
 						)} above does not include them; together with this office they come to ${pesoShort(
@@ -314,21 +258,16 @@ export default async function OfficePage({
 			{/* ---- What it is building ---- */}
 			{office.projects.length ? (
 				<section className='bb-container section-band'>
-					<SectionHead
-						index={nextIndex()}
-						eyebrow='What it is building'
-						size='sm'
-						title={`${office.projects.length} named projects,`}
-						titleMuted='each with its place.'
+					<SectionTitle
+						title={`${office.projects.length} named projects, each with its place`}
 						lead={`This office is the only one in the Act whose construction is listed project by project — ${pesoShort(
 							office.projects.reduce((sum, project) => sum + project.amount, 0),
 						)} across ${projectsHere.length} provinces and areas, each with the road, bridge or building it pays for named, and most with the barangay or municipality.`}
-						aside={
-							<YearLink href='/projects' className='rule-link text-[0.75rem]'>
-								Search every project
-							</YearLink>
-						}
-					/>
+					>
+						<YearLink href='/projects' className='rule-link shrink-0 text-[0.8125rem]'>
+							Search every project
+						</YearLink>
+					</SectionTitle>
 
 					{/* A table (user decision): each area, how many projects, what they come to; a row's name lists them. */}
 					<table className={`${TABLE} mt-6`}>

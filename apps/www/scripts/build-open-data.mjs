@@ -351,6 +351,69 @@ const datasets = [
 		],
 	},
 	{
+		slug: 'national-budget',
+		title: 'National budget in BARMM',
+		summary: 'Every line of the national General Appropriations Act held by a national office in BARMM or for a work that names a place here, FY 2020 to FY 2027, by sector and area, beside the whole country’s budget by sector and the ARMM’s before 2020.',
+		source: { label: 'People’s Budget Coalition × BetterGov.PH, from the budgets DBM publishes', href: 'https://budget.bettergov.ph/' },
+		licence: CC_BY,
+		coverage: 'FY 2020 to FY 2027; the ARMM’s budget from FY 2009',
+		workspace: 'https://budget.betterbarmm.com/gaa',
+		caveats: [
+			'An appropriation is the authority to spend, not what was released or spent.',
+			'Not here: the block grant, tax share and development fund, which the regional government budgets, and the local governments’ National Tax Allotment.',
+			'A line is here only if its office sits here or its title names a place here, so totals are a minimum. Sulu and Isabela City are not in BARMM: filter them out with in_barmm.',
+			'FY 2027 is the budget Congress ratified on 23 December 2026, before the President’s signature.',
+			'The budget has no sectors: BetterBARMM gives each line the sector of the department or agency that holds it.',
+		],
+		tables: [
+			{
+				slug: 'lines',
+				title: 'Lines for the Bangsamoro',
+				description: 'One row per line of the national budget for a national office or project in the region.',
+				columns: [
+					['fiscal_year', 'number', 'Fiscal year'],
+					['area', 'text', 'Province or area the line is for'],
+					['in_barmm', 'text', '“yes” or “no”; Sulu and Isabela City are “no”'],
+					['municipality', 'text', 'Municipality or city, where the line names one, as province/municipality'],
+					['how', 'text', 'A national office here, or a line that names a place here'],
+					['sector', 'text', 'Sector, one a line, given by BetterBARMM'],
+					['department', 'text', 'Department'],
+					['agency', 'text', 'Agency'],
+					['office', 'text', 'Office, where printed'],
+					['line', 'text', 'Line as the budget words it'],
+					['amount', 'peso', 'Appropriation, PHP'],
+				],
+				rows: () => {
+					const b = read('budget/national-budget.json')
+					const area = new Map(b.areas.map((a) => [a.slug, a]))
+					const sector = new Map(b.sectors.map((s) => [s.slug, s.name]))
+					return b.lines.map((l) => ({ fiscal_year: l.year, area: area.get(l.area).name, in_barmm: area.get(l.area).inBarmm ? 'yes' : 'no', municipality: l.unit, how: b.kinds[l.kind], sector: sector.get(l.sector), department: l.department, agency: l.agency, office: l.office, line: l.title, amount: l.amount }))
+				},
+			},
+			{
+				slug: 'by-sector',
+				title: 'By sector and year',
+				description: 'One row per sector and year, for BARMM, the whole country and the ARMM’s regional government.',
+				columns: [
+					['fiscal_year', 'number', 'Fiscal year'],
+					['covers', 'text', '“BARMM”, “Whole country” or “ARMM regional government”'],
+					['sector', 'text', 'Sector; “Not split” where the source gives only a total (ARMM, FY 2014 and FY 2019)'],
+					['amount', 'peso', 'Appropriation, PHP'],
+				],
+				rows: () => {
+					const b = read('budget/national-budget.json')
+					const name = Object.fromEntries(b.sectors.map((s) => [s.slug, s.name]))
+					const rows = (covers, years) => Object.entries(years).flatMap(([y, sums]) => Object.entries(sums).map(([s, amount]) => ({ fiscal_year: Number(y), covers, sector: name[s] ?? s, amount })))
+					return [
+						...rows('BARMM', b.bySector),
+						...rows('Whole country', b.country),
+						...rows('ARMM regional government', Object.fromEntries(Object.entries(b.armm).map(([y, a]) => [y, a.sectors ?? { 'Not split': a.total }]))),
+					]
+				},
+			},
+		],
+	},
+	{
 		slug: 'local-government',
 		title: 'Local governments',
 		summary: 'The region’s provinces, cities, municipalities and barangays, their population and land area, and the officials elected to each.',

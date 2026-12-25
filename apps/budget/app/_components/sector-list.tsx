@@ -1,9 +1,10 @@
 'use client'
 
-import { ArrowUpRightIcon, CaretDownIcon, CheckIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
+import { ArrowUpRightIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
 import { type Sector } from '@betterbarmm/budget-data'
 import { YearLink } from './year-link'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { Select } from '@betterbarmm/editorial'
+import { useMemo, useState } from 'react'
 import { SectorIcon } from './sector-icon'
 import { Money } from './money'
 import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from './table'
@@ -27,85 +28,6 @@ const SORTS = [
 	{ key: 'lines', label: 'Most lines', by: (a: Sector, b: Sector) => b.count - a.count },
 	{ key: 'name', label: 'A–Z', by: (a: Sector, b: Sector) => a.name.localeCompare(b.name) },
 ] as const
-
-/**
- * The sort as a menu of its own rather than a native `select` (user decision).
- *
- * The same trigger and the same panel as the project browser's filters, so the
- * two controls on this estate open the same way — `.filter-trigger` is already
- * built to the search field's box, and the panel is the browser's own chrome.
- * Closes on Escape or a pointer landing outside it, because a menu that only
- * shuts by clicking its own trigger reads as broken.
- *
- * One choice, not several: the trigger carries the order currently in force, so
- * the control still says what it is doing while it is shut.
- */
-function SortMenu({ sort, onPick }: { sort: string; onPick: (key: string) => void }) {
-	const [open, setOpen] = useState(false)
-	const ref = useRef<HTMLDivElement>(null)
-	const current = SORTS.find((one) => one.key === sort) ?? SORTS[0]
-
-	useEffect(() => {
-		if (!open) return
-		const onPointerDown = (event: PointerEvent) => {
-			if (!ref.current?.contains(event.target as Node)) setOpen(false)
-		}
-		const onKeyDown = (event: KeyboardEvent) => {
-			if (event.key === 'Escape') setOpen(false)
-		}
-		document.addEventListener('pointerdown', onPointerDown)
-		document.addEventListener('keydown', onKeyDown)
-		return () => {
-			document.removeEventListener('pointerdown', onPointerDown)
-			document.removeEventListener('keydown', onKeyDown)
-		}
-	}, [open])
-
-	return (
-		<div ref={ref} className='relative'>
-			<button
-				type='button'
-				aria-expanded={open}
-				aria-haspopup='listbox'
-				onClick={() => setOpen((was) => !was)}
-				className='filter-trigger'
-			>
-				<span className='bb-label'>Sort</span>
-				<span className='text-[var(--ink)]'>{current?.label}</span>
-				<CaretDownIcon size={12} weight='bold' aria-hidden='true' />
-			</button>
-
-			{open ? (
-				/* `z-20`, under the sticky nav's `z-30` — above the rows it covers,
-				   below the chrome that should stay on top of page furniture. */
-				<div
-					role='listbox'
-					aria-label='Sort sectors'
-					className='absolute right-0 top-full z-20 mt-2 w-[14rem] rounded-[1.25rem] bg-[var(--paper)] p-2 text-left shadow-[0_28px_60px_-26px_rgba(0,0,0,0.4),0_0_0_1px_color-mix(in_srgb,var(--ink)_6%,transparent)]'
-				>
-					{SORTS.map((one) => (
-						<button
-							key={one.key}
-							type='button'
-							role='option'
-							aria-selected={one.key === sort}
-							onClick={() => {
-								onPick(one.key)
-								setOpen(false)
-							}}
-							className={`flex w-full items-center justify-between gap-3 rounded-[0.8rem] px-4 py-3 text-left text-[0.875rem] font-semibold transition hover:bg-[var(--paper-2)] ${
-								one.key === sort ? 'text-[var(--accent)]' : 'text-[var(--ink)]'
-							}`}
-						>
-							{one.label}
-							{one.key === sort ? <CheckIcon size={14} weight='bold' aria-hidden='true' /> : null}
-						</button>
-					))}
-				</div>
-			) : null}
-		</div>
-	)
-}
 
 export function SectorList({ sectors }: { sectors: Sector[] }) {
 	const [query, setQuery] = useState('')
@@ -147,7 +69,9 @@ export function SectorList({ sectors }: { sectors: Sector[] }) {
 					/>
 				</label>
 
-				<SortMenu sort={sort} onPick={setSort} />
+				<div className='w-[13.5rem] shrink-0 [&_span[id$="-label"]]:sr-only'>
+					<Select label='Sort' value={sort} options={SORTS.map((one) => [one.key, one.label])} onChange={setSort} />
+				</div>
 			</div>
 
 			{/* The count comes off the page but not out of the document: `aria-live`
@@ -181,12 +105,12 @@ export function SectorList({ sectors }: { sectors: Sector[] }) {
 						{shown.map((sector) => (
 							<tr key={sector.slug} className={ROW}>
 								<th scope='row' className={`${TD} font-normal`}>
-									<span className='flex items-start gap-4'>
+									<span className='flex items-start gap-2.5 sm:gap-4'>
 										<SectorIcon slug={sector.slug} className='mt-0.5 size-5 shrink-0 text-[var(--brass)]' />
 										<span className='min-w-0'>
 											<YearLink
 												href={`/sectors/${sector.slug}`}
-												className='inline-flex items-baseline gap-2 text-[1.0625rem] font-bold leading-snug tracking-[-0.02em] text-[var(--ink)] transition hover:text-[var(--accent)]'
+												className='inline-flex items-baseline gap-2 text-[0.9375rem] font-bold leading-snug sm:text-[1.0625rem] tracking-[-0.02em] text-[var(--ink)] transition hover:text-[var(--accent)]'
 											>
 												{sector.name}
 												<ArrowUpRightIcon className='size-3.5 shrink-0 text-[var(--ink-3)]' aria-hidden='true' />

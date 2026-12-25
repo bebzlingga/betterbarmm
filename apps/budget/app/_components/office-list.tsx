@@ -17,14 +17,12 @@ import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from './table'
    screens to find the Ministry of Health has been given a
    worse tool than Ctrl+F.
 
-   The three groups the Act divides the money into are chips
-   rather than tabs, because a reader usually wants all of them
-   and the chips say what the groups are even when none is
-   pressed — which is itself most of what this page has to
-   teach.
+   The three groups the Act divides the money into are the
+   site's round tabs (user decision), "All" first and on when
+   the page opens.
    ============================================================ */
 
-/* The chips group by what an office is, not by the part of the Act it is
+/* The tabs group by what an office is, not by the part of the Act it is
    printed in.
 
    They used to filter on `budgetGroup` and rename it in the label, which put
@@ -35,13 +33,14 @@ import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from './table'
    the Bangsamoro Board of Investments is one.
 
    The Act's own grouping is not lost: the home page still lists the three
-   budget groups under their own names. Here the question a chip answers is
+   budget groups under their own names. Here the question a tab answers is
    "what kind of body is this", which is the one a reader scanning 44 rows is
    actually asking.
 
    The three are exhaustive and do not overlap — 15 + 21 + 8 = 44 — so a
-   pressed chip always accounts for every row it hides. */
-const GROUPS = [
+   pressed tab always accounts for every row it hides. */
+const GROUPS: { key: string; label: string; match: (office: Office) => boolean }[] = [
+	{ key: 'all', label: 'All', match: () => true },
 	{ key: 'ministry', label: 'Ministries', match: (office: Office) => office.officeType === 'Ministry' },
 	{
 		key: 'other',
@@ -54,18 +53,16 @@ const GROUPS = [
 		label: 'Special funds',
 		match: (office: Office) => office.budgetGroup === 'Special Purpose Fund',
 	},
-] as const
+]
 
 export function OfficeList({ offices }: { offices: Office[] }) {
 	const [query, setQuery] = useState('')
-	const [group, setGroup] = useState<string | null>(null)
+	const [group, setGroup] = useState('all')
 
 	const shown = useMemo(() => {
 		const term = query.trim().toLowerCase()
-		const match = GROUPS.find((one) => one.key === group)?.match
-		return offices.filter(
-			(office) => (!match || match(office)) && (!term || office.haystack.includes(term)),
-		)
+		const { match } = GROUPS.find((one) => one.key === group)!
+		return offices.filter((office) => match(office) && (!term || office.haystack.includes(term)))
 	}, [offices, query, group])
 
 	return (
@@ -85,17 +82,17 @@ export function OfficeList({ offices }: { offices: Office[] }) {
 					/>
 				</label>
 
-				<div className='flex flex-wrap gap-2'>
+				<div role='group' aria-label='Kind of office' className='seg'>
 					{GROUPS.map((one) => (
 						<button
 							key={one.key}
 							type='button'
 							aria-pressed={group === one.key}
-							onClick={() => setGroup((current) => (current === one.key ? null : one.key))}
-							className='chip chip-field'
+							onClick={() => setGroup(one.key)}
+							className='seg-tab'
 						>
 							{one.label}
-							<span className='chip-count'>{offices.filter(one.match).length}</span>
+							<span className='seg-count'>{offices.filter(one.match).length}</span>
 						</button>
 					))}
 				</div>
@@ -157,7 +154,7 @@ export function OfficeList({ offices }: { offices: Office[] }) {
 				{shown.length === 0 ? (
 					<p className='py-16 text-center text-[0.84375rem] leading-7 text-[var(--ink-3)]'>
 						No office matches “{query.trim()}”
-						{group ? ' in that group' : ''}. The Act names offices formally — try “education” rather
+						{group === 'all' ? '' : ' in that group'}. The Act names offices formally — try “education” rather
 						than “schools”, or search the{' '}
 						<YearLink href='/programs' className='rule-link'>
 							programs

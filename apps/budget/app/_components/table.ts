@@ -22,9 +22,9 @@ export const TH_NUM = `${HEAD} whitespace-nowrap pl-5 text-right sm:pl-10`
 export const ROW = 'group transition-colors duration-150 hover:bg-[var(--paper-2)]'
 
 /** Every cell centred on its row (user decision). A cell of words. The gap between columns is wide (user decision), halved on a phone so a name keeps its room. */
-export const TD = 'py-4 pr-5 align-middle sm:pr-10'
+export const TD = 'py-5 pr-5 align-middle sm:pr-10'
 /** A cell holding a figure. */
-export const TD_NUM = 'money money-light whitespace-nowrap py-4 pl-5 text-right sm:pl-10 align-middle text-[0.9375rem] text-[var(--ink)]'
+export const TD_NUM = 'money money-light whitespace-nowrap py-5 pl-5 text-right sm:pl-10 align-middle text-[0.9375rem] text-[var(--ink)]'
 
 /** The small grey line under a name: the area, the office, the kind. */
 export const SUB = 'mt-1 block text-[0.8125rem] leading-snug text-[var(--ink-3)]'

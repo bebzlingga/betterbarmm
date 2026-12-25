@@ -47,7 +47,7 @@ assert.ok(
 // undated — but the yearly totals and the per-office spans are the kinds whose
 // whole subject is other years, and pinning them to FY 2026 would be pinning
 // them to the wrong one.
-const SPANS = new Set(['Yearly total', 'Office years'])
+const SPANS = new Set(['Yearly total', 'Office years', 'National budget'])
 assert.ok(
 	spend
 		// Transparency Seal rows are an office's own reports, each dated by the report it was read from, not by an Act.
@@ -73,6 +73,11 @@ assert.ok(
 	totals.every((entry) => /FY 20\d\d/.test(entry.note)),
 	'a yearly total does not name its year',
 )
+// The national budget's money here is its own subject, and must not answer for the region's own budget.
+for (const [ask, title] of [['how much is the national budget for barmm in 2026', 'What the national budget gives national offices and projects in BARMM, FY 2026'], ['national budget in lanao del sur', 'National government money by year: Lanao del Sur'], ['armm budget 2015', 'The ARMM regional government’s budget, 2009 to 2019']] as const)
+	assert.ok(search(ask).slice(0, 3).some((entry) => entry.title === title), `"${ask}" did not reach ${title}`)
+for (const ask of ['budget for education', 'how much is the health budget', 'barmm budget 2026'])
+	assert.notEqual(search(ask)[0]?.kind, 'National budget', `"${ask}" reached the national budget before the region's own`)
 const span = search('total budget of barmm for 7 years')[0]
 assert.equal(span?.kind, 'Yearly total', `a seven-year question reached ${span?.kind}`)
 assert.ok(

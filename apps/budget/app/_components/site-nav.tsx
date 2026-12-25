@@ -1,12 +1,11 @@
 'use client'
 
-import { ArrowRightIcon, BookOpenTextIcon, BuildingsIcon, CalendarBlankIcon, CaretDownIcon, ChartPieSliceIcon, CoinsIcon, HardHatIcon, ListChecksIcon, QuestionIcon, SealCheckIcon, type Icon } from '@phosphor-icons/react'
+import { BankIcon, BookOpenTextIcon, BuildingsIcon, CaretDownIcon, ChartPieSliceIcon, CoinsIcon, HandCoinsIcon, HardHatIcon, ListChecksIcon, QuestionIcon, SealCheckIcon } from '@phosphor-icons/react'
 import { EASE, ScrollProgress, BrandLogo, UtilityMenuLinks } from '@betterbarmm/editorial'
 import { AnimatePresence, motion } from 'motion/react'
-import { FISCAL_YEARS, LATEST_YEAR, yearFrom } from '@betterbarmm/budget-data/years'
 import Link from 'next/link'
 import { YearLink } from './year-link'
-import { usePathname, useSearchParams } from 'next/navigation'
+import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 
 /**
@@ -37,15 +36,22 @@ import { useEffect, useRef, useState } from 'react'
 const MENU_NAME = 'text-[0.84375rem] font-bold tracking-[-0.02em] text-[var(--ink)]'
 const MENU_NOTE = 'text-[0.6875rem] font-semibold text-[var(--ink-mute)]'
 
-const sections = [
-	{ href: '/sectors', label: 'Sectors', note: 'What the money is for', icon: ChartPieSliceIcon },
-	{ href: '/offices', label: 'Offices', note: 'Who holds it', icon: BuildingsIcon },
-	{ href: '/programs', label: 'Programs', note: 'What it pays for', icon: ListChecksIcon },
-	{ href: '/projects', label: 'Projects', note: 'What is being built', icon: HardHatIcon },
-	/* Not a cut of the Act but the other side of it: what pays for it. Here because a reader asks it next. */
-	{ href: '/revenue', label: 'Revenue', note: 'Where it comes from', icon: CoinsIcon },
-	/* What the offices themselves publish about their money, read and charted: the Act from the other end. */
-	{ href: '/transparency', label: 'Transparency', note: 'What offices report', icon: SealCheckIcon },
+/* Three budgets, three groups (user decision): the region's own Act, the national one, and the local governments'
+   share in national taxes. The short name is the one on the document; the words beside it say whose money it is. */
+const groups = [
+	{ name: 'GAAB', of: 'Regional government', items: [
+		{ href: '/sectors', label: 'Sectors', note: 'What the money is for', icon: ChartPieSliceIcon },
+		{ href: '/offices', label: 'Offices', note: 'Who holds it', icon: BuildingsIcon },
+		{ href: '/programs', label: 'Programs', note: 'What it pays for', icon: ListChecksIcon },
+		{ href: '/projects', label: 'Projects', note: 'What is being built', icon: HardHatIcon },
+		/* Not a cut of the Act but the other side of it: what pays for it. Here because a reader asks it next. */
+		{ href: '/revenue', label: 'Revenue', note: 'Where it comes from', icon: CoinsIcon },
+		/* What the offices themselves publish about their money, read and charted: the Act from the other end. */
+		{ href: '/transparency', label: 'Transparency', note: 'What offices report', icon: SealCheckIcon },
+	] },
+	/* Only what national offices hold for their own work here. */
+	{ name: 'GAA', of: 'National offices here', items: [{ href: '/gaa', label: 'National budget', note: 'What Manila spends here', icon: BankIcon }] },
+	{ name: 'NTA', of: 'Local governments', items: [{ href: '/nta', label: 'National Tax Allotment', note: 'The LGUs’ share', icon: HandCoinsIcon }] },
 ] as const
 
 /* How the Act is made and what its words mean: read once, not used to find a figure, so one menu between them. */
@@ -143,10 +149,6 @@ function Menu({
 
 export function SiteNav() {
 	const pathname = usePathname()
-	/* The year the page is showing, read off the URL rather than the data: this
-	   is the one component that has to know, and importing a year's figures to
-	   learn its number would put both Acts in the browser bundle. */
-	const fiscalYear = yearFrom(useSearchParams().get('fy'))
 	const [isMenuOpen, setIsMenuOpen] = useState(false)
 	const closeMenu = () => setIsMenuOpen(false)
 
@@ -175,32 +177,31 @@ export function SiteNav() {
 					</div>
 
 					<nav className='hidden items-center justify-end gap-1 md:flex'>
-						{/* Left of everything else, and the workspace's front door now that
-						    the wordmark no longer carries a "Budget 2026" beside it: one Act
-						    is a number, seven is a direction, and which year you are reading
-						    is what the year menu on the right is for.
-
-						    A plain `Link`, not a `YearLink` — this page is about all the
-						    years at once, so carrying one of them onto it would say the
-						    opposite of what it is for. */}
-						<Link href='/' data-active={pathname === '/'} className='nav-item'>
+						{/* The workspace's front door: every Act beside the others. The year is chosen on each page, by its own select. */}
+						<YearLink href='/' data-active={pathname === '/'} className='nav-item'>
 							All years
-						</Link>
+						</YearLink>
 
 						<Menu
 							label='The budget'
-							active={sections.some((section) => pathname.startsWith(section.href))}
-							width='w-[15rem]'
+							active={groups.some((group) => group.items.some((item) => pathname.startsWith(item.href)))}
+							width='w-[17rem]'
 						>
 							{(close) => (
 								<>
-									<div className='grid'>
-										{sections.map((section) => (
-											<YearLink key={section.href} href={section.href} onClick={close} className={ROW}>
-												<RowFace label={section.label} on={pathname.startsWith(section.href)} />
-											</YearLink>
-										))}
-									</div>
+									{groups.map((group, index) => (
+										<div key={group.name} role='group' aria-label={`${group.name}, ${group.of}`} className={`grid ${index ? 'mt-2 border-t border-[var(--rule)] pt-2' : ''}`}>
+											<p aria-hidden='true' className='flex items-baseline justify-between gap-3 px-4 pt-2 pb-1 text-[0.6875rem] font-semibold text-[var(--ink-3)]'>
+												<span className='font-[family-name:var(--font-display)] font-bold tracking-[0.12em] text-[var(--brass)]'>{group.name}</span>
+												{group.of}
+											</p>
+											{group.items.map((item) => (
+												<YearLink key={item.href} href={item.href} onClick={close} className={`${ROW} py-[0.6rem]!`}>
+													<RowFace label={item.label} on={pathname.startsWith(item.href)} />
+												</YearLink>
+											))}
+										</div>
+									))}
 								</>
 							)}
 						</Menu>
@@ -229,45 +230,6 @@ export function SiteNav() {
 					</nav>
 
 					<div className='flex items-center justify-end gap-1.5'>
-						{/* The year the workspace is showing, and the years it could. Built on
-						    the same `Menu` as the bar's other dropdowns, so it closes on
-						    Escape and on a pointer landing outside it like they do. */}
-						<div className='hidden lg:block'>
-							<Menu label={`FY ${fiscalYear}`} width='w-[12rem]'>
-								{/* Straight off `FISCAL_YEARS`, not a list kept beside it. The
-								    hand-written version of this said FY 2020 was "not yet
-								    extracted" for a while after it was — a menu that describes
-								    the data should be read from the data.
-
-								    Only the open year carries a note (user decision). Every Act
-								    here has been read line by line, so saying it on six rows
-								    marked nothing; it is the year you are in that the menu has
-								    to point at. */}
-								{(close) => (
-									<>
-										<div className='grid'>
-											{FISCAL_YEARS.map((year) => {
-												const current = year === fiscalYear
-												if (current) {
-													return (
-														<p key={year} aria-current='true' className='nav-menu-item'>
-															<RowFace label={`FY ${year}`} on />
-														</p>
-													)
-												}
-												/* Stays on the page it was clicked from, with the year swapped; the latest year is the bare URL. */
-												return (
-													<Link key={year} href={year === LATEST_YEAR ? pathname : `${pathname}?fy=${year}`} onClick={close} className={ROW}>
-														<RowFace label={`FY ${year}`} on={false} />
-													</Link>
-												)
-											})}
-										</div>
-									</>
-								)}
-							</Menu>
-						</div>
-
 						<button
 							type='button'
 							aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -314,8 +276,8 @@ export function SiteNav() {
 							className='mx-auto max-w-[var(--bb-page-width)] px-6 py-6 text-sm text-[var(--ink-2)] lg:px-8 max-h-[calc(100dvh-7.5rem)] overflow-y-auto overscroll-contain'
 						>
 							{[
-								{ title: 'The budget', items: [...sections, { href: '/sources', label: 'Sources', note: 'Where the figures came from' }] },
-								{ title: 'Learn', items: learn },
+								...groups.map((group) => ({ title: `${group.name} · ${group.of}`, items: group.items })),
+								{ title: 'Learn', items: [...learn, { href: '/sources', label: 'Sources', note: 'Where the figures came from' }] },
 							].map((group, index) => (
 								<div key={group.title} className={index ? 'mt-6' : ''}>
 									<p className='bb-label'>{group.title}</p>

@@ -64,7 +64,7 @@ export function ProvisionList({
 			   against. One step up is enough — these are boundaries between
 			   quoted rules of the Act, not a ledger's ruling.
 
-			   None above the first, which opens under a SectionHead that already
+			   None above the first, which opens under a section title that already
 			   draws a brass line of its own. */
 			className='scroll-mt-28 border-t border-[var(--rule)] py-7 first:border-t-0'
 		>

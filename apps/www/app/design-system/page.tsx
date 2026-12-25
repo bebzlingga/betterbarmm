@@ -889,7 +889,7 @@ export default function DesignSystemPage() {
 
 					<Section id='controls' title='Filters and fields' lead='Every list filters with the same few controls, in the same order: search first, then selects, then chips.'>
 						<div className='grid gap-4'>
-							<Sample code='<SearchField /> <Select />' note='From @betterbarmm/editorial. The list is drawn by the site, so it keeps the page’s colors.'>
+							<Sample code='<SearchField /> <Select />' note='From @betterbarmm/editorial. The list is drawn by the site, so it keeps the page’s colors. Every item is semibold; the picked one has a check.'>
 								<FieldsDemo />
 							</Sample>
 							<Sample code='seg · seg-tab · seg-count' note='Tabs: views of one thing, exactly one at a time'>

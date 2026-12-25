@@ -61,8 +61,10 @@ export function Select({
 			const r = button.current.getBoundingClientRect()
 			const below = window.innerHeight - r.bottom - 12
 			const up = below < 220 && r.top > below
+			const wide = document.documentElement.clientWidth
 			setPlace({
-				left: Math.max(8, Math.min(r.left, window.innerWidth - 248)),
+				// Near the screen's right edge the list hangs from the trigger's right side, so the two line up.
+				...(r.left + 248 > wide && r.right > 256 ? { right: Math.max(8, wide - r.right) } : { left: Math.max(8, Math.min(r.left, wide - 248)) }),
 				minWidth: Math.max(r.width, 200),
 				maxHeight: Math.min(360, up ? r.top - 12 : below),
 				...(up ? { bottom: window.innerHeight - r.top + 4 } : { top: r.bottom + 4 }),
@@ -187,7 +189,7 @@ export function Select({
 						aria-selected={key === value}
 						onClick={() => pick(i)}
 						onPointerMove={() => i !== active && setActive(i)}
-						className={`flex cursor-pointer items-center justify-between gap-6 whitespace-nowrap px-3 py-2 ${pill ? `rounded-xl ${i === active ? 'bg-[#f3f3ef]' : ''} ${key === value ? 'font-semibold' : 'text-[#33373d]'}` : `${i === active ? 'bg-[var(--paper-3)]' : ''} ${key === value ? 'font-semibold' : 'text-[var(--ink-2)]'}`}`}
+						className={`flex cursor-pointer items-center justify-between gap-6 whitespace-nowrap px-3 py-2 font-semibold ${pill ? `rounded-xl ${i === active ? 'bg-[#f3f3ef]' : ''} ${key === value ? '' : 'text-[#33373d]'}` : `${i === active ? 'bg-[var(--paper-3)]' : ''} ${key === value ? '' : 'text-[var(--ink-2)]'}`}`}
 					>
 						<span className='flex items-center gap-2.5'>
 							{icon ? <span aria-hidden='true' className='flex shrink-0'>{icon}</span> : null}

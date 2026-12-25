@@ -374,27 +374,6 @@
   color: var(--ink);
 }
 
-/* The office filters, built to the search field's own box so the row reads as
-   one bar of controls rather than as a field with tags loose beneath it.
-   `.chip` is a 0.375rem-tall control made for a run of tags beside body text,
-   and at that height next to a 0.95rem field it looked like a mistake.
-
-   The padding is the field's. The line-height is set rather than inherited
-   because the label is 11px and the field's is 14.5px: without it the box
-   would come out seven pixels short of the thing it is meant to sit level
-   with.
-
-   Uppercase and tracked (user decision), which is the voice every other label
-   on this estate uses for the name of a set rather than words in a sentence. */
-.chip-field {
-  padding: 0.95rem 1.1rem;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  line-height: 1.125rem;
-  text-transform: uppercase;
-}
-
 .finder-hit {
   display: flex;
   width: 100%;
@@ -690,7 +669,6 @@
 .dv-hero:not(.dv-hero-tall) { min-height: 0; }
 .dv-hero > .bb-container { --hero-pad: clamp(4.5rem, 7vw, 6.5rem); padding-top: calc(var(--tv-nav-h) + var(--hero-pad)); padding-bottom: var(--hero-pad); }
 .pg-hero-title {
-  max-width: 20ch;
   font-family: var(--font-display);
   font-size: clamp(2.75rem, 6.2vw, 5.25rem);
   font-weight: 800;
@@ -960,12 +938,10 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 }
 
 /* ---- The budget's own controls as pills (user decision: the travel look) ----
-   The search field, the filter and sort triggers and the office filter chips, rounded like the shared Select and
+   The search field and the filter and sort triggers, rounded like the shared Select and
    SearchField above; the filter panels they open as rounded panels. */
 .finder-field,
-.filter-trigger,
-.chip-field { border-radius: 999px; padding-inline: 1.25rem; }
-.chip-field[aria-pressed='true'] { border-color: var(--accent-fill); background: var(--accent-fill); color: #fff; }
+.filter-trigger { border-radius: 999px; padding-inline: 1.25rem; }
 .rank-track, .rank-bar, .split-bar { border-radius: 999px; }
 .disclose[open] { border-radius: var(--dv-r); }
 
@@ -989,6 +965,8 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 .bt-table > tbody:last-child > tr:last-child > :is(th, td) { border-bottom: 0; }
 .bt-table > tbody:last-child > tr:last-child > :is(th, td):first-child { border-bottom-left-radius: calc(var(--dv-r) - 1px); }
 .bt-table > tbody:last-child > tr:last-child > :is(th, td):last-child { border-bottom-right-radius: calc(var(--dv-r) - 1px); }
+/* A little more room under the last row, which sits on the card's rounded edge (user decision). */
+.bt-table > :last-child > tr:last-child > :is(th, td) { padding-bottom: 1.75rem; }
 .bt-table > :is(thead, tbody, tfoot) > tr > :is(th, td):first-child { padding-left: 1.5rem; }
 .bt-table > :is(thead, tbody, tfoot) > tr > :is(th, td):last-child { padding-right: 1.5rem; }
 .bt-table > tfoot > tr > :is(th, td),
@@ -1002,6 +980,9 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 @media (max-width: 639px) {
   .bt-table > :is(thead, tbody, tfoot) > tr > :is(th, td):first-child { padding-left: 1rem; }
   .bt-table > :is(thead, tbody, tfoot) > tr > :is(th, td):last-child { padding-right: 1rem; }
+  /* The last cell a phone shows, when the ones after it are hidden: it stands at the edge, so it takes the edge's room. */
+  .bt-table > :is(thead, tbody, tfoot) > tr > :is(th, td):not(.hidden):not(:has(~ :not(.hidden))) { padding-right: 1rem; }
+  .bt-table > thead > tr > th:not(.hidden):not(:has(~ :not(.hidden))) { border-top-right-radius: calc(var(--dv-r) - 1px); }
 }
 
 /* ---- The projects map (map-dialog.tsx, user decision: the map in the travel look, as www's Incident Watch): the
@@ -1011,9 +992,9 @@ footer.tv-footer { content-visibility: auto; contain-intrinsic-size: auto 900px;
 .prj-map button[aria-label='Zoom out'] { width: 2.25rem; height: 2.25rem; }
 
 /* ---- What a page hands its header, set under it (budget-parts.tsx, Masthead): the same space above it as below it
-   (user decision: "should be consistent"), whatever follows — a section on the paper loses its own larger opening to
-   this, a warm band is held off by it. ---- */
-:root { --bt-under: clamp(3.5rem, 6vw, 5rem); }
+   (user decision: "should be consistent"), whatever follows, and the same as every other section on the page (user
+   decision: "match each section py"), so it reads the one rhythm. ---- */
+:root { --bt-under: var(--bb-rhythm); }
 .bt-under { padding-top: var(--bt-under); }
 .bt-under + :not(.tv-wash, .tv-wash-flip) { padding-top: var(--bt-under) !important; }
 .bt-under:has(+ :is(.tv-wash, .tv-wash-flip)),
