@@ -234,6 +234,8 @@ By the time the road is repaired, that buyer may have already found another supp
 
 The people of the Bangsamoro waited a long time for self-government, and many waited a long time for a road. They should not have to wait for the same road twice.
 
+This explainer looked only at roads, and the cost is already this big. We have yet to check the rest. Of the allocations we identified, about ₱22.6 billion was for other infrastructure projects: flood control, bridges, water systems, ports and more. The same questions apply to every one of them.
+
 The government can order the contractor to come back.
 
 **It cannot order the opportunity to come back with it.**
