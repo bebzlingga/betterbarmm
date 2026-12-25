@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-24T21:14:02.093Z",
+ "generatedAt": "2026-12-25T04:17:56.652Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -761,6 +761,17 @@
    "published_at": "2026-12-24T19:04:07.000Z",
    "image": "https://newsinfo.inquirer.net/files/2021/06/map-sultan-kudarat.jpg",
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://en.apa.az/tag/Cotabato%20City",
+   "title": "Cotabato City",
+   "source": "Apa.az",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-24T04:58:42.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLSi1hM3dJU1RFbWx3dnEzVnZGZEZHY0hodlJnRTdPNlBiako4MFNRMnlnX2t4blJNWWVWZUxXZkprNUdtbzdLTlIwYVFmUQ?oc=5",
+   "reason": "not a news report"
   }
  ],
  "weeks": [
