@@ -7429,7 +7429,6 @@
 			"isbn": "9780520016866",
 			"ol": "/works/OL1827546W",
 			"cover": 9935842,
-			"noCover": "Open Library’s cover is the plain red cloth binding, which does not identify the book.",
 			"ia": "tirurayjusticetr0000schl",
 			"language": "English",
 			"kind": "book",
@@ -8862,8 +8861,7 @@
 			"edition": null,
 			"note": null,
 			"overview": null,
-			"overviewSources": null,
-			"noCover": "Open Library’s cover is a library rebinding with only the spine lettered, not the book’s cover."
+			"overviewSources": null
 		},
 		{
 			"slug": "jungle-patrol",
@@ -10040,8 +10038,7 @@
 			"edition": null,
 			"note": null,
 			"overview": null,
-			"overviewSources": null,
-			"noCover": "Open Library’s cover is a scan of the title page."
+			"overviewSources": null
 		},
 		{
 			"slug": "very-far-place",
@@ -10182,6 +10179,2623 @@
 				"culture"
 			],
 			"summary": "Maranao folktales gathered by the Mindanao State University research centre.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-adventures-of-piang",
+			"title": "The Adventures of Piang, the Moro Jungle Boy",
+			"subtitle": "A Book for Young and Old",
+			"authors": [
+				"florence-partello-stuart"
+			],
+			"role": "author",
+			"publisher": "century-co",
+			"year": 1917,
+			"pages": null,
+			"isbn": null,
+			"ol": "/works/OL13800843W",
+			"cover": 6121767,
+			"ia": "adventurespiang00stuagoog",
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature",
+				"colonial-period"
+			],
+			"summary": "Adventure stories of Piang, a Moro boy of Mindanao who proves himself on the rivers and in the jungle. An American’s romance of the Moros, of its time, and one of the first children’s books in English with a Moro hero. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/adventurespiang00stuagoog",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "only a half-title page"
+		},
+		{
+			"slug": "the-sulu-archipelago-and-its-people",
+			"title": "The Sulu Archipelago and Its People",
+			"subtitle": null,
+			"authors": [
+				"sixto-orosa"
+			],
+			"role": "author",
+			"publisher": "world-book",
+			"year": 1923,
+			"pages": 134,
+			"isbn": null,
+			"ol": "/works/OL6636068W",
+			"cover": 9433211,
+			"ia": "ahz9503.0001.001.umich.edu",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"history"
+			],
+			"summary": "A Filipino doctor’s account of the islands of Sulu: the land, the people, their customs and their history. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/ahz9503.0001.001.umich.edu",
+			"edition": "The free scan is the 1931 printing; reprinted in 1970",
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "what-shall-we-do-with-the-moros",
+			"title": "What Shall We Do with the Moros?",
+			"subtitle": null,
+			"authors": [
+				"frank-laubach"
+			],
+			"role": "author",
+			"publisher": "abcfm",
+			"year": 1921,
+			"pages": 23,
+			"isbn": null,
+			"ol": "/works/OL24995337W",
+			"cover": 11938800,
+			"ia": "whatshallwedowit00laub",
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"colonial-period",
+				"religion"
+			],
+			"summary": "A mission society pamphlet by Frank Laubach, on the Moros of Mindanao and the American mission’s plans among them. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/whatshallwedowit00laub",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mindanao-su-historia-y-geografia",
+			"title": "Mindanao: su historia y geografía",
+			"subtitle": null,
+			"authors": [
+				"jose-nieto-aguilar"
+			],
+			"role": "author",
+			"publisher": "cuerpo-administrativo",
+			"year": 1894,
+			"pages": 152,
+			"isbn": null,
+			"ol": "/works/OL8722773W",
+			"cover": 6236130,
+			"ia": "mindanaosuhisto00aguigoog",
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "A short Spanish history and geography of Mindanao, printed 4 years before Spain left the Philippines. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/mindanaosuhisto00aguigoog",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "memoria-acerca-de-mindanao",
+			"title": "Memoria acerca de Mindanao",
+			"subtitle": null,
+			"authors": [
+				"julian-gonzalez-parrado"
+			],
+			"role": "author",
+			"publisher": "ramirez",
+			"year": 1893,
+			"pages": 104,
+			"isbn": null,
+			"ol": "/works/OL7840521W",
+			"cover": 5861655,
+			"ia": "memoriaacercadem00gonz",
+			"language": "Spanish",
+			"kind": "report",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "A Spanish officer’s memoir on Mindanao, printed in Manila in the last years of Spanish rule. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/memoriaacercadem00gonz",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "cinco-meses-en-mindanao",
+			"title": "Cinco meses en Mindanao",
+			"subtitle": "Operaciones en 1886–87: cartas al “Diario de Manila”",
+			"authors": [
+				"manuel-maria-rincon"
+			],
+			"role": "author",
+			"publisher": "chofre",
+			"year": 1894,
+			"pages": 182,
+			"isbn": null,
+			"ol": "/works/OL7763332W",
+			"cover": 5856396,
+			"ia": "cincomesesenmin00ogoog",
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "Letters to the Diario de Manila from 5 months with the Spanish forces in Mindanao, during the campaign of 1886–87. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/cincomesesenmin00ogoog",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "historia-del-archipielago-y-sultania-de-jolo",
+			"title": "Historia del Archipiélago y Sultanía de Joló",
+			"subtitle": "Y noticia de la expedición española que … acaba de destruir a los piratas joloanos",
+			"authors": [
+				"jose-garcia-de-arboleya"
+			],
+			"role": "author",
+			"publisher": "soler-y-gelada",
+			"year": 1851,
+			"pages": 41,
+			"isbn": null,
+			"ol": "/works/OL7722075W",
+			"cover": 6509740,
+			"ia": "historiadelarchi00garc",
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "A short history of the Sulu archipelago and sultanate, printed in the year Spain attacked Jolo, with an account of that expedition. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/historiadelarchi00garc",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "memoria-de-balanguingui-y-jolo",
+			"title": "Memoria y antecedentes sobre las expediciones de Balanguingui y Joló",
+			"subtitle": null,
+			"authors": [
+				"francisco-gainza"
+			],
+			"role": "author",
+			"publisher": "santo-tomas",
+			"year": 1851,
+			"pages": 149,
+			"isbn": null,
+			"ol": "/works/OL2182372W",
+			"cover": null,
+			"ia": null,
+			"language": "Spanish",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period",
+				"conflict"
+			],
+			"summary": "A Dominican’s record of the Spanish expeditions against the Sama of Balanguingui and against Jolo in the middle of the 19th century.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "diccionario-tiruray-espanol",
+			"title": "Diccionario Tiruray-Español",
+			"subtitle": null,
+			"authors": [
+				"guillermo-bennasar"
+			],
+			"role": "author",
+			"publisher": "chofre",
+			"year": 1892,
+			"pages": 204,
+			"isbn": null,
+			"ol": "/works/OL19806311W",
+			"cover": 6089417,
+			"ia": "diccionariotiru00librgoog",
+			"language": "Teduray and Spanish",
+			"kind": "dictionary",
+			"subjects": [
+				"language",
+				"reference"
+			],
+			"summary": "An early dictionary of the Teduray language, printed in Manila by a Spanish missionary. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/diccionariotiru00librgoog",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "a-primer-and-vocabulary-of-the-moro-dialect",
+			"title": "A Primer and Vocabulary of the Moro Dialect",
+			"subtitle": "Magindanau",
+			"authors": [
+				"ralph-porter"
+			],
+			"role": "author",
+			"publisher": "us-gpo",
+			"year": 1903,
+			"pages": 77,
+			"isbn": null,
+			"ol": "/works/OL231078W",
+			"cover": 5922697,
+			"ia": "primervocabulary00port",
+			"language": "English and Maguindanaon",
+			"kind": "dictionary",
+			"subjects": [
+				"language",
+				"colonial-period"
+			],
+			"summary": "A short Maguindanaon grammar and word list, printed in Washington for Americans posted to Cotabato. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/primervocabulary00port",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "a-vocabulary-and-phrase-book-of-the-lanao-moro-dialect",
+			"title": "A Vocabulary and Phrase Book of the Lanao Moro Dialect",
+			"subtitle": null,
+			"authors": [
+				"charles-elliott"
+			],
+			"role": "author",
+			"publisher": "bureau-of-printing",
+			"year": 1913,
+			"pages": 28,
+			"isbn": null,
+			"ol": "/works/OL6806451W",
+			"cover": null,
+			"ia": null,
+			"language": "English and Maranao",
+			"kind": "dictionary",
+			"subjects": [
+				"language",
+				"colonial-period"
+			],
+			"summary": "A 28-page phrase book of Maranao, printed in Manila for Americans in Lanao.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "joloano-moro",
+			"title": "Joloano Moro",
+			"subtitle": null,
+			"authors": [
+				"katherine-buffum",
+				"charles-lynch"
+			],
+			"role": "author",
+			"publisher": "e-c-mccullough",
+			"year": 1914,
+			"pages": 138,
+			"isbn": null,
+			"ol": "/works/OL16908824W",
+			"cover": 9504019,
+			"ia": "aqp0302.0001.001.umich.edu",
+			"language": "English and Tausug",
+			"kind": "book",
+			"subjects": [
+				"language",
+				"colonial-period"
+			],
+			"summary": "A course in the Tausug of Jolo, one of the first in English. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/aqp0302.0001.001.umich.edu",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "magindanaw-reader",
+			"title": "Magindanaw Reader for the Public Schools of the Moro Province",
+			"subtitle": "Nini surat punanu kapangaji",
+			"authors": [
+				"moro-province-schools",
+				"najeeb-saleeby"
+			],
+			"role": "author",
+			"publisher": "mindanao-herald",
+			"year": 1905,
+			"pages": 126,
+			"isbn": null,
+			"ol": "/works/OL16904460W",
+			"cover": 10026331,
+			"ia": "ajw2666.0001.001.umich.edu",
+			"language": "Maguindanaon",
+			"kind": "book",
+			"subjects": [
+				"language",
+				"education",
+				"colonial-period"
+			],
+			"summary": "A schoolbook in Maguindanaon from the first years of American public schools in the Moro Province, printed in Zamboanga. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://archive.org/details/ajw2666.0001.001.umich.edu",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "sulu-reader",
+			"title": "Sulu Reader for the Public Schools of the Moro Province",
+			"subtitle": null,
+			"authors": [
+				"moro-province-schools"
+			],
+			"role": "author",
+			"publisher": "mindanao-herald",
+			"year": 1905,
+			"pages": 134,
+			"isbn": null,
+			"ol": "/works/OL1492311W",
+			"cover": null,
+			"ia": null,
+			"language": "Tausug",
+			"kind": "book",
+			"subjects": [
+				"language",
+				"education",
+				"colonial-period"
+			],
+			"summary": "The Tausug companion of the Magindanaw Reader, made for the first public schools of the Moro Province.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-inflection-and-syntax-of-maranao-verbs",
+			"title": "The Inflection and Syntax of Maranao Verbs",
+			"subtitle": null,
+			"authors": [
+				"howard-mckaughan"
+			],
+			"role": "author",
+			"publisher": "bureau-of-printing",
+			"year": 1958,
+			"pages": 59,
+			"isbn": null,
+			"ol": "/works/OL17964256W",
+			"cover": 11652377,
+			"ia": "inflectionsyntax0000mcka",
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"language"
+			],
+			"summary": "A linguist’s description of how the Maranao verb works, by the co-author of the Maranao Dictionary.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-bajau-laut",
+			"title": "The Bajau Laut",
+			"subtitle": "Adaptation, History, and Fate in a Maritime Fishing Society of South-eastern Sabah",
+			"authors": [
+				"clifford-sather"
+			],
+			"role": "author",
+			"publisher": "oup",
+			"year": 1997,
+			"pages": 359,
+			"isbn": "9789835600159",
+			"ol": "/works/OL3279894W",
+			"cover": 3852744,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology"
+			],
+			"summary": "An ethnography of the sea-going Sama of Semporna, kin to the Sama Dilaut of Tawi-Tawi, and of what became of them as they moved ashore.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mindanao-nation-and-region",
+			"title": "Mindanao, Nation, and Region",
+			"subtitle": "The Joys of Dislocation",
+			"authors": [
+				"patricio-abinales"
+			],
+			"role": "author",
+			"publisher": "anvil",
+			"year": 2008,
+			"pages": 197,
+			"isbn": "9789712720109",
+			"ol": "/works/OL950175W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"politics",
+				"history"
+			],
+			"summary": "Essays by the historian of Mindanao politics on the island’s place in the nation and in Southeast Asia.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "philippine-policy-toward-sabah",
+			"title": "Philippine Policy toward Sabah",
+			"subtitle": "A Claim to Independence",
+			"authors": [
+				"lela-garner-noble"
+			],
+			"role": "author",
+			"publisher": "u-arizona-press",
+			"year": 1977,
+			"pages": 267,
+			"isbn": "9780816505982",
+			"ol": "/works/OL8530497W",
+			"cover": 4714920,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics",
+				"history"
+			],
+			"summary": "How the Philippines took up the Sulu sultanate’s claim to Sabah in the 1960s and what it did with it, in the Association for Asian Studies’ monograph series.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "only a small scan of the title page"
+		},
+		{
+			"slug": "sulu-and-sabah",
+			"title": "Sulu and Sabah",
+			"subtitle": "A Study of British Policy towards the Philippines and North Borneo from the Late Eighteenth Century",
+			"authors": [
+				"nicholas-tarling"
+			],
+			"role": "author",
+			"publisher": "oup",
+			"year": 1978,
+			"pages": 385,
+			"isbn": "9780195803372",
+			"ol": "/works/OL18343791W",
+			"cover": 4442233,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"colonial-period"
+			],
+			"summary": "What Britain wanted from the Sulu sultanate and North Borneo, told from the British records: the long background to the Sabah claim.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "only a small scan of the title page"
+		},
+		{
+			"slug": "muslim-autonomy-in-the-philippines",
+			"title": "Muslim Autonomy in the Philippines",
+			"subtitle": "Rhetoric and Reality",
+			"authors": [
+				"sukarno-tanggol"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1993,
+			"pages": 316,
+			"isbn": "9789711111298",
+			"ol": "/works/OL3226146W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics"
+			],
+			"summary": "A test of Muslim autonomy against its promises, in the first years of the Autonomous Region in Muslim Mindanao.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-quranic-concept-of-umma",
+			"title": "The Qur’ānic Concept of Umma and Its Function in Philippine Muslim Society",
+			"subtitle": null,
+			"authors": [
+				"george-decasa"
+			],
+			"role": "author",
+			"publisher": "gregorian-press",
+			"year": 1999,
+			"pages": 440,
+			"isbn": "9788876528125",
+			"ol": "/works/OL7830605W",
+			"cover": 4544287,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion"
+			],
+			"summary": "A theological study of the umma, the community of believers: what the Qur’an means by it and how it works among the Muslims of the Philippines.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "the scan is too small to read"
+		},
+		{
+			"slug": "muslim-christian-marriages-in-the-philippines",
+			"title": "Muslim-Christian Marriages in the Philippines",
+			"subtitle": "Studies Made in North Cotabato",
+			"authors": [
+				"luis-lacar"
+			],
+			"role": "author",
+			"publisher": "new-day",
+			"year": 1980,
+			"pages": 97,
+			"isbn": null,
+			"ol": "/works/OL5513052W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"religion"
+			],
+			"summary": "A sociologist’s study of couples who married across the religious line in North Cotabato.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-quest-for-mindanao-independence",
+			"title": "The Quest for Mindanao Independence",
+			"subtitle": null,
+			"authors": [
+				"reuben-canoy"
+			],
+			"role": "author",
+			"publisher": "mindanao-post",
+			"year": 1987,
+			"pages": 295,
+			"isbn": null,
+			"ol": "/works/OL4224332W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics"
+			],
+			"summary": "The case for a separate Mindanao republic, by the politician who led the movement for one.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": "Printed again in 1989",
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "filipino-muslim-perceptions-of-their-history-and-culture",
+			"title": "Filipino Muslim Perceptions of Their History and Culture as Seen through Indigenous Written Sources",
+			"subtitle": null,
+			"authors": [
+				"samuel-k-tan"
+			],
+			"role": "author",
+			"publisher": "skt",
+			"year": 2003,
+			"pages": 99,
+			"isbn": "9789717420837",
+			"ol": "/works/OL1783907W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"culture"
+			],
+			"summary": "What Muslim Filipinos wrote about themselves: a Sulu historian reads the region’s own manuscripts.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "selected-essays-on-the-filipino-muslims",
+			"title": "Selected Essays on the Filipino Muslims",
+			"subtitle": null,
+			"authors": [
+				"samuel-k-tan"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1982,
+			"pages": 166,
+			"isbn": "9789710300167",
+			"ol": "/works/OL1783908W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"history",
+				"politics"
+			],
+			"summary": "Essays by the Sulu historian Samuel K. Tan, collected by Mindanao State University’s research centre.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "Open Library’s cover is a scan of the contents page."
+		},
+		{
+			"slug": "tawi-tawi-kitabs",
+			"title": "Tawi-Tawi Kitabs",
+			"subtitle": null,
+			"authors": [
+				"samuel-k-tan"
+			],
+			"role": "author",
+			"publisher": "up-cids",
+			"year": 2007,
+			"pages": 285,
+			"isbn": null,
+			"ol": "/works/OL15589891W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history"
+			],
+			"summary": "The kitab manuscripts of Tawi-Tawi, written in Arabic script, copied and presented by Samuel K. Tan; a companion to Basilan Kitabs.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "tawi-tawi",
+			"title": "Tawi-Tawi",
+			"subtitle": "The Philippines’ Southernmost Frontier",
+			"authors": [
+				"samuel-k-tan"
+			],
+			"role": "author",
+			"publisher": "sahaya",
+			"year": 2001,
+			"pages": 206,
+			"isbn": "9789719235309",
+			"ol": "/works/OL1783910W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history"
+			],
+			"summary": "A history and portrait of Tawi-Tawi, by the historian from Siasi, Sulu.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-history-of-tawi-tawi-and-its-people",
+			"title": "The History of Tawi-Tawi and Its People",
+			"subtitle": null,
+			"authors": [
+				"muhammad-kurais"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1979,
+			"pages": 137,
+			"isbn": null,
+			"ol": "/works/OL6102488W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history"
+			],
+			"summary": "A history of Tawi-Tawi written 6 years after it became a province, at the MSU college in Bongao.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-life-style-of-the-badjaos",
+			"title": "The Life-Style of the Badjaos",
+			"subtitle": "A Study of Education and Culture",
+			"authors": [
+				"saladin-teo"
+			],
+			"role": "author",
+			"publisher": "ceu",
+			"year": 1989,
+			"pages": 198,
+			"isbn": null,
+			"ol": "/works/OL4604165W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"anthropology",
+				"education"
+			],
+			"summary": "A study of how the Badjao live and how they are schooled.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "bichara",
+			"title": "Bichara",
+			"subtitle": "Moro Chanceries and Jawi Legacy in the Philippines",
+			"authors": [
+				"isaac-donoso"
+			],
+			"role": "author",
+			"publisher": "palgrave",
+			"year": 2022,
+			"pages": null,
+			"isbn": "9789811908200",
+			"ol": "/works/OL27416885W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"language",
+				"reference"
+			],
+			"summary": "A study and catalogue of the letters and papers in Arabic script that the sultans and datus sent the Spanish, now in the National Archives in Manila.",
+			"availability": "for-sale",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": "Announced as Moro Manuscripts: Jawi Documents in the National Archives of the Philippines.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mindanao-muslim-history",
+			"title": "Mindanao Muslim History",
+			"subtitle": "Documentary Sources from the Advent of Islam to the 1800s",
+			"authors": [
+				"harvey-gamas",
+				"mansoor-limba",
+				"anderson-villa"
+			],
+			"role": "editor",
+			"publisher": "addu",
+			"year": 2017,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"history",
+				"reference"
+			],
+			"summary": "A sourcebook of documents on Muslim Mindanao from the coming of Islam to the 19th century, compiled by 7 scholars, with Heidi Gloria, Janor Balo, Maria Janua Cunanan and Ramon Beleno.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/mindanao-muslim-history-documentary-sources-from-the-advent-of-islam-to-the-1800s",
+			"pdf": null,
+			"edition": null,
+			"note": "Published with New Day Publishers.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mindanao-the-story-of-an-island",
+			"title": "Mindanao: The Story of an Island",
+			"subtitle": "A Preliminary Study",
+			"authors": [
+				"delor-angeles"
+			],
+			"role": "author",
+			"publisher": "the-author",
+			"year": 1964,
+			"pages": 107,
+			"isbn": null,
+			"ol": "/works/OL7226583W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history"
+			],
+			"summary": "A short history of the island, from its early sultanates to colonial rule, in one small volume printed at the San Pedro Press.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/mindanao-the-story-of-an-island",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "muslim-philippines",
+			"title": "Muslim Philippines",
+			"subtitle": null,
+			"authors": [
+				"antonio-isidro"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1968,
+			"pages": 112,
+			"isbn": null,
+			"ol": "/works/OL3731272W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"education",
+				"politics"
+			],
+			"summary": "A short book on the Muslims of the Philippines, by the first president of Mindanao State University.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-moro-problem-an-approach-through-education",
+			"title": "The Moro Problem: An Approach through Education",
+			"subtitle": null,
+			"authors": [
+				"antonio-isidro"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 1968,
+			"pages": 141,
+			"isbn": null,
+			"ol": "/works/OL3731281W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"education",
+				"politics"
+			],
+			"summary": "Dropout, retention and teacher figures for Mindanao, Sulu and Palawan, and the argument that schools built around Muslim communities’ needs are the way to close the gap.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/the-moro-problem",
+			"pdf": null,
+			"edition": "Printed again in 1980",
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-politics-of-marawi",
+			"title": "The Politics of Marawi",
+			"subtitle": null,
+			"authors": [
+				"teresita-benitez"
+			],
+			"role": "author",
+			"publisher": "up-asian-center",
+			"year": 1969,
+			"pages": 67,
+			"isbn": null,
+			"ol": "/works/OL6359506W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"politics"
+			],
+			"summary": "How politics worked in Marawi in the 1960s, in a short study for the UP Asian Center.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "christian-moslem-guerrillas-of-mindanao",
+			"title": "Christian-Moslem Guerrillas of Mindanao",
+			"subtitle": null,
+			"authors": [
+				"uldarico-baclagon"
+			],
+			"role": "author",
+			"publisher": "the-author",
+			"year": 1988,
+			"pages": 253,
+			"isbn": null,
+			"ol": "/works/OL2612001W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"conflict"
+			],
+			"summary": "The Muslim and Christian guerrillas who fought the Japanese in Mindanao in the Second World War, by a Filipino military historian.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-resistance-movement-in-lanao-1942-1945",
+			"title": "The Resistance Movement in Lanao, 1942–1945",
+			"subtitle": null,
+			"authors": [
+				"e-m-jamboy"
+			],
+			"role": "author",
+			"publisher": "msu-iit",
+			"year": 1985,
+			"pages": 123,
+			"isbn": null,
+			"ol": "/works/OL5304164W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"history",
+				"conflict"
+			],
+			"summary": "The guerrilla war against the Japanese in Lanao, published by MSU’s Iligan campus.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "transfiguring-mindanao",
+			"title": "Transfiguring Mindanao",
+			"subtitle": "A Mindanao Reader",
+			"authors": [
+				"jowel-canuday",
+				"joselito-sescon"
+			],
+			"role": "editor",
+			"publisher": "ateneo-press",
+			"year": 2022,
+			"pages": null,
+			"isbn": "9786214481699",
+			"ol": "/works/OL38359491W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"politics",
+				"history",
+				"economy"
+			],
+			"summary": "Almost 3 dozen chapters on Mindanao’s peoples, languages, economies and conflicts, from first-person stories to tables of figures, by writers who try to look at the island from inside it.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/transfiguring-mindanao-a-mindanao-reader",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "conflicts-long-game",
+			"title": "Conflict’s Long Game",
+			"subtitle": "A Decade of Violence in the Bangsamoro",
+			"authors": [
+				"francisco-lara",
+				"nikki-philline-c-de-la-rosa"
+			],
+			"role": "editor",
+			"publisher": "ateneo-press",
+			"year": 2023,
+			"pages": null,
+			"isbn": "9786214483174",
+			"ol": "/works/OL38652905W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"conflict",
+				"politics"
+			],
+			"summary": "10 chapters built on Conflict Alert’s database of violent incidents from 2010 to 2020: violence falling overall while new conflicts over land, politics, clan and gender rise.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/conflicts-long-game-francisco-j-lara-jr-nikki-philline-c-de-la-rosa",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "stronghold-stranglehold",
+			"title": "Stronghold, Stranglehold",
+			"subtitle": "Clans of the Bangsamoro",
+			"authors": [
+				"francisco-lara"
+			],
+			"role": "editor",
+			"publisher": "cccaa",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"politics",
+				"conflict"
+			],
+			"summary": "A collection on the political clans of the Bangsamoro and their hold on its towns and provinces, launched in 2025 by the group behind Conflict Alert.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/top-stories/2026/01/mindanao-2025-a-harvest-of-at-least-27-mindanao-books/"
+		},
+		{
+			"slug": "roots-and-waves",
+			"title": "Roots and Waves",
+			"subtitle": "The Enduring Language Culture of the Sama Banguingi",
+			"authors": [
+				"frencie-carreon",
+				"james-francis-warren",
+				"amman-nuno"
+			],
+			"role": "author",
+			"publisher": "maven-media",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"language",
+				"anthropology"
+			],
+			"summary": "The language and culture of the Sama Banguingi, by a Zamboanga team that includes James Francis Warren, the historian of the Sulu Zone, and Roger Davae Gramatica.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/top-stories/2026/01/mindanao-2025-a-harvest-of-at-least-27-mindanao-books/"
+		},
+		{
+			"slug": "islam-law-and-the-state-in-the-philippines",
+			"title": "Islam, Law and the State in the Philippines",
+			"subtitle": null,
+			"authors": [
+				"timothy-lindsey",
+				"kerstin-steiner"
+			],
+			"role": "author",
+			"publisher": "routledge",
+			"year": 2025,
+			"pages": 224,
+			"isbn": "9781032881911",
+			"ol": "/works/OL42397557W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"politics"
+			],
+			"summary": "How the Philippine state recognises and runs Islamic law, from the Code of Muslim Personal Laws and its courts to the Bangsamoro.",
+			"availability": "for-sale",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "commentaries-on-the-code-of-muslim-personal-laws",
+			"title": "Commentaries on the Code of Muslim Personal Laws of the Philippines",
+			"subtitle": "With Jurisprudence and Special Procedure",
+			"authors": [
+				"bensaudi-arabani"
+			],
+			"role": "author",
+			"publisher": "rex",
+			"year": 2011,
+			"pages": 947,
+			"isbn": "9789712359071",
+			"ol": "/works/OL15992378W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "law",
+			"subjects": [
+				"religion",
+				"reference"
+			],
+			"summary": "A 947-page commentary on Presidential Decree 1083, with the court cases and the special rules of procedure.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "muslim-law-on-personal-status-in-the-philippines",
+			"title": "Muslim Law on Personal Status in the Philippines",
+			"subtitle": null,
+			"authors": [
+				"amer-bara-acal"
+			],
+			"role": "author",
+			"publisher": "central-professional",
+			"year": 1998,
+			"pages": 376,
+			"isbn": "9789716911398",
+			"ol": "/works/OL1025968W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "law",
+			"subjects": [
+				"religion",
+				"reference"
+			],
+			"summary": "A law book on personal status under Muslim law: the rules on marriage, divorce and the family.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-evolution-of-islamic-law-in-the-philippines",
+			"title": "The Evolution of Islamic Law in the Philippines",
+			"subtitle": "History, Texts and Analysis",
+			"authors": [
+				"anshari-ali"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 2009,
+			"pages": 290,
+			"isbn": null,
+			"ol": "/works/OL15487372W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"history"
+			],
+			"summary": "The history of Islamic law in the Philippines, with its texts and an analysis of them.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "comparative-laws-the-family-code-and-the-muslim-code",
+			"title": "Comparative Laws",
+			"subtitle": "The Family Code of the Philippines and the Muslim Code",
+			"authors": [
+				"jainal-rasul"
+			],
+			"role": "author",
+			"publisher": "rex",
+			"year": 1994,
+			"pages": 526,
+			"isbn": "9789712315763",
+			"ol": "/works/OL1034071W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "law",
+			"subjects": [
+				"religion",
+				"reference"
+			],
+			"summary": "The country’s 2 laws of the family set side by side: the Family Code of 1987 and the Code of Muslim Personal Laws of 1977.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"noCover": "Open Library’s cover is a photo of a toy, not the book."
+		},
+		{
+			"slug": "on-muslim-theology-and-spirituality",
+			"title": "On Muslim Theology and Spirituality",
+			"subtitle": "The Writings of Cesar Adib Majul",
+			"authors": [
+				"cesar-adib-majul"
+			],
+			"role": "author",
+			"publisher": "up-cids",
+			"year": 2024,
+			"pages": 96,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"religion"
+			],
+			"summary": "5 lesser-known works by the historian on Islamic thought, among them essays on Muhammad Iqbal and on amanah, each introduced by a scholar of the UP Institute of Islamic Studies. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://cids.up.edu.ph/wp-content/uploads/2024/04/Muslim-Theology-and-Spirituality.pdf",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "majuls-essays-about-muslims-in-the-philippines",
+			"title": "Majul’s Essays about Muslims in the Philippines",
+			"subtitle": null,
+			"authors": [
+				"cesar-adib-majul"
+			],
+			"role": "author",
+			"publisher": "up-cids",
+			"year": 2025,
+			"pages": 115,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"history",
+				"religion",
+				"education"
+			],
+			"summary": "Unpublished articles by Cesar Adib Majul on the first Muslim teachers in Sulu, the tomb on Bud Datu, the Muslim minority and Islamic education, with commentaries by today’s scholars. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://cids.up.edu.ph/wp-content/uploads/2025/09/Dr.-Majuls-Essays-and-Articles.pdf",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "lupa-sug-and-the-path-of-ahlus-s-suluk",
+			"title": "Lupa’ Sug and the Path of Ahlus s-Suluk",
+			"subtitle": "Selected Essays from the International Conference on Sulu History and Power",
+			"authors": [
+				"rosalie-arcala-hall"
+			],
+			"role": "editor",
+			"publisher": "up-cids",
+			"year": 2025,
+			"pages": 316,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"history",
+				"religion",
+				"politics"
+			],
+			"summary": "Essays on Sulu’s Sufi tradition, its history, its peace and its economy, by Patricio Abinales, Darwin Absari, Amina Rasul, Criselda Yabes, Francisco Lara Jr. and others. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://cids.up.edu.ph/wp-content/uploads/2026/01/Lupa-Sug-and-the-Path-of-Ahlus-s-Suluk-Monograph_compressed-1.pdf",
+			"edition": null,
+			"note": "The first volume of the Sulu Project 2025; Rosalie Arcala Hall wrote its introduction.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-bangsamoro-transition-authority",
+			"title": "The Bangsamoro Transition Authority and the Forging of an Autonomous Regional Government in Muslim Mindanao",
+			"subtitle": "A Review of the Six-Year BARMM Transition",
+			"authors": [
+				"david-timberman",
+				"yasmira-moner"
+			],
+			"role": "author",
+			"publisher": "iag",
+			"year": 2025,
+			"pages": 108,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"politics",
+				"peace-process"
+			],
+			"summary": "An independent review of the first 6 years of the BARMM under the MILF-led transition authority, from more than 50 interviews: the laws passed, the offices built, the money unspent and the islands that felt left out. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://iag.org.ph/images/IAG_REPORT_July_2025_Review_of_BARMM_Transition.pdf",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-pursuit-of-recognition-of-indigenous-peoples-rights",
+			"title": "The Pursuit of Recognition of Indigenous People’s Rights in the Bangsamoro Autonomous Region in Muslim Mindanao",
+			"subtitle": null,
+			"authors": [
+				"melanie-pimentel"
+			],
+			"role": "author",
+			"publisher": "iag",
+			"year": 2022,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"politics",
+				"anthropology"
+			],
+			"summary": "The non-Moro Indigenous peoples of the BARMM and the work of getting their rights written into its laws.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/booksmindanews/2023/01/mindanao-2022-at-least-50-mindanao-books-published-19-more-than-2021-harvest/"
+		},
+		{
+			"slug": "civil-society-responses-to-extremism",
+			"title": "Civil Society Responses to Extremism in the Philippine Bangsamoro",
+			"subtitle": null,
+			"authors": [
+				"leanne-kelly",
+				"primitivo-ragandang",
+				"anthony-ware",
+				"yasmira-moner"
+			],
+			"role": "editor",
+			"publisher": "routledge",
+			"year": 2026,
+			"pages": null,
+			"isbn": "9781041047216",
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "anthology",
+			"subjects": [
+				"conflict",
+				"peace-process"
+			],
+			"summary": "Scholars and peace workers in Mindanao on how violent and hateful extremism takes root, and on what local groups, women, the young and former fighters do against it.",
+			"availability": "for-sale",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "gender-and-conflict-in-mindanao",
+			"title": "Gender and Conflict in Mindanao",
+			"subtitle": null,
+			"authors": [
+				"leslie-dwyer",
+				"rufa-cagoco-guiam"
+			],
+			"role": "author",
+			"publisher": "asia-foundation",
+			"year": 2012,
+			"pages": 46,
+			"isbn": null,
+			"ol": "/works/OL23339835W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict",
+				"women"
+			],
+			"summary": "A short study of how the conflicts of Mindanao fall on women and on men, for the Asia Foundation.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mindanao-on-the-mend",
+			"title": "Mindanao on the Mend",
+			"subtitle": null,
+			"authors": [
+				"eliseo-mercado",
+				"margarita-floirendo"
+			],
+			"role": "editor",
+			"publisher": "anvil",
+			"year": 2003,
+			"pages": 135,
+			"isbn": "9789712712968",
+			"ol": "/works/OL16449243W",
+			"cover": 7164606,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "A collection on peace and recovery in Mindanao, made with the Southern Philippines Foundation for the Arts, Culture and Ecology.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-crosses-still-stand-in-basilan",
+			"title": "The Crosses Still Stand in Basilan",
+			"subtitle": "A Journey with the Kidnap Victims",
+			"authors": [
+				"claretian-publications"
+			],
+			"role": "author",
+			"publisher": "claretian",
+			"year": 2000,
+			"pages": null,
+			"isbn": "9789715018678",
+			"ol": "/works/OL23731903W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"conflict",
+				"memoir"
+			],
+			"summary": "The 2000 school kidnapping in Basilan, told by the congregation whose priest and teachers were taken.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-road-to-peace-crafting-the-bangsamoro-organic-law",
+			"title": "The Road to Peace: Crafting the Bangsamoro Organic Law",
+			"subtitle": null,
+			"authors": [
+				"juan-miguel-zubiri"
+			],
+			"role": "author",
+			"publisher": "the-author",
+			"year": 2024,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process",
+				"politics"
+			],
+			"summary": "A senator’s account of the year of debates that made the Bangsamoro Organic Law of 2018. It won Best Book on Professions at the 43rd National Book Awards.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/booksmindanews/2026/03/best-book-on-professions-shines-a-light-on-the-bangsamoro-journey/"
+		},
+		{
+			"slug": "metamorphosis-a-decades-journey-to-peace",
+			"title": "Metamorphosis",
+			"subtitle": "A Decade’s Journey to Peace",
+			"authors": [
+				"government-of-the-philippines"
+			],
+			"role": "author",
+			"publisher": "opapru",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"peace-process"
+			],
+			"summary": "A coffee table book on the milestones since the Comprehensive Agreement on the Bangsamoro was signed in 2014, launched in November 2025.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/top-stories/2025/11/coffee-table-book-metamorphosis-a-decades-journey-to-peace-launched/"
+		},
+		{
+			"slug": "killing-marwan-in-mindanao",
+			"title": "Killing Marwan in Mindanao",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2015,
+			"pages": 15,
+			"isbn": null,
+			"ol": "/works/OL22886978W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict",
+				"peace-process"
+			],
+			"summary": "Who the Malaysian fugitive Marwan really was, and how the police raid on Mamasapano that killed him nearly ended the peace process. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://understandingconflict.org/en/publications/Killing-Marwan-in-Mindanao",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-sulu-archipelago-and-the-philippine-peace-process",
+			"title": "The Sulu Archipelago and the Philippine Peace Process",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2015,
+			"pages": 32,
+			"isbn": null,
+			"ol": "/works/OL22887198W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"peace-process",
+				"politics"
+			],
+			"summary": "What the peace agreement with the MILF looked like from Sulu, Basilan and Tawi-Tawi, before the Bangsamoro law was passed. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://understandingconflict.org/en/publications/The-Sulu-Archipelago-and-the-Philippine-Peace-Process",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "protecting-the-sulu-sulawesi-seas",
+			"title": "Protecting the Sulu-Sulawesi Seas from Abu Sayyaf Attacks",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2019,
+			"pages": 19,
+			"isbn": null,
+			"ol": "/works/OL32347435W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"conflict"
+			],
+			"summary": "The kidnappings at sea before, during and after the Marawi siege, and why joint patrols by 3 navies are not enough. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "http://file.understandingconflict.org/file/2019/01/IPAC_Report_53_Sulu.pdf",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-growing-influence-of-salafism-in-muslim-mindanao",
+			"title": "The Growing Influence of Salafism in Muslim Mindanao",
+			"subtitle": null,
+			"authors": [
+				"ipac"
+			],
+			"role": "author",
+			"publisher": "ipac",
+			"year": 2020,
+			"pages": 27,
+			"isbn": null,
+			"ol": "/works/OL32135960W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"religion",
+				"politics"
+			],
+			"summary": "How Saudi scholarships, charities and online preachers spread Salafi teaching in Muslim Mindanao, and the arguments it started with other Muslims. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://understandingconflict.org/en/publications/The-Growing-Influence-of-Salafism-in-Muslim-Mindanao",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "bangsamoro-halal-industry-development-plan",
+			"title": "Bangsamoro Halal Industry Development Plan, 2025–2030",
+			"subtitle": null,
+			"authors": [],
+			"role": "author",
+			"publisher": "bpda",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"economy"
+			],
+			"summary": "The BARMM government’s plan for a halal industry in the region. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://knowledge.bpda.bangsamoro.gov.ph/development-plans",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "bangsamoro-food-security-and-nutrition-plan",
+			"title": "Bangsamoro Food Security and Nutrition Plan, 2023–2028",
+			"subtitle": null,
+			"authors": [],
+			"role": "author",
+			"publisher": "bpda",
+			"year": 2023,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "report",
+			"subjects": [
+				"economy"
+			],
+			"summary": "The BARMM government’s plan for enough food and better nutrition in the region. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://knowledge.bpda.bangsamoro.gov.ph/development-plans",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "barmm-pusaka",
+			"title": "BARMM Pusaka",
+			"subtitle": "Embodying Prestige of the BARMM’s Cultural Properties",
+			"authors": [
+				"bcpch"
+			],
+			"role": "author",
+			"publisher": "bcpch",
+			"year": 2025,
+			"pages": 118,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture",
+				"reference"
+			],
+			"summary": "A picture book of the region’s heritage, from the inaul and the okir to its mosques, by the BARMM’s own heritage commission. Free to read.",
+			"availability": "open-access",
+			"shop": null,
+			"pdf": "https://bcpch.bangsamoro.gov.ph/wp-content/uploads/2025/02/Page_Compressed-BARMM-CTB_009-downsize-version-1-compressed.pdf",
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "beyond-the-currents",
+			"title": "Beyond the Currents",
+			"subtitle": "The Culture and Power of Sulu",
+			"authors": [
+				"yuchengco-museum"
+			],
+			"role": "author",
+			"publisher": "yuchengco-museum",
+			"year": 2008,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture",
+				"history"
+			],
+			"summary": "The catalogue of the Yuchengco Museum’s 2008 exhibition on Sulu in the days when its sultanate traded between Europe and China.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/beyond-the-currents-the-culture-and-power-of-sulu",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "muslim-folk-art-in-the-philippines",
+			"title": "Muslim Folk Art in the Philippines",
+			"subtitle": null,
+			"authors": [
+				"eric-casino"
+			],
+			"role": "author",
+			"publisher": "national-museum",
+			"year": 1967,
+			"pages": 20,
+			"isbn": null,
+			"ol": "/works/OL7111772W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A 20-page National Museum booklet on the folk art of the Muslim south.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "okir-the-epiphany-of-philippine-graphic-art",
+			"title": "Okir",
+			"subtitle": "The Epiphany of Philippine Graphic Art",
+			"authors": [
+				"leonidas-benesa"
+			],
+			"role": "author",
+			"publisher": "interlino",
+			"year": 1982,
+			"pages": 165,
+			"isbn": null,
+			"ol": "/works/OL5432475W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "An art critic’s book on okir, the curving leaf and vine design of the Maranao, Maguindanaon and Tausug.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "maranao-traditional-brasscasting",
+			"title": "Maranao Traditional Brasscasting",
+			"subtitle": null,
+			"authors": [
+				"dionisio-orellana"
+			],
+			"role": "author",
+			"publisher": "msu-iit",
+			"year": 1984,
+			"pages": null,
+			"isbn": null,
+			"ol": "/works/OL4670401W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "How the brasscasters of Lanao make their wares, by a researcher at MSU’s Iligan campus.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "my-ranaw-kitchen-lab",
+			"title": "My Ranaw Kitchen Lab",
+			"subtitle": "Food for Peace in Muslim Mindanao",
+			"authors": [
+				"assad-baunto"
+			],
+			"role": "author",
+			"publisher": "pawikan",
+			"year": 2022,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"culture",
+				"memoir"
+			],
+			"summary": "Recipes and memories from a Maranao cook whose family kitchen in Marawi was destroyed in the 2017 siege, and who cooks his way back to it.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/my-ranaw-kitchen-lab-baunto",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "biyaheng-pinoy-a-mindanao-travelogue",
+			"title": "Biyaheng Pinoy",
+			"subtitle": "A Mindanao Travelogue",
+			"authors": [
+				"edilberto-alegre"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 2020,
+			"pages": null,
+			"isbn": "9789715509817",
+			"ol": "/works/OL27854222W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"anthropology",
+				"culture"
+			],
+			"summary": "36 essays from journeys across Mindanao: its places, its Indigenous peoples, its ingredients and ways of cooking.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/biyaheng-pinoy-a-mindanao-travelogue-alegre",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "magindanao-folksongs",
+			"title": "Magindanao Folksongs",
+			"subtitle": "Songs of Life",
+			"authors": [
+				"clement-wein"
+			],
+			"role": "author",
+			"publisher": "usc-publications",
+			"year": 1985,
+			"pages": 117,
+			"isbn": null,
+			"ol": "/works/OL22974118W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"culture",
+				"language"
+			],
+			"summary": "Maguindanaon songs and poems, collected and translated for the University of San Carlos’s folklore programme.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": "A second volume, Songs of Love, came out the same year (142 pages).",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "mbayuka-tanu",
+			"title": "’mBayuka Tanu!",
+			"subtitle": "Maguindanaon Proverbs (Bayuk): Transcription, Translation, and Annotation",
+			"authors": [
+				"mansoor-limba"
+			],
+			"role": "author",
+			"publisher": "elzistyle",
+			"year": 2022,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"language",
+				"culture",
+				"literature"
+			],
+			"summary": "Bayuk, the lyric proverbs that Maguindanaon elders trade at gatherings, written down as the author heard them in his family, translated and explained.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/mindaviews/2022/02/marginalia-maguindanaon-bayuk-to-be-conserved-not-just-be-preserved/"
+		},
+		{
+			"slug": "maguindanao-folktales",
+			"title": "Maguindanao Folktales",
+			"subtitle": null,
+			"authors": [
+				"rosario-dizon"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 2008,
+			"pages": 124,
+			"isbn": null,
+			"ol": "/works/OL15523582W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"literature",
+				"culture"
+			],
+			"summary": "Folktales of the Maguindanaon, collected for Mindanao State University.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "selected-meranao-folktales",
+			"title": "Selected Meranao Folktales",
+			"subtitle": "A Supplementary Reader of 23 Folktales",
+			"authors": [
+				"binolawan-tawano"
+			],
+			"role": "author",
+			"publisher": "msu",
+			"year": 2001,
+			"pages": 108,
+			"isbn": null,
+			"ol": "/works/OL15523581W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "collection",
+			"subjects": [
+				"literature",
+				"education"
+			],
+			"summary": "23 Maranao folktales retold for elementary school pupils.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "tales-from-the-southern-kingdom",
+			"title": "Tales from the Southern Kingdom",
+			"subtitle": null,
+			"authors": [
+				"virginia-villanueva"
+			],
+			"role": "author",
+			"publisher": "ateneo-press",
+			"year": 2019,
+			"pages": null,
+			"isbn": "9789715508506",
+			"ol": "/works/OL27841601W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature",
+				"culture"
+			],
+			"summary": "Family histories, legends and tales of the Tausug and the Sama, heard over more than 30 years by a doctor in Jolo and retold for the young.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/tales-from-the-southern-kingdom",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "bride-price-and-other-stories",
+			"title": "Bride Price and Other Stories",
+			"subtitle": null,
+			"authors": [
+				"calbi-asain"
+			],
+			"role": "author",
+			"publisher": "xu-press",
+			"year": 2023,
+			"pages": 150,
+			"isbn": "9789719094326",
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature"
+			],
+			"summary": "The Tausug writer’s second collection of short stories, about the people of the islands of Sulu.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/bride-price-and-other-stories-by-calbi-anji-asain",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "closing-party-and-other-stories",
+			"title": "Closing Party and Other Stories",
+			"subtitle": null,
+			"authors": [
+				"gutierrez-mangansakan"
+			],
+			"role": "author",
+			"publisher": "bidadali",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature"
+			],
+			"summary": "13 stories told by Moro characters, from 17th-century Cádiz to Tokyo and the Bangsamoro today: the filmmaker’s first book of fiction.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/mindaviews/2025/12/tybox-book-review-teng-mangansakans-closing-party-and-other-stories/"
+		},
+		{
+			"slug": "labbayk-a-pilgrimage-memoir",
+			"title": "Labbayk: A Pilgrimage Memoir",
+			"subtitle": "Answering the Call, Returning to the Heart",
+			"authors": [
+				"mansoor-limba"
+			],
+			"role": "author",
+			"publisher": "elzistyle",
+			"year": 2025,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"religion",
+				"memoir"
+			],
+			"summary": "A Maguindanaon writer’s pilgrimage to Makkah: the longing, the delay, the surrender and what it changed.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null,
+			"source": "https://mindanews.com/top-stories/2026/01/mindanao-2025-a-harvest-of-at-least-27-mindanao-books/"
+		},
+		{
+			"slug": "sarenas-story",
+			"title": "Sarena’s Story",
+			"subtitle": "The Loss of a Kingdom",
+			"authors": [
+				"criselda-yabes"
+			],
+			"role": "author",
+			"publisher": "up-press",
+			"year": 2011,
+			"pages": 106,
+			"isbn": "9789715426268",
+			"ol": "/works/OL21237045W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"literature",
+				"memoir"
+			],
+			"summary": "A mother and daughter remember the last sultanate of Sulu and the rival princesses of its court, and try to mend what is between them.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/sarenas-story-the-loss-of-a-kingdom-by-criselda-yabes",
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "a-sea-of-stories",
+			"title": "A Sea of Stories",
+			"subtitle": "Tales from Sulu",
+			"authors": [
+				"carla-pacis"
+			],
+			"role": "author",
+			"publisher": "bookmark",
+			"year": 2000,
+			"pages": 44,
+			"isbn": "9789715693769",
+			"ol": "/works/OL5701278W",
+			"cover": null,
+			"ia": null,
+			"language": "English",
+			"kind": "short stories",
+			"subjects": [
+				"literature"
+			],
+			"summary": "5 stories for children about the people and animals of the Sulu islands, from oral legends and folktales. It won the National Book Award for children’s literature.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/sea-of-stories-tales-from-sulu-carla-pacis",
+			"pdf": null,
+			"edition": null,
+			"note": "Made with WWF-Philippines.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "marawi-land-of-the-brave",
+			"title": "Marawi, Land of the Brave",
+			"subtitle": "Lopa o Mawaraw",
+			"authors": [
+				"melissa-salva"
+			],
+			"role": "author",
+			"publisher": "bookmark",
+			"year": 2019,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "English and Maranao",
+			"kind": "book",
+			"subjects": [
+				"literature",
+				"conflict"
+			],
+			"summary": "A picture book in English and Maranao: Amir loves the stories of Maranao courage, and holds on to them when the 2017 siege upends life in Marawi.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/marawi-land-of-the-brave-lopa-o-mawaraw-melissa-salva",
+			"pdf": null,
+			"edition": null,
+			"note": "Maranao translation by Lawambae Basaula-Lumna, pictures by Kathleen Sareena Dagum.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "pok-pok-alimpako",
+			"title": "Pok Pok Alimpako",
+			"subtitle": "A Maranao Folk Song",
+			"authors": [
+				"liza-flores"
+			],
+			"role": "author",
+			"publisher": "tahanan",
+			"year": 2022,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "Maranao and English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A picture book of the Maranao game song in which children stack their fists into a stair to the moon and stars, in paper cutouts patterned on okir.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/pok-pok-alimpako-a-maranao-folk-song-liza-flores",
+			"pdf": null,
+			"edition": null,
+			"note": "Songs in the series were chosen by the musicologist Felicidad A. Prudente.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "kaisa-isa-niyan",
+			"title": "Kaisa-isa Niyan",
+			"subtitle": "A Maguindanao Folk Song",
+			"authors": [
+				"fran-alvarez"
+			],
+			"role": "author",
+			"publisher": "tahanan",
+			"year": 2019,
+			"pages": null,
+			"isbn": null,
+			"ol": null,
+			"cover": null,
+			"ia": null,
+			"language": "Maguindanaon and English",
+			"kind": "book",
+			"subjects": [
+				"culture"
+			],
+			"summary": "A picture book of the Maguindanaon counting song, whose rhythm can be played on the kulintang.",
+			"availability": "for-sale",
+			"shop": "https://www.philippinebooks.com/products/kaisa-isa-niyan-a-maguindanao-folk-song-fran-alvarez",
+			"pdf": null,
+			"edition": null,
+			"note": "Songs in the series were chosen by the musicologist Felicidad A. Prudente.",
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-imam-of-tawi-tawi",
+			"title": "The Imam of Tawi-Tawi",
+			"subtitle": "The Triad Years",
+			"authors": [
+				"ian-hamilton"
+			],
+			"role": "author",
+			"publisher": "house-of-anansi",
+			"year": 2018,
+			"pages": 375,
+			"isbn": "9781487002749",
+			"ol": "/works/OL19740626W",
+			"cover": 14769554,
+			"ia": null,
+			"language": "English",
+			"kind": "novel",
+			"subjects": [
+				"literature"
+			],
+			"summary": "A thriller in which a Toronto accountant is hired to look into an island college in Tawi-Tawi that a senator suspects of training terrorists.",
+			"availability": "for-sale",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "rebels-of-mindanao",
+			"title": "Rebels of Mindanao",
+			"subtitle": null,
+			"authors": [
+				"tom-anthony"
+			],
+			"role": "author",
+			"publisher": "beaufort",
+			"year": 2008,
+			"pages": 285,
+			"isbn": "9780825305146",
+			"ol": "/works/OL8754940W",
+			"cover": null,
+			"ia": "rebelsofmindanao0000anth",
+			"language": "English",
+			"kind": "novel",
+			"subjects": [
+				"literature",
+				"conflict"
+			],
+			"summary": "An American thriller: a retired agent living on Mindanao is called back to stop a courier with money for the rebels.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "the-islands-of-the-sulu-sea",
+			"title": "The Islands of the Sulu Sea",
+			"subtitle": "A True Adventure",
+			"authors": [
+				"kurt-rose"
+			],
+			"role": "author",
+			"publisher": "glencannon",
+			"year": 1993,
+			"pages": 216,
+			"isbn": "9780963758613",
+			"ol": "/works/OL3964042W",
+			"cover": 1693589,
+			"ia": null,
+			"language": "English",
+			"kind": "book",
+			"subjects": [
+				"memoir"
+			],
+			"summary": "A true story of a voyage among the islands of the Sulu Sea.",
+			"availability": "library",
+			"shop": null,
+			"pdf": null,
+			"edition": null,
+			"note": null,
+			"overview": null,
+			"overviewSources": null
+		},
+		{
+			"slug": "moro-boy",
+			"title": "Moro Boy",
+			"subtitle": null,
+			"authors": [
+				"lysle-carveth"
+			],
+			"role": "author",
+			"publisher": "longmans-green",
+			"year": 1949,
+			"pages": 149,
+			"isbn": null,
+			"ol": "/works/OL15838480W",
+			"cover": null,
+			"ia": "moroboyc00carv",
+			"language": "English",
+			"kind": "novel",
+			"subjects": [
+				"literature"
+			],
+			"summary": "A children’s novel of friendship and adventure in the jungles of Mindanao, with pictures by Anne Vaughan.",
 			"availability": "library",
 			"shop": null,
 			"pdf": null,
@@ -13706,6 +16320,981 @@
 			"died": null,
 			"from": null,
 			"local": "bangsamoro"
+		},
+		{
+			"slug": "florence-partello-stuart",
+			"name": "Florence Partello Stuart",
+			"sort": "Stuart, Florence Partello",
+			"roles": [
+				"children’s writer"
+			],
+			"bio": "American writer of adventure stories for young readers, among them the tales of Piang.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "sixto-orosa",
+			"name": "Sixto Y. Orosa",
+			"sort": "Orosa, Sixto Y.",
+			"roles": [
+				"physician",
+				"writer"
+			],
+			"bio": "Filipino physician, born in 1891, who wrote on the Sulu Archipelago and its people.",
+			"wikipedia": null,
+			"born": "1891",
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "frank-laubach",
+			"name": "Frank C. Laubach",
+			"sort": "Laubach, Frank C.",
+			"roles": [
+				"missionary",
+				"educator"
+			],
+			"bio": "American missionary and literacy teacher who worked among the Maranao in Dansalan, now Marawi.",
+			"wikipedia": null,
+			"born": "1884",
+			"died": "1970",
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "lysle-carveth",
+			"name": "Lysle Carveth",
+			"sort": "Carveth, Lysle",
+			"roles": [
+				"children’s writer"
+			],
+			"bio": "Author of a children’s novel set among the Moros of Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "jose-nieto-aguilar",
+			"name": "José Nieto Aguilar",
+			"sort": "Nieto Aguilar, José",
+			"roles": [
+				"writer"
+			],
+			"bio": "Spanish writer of a school-size history and geography of Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "julian-gonzalez-parrado",
+			"name": "Julián González Parrado",
+			"sort": "González Parrado, Julián",
+			"roles": [
+				"soldier"
+			],
+			"bio": "Spanish army officer who wrote on Mindanao at the end of Spanish rule.",
+			"wikipedia": null,
+			"born": "1841",
+			"died": "1916",
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "manuel-maria-rincon",
+			"name": "Manuel María Rincón",
+			"sort": "Rincón, Manuel María",
+			"roles": [
+				"correspondent"
+			],
+			"bio": "Correspondent of the Diario de Manila on the Mindanao campaign of 1886–87.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "jose-garcia-de-arboleya",
+			"name": "José García de Arboleya",
+			"sort": "García de Arboleya, José",
+			"roles": [
+				"writer"
+			],
+			"bio": "Spanish writer who died in 1876.",
+			"wikipedia": null,
+			"born": null,
+			"died": "1876",
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "francisco-gainza",
+			"name": "Francisco Gaínza",
+			"sort": "Gaínza, Francisco",
+			"roles": [
+				"priest"
+			],
+			"bio": "Dominican priest who recorded the Spanish expeditions against Balanguingui and Jolo.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "guillermo-bennasar",
+			"name": "Guillermo Bennásar",
+			"sort": "Bennásar, Guillermo",
+			"roles": [
+				"missionary"
+			],
+			"bio": "Spanish missionary who compiled a dictionary of the Teduray language.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "ralph-porter",
+			"name": "R. S. Porter",
+			"sort": "Porter, R. S.",
+			"roles": [
+				"army surgeon"
+			],
+			"bio": "Ralph Stribling Porter, born in 1876, who wrote a Maguindanaon primer for the American government.",
+			"wikipedia": null,
+			"born": "1876",
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "charles-elliott",
+			"name": "Charles Winslow Elliott",
+			"sort": "Elliott, Charles Winslow",
+			"roles": [
+				"soldier"
+			],
+			"bio": "Compiler of a phrase book of Maranao printed in Manila in 1913.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "katherine-buffum",
+			"name": "Katherine Gough Buffum",
+			"sort": "Buffum, Katherine Gough",
+			"roles": [
+				"linguist"
+			],
+			"bio": "American writer, born in 1884, of a course in the Tausug of Jolo.",
+			"wikipedia": null,
+			"born": "1884",
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "charles-lynch",
+			"name": "Charles Lynch",
+			"sort": "Lynch, Charles",
+			"roles": [
+				"physician"
+			],
+			"bio": "Co-author, with Katherine Buffum, of a course in the Tausug of Jolo.",
+			"wikipedia": null,
+			"born": "1868",
+			"died": "1937",
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "moro-province-schools",
+			"name": "Superintendent of Schools, Moro Province",
+			"sort": "Moro Province, Superintendent of Schools",
+			"roles": [
+				"government office"
+			],
+			"bio": "The schools office of the American Moro Province (1903–1913), which printed readers in the local languages.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "clifford-sather",
+			"name": "Clifford Sather",
+			"sort": "Sather, Clifford",
+			"roles": [
+				"anthropologist"
+			],
+			"bio": "Anthropologist who studied the Bajau Laut of Semporna, on the Sabah side of the Sulu Sea.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "lela-garner-noble",
+			"name": "Lela Garner Noble",
+			"sort": "Noble, Lela Garner",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "American political scientist who wrote on the Philippine claim to Sabah.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "nicholas-tarling",
+			"name": "Nicholas Tarling",
+			"sort": "Tarling, Nicholas",
+			"roles": [
+				"historian"
+			],
+			"bio": "Historian of the British in Southeast Asia.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "george-decasa",
+			"name": "George C. Decasa",
+			"sort": "Decasa, George C.",
+			"roles": [
+				"theologian"
+			],
+			"bio": "Filipino theologian whose study of the Muslim community was published by the Gregorian University in Rome.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "reuben-canoy",
+			"name": "Reuben R. Canoy",
+			"sort": "Canoy, Reuben R.",
+			"roles": [
+				"politician",
+				"writer"
+			],
+			"bio": "Politician and writer from Cagayan de Oro who argued for an independent Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Cagayan de Oro",
+			"local": "mindanao"
+		},
+		{
+			"slug": "eliseo-mercado",
+			"name": "Eliseo R. Mercado Jr.",
+			"sort": "Mercado, Eliseo R., Jr.",
+			"roles": [
+				"priest",
+				"peace advocate"
+			],
+			"bio": "Oblate priest who has worked for decades on the Mindanao peace process from Cotabato City.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "margarita-floirendo",
+			"name": "Margarita Moran Floirendo",
+			"sort": "Floirendo, Margarita Moran",
+			"roles": [
+				"editor"
+			],
+			"bio": "Co-editor of a book of voices on peace and recovery in Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "timothy-lindsey",
+			"name": "Tim Lindsey",
+			"sort": "Lindsey, Tim",
+			"roles": [
+				"legal scholar"
+			],
+			"bio": "Scholar of Islamic law and the law of Southeast Asia.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "kerstin-steiner",
+			"name": "Kerstin Steiner",
+			"sort": "Steiner, Kerstin",
+			"roles": [
+				"legal scholar"
+			],
+			"bio": "Scholar of Islamic law and the state in Southeast Asia.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "leanne-kelly",
+			"name": "Leanne M. Kelly",
+			"sort": "Kelly, Leanne M.",
+			"roles": [
+				"researcher"
+			],
+			"bio": "Research fellow at Deakin University who has worked with aid organisations for 20 years.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "primitivo-ragandang",
+			"name": "Primitivo III C. Ragandang",
+			"sort": "Ragandang, Primitivo III C.",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "Associate professor at MSU-Iligan Institute of Technology who writes on peace, memory and the young in places of conflict.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "anthony-ware",
+			"name": "Anthony Ware",
+			"sort": "Ware, Anthony",
+			"roles": [
+				"researcher"
+			],
+			"bio": "Associate professor in international and community development at Deakin University.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "yasmira-moner",
+			"name": "Yasmira Moner",
+			"sort": "Moner, Yasmira",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "Moro political scientist and peace educator at MSU-Iligan Institute of Technology, and former acting director of its Institute for Peace and Development in Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "bangsamoro"
+		},
+		{
+			"slug": "david-timberman",
+			"name": "David G. Timberman",
+			"sort": "Timberman, David G.",
+			"roles": [
+				"researcher"
+			],
+			"bio": "American researcher with 40 years of work on politics and governance in the Philippines and Southeast Asia.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "bensaudi-arabani",
+			"name": "Bensaudi I. Arabani Sr.",
+			"sort": "Arabani, Bensaudi I., Sr.",
+			"roles": [
+				"lawyer"
+			],
+			"bio": "Author of a long commentary on the Code of Muslim Personal Laws.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "amer-bara-acal",
+			"name": "Amer M. Bara-acal",
+			"sort": "Bara-acal, Amer M.",
+			"roles": [
+				"lawyer"
+			],
+			"bio": "Writer on Muslim personal law in the Philippines.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "anshari-ali",
+			"name": "Anshari P. Ali",
+			"sort": "Ali, Anshari P.",
+			"roles": [
+				"legal scholar"
+			],
+			"bio": "Scholar of Islamic law whose history of it in the Philippines was published by Mindanao State University.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "jainal-rasul",
+			"name": "Jainal D. Rasul",
+			"sort": "Rasul, Jainal D.",
+			"roles": [
+				"lawyer"
+			],
+			"bio": "Lawyer who wrote on Muslim personal law and on Filipino Muslims.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "muhammad-kurais",
+			"name": "Muhammad Kurais",
+			"sort": "Kurais, Muhammad",
+			"roles": [
+				"historian"
+			],
+			"bio": "Author of a history of Tawi-Tawi written at the MSU college in Bongao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "saladin-teo",
+			"name": "Saladin S. Teo",
+			"sort": "Teo, Saladin S.",
+			"roles": [
+				"educator"
+			],
+			"bio": "Author of a study of the culture and schooling of the Badjao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "antonio-isidro",
+			"name": "Antonio Isidro",
+			"sort": "Isidro, Antonio",
+			"roles": [
+				"educator"
+			],
+			"bio": "Educator who was the first president of Mindanao State University.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "leonidas-benesa",
+			"name": "Leonidas V. Benesa",
+			"sort": "Benesa, Leonidas V.",
+			"roles": [
+				"art critic"
+			],
+			"bio": "Filipino art critic.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "ian-hamilton",
+			"name": "Ian Hamilton",
+			"sort": "Hamilton, Ian",
+			"roles": [
+				"novelist"
+			],
+			"bio": "Canadian crime novelist, author of the Ava Lee series.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "tom-anthony",
+			"name": "Tom Anthony",
+			"sort": "Anthony, Tom",
+			"roles": [
+				"novelist"
+			],
+			"bio": "American author of a thriller set on Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "kurt-rose",
+			"name": "Kurt Rose",
+			"sort": "Rose, Kurt",
+			"roles": [
+				"sailor",
+				"writer"
+			],
+			"bio": "Author of a true account of a voyage in the Sulu Sea.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "claretian-publications",
+			"name": "Claretian Publications",
+			"sort": "Claretian Publications",
+			"roles": [
+				"institute"
+			],
+			"bio": "The publishing house of the Claretian missionaries in the Philippines, who serve in Basilan.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "clement-wein",
+			"name": "Clement Wein",
+			"sort": "Wein, Clement",
+			"roles": [
+				"folklorist"
+			],
+			"bio": "Priest and folklorist at the University of San Carlos in Cebu who recorded Maguindanaon songs.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "rosario-dizon",
+			"name": "Rosario Dizon",
+			"sort": "Dizon, Rosario",
+			"roles": [
+				"folklorist"
+			],
+			"bio": "Collector of Maguindanaon folktales at Mindanao State University.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "binolawan-tawano",
+			"name": "Binolawan M. Tawano",
+			"sort": "Tawano, Binolawan M.",
+			"roles": [
+				"educator"
+			],
+			"bio": "Compiler of Maranao folktales for schoolchildren.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "teresita-benitez",
+			"name": "Teresita V. Benitez",
+			"sort": "Benitez, Teresita V.",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "Author of a study of politics in Marawi in the 1960s.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "uldarico-baclagon",
+			"name": "Uldarico S. Baclagon",
+			"sort": "Baclagon, Uldarico S.",
+			"roles": [
+				"soldier",
+				"historian"
+			],
+			"bio": "Filipino army officer and military historian.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "e-m-jamboy",
+			"name": "E. M. Jamboy",
+			"sort": "Jamboy, E. M.",
+			"roles": [
+				"historian"
+			],
+			"bio": "Author of a history of the wartime resistance in Lanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "leslie-dwyer",
+			"name": "Leslie Dwyer",
+			"sort": "Dwyer, Leslie",
+			"roles": [
+				"anthropologist"
+			],
+			"bio": "Researcher on gender and conflict.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "rufa-cagoco-guiam",
+			"name": "Rufa Cagoco-Guiam",
+			"sort": "Cagoco-Guiam, Rufa",
+			"roles": [
+				"anthropologist"
+			],
+			"bio": "Researcher and columnist from Mindanao who has long written on gender, peace and conflict there.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "jowel-canuday",
+			"name": "Jose Jowel Canuday",
+			"sort": "Canuday, Jose Jowel",
+			"roles": [
+				"anthropologist"
+			],
+			"bio": "Anthropologist at the Ateneo de Manila who writes on Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "joselito-sescon",
+			"name": "Joselito T. Sescon",
+			"sort": "Sescon, Joselito T.",
+			"roles": [
+				"economist"
+			],
+			"bio": "Economist at the Ateneo de Manila.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "edilberto-alegre",
+			"name": "Edilberto N. Alegre",
+			"sort": "Alegre, Edilberto N.",
+			"roles": [
+				"essayist"
+			],
+			"bio": "Filipino essayist on food, language and travel.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "virginia-villanueva",
+			"name": "Virginia M. Villanueva",
+			"sort": "Villanueva, Virginia M.",
+			"roles": [
+				"physician",
+				"writer"
+			],
+			"bio": "Physician, daughter of a Muslim mother and a Christian father, who practised in Jolo for more than 30 years and wrote down the stories of her family and patients.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Sulu",
+			"local": "bangsamoro"
+		},
+		{
+			"slug": "assad-baunto",
+			"name": "Assad Baunto",
+			"sort": "Baunto, Assad",
+			"roles": [
+				"economist",
+				"cook"
+			],
+			"bio": "Economist from a Marawi family who writes on the food of Lanao and Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Marawi City",
+			"local": "bangsamoro"
+		},
+		{
+			"slug": "harvey-gamas",
+			"name": "John Harvey D. Gamas",
+			"sort": "Gamas, John Harvey D.",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "Scholar who worked on Muslim history at the Ateneo de Davao University.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "mansoor-limba",
+			"name": "Mansoor L. Limba",
+			"sort": "Limba, Mansoor L.",
+			"roles": [
+				"writer",
+				"translator"
+			],
+			"bio": "Maguindanaon writer, translator and MindaNews columnist from Cotabato City who writes on Islam and international affairs.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Cotabato City",
+			"local": "bangsamoro"
+		},
+		{
+			"slug": "anderson-villa",
+			"name": "Anderson V. Villa",
+			"sort": "Villa, Anderson V.",
+			"roles": [
+				"historian"
+			],
+			"bio": "Historian and co-editor of a sourcebook on Muslim Mindanao.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "mindanao"
+		},
+		{
+			"slug": "delor-angeles",
+			"name": "F. Delor Angeles",
+			"sort": "Angeles, F. Delor",
+			"roles": [
+				"historian"
+			],
+			"bio": "Historian who wrote on Mindanao and the Moro wars.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "carla-pacis",
+			"name": "Carla M. Pacis",
+			"sort": "Pacis, Carla M.",
+			"roles": [
+				"children’s writer"
+			],
+			"bio": "Filipino writer for children and young people.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "melissa-salva",
+			"name": "Melissa Salva",
+			"sort": "Salva, Melissa",
+			"roles": [
+				"children’s writer"
+			],
+			"bio": "Filipino writer for children.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "liza-flores",
+			"name": "Liza Flores",
+			"sort": "Flores, Liza",
+			"roles": [
+				"illustrator"
+			],
+			"bio": "Filipino illustrator who works in cut paper.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "fran-alvarez",
+			"name": "Fran Alvarez",
+			"sort": "Alvarez, Fran",
+			"roles": [
+				"illustrator"
+			],
+			"bio": "Filipino illustrator of children’s books.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "yuchengco-museum",
+			"name": "Yuchengco Museum",
+			"sort": "Yuchengco Museum",
+			"roles": [
+				"museum"
+			],
+			"bio": "A private museum in Makati.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "rosalie-arcala-hall",
+			"name": "Rosalie Arcala Hall",
+			"sort": "Hall, Rosalie Arcala",
+			"roles": [
+				"political scientist"
+			],
+			"bio": "Executive director of the UP Center for Integrative and Development Studies.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "bcpch",
+			"name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"sort": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"roles": [
+				"government office"
+			],
+			"bio": "The BARMM commission for history, culture and heritage.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": "bangsamoro"
+		},
+		{
+			"slug": "juan-miguel-zubiri",
+			"name": "Juan Miguel Zubiri",
+			"sort": "Zubiri, Juan Miguel",
+			"roles": [
+				"senator"
+			],
+			"bio": "Senator from Bukidnon, an author of the Bangsamoro Organic Law in the Senate.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Bukidnon",
+			"local": "mindanao"
+		},
+		{
+			"slug": "frencie-carreon",
+			"name": "Ma. Frencie L. Carreon",
+			"sort": "Carreon, Ma. Frencie L.",
+			"roles": [
+				"researcher"
+			],
+			"bio": "Researcher and publisher in Zamboanga City.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": "Zamboanga City",
+			"local": "mindanao"
+		},
+		{
+			"slug": "amman-nuno",
+			"name": "Amman Abdurahman Bagis Nuño",
+			"sort": "Nuño, Amman Abdurahman Bagis",
+			"roles": [
+				"cultural worker"
+			],
+			"bio": "Co-author of a book on the language and culture of the Sama Banguingi.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
+		},
+		{
+			"slug": "melanie-pimentel",
+			"name": "Melanie P. Pimentel",
+			"sort": "Pimentel, Melanie P.",
+			"roles": [
+				"researcher"
+			],
+			"bio": "Author of a study of Indigenous peoples’ rights in the BARMM.",
+			"wikipedia": null,
+			"born": null,
+			"died": null,
+			"from": null,
+			"local": null
 		}
 	],
 	"publishers": [
@@ -15257,6 +18846,296 @@
 			"about": "A newspaper and publishing house in Sri Lanka.",
 			"founded": null,
 			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "xu-press",
+			"name": "Xavier University Press",
+			"kind": "university press",
+			"based": "Cagayan de Oro",
+			"about": "The press of Xavier University – Ateneo de Cagayan.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "bookmark",
+			"name": "Bookmark",
+			"kind": "trade",
+			"based": "Makati",
+			"about": "A Philippine publisher and bookseller, known for its books for children.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "tahanan",
+			"name": "Tahanan Books",
+			"kind": "trade",
+			"based": "Makati",
+			"about": "A Philippine publisher of books for young readers, among them a series of picture books of folk songs.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "routledge",
+			"name": "Routledge",
+			"kind": "trade",
+			"based": "London",
+			"about": "An academic publisher, part of Taylor & Francis.",
+			"founded": 1836,
+			"url": "https://www.routledge.com",
+			"wikipedia": null
+		},
+		{
+			"slug": "u-arizona-press",
+			"name": "University of Arizona Press",
+			"kind": "university press",
+			"based": "Tucson",
+			"about": "The press of the University of Arizona, which published the Association for Asian Studies’ monographs in the 1970s.",
+			"founded": 1959,
+			"url": "https://uapress.arizona.edu",
+			"wikipedia": null
+		},
+		{
+			"slug": "house-of-anansi",
+			"name": "House of Anansi Press",
+			"kind": "trade",
+			"based": "Toronto",
+			"about": "A Canadian publisher of fiction and non-fiction.",
+			"founded": 1967,
+			"url": "https://houseofanansi.com",
+			"wikipedia": null
+		},
+		{
+			"slug": "beaufort",
+			"name": "Beaufort Books",
+			"kind": "trade",
+			"based": "New York",
+			"about": "An American publishing house.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "glencannon",
+			"name": "Glencannon Press",
+			"kind": "trade",
+			"based": "California",
+			"about": "A small American press for books about ships and the sea.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "longmans-green",
+			"name": "Longmans, Green & Co.",
+			"kind": "trade",
+			"based": "New York",
+			"about": "The American house of the British publisher Longman.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "world-book",
+			"name": "World Book Company",
+			"kind": "trade",
+			"based": "New York",
+			"about": "An American schoolbook publisher with an office in Manila in the colonial period.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "abcfm",
+			"name": "American Board of Commissioners for Foreign Missions",
+			"kind": "institute",
+			"based": "Boston",
+			"about": "The American mission society that sent Frank Laubach to Mindanao.",
+			"founded": 1810,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "chofre",
+			"name": "Chofré y Compañía",
+			"kind": "trade",
+			"based": "Manila",
+			"about": "A Manila printing and lithography house of the late Spanish period.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "ramirez",
+			"name": "Establecimiento tipográfico de Ramírez y Compañía",
+			"kind": "trade",
+			"based": "Manila",
+			"about": "A Manila printing house of the late Spanish period.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "cuerpo-administrativo",
+			"name": "Imprenta del Cuerpo Administrativo del Ejército",
+			"kind": "government",
+			"based": "Madrid",
+			"about": "The Spanish army administration’s printing press.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "soler-y-gelada",
+			"name": "M. Soler y Gelada",
+			"kind": "trade",
+			"based": "Havana",
+			"about": "A 19th-century printing house.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "santo-tomas",
+			"name": "Colegio de Santo Tomás press",
+			"kind": "university press",
+			"based": "Manila",
+			"about": "The printing press of the Dominican college of Santo Tomás in Manila.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "mindanao-herald",
+			"name": "Mindanao Herald Press",
+			"kind": "trade",
+			"based": "Zamboanga",
+			"about": "The press of Zamboanga’s American-period newspaper, which printed schoolbooks for the Moro Province.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "mindanao-post",
+			"name": "Mindanao Post Publishing Company",
+			"kind": "trade",
+			"based": "Cagayan de Oro",
+			"about": "A small Mindanao press.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "skt",
+			"name": "SKT Publications",
+			"kind": "self",
+			"based": "Philippines",
+			"about": "The imprint of the historian Samuel K. Tan.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "sahaya",
+			"name": "Sahaya Development Center Foundation",
+			"kind": "institute",
+			"based": "Philippines",
+			"about": "The foundation that published Samuel K. Tan’s book on Tawi-Tawi.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "central-professional",
+			"name": "Central Professional Books",
+			"kind": "trade",
+			"based": "Quezon City",
+			"about": "A Philippine law book publisher.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "national-museum",
+			"name": "National Museum of the Philippines",
+			"kind": "government",
+			"based": "Manila",
+			"about": "The national museum, which has published on the art and archaeology of the Muslim south.",
+			"founded": 1901,
+			"url": "https://www.nationalmuseum.gov.ph",
+			"wikipedia": null
+		},
+		{
+			"slug": "interlino",
+			"name": "Interlino Printing Company",
+			"kind": "trade",
+			"based": "Philippines",
+			"about": "A Philippine printing house.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "elzistyle",
+			"name": "ElziStyle Bookshop",
+			"kind": "trade",
+			"based": "Cotabato City",
+			"about": "A Cotabato City bookshop and imprint that publishes Mansoor Limba’s books.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "bidadali",
+			"name": "Bidadali Press",
+			"kind": "trade",
+			"based": "General Santos",
+			"about": "An independent press in General Santos City.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "maven-media",
+			"name": "Maven Media Asia",
+			"kind": "trade",
+			"based": "Zamboanga City",
+			"about": "A Zamboanga City publisher, which put out 8 of the 20 books MindaNews counted as published in Mindanao in 2025.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "cccaa",
+			"name": "Council for Climate and Conflict Action Asia",
+			"kind": "institute",
+			"based": "Philippines",
+			"about": "A research group on conflict and climate in the Bangsamoro, led by Francisco Lara Jr.",
+			"founded": null,
+			"url": null,
+			"wikipedia": null
+		},
+		{
+			"slug": "bcpch",
+			"name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"kind": "government",
+			"based": "Cotabato City",
+			"about": "The BARMM commission charged with writing the history of the Bangsamoro and keeping its heritage.",
+			"founded": null,
+			"url": "https://bcpch.bangsamoro.gov.ph",
+			"wikipedia": null
+		},
+		{
+			"slug": "yuchengco-museum",
+			"name": "Yuchengco Museum",
+			"kind": "institute",
+			"based": "Makati",
+			"about": "A private museum in Makati, which held an exhibition on Sulu in 2008.",
+			"founded": 2005,
+			"url": "https://yuchengcomuseum.org",
 			"wikipedia": null
 		}
 	]

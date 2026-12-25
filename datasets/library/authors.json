@@ -1,6 +1,6 @@
 {
 	"note": "Lives in brief: from Wikipedia’s opening (CC BY-SA) where an article exists, else the shelf’s own line. Edit shelf.json, not this file.",
-	"built": "2026-12-02",
+	"built": "2026-12-25",
 	"authors": [
 		{
 			"slug": "cesar-adib-majul",
@@ -3831,6 +3831,1050 @@
 				"short story writer"
 			],
 			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "florence-partello-stuart",
+			"name": "Florence Partello Stuart",
+			"sort": "Stuart, Florence Partello",
+			"bio": "American writer of adventure stories for young readers, among them the tales of Piang.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"children’s writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "sixto-orosa",
+			"name": "Sixto Y. Orosa",
+			"sort": "Orosa, Sixto Y.",
+			"bio": "Filipino physician, born in 1891, who wrote on the Sulu Archipelago and its people.",
+			"born": "1891",
+			"died": null,
+			"from": null,
+			"roles": [
+				"physician",
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "frank-laubach",
+			"name": "Frank C. Laubach",
+			"sort": "Laubach, Frank C.",
+			"bio": "American missionary and literacy teacher who worked among the Maranao in Dansalan, now Marawi.",
+			"born": "1884",
+			"died": "1970",
+			"from": null,
+			"roles": [
+				"missionary",
+				"educator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "lysle-carveth",
+			"name": "Lysle Carveth",
+			"sort": "Carveth, Lysle",
+			"bio": "Author of a children’s novel set among the Moros of Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"children’s writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jose-nieto-aguilar",
+			"name": "José Nieto Aguilar",
+			"sort": "Nieto Aguilar, José",
+			"bio": "Spanish writer of a school-size history and geography of Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "julian-gonzalez-parrado",
+			"name": "Julián González Parrado",
+			"sort": "González Parrado, Julián",
+			"bio": "Spanish army officer who wrote on Mindanao at the end of Spanish rule.",
+			"born": "1841",
+			"died": "1916",
+			"from": null,
+			"roles": [
+				"soldier"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "manuel-maria-rincon",
+			"name": "Manuel María Rincón",
+			"sort": "Rincón, Manuel María",
+			"bio": "Correspondent of the Diario de Manila on the Mindanao campaign of 1886–87.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"correspondent"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jose-garcia-de-arboleya",
+			"name": "José García de Arboleya",
+			"sort": "García de Arboleya, José",
+			"bio": "Spanish writer who died in 1876.",
+			"born": null,
+			"died": "1876",
+			"from": null,
+			"roles": [
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "francisco-gainza",
+			"name": "Francisco Gaínza",
+			"sort": "Gaínza, Francisco",
+			"bio": "Dominican priest who recorded the Spanish expeditions against Balanguingui and Jolo.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"priest"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "guillermo-bennasar",
+			"name": "Guillermo Bennásar",
+			"sort": "Bennásar, Guillermo",
+			"bio": "Spanish missionary who compiled a dictionary of the Teduray language.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"missionary"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "ralph-porter",
+			"name": "R. S. Porter",
+			"sort": "Porter, R. S.",
+			"bio": "Ralph Stribling Porter, born in 1876, who wrote a Maguindanaon primer for the American government.",
+			"born": "1876",
+			"died": null,
+			"from": null,
+			"roles": [
+				"army surgeon"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "charles-elliott",
+			"name": "Charles Winslow Elliott",
+			"sort": "Elliott, Charles Winslow",
+			"bio": "Compiler of a phrase book of Maranao printed in Manila in 1913.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"soldier"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "katherine-buffum",
+			"name": "Katherine Gough Buffum",
+			"sort": "Buffum, Katherine Gough",
+			"bio": "American writer, born in 1884, of a course in the Tausug of Jolo.",
+			"born": "1884",
+			"died": null,
+			"from": null,
+			"roles": [
+				"linguist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "charles-lynch",
+			"name": "Charles Lynch",
+			"sort": "Lynch, Charles",
+			"bio": "Co-author, with Katherine Buffum, of a course in the Tausug of Jolo.",
+			"born": "1868",
+			"died": "1937",
+			"from": null,
+			"roles": [
+				"physician"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "moro-province-schools",
+			"name": "Superintendent of Schools, Moro Province",
+			"sort": "Moro Province, Superintendent of Schools",
+			"bio": "The schools office of the American Moro Province (1903–1913), which printed readers in the local languages.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"government office"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "clifford-sather",
+			"name": "Clifford Sather",
+			"sort": "Sather, Clifford",
+			"bio": "Anthropologist who studied the Bajau Laut of Semporna, on the Sabah side of the Sulu Sea.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "lela-garner-noble",
+			"name": "Lela Garner Noble",
+			"sort": "Noble, Lela Garner",
+			"bio": "American political scientist who wrote on the Philippine claim to Sabah.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "nicholas-tarling",
+			"name": "Nicholas Tarling",
+			"sort": "Tarling, Nicholas",
+			"bio": "Historian of the British in Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "george-decasa",
+			"name": "George C. Decasa",
+			"sort": "Decasa, George C.",
+			"bio": "Filipino theologian whose study of the Muslim community was published by the Gregorian University in Rome.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"theologian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "reuben-canoy",
+			"name": "Reuben R. Canoy",
+			"sort": "Canoy, Reuben R.",
+			"bio": "Politician and writer from Cagayan de Oro who argued for an independent Mindanao.",
+			"born": null,
+			"died": null,
+			"from": "Cagayan de Oro",
+			"roles": [
+				"politician",
+				"writer"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "eliseo-mercado",
+			"name": "Eliseo R. Mercado Jr.",
+			"sort": "Mercado, Eliseo R., Jr.",
+			"bio": "Oblate priest who has worked for decades on the Mindanao peace process from Cotabato City.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"priest",
+				"peace advocate"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "margarita-floirendo",
+			"name": "Margarita Moran Floirendo",
+			"sort": "Floirendo, Margarita Moran",
+			"bio": "Co-editor of a book of voices on peace and recovery in Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"editor"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "timothy-lindsey",
+			"name": "Tim Lindsey",
+			"sort": "Lindsey, Tim",
+			"bio": "Scholar of Islamic law and the law of Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"legal scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "kerstin-steiner",
+			"name": "Kerstin Steiner",
+			"sort": "Steiner, Kerstin",
+			"bio": "Scholar of Islamic law and the state in Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"legal scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "leanne-kelly",
+			"name": "Leanne M. Kelly",
+			"sort": "Kelly, Leanne M.",
+			"bio": "Research fellow at Deakin University who has worked with aid organisations for 20 years.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "primitivo-ragandang",
+			"name": "Primitivo III C. Ragandang",
+			"sort": "Ragandang, Primitivo III C.",
+			"bio": "Associate professor at MSU-Iligan Institute of Technology who writes on peace, memory and the young in places of conflict.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "anthony-ware",
+			"name": "Anthony Ware",
+			"sort": "Ware, Anthony",
+			"bio": "Associate professor in international and community development at Deakin University.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "yasmira-moner",
+			"name": "Yasmira Moner",
+			"sort": "Moner, Yasmira",
+			"bio": "Moro political scientist and peace educator at MSU-Iligan Institute of Technology, and former acting director of its Institute for Peace and Development in Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "david-timberman",
+			"name": "David G. Timberman",
+			"sort": "Timberman, David G.",
+			"bio": "American researcher with 40 years of work on politics and governance in the Philippines and Southeast Asia.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "bensaudi-arabani",
+			"name": "Bensaudi I. Arabani Sr.",
+			"sort": "Arabani, Bensaudi I., Sr.",
+			"bio": "Author of a long commentary on the Code of Muslim Personal Laws.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "amer-bara-acal",
+			"name": "Amer M. Bara-acal",
+			"sort": "Bara-acal, Amer M.",
+			"bio": "Writer on Muslim personal law in the Philippines.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "anshari-ali",
+			"name": "Anshari P. Ali",
+			"sort": "Ali, Anshari P.",
+			"bio": "Scholar of Islamic law whose history of it in the Philippines was published by Mindanao State University.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"legal scholar"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jainal-rasul",
+			"name": "Jainal D. Rasul",
+			"sort": "Rasul, Jainal D.",
+			"bio": "Lawyer who wrote on Muslim personal law and on Filipino Muslims.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"lawyer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "muhammad-kurais",
+			"name": "Muhammad Kurais",
+			"sort": "Kurais, Muhammad",
+			"bio": "Author of a history of Tawi-Tawi written at the MSU college in Bongao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "saladin-teo",
+			"name": "Saladin S. Teo",
+			"sort": "Teo, Saladin S.",
+			"bio": "Author of a study of the culture and schooling of the Badjao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"educator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "antonio-isidro",
+			"name": "Antonio Isidro",
+			"sort": "Isidro, Antonio",
+			"bio": "Educator who was the first president of Mindanao State University.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"educator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "leonidas-benesa",
+			"name": "Leonidas V. Benesa",
+			"sort": "Benesa, Leonidas V.",
+			"bio": "Filipino art critic.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"art critic"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "ian-hamilton",
+			"name": "Ian Hamilton",
+			"sort": "Hamilton, Ian",
+			"bio": "Canadian crime novelist, author of the Ava Lee series.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"novelist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "tom-anthony",
+			"name": "Tom Anthony",
+			"sort": "Anthony, Tom",
+			"bio": "American author of a thriller set on Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"novelist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "kurt-rose",
+			"name": "Kurt Rose",
+			"sort": "Rose, Kurt",
+			"bio": "Author of a true account of a voyage in the Sulu Sea.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"sailor",
+				"writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "claretian-publications",
+			"name": "Claretian Publications",
+			"sort": "Claretian Publications",
+			"bio": "The publishing house of the Claretian missionaries in the Philippines, who serve in Basilan.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"institute"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "clement-wein",
+			"name": "Clement Wein",
+			"sort": "Wein, Clement",
+			"bio": "Priest and folklorist at the University of San Carlos in Cebu who recorded Maguindanaon songs.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"folklorist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "rosario-dizon",
+			"name": "Rosario Dizon",
+			"sort": "Dizon, Rosario",
+			"bio": "Collector of Maguindanaon folktales at Mindanao State University.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"folklorist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "binolawan-tawano",
+			"name": "Binolawan M. Tawano",
+			"sort": "Tawano, Binolawan M.",
+			"bio": "Compiler of Maranao folktales for schoolchildren.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"educator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "teresita-benitez",
+			"name": "Teresita V. Benitez",
+			"sort": "Benitez, Teresita V.",
+			"bio": "Author of a study of politics in Marawi in the 1960s.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "uldarico-baclagon",
+			"name": "Uldarico S. Baclagon",
+			"sort": "Baclagon, Uldarico S.",
+			"bio": "Filipino army officer and military historian.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"soldier",
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "e-m-jamboy",
+			"name": "E. M. Jamboy",
+			"sort": "Jamboy, E. M.",
+			"bio": "Author of a history of the wartime resistance in Lanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "leslie-dwyer",
+			"name": "Leslie Dwyer",
+			"sort": "Dwyer, Leslie",
+			"bio": "Researcher on gender and conflict.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "rufa-cagoco-guiam",
+			"name": "Rufa Cagoco-Guiam",
+			"sort": "Cagoco-Guiam, Rufa",
+			"bio": "Researcher and columnist from Mindanao who has long written on gender, peace and conflict there.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "jowel-canuday",
+			"name": "Jose Jowel Canuday",
+			"sort": "Canuday, Jose Jowel",
+			"bio": "Anthropologist at the Ateneo de Manila who writes on Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"anthropologist"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "joselito-sescon",
+			"name": "Joselito T. Sescon",
+			"sort": "Sescon, Joselito T.",
+			"bio": "Economist at the Ateneo de Manila.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"economist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "edilberto-alegre",
+			"name": "Edilberto N. Alegre",
+			"sort": "Alegre, Edilberto N.",
+			"bio": "Filipino essayist on food, language and travel.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"essayist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "virginia-villanueva",
+			"name": "Virginia M. Villanueva",
+			"sort": "Villanueva, Virginia M.",
+			"bio": "Physician, daughter of a Muslim mother and a Christian father, who practised in Jolo for more than 30 years and wrote down the stories of her family and patients.",
+			"born": null,
+			"died": null,
+			"from": "Sulu",
+			"roles": [
+				"physician",
+				"writer"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "assad-baunto",
+			"name": "Assad Baunto",
+			"sort": "Baunto, Assad",
+			"bio": "Economist from a Marawi family who writes on the food of Lanao and Mindanao.",
+			"born": null,
+			"died": null,
+			"from": "Marawi City",
+			"roles": [
+				"economist",
+				"cook"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "harvey-gamas",
+			"name": "John Harvey D. Gamas",
+			"sort": "Gamas, John Harvey D.",
+			"bio": "Scholar who worked on Muslim history at the Ateneo de Davao University.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "mansoor-limba",
+			"name": "Mansoor L. Limba",
+			"sort": "Limba, Mansoor L.",
+			"bio": "Maguindanaon writer, translator and MindaNews columnist from Cotabato City who writes on Islam and international affairs.",
+			"born": null,
+			"died": null,
+			"from": "Cotabato City",
+			"roles": [
+				"writer",
+				"translator"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "anderson-villa",
+			"name": "Anderson V. Villa",
+			"sort": "Villa, Anderson V.",
+			"bio": "Historian and co-editor of a sourcebook on Muslim Mindanao.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "delor-angeles",
+			"name": "F. Delor Angeles",
+			"sort": "Angeles, F. Delor",
+			"bio": "Historian who wrote on Mindanao and the Moro wars.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"historian"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "carla-pacis",
+			"name": "Carla M. Pacis",
+			"sort": "Pacis, Carla M.",
+			"bio": "Filipino writer for children and young people.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"children’s writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "melissa-salva",
+			"name": "Melissa Salva",
+			"sort": "Salva, Melissa",
+			"bio": "Filipino writer for children.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"children’s writer"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "liza-flores",
+			"name": "Liza Flores",
+			"sort": "Flores, Liza",
+			"bio": "Filipino illustrator who works in cut paper.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"illustrator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "fran-alvarez",
+			"name": "Fran Alvarez",
+			"sort": "Alvarez, Fran",
+			"bio": "Filipino illustrator of children’s books.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"illustrator"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "yuchengco-museum",
+			"name": "Yuchengco Museum",
+			"sort": "Yuchengco Museum",
+			"bio": "A private museum in Makati.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"museum"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "rosalie-arcala-hall",
+			"name": "Rosalie Arcala Hall",
+			"sort": "Hall, Rosalie Arcala",
+			"bio": "Executive director of the UP Center for Integrative and Development Studies.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"political scientist"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "bcpch",
+			"name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"sort": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"bio": "The BARMM commission for history, culture and heritage.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"government office"
+			],
+			"local": "bangsamoro",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "juan-miguel-zubiri",
+			"name": "Juan Miguel Zubiri",
+			"sort": "Zubiri, Juan Miguel",
+			"bio": "Senator from Bukidnon, an author of the Bangsamoro Organic Law in the Senate.",
+			"born": null,
+			"died": null,
+			"from": "Bukidnon",
+			"roles": [
+				"senator"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "frencie-carreon",
+			"name": "Ma. Frencie L. Carreon",
+			"sort": "Carreon, Ma. Frencie L.",
+			"bio": "Researcher and publisher in Zamboanga City.",
+			"born": null,
+			"died": null,
+			"from": "Zamboanga City",
+			"roles": [
+				"researcher"
+			],
+			"local": "mindanao",
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "amman-nuno",
+			"name": "Amman Abdurahman Bagis Nuño",
+			"sort": "Nuño, Amman Abdurahman Bagis",
+			"bio": "Co-author of a book on the language and culture of the Sama Banguingi.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"cultural worker"
+			],
+			"local": null,
+			"photo": null,
+			"links": []
+		},
+		{
+			"slug": "melanie-pimentel",
+			"name": "Melanie P. Pimentel",
+			"sort": "Pimentel, Melanie P.",
+			"bio": "Author of a study of Indigenous peoples’ rights in the BARMM.",
+			"born": null,
+			"died": null,
+			"from": null,
+			"roles": [
+				"researcher"
+			],
+			"local": null,
 			"photo": null,
 			"links": []
 		}

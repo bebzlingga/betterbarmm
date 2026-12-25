@@ -1,6 +1,6 @@
 {
 	"note": "Edit shelf.json, not this file.",
-	"built": "2026-12-02",
+	"built": "2026-12-25",
 	"publishers": [
 		{
 			"slug": "up-press",
@@ -1550,6 +1550,296 @@
 			"founded": null,
 			"about": "A newspaper and publishing house in Sri Lanka.",
 			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "xu-press",
+			"name": "Xavier University Press",
+			"kind": "university press",
+			"based": "Cagayan de Oro",
+			"founded": null,
+			"about": "The press of Xavier University – Ateneo de Cagayan.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "bookmark",
+			"name": "Bookmark",
+			"kind": "trade",
+			"based": "Makati",
+			"founded": null,
+			"about": "A Philippine publisher and bookseller, known for its books for children.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "tahanan",
+			"name": "Tahanan Books",
+			"kind": "trade",
+			"based": "Makati",
+			"founded": null,
+			"about": "A Philippine publisher of books for young readers, among them a series of picture books of folk songs.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "routledge",
+			"name": "Routledge",
+			"kind": "trade",
+			"based": "London",
+			"founded": 1836,
+			"about": "An academic publisher, part of Taylor & Francis.",
+			"url": "https://www.routledge.com",
+			"logo": null
+		},
+		{
+			"slug": "u-arizona-press",
+			"name": "University of Arizona Press",
+			"kind": "university press",
+			"based": "Tucson",
+			"founded": 1959,
+			"about": "The press of the University of Arizona, which published the Association for Asian Studies’ monographs in the 1970s.",
+			"url": "https://uapress.arizona.edu",
+			"logo": null
+		},
+		{
+			"slug": "house-of-anansi",
+			"name": "House of Anansi Press",
+			"kind": "trade",
+			"based": "Toronto",
+			"founded": 1967,
+			"about": "A Canadian publisher of fiction and non-fiction.",
+			"url": "https://houseofanansi.com",
+			"logo": null
+		},
+		{
+			"slug": "beaufort",
+			"name": "Beaufort Books",
+			"kind": "trade",
+			"based": "New York",
+			"founded": null,
+			"about": "An American publishing house.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "glencannon",
+			"name": "Glencannon Press",
+			"kind": "trade",
+			"based": "California",
+			"founded": null,
+			"about": "A small American press for books about ships and the sea.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "longmans-green",
+			"name": "Longmans, Green & Co.",
+			"kind": "trade",
+			"based": "New York",
+			"founded": null,
+			"about": "The American house of the British publisher Longman.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "world-book",
+			"name": "World Book Company",
+			"kind": "trade",
+			"based": "New York",
+			"founded": null,
+			"about": "An American schoolbook publisher with an office in Manila in the colonial period.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "abcfm",
+			"name": "American Board of Commissioners for Foreign Missions",
+			"kind": "institute",
+			"based": "Boston",
+			"founded": 1810,
+			"about": "The American mission society that sent Frank Laubach to Mindanao.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "chofre",
+			"name": "Chofré y Compañía",
+			"kind": "trade",
+			"based": "Manila",
+			"founded": null,
+			"about": "A Manila printing and lithography house of the late Spanish period.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "ramirez",
+			"name": "Establecimiento tipográfico de Ramírez y Compañía",
+			"kind": "trade",
+			"based": "Manila",
+			"founded": null,
+			"about": "A Manila printing house of the late Spanish period.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "cuerpo-administrativo",
+			"name": "Imprenta del Cuerpo Administrativo del Ejército",
+			"kind": "government",
+			"based": "Madrid",
+			"founded": null,
+			"about": "The Spanish army administration’s printing press.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "soler-y-gelada",
+			"name": "M. Soler y Gelada",
+			"kind": "trade",
+			"based": "Havana",
+			"founded": null,
+			"about": "A 19th-century printing house.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "santo-tomas",
+			"name": "Colegio de Santo Tomás press",
+			"kind": "university press",
+			"based": "Manila",
+			"founded": null,
+			"about": "The printing press of the Dominican college of Santo Tomás in Manila.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "mindanao-herald",
+			"name": "Mindanao Herald Press",
+			"kind": "trade",
+			"based": "Zamboanga",
+			"founded": null,
+			"about": "The press of Zamboanga’s American-period newspaper, which printed schoolbooks for the Moro Province.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "mindanao-post",
+			"name": "Mindanao Post Publishing Company",
+			"kind": "trade",
+			"based": "Cagayan de Oro",
+			"founded": null,
+			"about": "A small Mindanao press.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "skt",
+			"name": "SKT Publications",
+			"kind": "self",
+			"based": "Philippines",
+			"founded": null,
+			"about": "The imprint of the historian Samuel K. Tan.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "sahaya",
+			"name": "Sahaya Development Center Foundation",
+			"kind": "institute",
+			"based": "Philippines",
+			"founded": null,
+			"about": "The foundation that published Samuel K. Tan’s book on Tawi-Tawi.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "central-professional",
+			"name": "Central Professional Books",
+			"kind": "trade",
+			"based": "Quezon City",
+			"founded": null,
+			"about": "A Philippine law book publisher.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "national-museum",
+			"name": "National Museum of the Philippines",
+			"kind": "government",
+			"based": "Manila",
+			"founded": 1901,
+			"about": "The national museum, which has published on the art and archaeology of the Muslim south.",
+			"url": "https://www.nationalmuseum.gov.ph",
+			"logo": null
+		},
+		{
+			"slug": "interlino",
+			"name": "Interlino Printing Company",
+			"kind": "trade",
+			"based": "Philippines",
+			"founded": null,
+			"about": "A Philippine printing house.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "elzistyle",
+			"name": "ElziStyle Bookshop",
+			"kind": "trade",
+			"based": "Cotabato City",
+			"founded": null,
+			"about": "A Cotabato City bookshop and imprint that publishes Mansoor Limba’s books.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "bidadali",
+			"name": "Bidadali Press",
+			"kind": "trade",
+			"based": "General Santos",
+			"founded": null,
+			"about": "An independent press in General Santos City.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "maven-media",
+			"name": "Maven Media Asia",
+			"kind": "trade",
+			"based": "Zamboanga City",
+			"founded": null,
+			"about": "A Zamboanga City publisher, which put out 8 of the 20 books MindaNews counted as published in Mindanao in 2025.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "cccaa",
+			"name": "Council for Climate and Conflict Action Asia",
+			"kind": "institute",
+			"based": "Philippines",
+			"founded": null,
+			"about": "A research group on conflict and climate in the Bangsamoro, led by Francisco Lara Jr.",
+			"url": null,
+			"logo": null
+		},
+		{
+			"slug": "bcpch",
+			"name": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+			"kind": "government",
+			"based": "Cotabato City",
+			"founded": null,
+			"about": "The BARMM commission charged with writing the history of the Bangsamoro and keeping its heritage.",
+			"url": "https://bcpch.bangsamoro.gov.ph",
+			"logo": null
+		},
+		{
+			"slug": "yuchengco-museum",
+			"name": "Yuchengco Museum",
+			"kind": "institute",
+			"based": "Makati",
+			"founded": 2005,
+			"about": "A private museum in Makati, which held an exhibition on Sulu in 2008.",
+			"url": "https://yuchengcomuseum.org",
 			"logo": null
 		}
 	]
