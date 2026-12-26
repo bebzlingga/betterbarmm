@@ -1,7 +1,507 @@
 {
- "generatedAt": "2026-12-26T10:14:00.933Z",
+ "generatedAt": "2026-12-26T15:13:09.436Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013798/bocaue-fireworks-shops-packed-as-buyers-prepare-for-new-year/story/",
+   "title": "Bocaue fireworks shops packed as buyers prepare for New Year",
+   "source": "GMA News",
+   "summary": "With New Year\"s Eve around the corner, buyers are flocking to fireworks stores in Bocaue, Bulacan, despite government efforts to encourage alternative activities to celebrate the holiday.",
+   "feed": "GMA Regions",
+   "published_at": "2026-12-26T14:52:57.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-26_224720_2026_12_26_22_50_33.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+   "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+   "source": "Al Jazeera",
+   "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T14:30:37.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/26/world/americas-emea/florida-chimpanzee-becomes-the-first-to-receive-a-lifesaving-pacemaker/2497760",
+   "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+   "source": "The Manila Times",
+   "summary": "FLORIDA — An aging chimpanzee in Florida has become the first of his species to get a lifesaving pacemaker, according to the doctors who completed the operation. Roger, a 35-year-old chimpanzee, received the heartbeat-regulating implant in…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-26T14:13:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/26/1407826.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story/",
+   "title": "ERC eyes battery storage as buffer vs. power supply woes in 2027",
+   "source": "GMA News",
+   "summary": "The Energy Regulatory Commission (ERC) is looking to deploy more battery energy storage systems (BESS) in 2027 to help prevent power supply shortages, particularly during the dry season, following multiple yellow and red alerts throughout…",
+   "feed": "GMA Money",
+   "published_at": "2026-12-26T13:45:25.000Z",
+   "image": "https://images.gmanews.tv/webpics/2025/08/erc_logo_2025_08_26_00_30_22.jpg",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+   "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+   "source": "Al Jazeera",
+   "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T13:42:22.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/26/world/americas-emea/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/2497757",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "source": "The Manila Times",
+   "summary": "KYIV, Ukraine — Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a Russian military aircraft may have violated its…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-26T13:40:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/26/1407809.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2026/12/26/world/americas-emea/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village/2497756",
+   "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+   "source": "The Manila Times",
+   "summary": "KHARKIV REGION, Ukraine — When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her front-line…",
+   "feed": "Manila Times World",
+   "published_at": "2026-12-26T13:30:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/26/1407795.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797547/christmas-day-argument-in-naga-ends-in-alleged-homicide",
+   "title": "Christmas Day argument in Naga ends in alleged homicide",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY — A heated argument between two neighbors turned fatal during Christmas Day celebrations in Barangay Tuyan, Naga City, Cebu early Friday morning, Dec. 25, 2026. Police identified the victim as Jonathan Labitan Alfante, 38,…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T13:28:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2025/09/Naga-1-1024x581.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013786/japan-agrees-record-10-billion-in-us-troop-hosting-payment/story/",
+   "title": "Japan agrees record $10 billion in US troop hosting payment",
+   "source": "GMA News",
+   "summary": "TOKYO - Japan will increase its contribution to the cost of hosting US troops by more than 50% to a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday.",
+   "feed": "GMA World",
+   "published_at": "2026-12-26T13:15:00.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/03/2026-03-19T163201Z_856018850_RC2S7KASDURH_RTRMADP_3_USA-JAPAN_2026_03_20_01_16_37.JPG",
+   "section": "World"
+  },
+  {
+   "url": "https://thechronicle.com.ph/ltfrb-summons-bus-terminal-operator-over-inadequate-passenger-facilities/",
+   "title": "LTFRB summons bus terminal operator over inadequate passenger facilities",
+   "source": "The Chronicle PH",
+   "summary": "The Land Transportation Franchising and Regulatory Board (LTFRB) issued a show cause order against Del Monte Land Transportation Bus Terminal over alleged violations of existing terminal regulations and inadequate passenger facilities amid…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-26T13:14:50.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-253.png?resize=451%2C288&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "source": "Al Jazeera",
+   "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T13:13:59.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797540/new-years-eve-showdown-gaballo-takes-on-4-division-champ-ioka",
+   "title": "New Year’s Eve showdown: Gaballo takes on 4-division champ Ioka",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Former world interim champion Reymart “The Assassin” Gaballo faces a major test as he takes on four-division world champion Kazuto Ioka in a non-title bout on December 31 at the Ebara Wave Arena in Ota-Ku, Tokyo,…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T13:13:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/958774946_1003274525939986_1275260721740231835_n-1024x743.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353919/snow-disrupts-japan-air-travel-over-200-flights-scrapped",
+   "title": "Snow disrupts Japan air travel, over 200 flights scrapped",
+   "source": "Inquirer",
+   "summary": "TOKYO, Japan— Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T13:05:57.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/JapanWinterSnow-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://thechronicle.com.ph/pnp-arrests-two-regional-most-wanted-persons-facing-murder-charges/",
+   "title": "PNP arrests two regional most wanted persons facing murder charges",
+   "source": "The Chronicle PH",
+   "summary": "The Philippine National Police (PNP) arrested two regional most wanted persons facing murder and other serious criminal charges in separate law enforcement operations in Zamboanga del Norte and Agusan del Sur on December 24, 2026. The…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-26T13:02:08.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-252.png?resize=424%2C261&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+   "title": "What to expect as Serbia heads to key presidential election?",
+   "source": "Al Jazeera",
+   "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T13:00:57.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797451/christmas-truce-violations-russia-ukraine-trade-accusations-as-2-die",
+   "title": "Christmas truce violations? Russia, Ukraine trade accusations as 2 die",
+   "source": "Cebu Daily News",
+   "summary": "KYIV, Ukraine — Russian and Ukrainian attacks killed and wounded civilians along the Ukraine front line, officials on both sides said Friday, as Kyiv and Moscow accused each other of violating a two-day Christmas ceasefire. The…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T12:43:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/download-2026-12-26T150735.031-1-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "source": "Al Jazeera",
+   "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T12:38:46.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
+   "title": "National Artist for Music Alfredo Buenaventura dies at 98",
+   "source": "Rappler",
+   "summary": "The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists",
+   "feed": "Rappler",
+   "published_at": "2026-12-26T12:36:48.000Z",
+   "image": "https://www.rappler.com/tachyon/2026/09/national-artists-2026.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353915/fearing-us-action-trinidad-and-tobago-pulls-envoys-from-cuba",
+   "title": "Fearing US action, Trinidad and Tobago pulls envoys from Cuba",
+   "source": "Inquirer",
+   "summary": "PORT-OF-SPAIN, Trinidad — Trinidad and Tobago’s government said it would withdraw diplomatic personnel from Havana as concerns about a potential US military intervention in Cuba grow. According to the announcement on Thursday night, the…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T12:36:18.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/Kamla-Persad-Bissessar-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013784/north-korea-s-kim-marks-ski-resort-opening-as-revolutionary-success/story/",
+   "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+   "source": "GMA News",
+   "summary": "SEOUL - North Korean leader Kim Jong Un attended the grand opening of a ski resort with his family celebrating what state media said on Saturday was a reminder of the \"level of civilized life\" he wants to provide for the people.",
+   "feed": "GMA World",
+   "published_at": "2026-12-26T12:30:00.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/north_korea_ski_resort_2026_12_26_17_51_20.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797481/usc-warriors-trio-bids-cesafi-goodbye-with-gratitude-lessons",
+   "title": "USC Warriors trio bids Cesafi goodbye with gratitude, lessons",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Their final Cesafi season did not end the way they had hoped, but University of San Carlos (USC) Warriors veterans James Paolo Gica, EJ Bakunawa, and Uriel Avila are taking away something more meaningful than the…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T12:28:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/957927923_3727427064086491_6780242244851068212_n-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://thechronicle.com.ph/pnp-sustains-nationwide-security-operations-after-peaceful-christmas-celebrations/",
+   "title": "PNP sustains nationwide security operations after peaceful Christmas celebrations",
+   "source": "The Chronicle PH",
+   "summary": "The Philippine National Police (PNP) is maintaining heightened security operations nationwide following the generally peaceful observance of Christmas Day, as authorities prepare for increased public activities leading up to the New Year.…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-26T12:25:30.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-251.png?resize=433%2C280&#038;ssl=1",
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353912/storms-still-disrupting-travel-in-us-during-christmas-holidays",
+   "title": "Storms still disrupting travel in US during Christmas holidays",
+   "source": "Inquirer",
+   "summary": "Storms that delayed or cancelled hundreds of flights and disrupted holiday travel for thousands of Americans stretched into the long holiday weekend, ensuring that the weather on both coasts would not go quietly into the new year. Travelers…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T12:23:52.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/NewYorkPedestrians-Christmas-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+   "title": "As the US threatens Cuba, what are the possible scenarios?",
+   "source": "Al Jazeera",
+   "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T12:17:42.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797532/catmon-man-stabbed-dead-suspect-brother-in-law-hurt-in-crash",
+   "title": "Catmon man stabbed dead; suspect brother-in-law hurt in crash",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY— A 48-year-old man died after he was allegedly stabbed with a screwdriver by his brother-in-law during an altercation in Barangay Binongkalan, Catmon town on Christmas night, December 25, 2026. Police identified the victim as Ric,…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T12:13:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/957152061_1705565351317161_5761259248243251701_n-1024x621.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353910/stampede-at-nigeria-christmas-charity-event-kills-19-people",
+   "title": "Stampede at Nigeria Christmas charity event kills 19 people",
+   "source": "Inquirer",
+   "summary": "ABUJA, Nigeria — A stampede in southern Nigeria killed at least 19 people on Friday as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organized by a…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T12:10:24.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.rappler.com/people/sarah-geronimo-matteo-guidicelli-celebrate-first-christmas-parents/",
+   "title": "Sarah Geronimo, Matteo Guidicelli celebrate first Christmas as parents",
+   "source": "Rappler",
+   "summary": "The couple shares their first Christmas photos with their newborn",
+   "feed": "Rappler",
+   "published_at": "2026-12-26T12:06:06.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353906/boko-haram-attacks-kills-56-chad-soldiers-200-militia-members",
+   "title": "Boko Haram attacks kills 56 Chad soldiers, 200 militia members",
+   "source": "Inquirer",
+   "summary": "N’DJAMENA, Chad — An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast. The attack happened on Thursday in the Lake Chad region when the armed group stormed a…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T12:03:14.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/ChadianSoldiersOnPatrol-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+   "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+   "source": "Al Jazeera",
+   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T11:50:13.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353901/ukraine-troops-use-robot-to-evacuate-4-civilians-from-front-line-village",
+   "title": "Ukraine troops use robot to evacuate 4 civilians from front-line village",
+   "source": "Inquirer",
+   "summary": "KHARKIV REGION, Ukraine — When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her front-line…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T11:49:56.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/UkraineGroundDrone-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797460/unauthorized-skin-lightening-creams-fda-warns-against-3",
+   "title": "Unauthorized skin-lightening creams: FDA warns against 3",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — After the EcoWaste Coalition reported detecting mercury levels more than 13,000 times the allowable limit in samples purchased online, the Food and Drug Administration (FDA) has warned consumers against buying or using…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T11:43:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/toxic-beauty-products-26dec26-2048x1459-1-1024x730.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353899/congos-fastest-growing-ebola-outbreak-tops-7000-deaths",
+   "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths",
+   "source": "Inquirer",
+   "summary": "BUNIA, Congo — The death toll in Congo’s Ebola outbreak has surpassed 7,000, government data showed Saturday. Congo’s Health Ministry said 7,021 people have died out of 13,946 confirmed cases in the country’s fastest-growing Ebola outbreak.…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T11:38:40.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/congo-ebola-outbreak1.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "source": "Al Jazeera",
+   "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T11:35:49.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353893/king-charles-calls-for-compassion-in-an-age-of-rapid-tech-advances",
+   "title": "King Charles calls for compassion in an age of rapid tech advances",
+   "source": "Inquirer",
+   "summary": "LONDON — King Charles III used his annual Christmas Day speech broadcast on Friday to remind people that in a world of rapidly advancing technology, compassion and selflessness are what set humans apart from machines. Charles, 78, opened by…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T11:31:34.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/KingCharles-ChristmasDay-26Dec2026.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+   "title": "India’s women Gen Z protesters fighting for change",
+   "source": "Al Jazeera",
+   "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T11:30:00.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797522/inayawan-man-nabbed-for-allegedly-mauling-his-girlfriends-ex-boyfriend",
+   "title": "Inayawan man nabbed for allegedly mauling his girlfriend’s ex",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines— Police arrested a 40-year-old man in Barangay Cogon Pardo on Friday morning, Dec. 25, 2026, after he allegedly mauled a 25-year-old neighbor in Barangay Inayawan earlier the same day. Operatives caught the suspect,…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T11:28:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/958277016_1125916517140886_8926563729847288542_n-1024x643.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353883/south-korea-begins-work-on-nuclear-powered-submarine-seeks-us-fuel",
+   "title": "South Korea begins work on nuclear-powered submarine, seeks US fuel",
+   "source": "Inquirer",
+   "summary": "SEOUL, South Korea — South Korean President Lee Jae Myung said Saturday the country has begun preparations to build its first nuclear-powered submarine but acknowledged that the key issue of securing nuclear fuel from the United States…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T11:25:08.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/AP26352796586830-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/353882/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-sudan",
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza, Sudan",
+   "source": "Inquirer",
+   "summary": "VATICAN CITY — Pope Leo XIV called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza, and Sudan. “Let us wake up, let us rise and let…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2026-12-26T11:20:01.000Z",
+   "image": "https://globalnation.inquirer.net/files/2026/12/AP26359342968399-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797515/cebu-city-olympics-ans-unit-7-retain-hs-elementary-crowns",
+   "title": "Cebu City Olympics: ANS, Unit 7 retain HS, elementary crowns",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Abellana National School (ANS) retained its secondary division title, while Unit 7 ruled the elementary division as the 34th Cebu City Olympics released its final medal tally. However, the sporting meet has yet to…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T11:13:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/957927921_1177758368459132_1064304651700088738_n-1024x768.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.bulatlat.com/2026/12/26/kung-paanong-ikinikintal-ng-akademiko-sa-pakikibaka-ang-tugma-at-berso/",
+   "title": "Kung paanong ikinikintal ng akademiko sa pakikibaka ang tugma at berso",
+   "source": "Bulatlat",
+   "summary": "Rebyu ng bagong aklat na “Kintal” ni Prof. Roland G. Simbulan",
+   "feed": "Bulatlat",
+   "published_at": "2026-12-26T11:06:42.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797464/a-coach-from-cebu-uaap-title-winner-to-mentor-perpetual-altas",
+   "title": "A coach from Cebu: UAAP title winner to mentor Perpetual Altas",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Cebuano coach Joph Cleopas is set to replace Olsen Racela as head coach of the University of Perpetual Help System DALTA (UPHSD) Altas in the NCAA Season 103 seniors basketball tournament in 2027. This came after…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T10:43:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/958086634_29595503110072165_8271083104709019397_n-1024x576.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/boxing/1013790/jake-paul-vows-to-return-didn-t-come-this-far-to-let-one-night-define-me/story/",
+   "title": "Jake Paul vows to return: 'Didn't come this far to let one night define me'",
+   "source": "GMA News",
+   "summary": "It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumbe in their Christmas Eve fight.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-26T10:41:04.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-24T222404Z_1700457657_UP1EMCO1Q838A_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE_2026_12_26_18_40_03.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.brigadanews.ph/sandro-marcos-hopes-for-calmer-politics-in-2027/",
+   "title": "Sandro Marcos hopes for calmer politics in 2027",
+   "source": "Brigada News",
+   "summary": "House Majority Leader Sandro Marcos expressed hope for a calmer political climate in the Philippines in 2027, saying reduced tensions would allow the government to focus on delivering public services.…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-26T10:35:38.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.brigadanews.ph/world-bank-approves-p118-4-billion-in-loans-for-philippines/",
+   "title": "World Bank approves P118.4 billion in loans for Philippines",
+   "source": "Brigada News",
+   "summary": "The World Bank Group has approved three loan packages totaling $1.85 billion (P118.4 billion) for the Philippines to expand employment opportunities, improve workforce skills and strengthen the country’s preparedness for…",
+   "feed": "Brigada News",
+   "published_at": "2026-12-26T10:32:21.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+   "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+   "source": "Al Jazeera",
+   "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T10:31:39.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/797503/cebu-bus-terminals-fewer-passengers-expected-for-rest-of-2026",
+   "title": "Taking Cebu’s free bus trips? Here’s a schedule for the rest of 2026",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — The Cebu North Bus Terminal (CNBT) and Cebu South Bus Terminal (CSBT) are expecting fewer passengers for the remainder of 2026, according to CNBT and CSBT general manager Ahmed Cuizon. Both terminals are still…",
+   "feed": "Cebu Daily News",
+   "published_at": "2026-12-26T10:28:00.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2026/12/Cebu-South-Bus-Terminal-from-Cebu-Province-FB-1024x682.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/basketball/1013789/jru-s-lawrence-mangubat-is-hubilla-celebrate-istmas-in-new-york-watch-knicks-game/story/",
+   "title": "JRU's Lawrence Mangubat, Chris Hubilla celebrate Christmas in New York, watch Knicks game",
+   "source": "GMA News",
+   "summary": "Jose Rizal University Heavy Bombers Lawrence Mangubat and Chris Hubilla are enjoying a well-deserved holiday break in New York, just days after winning the NCAA Season 102 men\"s basketball championship.",
+   "feed": "GMA Sports",
+   "published_at": "2026-12-26T10:27:06.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/MANGUBAT_HUBILLA_2026_12_26_18_20_40.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+   "source": "Al Jazeera",
+   "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T10:25:09.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+   "title": "China says US must ‘stop threatening Cuba’",
+   "source": "Al Jazeera",
+   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+   "feed": "Al Jazeera",
+   "published_at": "2026-12-26T10:24:52.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://thechronicle.com.ph/larga-pilipinas-winners-to-receive-hand-crafted-wooden-trophies/",
+   "title": "Larga Pilipinas winners to receive hand-crafted wooden trophies",
+   "source": "The Chronicle PH",
+   "summary": "by: Jean Malanum MANILA – Top performers of the Larga Pilipinas: The Grand Nueva Ecija Tour cycling tournament will receive intricately designed trophies made by woodcraft talents from Benguet There will be three trophy designs, with the…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-26T10:24:05.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-250.png?resize=640%2C401&#038;ssl=1",
+   "section": "Nation"
+  },
   {
    "url": "https://www.gmanetwork.com/news/sports/othersports/1013787/psc-eyes-return-of-rizal-memorial-coliseum-as-tennis-venue-for-wta-250/story/",
    "title": "PSC eyes return of Rizal Memorial Coliseum as tennis venue for WTA 250",
@@ -123,12 +623,32 @@
    "section": "Nation"
   },
   {
+   "url": "https://www.mindanaotimes.com.ph/gen-santos-city-school-spreads-christmas-cheer-to-poor-residents-fire-victims/?utm_source=rss&utm_medium=rss&utm_campaign=gen-santos-city-school-spreads-christmas-cheer-to-poor-residents-fire-victims",
+   "title": "Gen Santos City school spreads Christmas cheer to poor residents, fire victims",
+   "source": "Mindanao Times",
+   "summary": "IN THE spirit of Christmas, Goldenstate College, through its Gift of Sharing Foundation, extended hope, love, and compassion to more than 5,000 families in General Santos City during its A…",
+   "feed": "Mindanao Times",
+   "published_at": "2026-12-26T09:21:32.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
    "url": "https://www.brigadanews.ph/at-least-17-killed-in-ecuador-landslides-search-and-rescue-operations-continue/",
    "title": "At least 17 killed in Ecuador landslides; search and rescue operations continue",
    "source": "Brigada News",
    "summary": "Search and rescue operations are continuing in northern Ecuador as emergency responders dig through thick layers of mud in an effort to find survivors following a series of deadly landslides.…",
    "feed": "Brigada News",
    "published_at": "2026-12-26T09:19:10.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.mindanaotimes.com.ph/what-christmas-really-means-to-us/?utm_source=rss&utm_medium=rss&utm_campaign=what-christmas-really-means-to-us",
+   "title": "What Christmas Really Means to Us",
+   "source": "Mindanao Times",
+   "summary": "IN THE Philippines, there is a deep reason why we all celebrate Christmas. While it has long stood as the symbol of reconciliation between God and man through our Lord…",
+   "feed": "Mindanao Times",
+   "published_at": "2026-12-26T09:16:21.000Z",
    "image": null,
    "section": "Regions"
   },
@@ -201,6 +721,16 @@
    "published_at": "2026-12-26T08:43:00.000Z",
    "image": "https://cebudailynews.inquirer.net/files/2026/12/tito-sotto-sc-25dec26-e1798172832221-1200x740-1-1024x631.jpg",
    "section": "Regions"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2026/12/26/2579243/majority-pinoys-want-us-japan-partners-defending-philippine-waters-survey",
+   "title": "Majority of Pinoys want US, Japan as partners in defending Philippine waters — survey",
+   "source": "Philstar",
+   "summary": "Most Filipinos want the government to work with the United States, Japan and Australia in defending Philippine waters, a Pulse Asia survey commissioned by independent think tank Stratbase Institute showed.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-26T08:40:00.000Z",
+   "image": null,
+   "section": "Nation"
   },
   {
    "url": "https://www.gmanetwork.com/news/topstories/nation/1013777/family-of-detained-fil-am-istina-pasion-seeks-release-calls-complaint-baseless/story/",
@@ -390,6 +920,16 @@
    "feed": "Al Jazeera",
    "published_at": "2026-12-26T07:06:49.000Z",
    "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "source": "BBC News",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-26T07:05:51.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
    "section": "World"
   },
   {
@@ -703,6 +1243,16 @@
    "section": "World"
   },
   {
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "title": "Japan's defence minister admits failures over soldier's death",
+   "source": "BBC News",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-26T05:10:00.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+   "section": "World"
+  },
+  {
    "url": "https://cebudailynews.inquirer.net/797419/philippines-earns-spot-on-vogues-2027-travel-destination-list",
    "title": "Philippines earns spot on Vogue’s 2027 travel destination list",
    "source": "Cebu Daily News",
@@ -763,6 +1313,16 @@
    "section": "World"
   },
   {
+   "url": "https://www.philstar.com/headlines/2026/12/26/2579231/doh-records-94-fireworks-related-injuries-65-2025",
+   "title": "DOH records 94 fireworks-related injuries, up 65% from 2025",
+   "source": "Philstar",
+   "summary": "Fireworks-related injuries in the Philippines have climbed by nearly 65% compared to last year, with children and adolescents remaining among the victims, the Department of Health (DOH) reported on Saturday, December 26.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-26T04:35:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
    "url": "https://mindanaodailynews.com/puregold-price-club-gcash-for-business-partner-to-roll-out-gcash-easypos-terminals-across-over-700-branches-expanding-digital-payment-access-and-shopper-rewards-nationwide/",
    "title": "Puregold Price Club, GCash for Business partner to roll out GCash EasyPOS terminals across over 700 branches, expanding digital payment access and shopper rewards nationwide",
    "source": "Mindanao Daily News",
@@ -821,6 +1381,16 @@
    "published_at": "2026-12-26T04:16:28.000Z",
    "image": null,
    "section": "Regions"
+  },
+  {
+   "url": "https://www.philstar.com/business/2026/12/26/2579230/philippines-now-outside-worlds-top-5-remittance-recipients-",
+   "title": "Philippines now outside of world’s top 5 remittance recipients",
+   "source": "Philstar",
+   "summary": "The Philippines fell out of the world&#39;s top five recipients of personal remittances from overseas migrants, a global consulting firm&#39;s fresh report revealed.",
+   "feed": "Philstar Headlines",
+   "published_at": "2026-12-26T04:02:00.000Z",
+   "image": null,
+   "section": "Nation"
   },
   {
    "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
@@ -1060,6 +1630,16 @@
    "feed": "Al Jazeera",
    "published_at": "2026-12-26T02:48:15.000Z",
    "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "source": "BBC News",
+   "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-26T02:46:24.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
    "section": "World"
   },
   {
@@ -3090,6 +3670,16 @@
    "feed": "Manila Times World",
    "published_at": "2026-12-25T14:03:00.000Z",
    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/25/1407239.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "title": "China warns of global economic chaos over US chip law",
+   "source": "BBC News",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "feed": "BBC Asia",
+   "published_at": "2026-12-25T14:01:20.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
    "section": "World"
   },
   {
@@ -36061,526 +36651,6 @@
    "published_at": "2026-12-19T14:54:04.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-19_225154_2026_12_19_22_52_31.jpg",
    "section": "Business"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795715/cambinocot-couple-arrested-with-%e2%82%b157k-shabu",
-   "title": "Cambinocot couple arrested with ₱57K shabu",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY — Police arrested two individuals in a mountain barangay, Friday evening, Dec. 18, 2026, after seizing an estimated ₱57,880 worth of suspected shabu and an unlicensed firearm. Operatives of Cebu City Police Station 13 (PS13), led…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T14:34:11.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/image-16-1024x768.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-   "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-   "source": "Al Jazeera",
-   "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T14:30:00.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-   "source": "Al Jazeera",
-   "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T14:28:08.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795716/pmi-bohol-boxing-stable-pugs-sweep-kumong-bol-anon-27-fight-card",
-   "title": "PMI Bohol Boxing Stable pugs sweep ‘Kumong Bol-Anon 27’ fight card",
-   "source": "Cebu Daily News",
-   "summary": "TAGBILARAN CITY, Philippines — The PMI Bohol Boxing Stable’s promising fighters made the most of their home advantage, scoring a string of impressive victories in the “Kumong Bol-Anon 27” boxing event staged by PMI Bohol Boxing Promotions…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T14:18:44.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/958775409_3284154538445256_5363387821749058256_n-1-1024x768.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://sports.inquirer.net/712228/f1-ferrari-announces-second-high-profile-departure",
-   "title": "F1: Ferrari announces second high-profile departure",
-   "source": "Inquirer",
-   "summary": "Just days after the departure of team principal Fred Vasseur, Formula One team Ferrari announced on Friday that chief engineer Matteo Togninalli was leaving too. Vasseur had announced his resignation on Monday for “personal reasons.”…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T14:14:29.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/AFP__20261206__D9MR8CL__v1__HighRes__AutoPrixF1UaeRace.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013162/icc-prosecutors-seek-to-retain-ex-davao-cop-s-testimony-in-rodrigo-duterte-case/story/",
-   "title": "ICC prosecutors seek to retain ex-Davao cop's testimony in Rodrigo Duterte case",
-   "source": "GMA News",
-   "summary": "PRAGUE, Czech Republic - International Criminal Court (ICC) prosecutors are urging judges to reject the camp of former president Rodrigo Duterte\"s bid to exclude a key witness\"s testimony, accusing the defense of making…",
-   "feed": "GMA Nation",
-   "published_at": "2026-12-19T14:08:35.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/02/ICC_Niang_and_Nicholls_2-23-2026_2026_02_24_02_35_32.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "source": "Al Jazeera",
-   "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T14:07:34.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/712212/nick-kyrgios-misses-australian-open-wildcard-door-open-for-serena",
-   "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena",
-   "source": "Inquirer",
-   "summary": "Nick Kyrgios will not feature in the men’s singles draw at next month’s Australian Open after missing out when the final wildcards for the first Grand Slam tournament of 2027 were announced on Friday. But organizers left one wildcard…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T14:07:15.000Z",
-   "image": "https://sports.inquirer.net/files/2025/03/AFP__20250307__2203725780__v2__HighRes__BnpParibasOpenDay2.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://sports.inquirer.net/712209/nba-naz-reid-wants-to-stay-in-charlotte-as-hornets-build-streak",
-   "title": "NBA: Naz Reid wants to stay in Charlotte as Hornets build streak",
-   "source": "Inquirer",
-   "summary": "CHARLOTTE, N.C. — Naz Reid has been at the center of rampant trade speculation in the last week, but the Hornets’ veteran forward said Friday night that he’d prefer to stay in Charlotte. “I definitely want to be here,” Reid said after the…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T14:01:56.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/AP26353032254566.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://sports.inquirer.net/712206/nba-mike-brown-calls-out-knicks-starters-after-loss-to-wizards",
-   "title": "NBA: Mike Brown calls out Knicks’ starters after loss to Wizards",
-   "source": "Inquirer",
-   "summary": "WASHINGTON — The defending champions are in a funk, and their coach is trying to snap them out of it. Maybe this will be the wake-up call the New York Knicks needed — a loss to a Washington team that was without Anthony Davis. The Wizards…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T13:55:59.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/AP26353115330282.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795718/cesafi-finals-shs-adc-survives-cit-u-thriller-claims-rare-6-peat-title",
-   "title": "Cesafi finals: SHS-AdC survives CIT-U thriller, claims rare 6-peat title",
-   "source": "Cebu Daily News",
-   "summary": "TAGBILARAN CITY, Philippines — The Sacred Heart School-Ateneo de Cebu (SHS-AdC) Magis Eagles were pushed to the limit before preserving their dynasty in Cesafi high school basketball, escaping with a nerve-racking 68-66 victory over the…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T13:54:20.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/957928427_1537196071588164_4758763061184120918_n-1024x682.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://thechronicle.com.ph/house-evidence-on-sara-dutertes-alleged-unexplained-wealth-ready-for-submission-to-omb/",
-   "title": "House evidence on Sara Duterte’s alleged unexplained wealth ready for submission to OMB",
-   "source": "The Chronicle PH",
-   "summary": "By Tracy Cabrera Batangas 2nd District representative and House justice committee chairperson Gerville ‘Jinky Bitrics’ Reyes-Luistro is set to submit to the Office of the Ombudsman (OMB) all evidences pertaining to the impeachment trial of…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T13:51:07.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-183.png?resize=250%2C194&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://sports.inquirer.net/712203/nba-lakers-matisse-thybulle-injures-knee-vs-timberwolves",
-   "title": "NBA: Lakers’ Matisse Thybulle injures knee vs Timberwolves",
-   "source": "Inquirer",
-   "summary": "MINNEAPOLIS — Los Angeles Lakers forward Matisse Thybulle sustained a right knee contusion and was ruled out for the remainder of the team’s game on Friday in Minnesota. Thybulle was injured in the first half after playing just six minutes,…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T13:50:43.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/AP26319265276268.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://thechronicle.com.ph/pgh-eyes-its-first-hospital-outside-manila/",
-   "title": "PGH eyes it’s first hospital outside Manila",
-   "source": "The Chronicle PH",
-   "summary": "By Tracy Cabrera SM Prime Holdings has signed a memorandum of agreement with the University of the Philippines-Philippine General Hospital (UP-PGH) for the establishment of the latter’s first medical facility outside Manila, bringing…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T13:47:24.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-182.png?resize=640%2C307&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-   "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-   "source": "Al Jazeera",
-   "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T13:41:45.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/712164/like-brothers-mongcopa-pre-share-uaap-finals-moment-after-up-win",
-   "title": "‘Like brothers’: Mongcopa, Pre share UAAP Finals moment after UP win",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines—Before letting University of the Philippines’ title win fully sink in following a 77-74 escape against Far Eastern University in Game 3 of the UAAP Season 89 men’s basketball Finals on Saturday night, Veejay Pre ran the…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T13:41:27.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/IMG_UAAP-89-mens-basketball-finals-game-3-UP-FEU_Veejay-Pre-Kirby-Mongcopa.jpeg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-   "source": "Al Jazeera",
-   "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T13:33:31.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-   "source": "Al Jazeera",
-   "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T13:29:43.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/sports/basketball/1013160/in-photos-up-wins-uaap-season-89-men-s-basketball-tournament/story/",
-   "title": "IN PHOTOS: UP wins UAAP Season 89 men's basketball tournament",
-   "source": "GMA News",
-   "summary": "The University of the Philippines took down Far Eastern University in Game 3 of the UAAP Season 89 men\"s basketball Finals, 77-74, on Saturday at the Smart Araneta Coliseum.",
-   "feed": "GMA Sports",
-   "published_at": "2026-12-19T13:29:33.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/UAAP_89_MBB_Finals_G3_FEU_vs_UP-_VEEJAY_PRE,_ARVIE_POYOS-0503_2026_12_19_19_29_06_1.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-   "title": "France deploys police nationwide ahead of cost-of-living protests",
-   "source": "Al Jazeera",
-   "summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T13:26:57.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-   "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-   "source": "Al Jazeera",
-   "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T13:21:25.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/19/world/ukraine-charges-suspect-over-car-bombing-that-killed-military-commander-in-kyiv/2494773",
-   "title": "Ukraine charges suspect over car bombing that killed military commander in Kyiv",
-   "source": "The Manila Times",
-   "summary": "KYIV, Ukraine — Ukraine's security service has charged a man with organizing a bombing in central Kyiv that killed a decorated Ukrainian commander and three other people. The Security Service of Ukraine, known as the SBU, said in a…",
-   "feed": "Manila Times World",
-   "published_at": "2026-12-19T13:04:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/19/1401303.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/19/news/national/duterte-conviction-no-license-for-revenge-humiliation-of-supporters-barbers/2494764",
-   "title": "Duterte conviction no license for revenge, humiliation of supporters — Barbers",
-   "source": "The Manila Times",
-   "summary": "MANILA, Philippines — House prosecution adviser and spokesman Ace Barbers on Saturday warned against using the conviction of former vice president Sara Duterte as justification for political revenge or the humiliation of her supporters. Two…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-19T13:01:00.000Z",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/19/1401293.jpg",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-   "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-   "source": "Al Jazeera",
-   "summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T12:58:43.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://thechronicle.com.ph/coast-guard-strengthens-port-security-in-negros-oriental-amid-christmas-travel-rush/",
-   "title": "Coast Guard strengthens port security in Negros Oriental amid Christmas travel rush",
-   "source": "The Chronicle PH",
-   "summary": "The Philippine Coast Guard (PCG) has intensified maritime security operations and passenger assistance in Negros Oriental to ensure safe and orderly sea travel during the Christmas holiday season. Under Oplan Byaheng Pasko 2026, personnel…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T12:56:57.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-181.png?resize=640%2C480&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://thechronicle.com.ph/da-warns-rice-onion-retailers-of-possible-closure-over-excessive-christmas-price-markups/",
-   "title": "DA warns rice, onion retailers of possible closure over excessive Christmas price markups",
-   "source": "The Chronicle PH",
-   "summary": "Agriculture Secretary Francisco Tiu Laurel Jr. warned retailers of possible sanctions and business closures over excessive price markups on rice and onions, as the government intensifies efforts to protect consumers from unfair pricing…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T12:48:42.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-180.png?resize=640%2C427&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://sports.inquirer.net/712159/uaap-sean-chambers-sees-bright-future-for-feu-after-finals-loss",
-   "title": "UAAP: Sean Chambers sees bright future for FEU after Finals loss",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines—After a heartbreaking loss to University of the Philippines in the UAAP Season 89 men’s basketball Finals decider, Far Eastern University coach Sean Chambers refused to sulk. Chambers would rather look ahead to what’s…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T12:42:22.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/IMG_2359_UAAP-Season-89-mens-basketball-finals-game-3-UP-FEU_FEU-Tamaraws-scaled.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://thechronicle.com.ph/p6-75-million-worth-of-suspected-smuggled-cigarettes-recovered-after-bukidnon-road-accident/",
-   "title": "P6.75 million worth of suspected smuggled cigarettes recovered after Bukidnon road accident",
-   "source": "The Chronicle PH",
-   "summary": "A road accident in Talakag, Bukidnon, led to the discovery of Php 6.75 million worth of suspected smuggled cigarettes, prompting authorities to investigate the shipment and identify those responsible. The Philippine National Police (PNP)…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T12:35:37.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-179.png?resize=418%2C254&#038;ssl=1",
-   "section": "Nation"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-   "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-   "source": "Al Jazeera",
-   "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T12:35:33.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-   "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-   "source": "Al Jazeera",
-   "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T12:27:30.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795710/san-fernando-rape-slay-2-nabbed-main-suspect-at-large",
-   "title": "San Fernando rape-slay: 2 nabbed, main suspect at large",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY — Police have arrested two of the three suspects tagged in the brutal killing, rape, and robbery of a resident in Barangay Balungag, San Fernando, while a third suspect remains the subject of an ongoing manhunt. Arrested during…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T12:25:00.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/image-15-1024x768.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-   "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-   "source": "Al Jazeera",
-   "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T12:10:09.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795288/oponganon-keeps-ukelele-making-alive-has-simple-christmas-wish",
-   "title": "Oponganon keeps ukelele making alive, has simple Christmas wish",
-   "source": "Cebu Daily News",
-   "summary": "LILOAN, Cebu — Some Christmas traditions are heard, not seen. For a third-generation luthier in Lapu-Lapu City, every instrument represents a family legacy that continues to keep its place in a changing industry. Susing’s Guitar traces its…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T12:05:01.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/Ukelele-Makers-1024x576.png",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-   "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-   "source": "Al Jazeera",
-   "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:55:53.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795697/physical-online-gambling-ads-cebu-city-council-moves-for-ban",
-   "title": "Physical online gambling ads: Cebu City Council moves for ban",
-   "source": "Cebu Daily News",
-   "summary": "CEBU CITY, Philippines — The Cebu City Council moved to approve on third and final reading a proposed ordinance prohibiting the public display of advertisements for online gambling within the city, after removing provisions covering online…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T11:50:30.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/IMG_9544-1-1024x642.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.manilatimes.net/2026/12/19/news/national/no-president-can-pardon-sara-duterte-lift-lifetime-ban-from-public-office-prosecution/2494755",
-   "title": "No president can pardon Sara Duterte, lift lifetime ban from public office — prosecution",
-   "source": "The Manila Times",
-   "summary": "MANILA, Philippines — Neither President Ferdinand Marcos Jr. nor any of his successors can pardon former vice president Sara Duterte or lift her lifetime ban from holding public office, the prosecution at the House of Representatives said…",
-   "feed": "Manila Times National",
-   "published_at": "2026-12-19T11:45:00.000Z",
-   "image": null,
-   "section": "Nation"
-  },
-  {
-   "url": "https://mindanews.com/mindaviews/2026/12/think-talk-senior-associate-justice-marvic-leonens-dissenting-opinion-putting-law-and-politics-in-the-right-perspective/",
-   "title": "THINK TALK | Senior Associate Justice Marvic Leonen’s dissenting opinion: Putting law and politics in the right perspective",
-   "source": "MindaNews",
-   "summary": "MATALAM, Cotabato (MindaNews / 19 December 2026) – The debate/discussion on the Impeachment Court’s guilty verdict for VP Sara Duterte-Carpio may linger on for months, even years. It could potentially be a campaign issue in the May 2028…",
-   "feed": "MindaNews",
-   "published_at": "2026-12-19T11:34:55.000Z",
-   "image": "https://mindanews.com/wp-content/uploads/2026/10/thinktank-mosaid-1116x628.jpg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-   "title": "Why is the world fighting over AI chips?",
-   "source": "Al Jazeera",
-   "summary": "Governments are stopping shipments of advanced computer chips at borders.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:30:48.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/712101/ups-dikachi-ududo-goes-from-backup-to-finals-mvp",
-   "title": "UP’s Dikachi Ududo goes from backup to Finals MVP",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines—University of the Philippines big man Dikachi Ududo may not have started UAAP Season 89, but he emerged as the Fighting Maroons’ most important player in the endgame. Ududo, who was inactive during UP’s first four games…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T11:27:28.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/IMG_2530_UAAP-Season-89-mens-basketball-finals-game-3-UP-FEU_Dikachi-Ududo-Finals-MVP-scaled.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-   "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-   "source": "Al Jazeera",
-   "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:20:58.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "source": "Al Jazeera",
-   "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:17:13.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-   "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-   "source": "Al Jazeera",
-   "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:08:04.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-   "title": "Proposed $7bn US weapons deal for Israel: What we know",
-   "source": "Al Jazeera",
-   "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:03:33.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-   "title": "India’s food safety crisis: A growing threat to public health",
-   "source": "Al Jazeera",
-   "summary": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T11:00:00.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://sports.inquirer.net/712137/uaap-finals-up-reclaims-title-survives-feu-in-game-3",
-   "title": "UAAP Finals: UP reclaims title, survives FEU in Game 3",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines–University of the Philippines hung on to defeat a hard-fighting Far Eastern University side, 77-74, in a thrilling Game 3 of the UAAP Season 89 men’s basketball Finals on Saturday night before a packed Smart Araneta…",
-   "feed": "Inquirer Sports",
-   "published_at": "2026-12-19T10:55:29.000Z",
-   "image": "https://sports.inquirer.net/files/2026/12/IMG_1902_UAAP-Season-89-mens-basketball-finals-game-3-UP-FEU_celebration-scaled.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://globalnation.inquirer.net/353223/dmw-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf",
-   "title": "DMW: No Filipino seafarers aboard tanker attacked in Arabian Gulf",
-   "source": "Inquirer",
-   "summary": "MANILA, Philippines — No Filipino seafarers were aboard the oil tanker Mulberry that was reportedly attacked in the Arabian Gulf, the Department of Migrant Workers (DMW) confirmed on Saturday, Dec. 19, amid continuing threats to commercial…",
-   "feed": "Inquirer Global Nation",
-   "published_at": "2026-12-19T10:52:32.000Z",
-   "image": "https://globalnation.inquirer.net/files/2024/02/DMW-building-e1711858782230.jpg",
-   "section": "World"
-  },
-  {
-   "url": "https://cebudailynews.inquirer.net/795686/sara-dutertes-conviction-based-on-her-own-testimony-evidence",
-   "title": "‘Sara Duterte’s conviction based on her own testimony, evidence’",
-   "source": "Cebu Daily News",
-   "summary": "MANILA, Philippines — sSnator-judges grounded their decision to impeach former Vice President Sara Duterte on her own testimony, as well as the evidence presented by both the prosecution and the defense, lead public prosecutor and Batangas…",
-   "feed": "Cebu Daily News",
-   "published_at": "2026-12-19T10:40:00.000Z",
-   "image": "https://cebudailynews.inquirer.net/files/2026/12/Cong-luistro-Senate-PRIB-2048x1365-1-1024x683.jpeg",
-   "section": "Regions"
-  },
-  {
-   "url": "https://www.philstar.com/sports/2026/12/19/2577911/maroons-overcome-tamaraws-regain-uaap-crown",
-   "title": "Maroons overcome Tamaraws to regain UAAP crown",
-   "source": "Philstar",
-   "summary": "The Fighting Maroons are kings of the UAAP hardcourt once again.",
-   "feed": "Philstar Sports",
-   "published_at": "2026-12-19T10:36:00.000Z",
-   "image": null,
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.gmanetwork.com/news/sports/basketball/1013156/uaap-up-overcomes-feu-in-game-3-reclaims-men-s-basketball-crown/story/",
-   "title": "UAAP: UP overcomes FEU in Game 3, reclaims men's basketball crown",
-   "source": "GMA News",
-   "summary": "The University of the Philippines completed a come-from-behind victory over Far Eastern University, 77-74, in Game 3 of the Season 89 Finals on Saturday at the Smart Araneta Coliseum to reclaim the title it last won in 2024.",
-   "feed": "GMA Sports",
-   "published_at": "2026-12-19T10:35:59.000Z",
-   "image": "https://images.gmanews.tv/webpics/2026/12/UAAP_89_MBB_Finals_G3_FEU_vs_UP-_CHAMPION_-_UP-0526_2026_12_19_19_29_06_3.jpg",
-   "section": "Sports"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-   "source": "Al Jazeera",
-   "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T10:35:14.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "source": "Al Jazeera",
-   "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-   "feed": "Al Jazeera",
-   "published_at": "2026-12-19T10:17:20.000Z",
-   "image": null,
-   "section": "World"
-  },
-  {
-   "url": "https://thechronicle.com.ph/emb-tests-water-quality-in-romblon-oriental-mindoro-amid-marine-turtle-deaths/",
-   "title": "EMB tests water quality in Romblon, Oriental Mindoro amid marine turtle deaths",
-   "source": "The Chronicle PH",
-   "summary": "The Environmental Management Bureau (EMB) MIMAROPA Region has launched water quality monitoring operations in Romblon and Oriental Mindoro to determine whether environmental factors contributed to the reported deaths of marine turtles. The…",
-   "feed": "The Chronicle PH",
-   "published_at": "2026-12-19T10:13:50.000Z",
-   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-178.png?resize=640%2C336&#038;ssl=1",
-   "section": "Nation"
   }
  ]
 }
