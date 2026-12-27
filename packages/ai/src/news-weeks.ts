@@ -10,6 +10,7 @@ import week20261130 from '../../../datasets/news/weeks/2026-11-30.json'
 import week20261207 from '../../../datasets/news/weeks/2026-12-07.json'
 import week20261214 from '../../../datasets/news/weeks/2026-12-14.json'
 import week20261221 from '../../../datasets/news/weeks/2026-12-21.json'
+import week20261228 from '../../../datasets/news/weeks/2026-12-28.json'
 
 export const NEWS_WEEKS: Record<string, unknown> = {
 	'2026-10-12': week20261012,
@@ -23,4 +24,5 @@ export const NEWS_WEEKS: Record<string, unknown> = {
 	'2026-12-07': week20261207,
 	'2026-12-14': week20261214,
 	'2026-12-21': week20261221,
+	'2026-12-28': week20261228,
 }
