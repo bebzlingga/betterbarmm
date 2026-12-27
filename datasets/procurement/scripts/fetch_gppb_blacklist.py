@@ -40,11 +40,22 @@ def pages(path):
         time.sleep(0.3)
 
 
+def mend(x):
+    """The portal garbles dashes and accents in a few names ("Corporation â€“ Business"): text it saved twice over."""
+    if isinstance(x, str):
+        try:
+            return x.encode('cp1252').decode('utf-8') if 'â€' in x or 'Ã' in x else x
+        except UnicodeError:
+            return x
+    return {k: mend(v) for k, v in x.items()} if isinstance(x, dict) else [mend(v) for v in x] if isinstance(x, list) else x
+
+
 def main():
     entities = pages('/list-blacklisted-entities/')
     for e in entities:
         e['orders'] = pages(f'/child-list-blacklisted-entities/?be={urllib.parse.quote(e["blacklisted_entity"])}')
         time.sleep(0.3)
+    entities = mend(entities)
     # Unchanged list, untouched file: the nightly job only proposes real changes.
     if OUT.exists() and json.loads(OUT.read_text()).get('entities') == entities:
         print(f'{len(entities)} blacklisted entities, unchanged')

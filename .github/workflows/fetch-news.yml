@@ -6,7 +6,9 @@
 # yet checked. Vercel then rebuilds the site. No AI, no database and no secrets:
 # `bun news:update` is plain scripts, the same ones run at a desk.
 #
-# A run that finds nothing new commits nothing, so it deploys nothing.
+# A run that finds nothing new commits nothing, so it deploys nothing. One whose
+# data looks wrong (scripts/check_data.py) commits nothing either: it fails, says
+# why on its page, and GitHub emails about it.
 
 name: Fetch news
 
@@ -69,6 +71,8 @@ jobs:
               echo "Nothing new" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
+            # Records gone, a date that cannot be, a total that jumped: stop here, and the site keeps what it has.
+            DATA_JOB=1 python3 -I scripts/check_data.py HEAD
             git commit -m "data(news): the news to $(date '+%-d %B %Y, %-I:%M %p')"
             if git push; then
               git show --stat --format=%s HEAD >> "$GITHUB_STEP_SUMMARY"

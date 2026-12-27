@@ -43,6 +43,8 @@ jobs:
             echo "Nothing new" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          # Parliament's site half down would read as measures withdrawn: stop here, and the site keeps what it has.
+          DATA_JOB=1 python3 -I scripts/check_data.py HEAD
           git commit -m "data(legislation): Parliament's measures to $(date '+%-d %B %Y')"
           for try in 1 2 3 4 5; do
             if git push; then
