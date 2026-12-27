@@ -1,6 +1,71 @@
 {
  "spending": [
   {
+   "fy": 2020,
+   "asOf": "2020-12-31",
+   "kind": "current",
+   "appropriations": 103979003.51,
+   "allotments": 78367197.96,
+   "obligations": 30154072.3,
+   "disbursements": 29809367.86,
+   "unpaid": 344704.44,
+   "unobligated": 48213125.66,
+   "source": "https://drive.google.com/file/d/1FZseDz5no000epp0HWIV9kmolpUdgjzr/view?usp=sharing#page=2",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-03-31",
+   "kind": "current",
+   "appropriations": 811012237.93,
+   "allotments": 18477259.49,
+   "obligations": 11342278.03,
+   "disbursements": 10943738.91,
+   "unpaid": 398539.12,
+   "unobligated": 7134981.46,
+   "source": "https://drive.google.com/file/d/1bHFLcl_rIp6Ny_o4Slk_xl2y6WrVe0Sn/view?usp=sharing#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-06-30",
+   "kind": "current",
+   "appropriations": 811012237.93,
+   "allotments": 484815637.64,
+   "obligations": 28188218.4,
+   "disbursements": 27548549.89,
+   "unpaid": 639668.51,
+   "unobligated": 456627419.24,
+   "source": "https://drive.google.com/file/d/1fGvcUgZBilc5TG6KFbj2QLuf8lalxtRy/view?usp=sharing#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-09-30",
+   "kind": "current",
+   "appropriations": 811012237.93,
+   "allotments": 485201378.14,
+   "obligations": 46598788.7,
+   "disbursements": 45327952.92,
+   "unpaid": 1270835.78,
+   "unobligated": 438602589.44,
+   "source": "https://drive.google.com/file/d/1Vh-wGJ-4iKiYd6rht-OpJ9-eLy5AQeBC/view?usp=sharing#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-12-31",
+   "kind": "current",
+   "appropriations": 811012237.93,
+   "allotments": 783546378.14,
+   "obligations": 449772945.13,
+   "disbursements": 236657836.16,
+   "unpaid": 213115108.97,
+   "unobligated": 333773433.01,
+   "source": "https://drive.google.com/file/d/1Qjg9bW5j3mL0h6psRpV89d1d_tmTZp3n/view?usp=sharing#page=2",
+   "scan": true
+  },
+  {
    "fy": 2022,
    "asOf": "2022-03-31",
    "kind": "current",
@@ -14,6 +79,19 @@
   },
   {
    "fy": 2022,
+   "asOf": "2022-09-30",
+   "kind": "current",
+   "appropriations": 814359767.65,
+   "allotments": 794048253.15,
+   "obligations": 341396672.91,
+   "disbursements": 202653444.22,
+   "unpaid": 138743228.69,
+   "unobligated": 452651580.24,
+   "source": "https://drive.google.com/file/d/1hfQEmZTXXSgVbOBO6H7RAX6EgAp1S2xz/view?usp=sharing#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2022,
    "asOf": "2022-12-31",
    "kind": "current",
    "appropriations": 814359767.65,
@@ -23,6 +101,19 @@
    "unpaid": 217108832.36,
    "unobligated": 282875220.54,
    "source": "https://drive.google.com/file/d/1EdEUPwys4PeQLSd8PH7_Bo1aQRWYcigy/view?usp=sharing"
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-03-31",
+   "kind": "current",
+   "appropriations": 214670347.0,
+   "allotments": 122738615.99,
+   "obligations": 20487278.92,
+   "disbursements": 18133646.5,
+   "unpaid": 2353632.42,
+   "unobligated": 102251337.07,
+   "source": "https://drive.google.com/file/d/1DjPxcvajJKMYn_tc0Mtwdx5l6j2LpOps/view?usp=sharing#page=4",
+   "scan": true
   },
   {
    "fy": 2023,
@@ -47,6 +138,19 @@
    "unpaid": 37246546.02,
    "unobligated": 180248571.44,
    "source": "https://drive.google.com/file/d/12d82rEhUj6DCcSwlTFByMN8OHy5YZofr/view?usp=sharing"
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-12-31",
+   "kind": "current",
+   "appropriations": 320463564.36,
+   "allotments": 311874932.63,
+   "obligations": 207960460.76,
+   "disbursements": 162908742.68,
+   "unpaid": 45051718.08,
+   "unobligated": 103914471.87,
+   "source": "https://drive.google.com/file/d/1joaw0C2rA37tG-kjc1QREVxi0JtuIu5g/view?usp=sharing#page=5",
+   "scan": true
   },
   {
    "fy": 2024,
@@ -85,6 +189,45 @@
    "source": "https://drive.google.com/file/d/13wsp9D81BXVTojud_eP7RTbPT5-gzOQm/view?usp=sharing"
   },
   {
+   "fy": 2024,
+   "asOf": "2024-12-31",
+   "kind": "current",
+   "appropriations": 1232529578.82,
+   "allotments": 1228065993.64,
+   "obligations": 895264360.57,
+   "disbursements": 553204591.23,
+   "unpaid": 342059769.34,
+   "unobligated": 332801633.07,
+   "source": "https://drive.google.com/file/d/1eAO9mnOsaGrxOGm2fIynAAKHPmtuJPOZ/view?usp=sharing#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-06-30",
+   "kind": "current",
+   "appropriations": 626890155.0,
+   "allotments": 612210503.96,
+   "obligations": 125631814.41,
+   "disbursements": 105463495.43,
+   "unpaid": 20168318.98,
+   "unobligated": 486578689.55,
+   "source": "https://drive.google.com/file/d/159F_42Dcq2hSvpjlKGbw7NSyUwOZ3rsT/view?usp=sharing#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-09-30",
+   "kind": "current",
+   "appropriations": 627653155.0,
+   "allotments": 615347403.96,
+   "obligations": 321696271.96,
+   "disbursements": 136016472.67,
+   "unpaid": 185679799.29,
+   "unobligated": 293651132.0,
+   "source": "https://drive.google.com/file/d/1SydcmXoBK-sKHNiZh_xSzbzdb6t6EyVt/view?usp=sharing#page=4",
+   "scan": true
+  },
+  {
    "fy": 2025,
    "asOf": "2025-12-31",
    "kind": "current",
@@ -95,10 +238,37 @@
    "unpaid": 232009875.16,
    "unobligated": 134576035.05,
    "source": "https://drive.google.com/file/d/1hzt4xVTtHfCZzfwCtHbEcSNS7IhIM3F7/view?usp=sharing"
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-03-31",
+   "kind": "current",
+   "appropriations": 219569475.0,
+   "allotments": 219569475.0,
+   "obligations": 38016956.71,
+   "disbursements": 30882113.55,
+   "unpaid": 7134843.16,
+   "unobligated": 181552518.29,
+   "source": "https://drive.google.com/file/d/1d2NAz7F7Ng80ONVULmy5dxpCpCuZr5dC/view?usp=sharing#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 1266471296.0,
+   "allotments": 835833001.0,
+   "obligations": 176038048.3,
+   "disbursements": 121983423.84,
+   "unpaid": 54054624.46,
+   "unobligated": 659794952.7,
+   "source": "https://drive.google.com/file/d/1gnN7Y00wOhGDyQR0mz5LWWJttTWG-P6q/view?usp=sharing#page=5",
+   "scan": true
   }
  ],
+ "funds": [],
  "expenses": [],
- "read": 9,
+ "read": 22,
  "unreadable": [
   {
    "url": "https://drive.google.com/file/d/1VVE2N5xqEWwCTbVvIVtfpNOjAPR3X6mX/view?usp=sharing",
@@ -106,74 +276,9 @@
    "why": "no FAR No. 1 total"
   },
   {
-   "url": "https://drive.google.com/file/d/1gnN7Y00wOhGDyQR0mz5LWWJttTWG-P6q/view?usp=sharing",
-   "label": "2026 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2026",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1d2NAz7F7Ng80ONVULmy5dxpCpCuZr5dC/view?usp=sharing",
-   "label": "2026 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2026",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1SydcmXoBK-sKHNiZh_xSzbzdb6t6EyVt/view?usp=sharing",
-   "label": "2025 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2025",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/159F_42Dcq2hSvpjlKGbw7NSyUwOZ3rsT/view?usp=sharing",
-   "label": "2025 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2025",
-   "why": "no FAR No. 1 total"
-  },
-  {
    "url": "https://docs.google.com/spreadsheets/d/1TBmf_bdgz_mKd--d7za9SfZwvxURINnG/edit?usp=sharing&ouid=111418599620273117102&rtpof=true&sd=true",
    "label": "2025 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2025",
    "why": "no PDF"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1eAO9mnOsaGrxOGm2fIynAAKHPmtuJPOZ/view?usp=sharing",
-   "label": "2024 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2024",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1joaw0C2rA37tG-kjc1QREVxi0JtuIu5g/view?usp=sharing",
-   "label": "2023 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2023",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1DjPxcvajJKMYn_tc0Mtwdx5l6j2LpOps/view?usp=sharing",
-   "label": "2023 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2023",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1hfQEmZTXXSgVbOBO6H7RAX6EgAp1S2xz/view?usp=sharing",
-   "label": "2022 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2022",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1Qjg9bW5j3mL0h6psRpV89d1d_tmTZp3n/view?usp=sharing",
-   "label": "2021 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2021",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1Vh-wGJ-4iKiYd6rht-OpJ9-eLy5AQeBC/view?usp=sharing",
-   "label": "2021 BFARS — AS OF THE QUARTER ENDING SEPTEMBER 30, 2021",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1fGvcUgZBilc5TG6KFbj2QLuf8lalxtRy/view?usp=sharing",
-   "label": "2021 BFARS — AS OF THE QUARTER ENDING JUNE 30, 2021",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1bHFLcl_rIp6Ny_o4Slk_xl2y6WrVe0Sn/view?usp=sharing",
-   "label": "2021 BFARS — AS OF THE QUARTER ENDING MARCH 31, 2021",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1FZseDz5no000epp0HWIV9kmolpUdgjzr/view?usp=sharing",
-   "label": "2020 BFARS — AS OF THE QUARTER ENDING DECEMBER 31, 2020",
-   "why": "no FAR No. 1 total"
   },
   {
    "url": "https://drive.google.com/file/d/1sa2tCKBaRTw-8zYSjyvUERSbhTnYbD8F/view?usp=sharing",

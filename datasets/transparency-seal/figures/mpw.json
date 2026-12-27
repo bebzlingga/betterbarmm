@@ -1,17 +1,76 @@
 {
- "spending": [],
- "expenses": [],
- "read": 0,
- "unreadable": [
+ "spending": [
   {
-   "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-1ST-QTR-04302026.pdf",
-   "label": "Financial Accountability Reports — All Appropriations, Fiscal Year 2026, as of 1st Quarter 2026",
-   "why": "scan"
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 1505895784.62,
+   "allotments": 1143395784.62,
+   "obligations": 578146077.21,
+   "disbursements": 65121713.74,
+   "unpaid": 513024363.47,
+   "unobligated": 565249707.41,
+   "source": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-2ND-QTR-08042026.pdf#page=27",
+   "scan": true
   },
   {
-   "url": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-2ND-QTR-08042026.pdf",
-   "label": "Financial Accountability Reports — All Appropriations, Fiscal Year 2026, as of 2nd Quarter 2026",
-   "why": "scan"
+   "fy": 2026,
+   "asOf": "2026-03-31",
+   "kind": "current",
+   "appropriations": 5816685104.0,
+   "allotments": 5713880658.0,
+   "obligations": 179583851.12,
+   "disbursements": 157598259.09,
+   "unpaid": 21985592.03,
+   "unobligated": 5534296806.88,
+   "source": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-1ST-QTR-04302026.pdf#page=41",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 6566418476.0,
+   "allotments": 6468233213.0,
+   "obligations": 4913296369.09,
+   "disbursements": 505961740.24,
+   "unpaid": 4407334628.85,
+   "unobligated": 1554936843.91,
+   "source": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-2ND-QTR-08042026.pdf#page=30",
+   "scan": true
   }
- ]
+ ],
+ "funds": [
+  {
+   "fund": "contingent",
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 784515000.0,
+   "allotments": 784515000.0,
+   "obligations": 736838670.0,
+   "disbursements": 35060000.0,
+   "unpaid": 701778670.0,
+   "unobligated": 47676330.0,
+   "source": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-2ND-QTR-08042026.pdf#page=34",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-03-31",
+   "kind": "continuing",
+   "appropriations": 448154260.0,
+   "allotments": 448154260.0,
+   "obligations": 395428656.0,
+   "disbursements": 5633.1,
+   "unpaid": 395423022.9,
+   "unobligated": 52725604.0,
+   "source": "https://mpw.bangsamoro.gov.ph/wp-content/uploads/2026/09/ALL-APPRO-1ST-QTR-04302026.pdf#page=36",
+   "scan": true
+  }
+ ],
+ "expenses": [],
+ "read": 2,
+ "unreadable": []
 }

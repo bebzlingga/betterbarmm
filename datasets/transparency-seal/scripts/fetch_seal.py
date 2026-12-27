@@ -39,7 +39,7 @@ import datetime, html, json, os, pathlib, re, subprocess, sys, tempfile, urllib.
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 OUT = ROOT / 'datasets/transparency-seal/mfbm.json'
-CACHE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 'transparency-seal'))
+CACHE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] != '--check' else os.path.join(tempfile.gettempdir(), 'transparency-seal'))
 CACHE.mkdir(parents=True, exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
 PAGE = 'https://mfbm.bangsamoro.gov.ph/transparency-seal/'

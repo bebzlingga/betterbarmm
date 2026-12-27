@@ -1,60 +1,60 @@
 {
  "spending": [
   {
+   "fy": 2019,
+   "asOf": "2019-12-31",
+   "kind": "current",
+   "appropriations": 6742187223.0,
+   "allotments": 6709582226.0,
+   "obligations": 5122256407.14,
+   "disbursements": 1977234515.13,
+   "unpaid": 3145021892.01,
+   "unobligated": 1587325818.86,
+   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y-2019-APPROPRIATIONS-BFARs.pdf#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2020,
+   "asOf": "2020-12-31",
+   "kind": "current",
+   "appropriations": 8058303065.52,
+   "allotments": 7866362246.85,
+   "obligations": 3460035756.59,
+   "disbursements": 3325459283.92,
+   "unpaid": 134576472.67,
+   "unobligated": 4406326490.26,
+   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.-2020-APPROPRIATIONS-BFARs.pdf#page=2",
+   "scan": true
+  },
+  {
+   "fy": 2020,
+   "asOf": "2021-12-31",
+   "kind": "continuing",
+   "appropriations": 4859497398.55,
+   "allotments": 4859497398.55,
+   "obligations": 4005684882.39,
+   "disbursements": 1637281146.74,
+   "unpaid": 2368403735.65,
+   "unobligated": 853812516.16,
+   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2020-Continuing-Appropriations-BFARs.pdf#page=2",
+   "scan": true
+  },
+  {
    "fy": 2021,
    "asOf": "2021-12-31",
    "kind": "current",
-   "appropriations": 33022030.8,
-   "allotments": 30001589.8,
-   "obligations": 20395614.73,
-   "disbursements": 19397748.07,
-   "unpaid": 997866.66,
-   "unobligated": 9605975.07,
-   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2021-APPROPIATIONS-BFARs.pdf"
+   "appropriations": 10345619610.15,
+   "allotments": 9639157297.37,
+   "obligations": 5929599359.01,
+   "disbursements": 2924302925.17,
+   "unpaid": 3005296433.84,
+   "unobligated": 3709557938.36,
+   "source": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2021-APPROPRIATIONS-BFARs.pdf#page=10",
+   "scan": true
   }
  ],
+ "funds": [],
  "expenses": [],
- "read": 1,
- "unreadable": [
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
-   "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.2020-Continuing-Appropriations-BFARs.pdf",
-   "label": "BFAR F.Y. 2021 — Office of Chief Minister — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/Wali-F.Y.2020-continuing-Appropriations-BFARs.pdf",
-   "label": "BFAR F.Y. 2021 — Office of the Wa'li of Bangsamoro (not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/BICTO-F.Y2021-APPROPRIATIONS-BFARs.pdf",
-   "label": "BFAR F.Y. 2021 — Bangsamoro Information and Communications Office (file named BICTO; not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 3, FAR No. 4, FAR No. 5",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2021-APPROPRIATIONS-BFARs.pdf",
-   "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2021 Current Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B, FAR No. 5",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/CSEA-F.Y.2020-Continuing-Appro-FARs.pdf",
-   "label": "BFAR F.Y. 2021 — Cooperative and Social Enterprise Authority (CSEA, not OCM) — 2020 Continuing Appropriations: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y.-2020-APPROPRIATIONS-BFARs.pdf",
-   "label": "BFAR F.Y. 2020: FAR No. 1, FAR No. 1-A, FAR No. 1-B",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://bangsamoro.gov.ph/wp-content/uploads/2022/03/OCM-F.Y-2019-APPROPRIATIONS-BFARs.pdf",
-   "label": "BFAR F.Y. 2019: FAR No. 1, FAR No. 1-A",
-   "why": "no FAR No. 1 total"
-  }
- ]
+ "read": 4,
+ "unreadable": []
 }

@@ -5,8 +5,10 @@ import { byColumns } from '@betterbarmm/editorial'
 import { Masthead } from '../_components/budget-parts'
 import { SectionTitle } from '../_components/page-figures'
 import { GREY, HeroHead, HeroNote, PartsRow, TONES } from '../_components/year-hero'
-import { percent } from '@betterbarmm/budget-data'
-import { asOfDate, CHECKLIST, hasPage, ITEM_TITLES, itemsPosted, logoFor, officesChecked, pageOf, sealFor, sealOffices, sealSlug, STATUS, statusOf, type SealOffice, type Status } from './seal'
+import { percent, peso } from '@betterbarmm/budget-data'
+import { Money } from '../_components/money'
+import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from '../_components/table'
+import { asOfDate, CHECKLIST, hasPage, ITEM_TITLES, itemsPosted, latestYear, logoFor, officesChecked, pageOf, reportedTo, sealFor, sealOffices, sealSlug, STATUS, statusOf, type SealOffice, type Status } from './seal'
 
 export const metadata: Metadata = {
 	title: 'Transparency Seal',
@@ -65,7 +67,7 @@ function Card({ office }: { office: SealOffice }) {
 	const docs = seal ? seal.sections.reduce((n, s) => n + s.documents.length, 0) : 0
 	const page = pageOf(office)
 	const items = itemsPosted(seal).length
-	const latest = seal?.spending.at(-1)
+	const latest = seal && reportedTo(seal)
 	const body = (
 		<>
 			<div className='flex items-center justify-between gap-4'>
@@ -78,7 +80,7 @@ function Card({ office }: { office: SealOffice }) {
 			<h3 className='mt-3 text-[1.0625rem] font-bold leading-snug tracking-[-0.02em] text-[var(--ink)]'>{office.name}</h3>
 			<p className='mt-2 text-[0.84375rem] leading-relaxed text-[var(--ink-3)]'>
 				{seal
-					? `${docs} ${docs === 1 ? 'document' : 'documents'}, ${items} of the 12 seal items posted${latest ? `, the latest financial report to ${asOfDate(latest.asOf)}` : ''}.`
+					? `${docs} ${docs === 1 ? 'document' : 'documents'}, ${items} of the 12 seal items posted${latest ? `, the latest financial report to ${asOfDate(latest)}` : ''}.`
 					: status === 'empty' ? STATUS.empty.note : (office.note ?? STATUS[status].note)}
 			</p>
 			{seal || page ? (
@@ -112,6 +114,13 @@ export default function TransparencyPage() {
 		{ key: 'elsewhere', label: 'No page, but some documents', tone: GREY, n: elsewhere, note: 'Found elsewhere on their websites' },
 		{ key: 'none', label: 'Nothing found', tone: GREY, n: total - withPage - elsewhere, note: 'No page, a broken link, or no working website' },
 	].filter((p) => p.n)
+	// What each office's latest report on a yearly budget says, the newest reports first.
+	const reports = sealOffices
+		.flatMap((office) => {
+			const report = latestYear(sealFor(sealSlug(office)))
+			return report ? [{ office, report }] : []
+		})
+		.sort((a, b) => b.report.asOf.localeCompare(a.report.asOf) || b.report.appropriations - a.report.appropriations)
 	const sorted = [...sealOffices].sort((a, b) => ORDER.indexOf(statusOf(a)) - ORDER.indexOf(statusOf(b)))
 
 	return (
@@ -126,8 +135,8 @@ export default function TransparencyPage() {
 						its budget and targets, its procurement plan and a set of compliance items: the Transparency Seal, under the
 						Department of Budget and Management’s National Budget Circular 542. {withPage} of the region’s{' '}
 						{total} offices have one{emptyPage ? `, and ${emptyPage} of those have nothing posted under its 12 items` : ''}. Each office’s page was read twice,
-						separately, and the two readings compared, along with the reports it keeps elsewhere on its site; the Ministry of
-						Finance, and Budget and Management’s reports are also charted.
+						separately, and the two readings compared, along with the reports it keeps elsewhere on its site. {reports.length} post
+						financial reports that could be read for their figures.
 					</p>
 				}
 			>
@@ -152,6 +161,49 @@ export default function TransparencyPage() {
 				<PartsRow items={parts.map((p) => ({ ...p, value: String(p.n), right: percent((p.n / total) * 100, 0) }))} />
 				<HeroNote>Only what an office posts on its Transparency Seal page is counted in the columns. Some keep reports elsewhere on their websites; each office’s own page here lists those too.</HeroNote>
 			</Masthead>
+
+			{/* ---- What the reports say ---- */}
+			<section className='bb-container section-band'>
+				<SectionTitle
+					title='What the reports say'
+					lead='What each office was given for the year, how much of it was committed and how much had left its account, at the latest report on its yearly budget that could be read. The newest reports come first.'
+				/>
+				<div className='mt-8 overflow-x-auto'>
+					<table className={`${TABLE} min-w-[52rem]`}>
+						<caption className='sr-only'>What each office was given, committed and paid, at its latest readable report</caption>
+						<thead>
+							<tr className={HEAD_ROW}>
+								<th scope='col' className={TH}>Office</th>
+								<th scope='col' className={TH}>Report to</th>
+								<th scope='col' className={TH_NUM}>Given</th>
+								<th scope='col' className={TH_NUM}>Committed</th>
+								<th scope='col' className={TH_NUM}>Paid out</th>
+							</tr>
+						</thead>
+						<tbody>
+							{reports.map(({ office, report }) => (
+								<tr key={office.slug} className={ROW}>
+									<th scope='row' className={TD}>
+										<Link href={`/transparency/${sealSlug(office)}`} className='text-[0.9375rem] font-semibold text-[var(--ink)] hover:text-[var(--accent)]'>{office.name}</Link>
+										<span className={`${SUB} font-normal`}>FY {report.fy}</span>
+									</th>
+									<td className={`${TD} whitespace-nowrap`}>
+										<a href={report.source} target='_blank' rel='noreferrer' className='rule-link'>{asOfDate(report.asOf)}</a>
+									</td>
+									<td className={`${TD_NUM} font-semibold`}><Money amount={report.appropriations} /></td>
+									<td className={TD_NUM} title={peso(report.obligations)}>{percent((report.obligations / report.appropriations) * 100, 0)}</td>
+									<td className={TD_NUM} title={peso(report.disbursements)}>{percent((report.disbursements / report.appropriations) * 100, 0)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+				<p className='mt-4 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
+					Compare only offices with the same date, as money is paid out through the year. Each figure is the grand total of the office’s own
+					Statement of Appropriations, Allotments, Obligations, Disbursements and Balances (FAR No. 1), and each date opens it. Most are
+					scans, read by eye and kept only where the statement’s own sums prove the reading; the ones too faint to read are left out.
+				</p>
+			</section>
 
 			<section className='tv-wash'>
 				<div className='bb-container section-band'>

@@ -1,18 +1,36 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2020,
+   "asOf": "2020-12-31",
+   "kind": "current",
+   "appropriations": 3108736331.0,
+   "allotments": 2308556331.0,
+   "obligations": 2253177308.0,
+   "disbursements": 2253177308.0,
+   "unpaid": 0.0,
+   "unobligated": 55379023.0,
+   "source": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2020.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-12-31",
+   "kind": "current",
+   "appropriations": 3746739307.0,
+   "allotments": 3580969669.0,
+   "obligations": 3407385039.0,
+   "disbursements": 3393616039.0,
+   "unpaid": 13769000.0,
+   "unobligated": 173584630.0,
+   "source": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2021.pdf#page=1",
+   "scan": true
+  }
+ ],
+ "funds": [],
  "expenses": [],
- "read": 0,
+ "read": 2,
  "unreadable": [
-  {
-   "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2021.pdf",
-   "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2021",
-   "why": "scan"
-  },
-  {
-   "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2020.pdf",
-   "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2020",
-   "why": "scan"
-  },
   {
    "url": "https://parliament.bangsamoro.gov.ph/wp-content/uploads/2023/06/FAR-1-2019.pdf",
    "label": "FAR No. 1 (Statement of appropriations, allotments, obligations, disbursements and balances), FY 2019",

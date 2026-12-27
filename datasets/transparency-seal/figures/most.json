@@ -1,37 +1,91 @@
 {
- "spending": [],
- "expenses": [],
- "read": 0,
- "unreadable": [
+ "spending": [
   {
-   "url": "https://drive.google.com/file/d/1hRA5i0ratx4RRH5fYCwraDbwUSlozgGH/view",
-   "label": "GAAB (Drive folder) — 2024 APPROPRIATION.pdf",
-   "why": "scan"
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 79583991.33,
+   "allotments": 79583991.33,
+   "obligations": 55150257.53,
+   "disbursements": 53025494.12,
+   "unpaid": 2124763.41,
+   "unobligated": 24433733.8,
+   "source": "https://drive.google.com/file/d/1hRA5i0ratx4RRH5fYCwraDbwUSlozgGH/view#page=1",
+   "scan": true
   },
   {
-   "url": "https://drive.google.com/file/d/11NCCJ7NOhMXU14m_-ZmsNN3pmN_yrSKy/view",
-   "label": "2025 SDF (Drive folder) — 2025 SF APPROPRIATION.pdf",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/133vkvIIDbuVkeJwgYo1OOFiT5X2gcH1h/view",
-   "label": "2025 (Drive folder) — 2025 APPROPRIATION.pdf",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1OJGIOOxGGYFUNri1LbvPIC2ejj2kGGL8/view",
-   "label": "2024 SDF (Drive folder) — 2024 SDF FAR NO. 1.pdf",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1xVkww4sHLxGJg96D8W1NxOflpnjKJFl6/view",
-   "label": "2024 (Drive folder) — 2024 APPROPRIATION.pdf",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1etRVE6Z1HZ0pDWORC0g6Bye4kZte6ez7/view",
-   "label": "2023 SDF (Drive folder) — 2023 SDF FAR NO. 1.pdf",
-   "why": "scan"
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 501926993.0,
+   "allotments": 488027842.9,
+   "obligations": 431902973.85,
+   "disbursements": 395017204.57,
+   "unpaid": 36885769.28,
+   "unobligated": 56124869.05,
+   "source": "https://drive.google.com/file/d/133vkvIIDbuVkeJwgYo1OOFiT5X2gcH1h/view#page=2",
+   "scan": true
   }
- ]
+ ],
+ "funds": [
+  {
+   "fund": "sdf",
+   "fy": 2023,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 37235000.0,
+   "allotments": 37235000.0,
+   "obligations": 35492240.0,
+   "disbursements": 0.0,
+   "unpaid": 35492240.0,
+   "unobligated": 1742760.0,
+   "source": "https://drive.google.com/file/d/1etRVE6Z1HZ0pDWORC0g6Bye4kZte6ez7/view#page=1",
+   "scan": true
+  },
+  {
+   "fund": "sdf",
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 75000000.0,
+   "allotments": 75000000.0,
+   "obligations": 74761187.27,
+   "disbursements": 30431600.68,
+   "unpaid": 44329586.59,
+   "unobligated": 238812.73,
+   "source": "https://drive.google.com/file/d/1OJGIOOxGGYFUNri1LbvPIC2ejj2kGGL8/view#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 194548999.0,
+   "allotments": 194548999.0,
+   "obligations": 159408893.52,
+   "disbursements": 113864422.43,
+   "unpaid": 45544471.09,
+   "unobligated": 35140105.48,
+   "source": "https://drive.google.com/file/d/1xVkww4sHLxGJg96D8W1NxOflpnjKJFl6/view#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 107491921.0,
+   "allotments": 107491921.0,
+   "obligations": 63195356.22,
+   "disbursements": 55991706.58,
+   "unpaid": 7203649.64,
+   "unobligated": 44296564.78,
+   "source": "https://drive.google.com/file/d/11NCCJ7NOhMXU14m_-ZmsNN3pmN_yrSKy/view#page=1",
+   "scan": true
+  }
+ ],
+ "expenses": [],
+ "read": 6,
+ "unreadable": []
 }

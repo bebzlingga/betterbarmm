@@ -9,7 +9,7 @@ import { GREY, HeroHead, PartsRow, TONES } from '../../_components/year-hero'
 import { Money } from '../../_components/money'
 import { HEAD_ROW, ROW, TABLE, TD, TD_NUM, TH, TH_NUM } from '../../_components/table'
 import { Bars, Carried, Flow, Legend, Pace } from '../charts'
-import { asOfDate, carried, CHECKLIST, hasPage, ITEM_TITLES, paceByYear, readSlugs, sealFor, sealOffices, sealSlug, sectionState, type Doc, type Seal, type Section } from '../seal'
+import { asOfDate, carried, CHECKLIST, FUND, hasPage, ITEM_TITLES, latestYear, otherFunds, paceByYear, readSlugs, reportedTo, sealFor, sealOffices, sealSlug, sectionState, type Doc, type Seal, type Section } from '../seal'
 
 export const dynamicParams = false
 export const generateStaticParams = () => readSlugs.map((office) => ({ office }))
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ office: s
 	if (!seal) return { title: 'Office not found' }
 	return {
 		title: `${seal.office.acronym} Transparency Seal`,
-		description: `Every document the ${seal.office.name} posts under its Transparency Seal, item by item${seal.spending.length ? ', and what its financial reports say: what it was given, committed and paid' : ''}.`,
+		description: `Every document the ${seal.office.name} posts under its Transparency Seal, item by item${reportedTo(seal) ? ', and what its financial reports say: what it was given, committed and paid' : ''}.`,
 	}
 }
 
@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: { params: Promise<{ office: s
    items, most of them as rows of identical "Download" buttons.
    This page says which items are there and which are not, lists
    every document grouped by what it is, each date or name a link
-   to the office's own file, and, for an office whose reports have
-   been read for their figures (MFBM), charts them.
+   to the office's own file, and charts the figures in the
+   financial reports that could be read.
    ============================================================ */
 
 /* ---- Documents, grouped by what they are ---- */
@@ -272,6 +272,7 @@ function Figures({ seal }: { seal: Seal }) {
 							. What was appropriated includes money transferred to the office during the year, so it can be more than the <Money amount={act} /> the FY {now.fy} Act itself gives.
 						</>
 					) : '.'}
+					{now.scan ? ' The report is a scan, so its total was read by eye and kept only because the statement’s own sums prove it.' : ''}
 				</p>
 			</section>
 
@@ -292,13 +293,11 @@ function Figures({ seal }: { seal: Seal }) {
 							<Pace years={pace} />
 						</div>
 					</div>
-					{yearEnds.length ? (
-						<p className='mt-6 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
-							By 31 December:{' '}
-							{yearEnds.map(({ fy, end }) => `FY ${fy}, ${percent(share(end!, 'obligations'), 0)} committed and ${percent(share(end!, 'disbursements'), 0)} paid`).join('; ')}. Each cell opens the
-							report it was read from. A quarter the office did not post a report for is left blank.
-						</p>
-					) : null}
+					<p className='mt-6 text-[0.8125rem] leading-6 text-[var(--ink-3)]'>
+						{yearEnds.length ? `By 31 December: ${yearEnds.map(({ fy, end }) => `FY ${fy}, ${percent(share(end!, 'obligations'), 0)} committed and ${percent(share(end!, 'disbursements'), 0)} paid`).join('; ')}. ` : ''}
+						Each cell opens the report it was read from, and its shares are of what that report shows the office was given, which can grow
+						during the year. A quarter is left blank when no report is posted for it, or the one posted is too faint to read.
+					</p>
 				</div>
 			</section>
 
@@ -434,6 +433,52 @@ function Figures({ seal }: { seal: Seal }) {
 	)
 }
 
+/** Supplemental budgets, the Special Development Fund and the contingent fund, which an office reports on by themselves. */
+function OtherFunds({ seal }: { seal: Seal }) {
+	const rows = otherFunds(seal)
+	const share = (amount: number, whole: number) => <span className='ml-2 inline-block w-10 text-[0.75rem] font-normal text-[var(--ink-3)]'>{percent((amount / whole) * 100, 0)}</span>
+	return (
+		<section className='tv-wash'>
+			<div className='bb-container section-band'>
+				<SectionTitle
+					title='Money outside the yearly budget'
+					lead='Supplemental budgets, the Special Development Fund and the contingent fund each have a report of their own. Each row is one year’s fund, at the latest report on it.'
+				/>
+				<div className='mt-8 overflow-x-auto'>
+					<table className={`${TABLE} min-w-[52rem]`}>
+						<caption className='sr-only'>What the office was given, committed and paid under each fund outside its yearly budget</caption>
+						<thead>
+							<tr className={HEAD_ROW}>
+								<th scope='col' className={TH}>Fund</th>
+								<th scope='col' className={TH}>Report to</th>
+								<th scope='col' className={TH_NUM}>Given</th>
+								<th scope='col' className={TH_NUM}>Committed</th>
+								<th scope='col' className={TH_NUM}>Paid out</th>
+							</tr>
+						</thead>
+						<tbody>
+							{rows.map((r) => (
+								<tr key={r.fund + r.fy} className={ROW}>
+									<th scope='row' className={`${TD} text-[0.9375rem] font-semibold text-[var(--ink)]`}>{FUND[r.fund]}, FY {r.fy}</th>
+									<td className={TD}>
+										<a href={r.source} target='_blank' rel='noreferrer' className='rule-link'>{asOfDate(r.asOf)}</a>
+									</td>
+									<td className={`${TD_NUM} font-semibold`}><Money amount={r.appropriations} /></td>
+									<td className={TD_NUM}><Money amount={r.obligations} />{share(r.obligations, r.appropriations)}</td>
+									<td className={TD_NUM}><Money amount={r.disbursements} />{share(r.disbursements, r.appropriations)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+				<p className='mt-4 text-[0.75rem] leading-6 text-[var(--ink-3)]'>
+					Each date opens the office’s own report. Some offices also count these funds in their yearly total, so the two are not added together here.
+				</p>
+			</div>
+		</section>
+	)
+}
+
 export default async function SealPage({ params }: { params: Promise<{ office: string }> }) {
 	const slug = (await params).office
 	const seal = sealFor(slug)
@@ -449,8 +494,8 @@ export default async function SealPage({ params }: { params: Promise<{ office: s
 	const pending = items.filter((s) => sectionState(s) === 'pending').length
 	const absent = items.filter((s) => !s).length
 	const elsewhere = seal.sections.find((s) => s.no === 'E')?.documents.length ?? 0
-	const figures = seal.spending.length > 0
-	const now = figures ? paceByYear(seal).at(-1)!.reports.at(-1)! : null
+	const now = latestYear(seal)
+	const latest = reportedTo(seal)
 	const share = (r: { disbursements: number; appropriations: number }) => (r.disbursements / r.appropriations) * 100
 	const page = seal.page ?? seal.office.page
 	const shared = seal.office.acronym === 'MFBM' ? docs.find((d) => (d.alsoAs?.length ?? 0) >= 3) : undefined
@@ -478,7 +523,7 @@ export default async function SealPage({ params }: { params: Promise<{ office: s
 								links {docs.length - elsewhere} {docs.length - elsewhere === 1 ? 'document' : 'documents'}
 								{elsewhere ? `, and ${elsewhere} more sit elsewhere on its website` : ''}. {posted} of the 12 items have something posted
 								{pending ? `, ${pending} say “To be updated”` : ''}
-								{absent ? `, ${absent} are not on its page at all` : ''}.{now ? ` Its latest financial report runs to ${asOfDate(now.asOf)}.` : ''}
+								{absent ? `, ${absent} are not on its page at all` : ''}.{latest ? ` Its latest financial report runs to ${asOfDate(latest)}.` : ''}
 							</>
 						) : (
 							`It has no working Transparency Seal page. The ${elsewhere} documents listed here sit elsewhere on its website.`
@@ -513,7 +558,8 @@ export default async function SealPage({ params }: { params: Promise<{ office: s
 				</div>
 			</section>
 
-			{figures ? <Figures seal={seal} /> : null}
+			{now ? <Figures seal={seal} /> : null}
+			{seal.funds.length ? <OtherFunds seal={seal} /> : null}
 
 			{/* ---- Every document ---- */}
 			<section className='bb-container section-band'>

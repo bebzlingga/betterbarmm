@@ -1,31 +1,116 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 1560143882.27,
+   "allotments": 883803413.74,
+   "obligations": 210505632.42,
+   "disbursements": 101630822.34,
+   "unpaid": 108874810.08,
+   "unobligated": 673297781.32,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/28"
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 27536374510.0,
+   "allotments": 23723407933.0,
+   "obligations": 11263867380.17,
+   "disbursements": 10344114173.3,
+   "unpaid": 919753206.87,
+   "unobligated": 12459540552.83,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/24"
+  }
+ ],
+ "funds": [
+  {
+   "fund": "sdf",
+   "fy": 2020,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 676654979.88,
+   "allotments": 676654979.88,
+   "obligations": 622883672.03,
+   "disbursements": 460343120.42,
+   "unpaid": 162540551.61,
+   "unobligated": 53771307.85,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/29"
+  },
+  {
+   "fund": "sdf",
+   "fy": 2021,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 587932097.85,
+   "allotments": 587932097.85,
+   "obligations": 558046849.9,
+   "disbursements": 327168432.74,
+   "unpaid": 230878417.16,
+   "unobligated": 29885247.95,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/30"
+  },
+  {
+   "fund": "sdf",
+   "fy": 2022,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 480419492.54,
+   "allotments": 480419492.54,
+   "obligations": 467799161.54,
+   "disbursements": 185545737.53,
+   "unpaid": 282253424.01,
+   "unobligated": 12620331.0,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/31"
+  },
+  {
+   "fund": "sdf",
+   "fy": 2023,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 454547700.0,
+   "allotments": 454547700.0,
+   "obligations": 445485275.8,
+   "disbursements": 174163581.68,
+   "unpaid": 271321694.12,
+   "unobligated": 9062424.2,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/32"
+  },
+  {
+   "fund": "sdf",
+   "fy": 2024,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 602001000.0,
+   "allotments": 602001000.0,
+   "obligations": 589002952.9,
+   "disbursements": 55723733.25,
+   "unpaid": 533279219.65,
+   "unobligated": 12998047.1,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/33"
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 578382781.3,
+   "allotments": 578382781.3,
+   "obligations": 57417718.16,
+   "disbursements": 17421666.94,
+   "unpaid": 39996051.22,
+   "unobligated": 520965063.14,
+   "source": "https://mbhte.bangsamoro.gov.ph/media/documents/27"
+  }
+ ],
  "expenses": [],
- "read": 0,
+ "read": 8,
  "unreadable": [
-  {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/24",
-   "label": "Annual Report — 2026: MBHTE BFARs 2026 Appropriations as of June 30, 2026",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/27",
-   "label": "Annual Report — 2025: MBHTE SF 2025 AS OF JUNE 2026",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/28",
-   "label": "Annual Report — 2025: MBHTE-BFARs 2025EXTD Appropriations June 30 2026",
-   "why": "no PDF"
-  },
   {
    "url": "https://mbhte.bangsamoro.gov.ph/media/documents/26",
    "label": "Annual Report — 2024: MBHTE BFARs FY 2024 Appropriation as of June 30, 2026",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/33",
-   "label": "Annual Report — 2024: MBHTE-BFARs-SDF-FY-2024-as-of-Q2-of-2026",
    "why": "no PDF"
   },
   {
@@ -39,11 +124,6 @@
    "why": "no PDF"
   },
   {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/32",
-   "label": "Annual Report — 2023: MBHTE-BFARs-SDF-FY-2023-as-of-Q2-of-2026",
-   "why": "no PDF"
-  },
-  {
    "url": "https://mbhte.bangsamoro.gov.ph/media/documents/22",
    "label": "Annual Report — 2022: BFARS-2022-TDIF-for-2nd-Quarter-FY2026",
    "why": "no PDF"
@@ -54,28 +134,13 @@
    "why": "no PDF"
   },
   {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/31",
-   "label": "Annual Report — 2022: MBHTE-BFARs-SDF-FY-2022-as-of-Q2-of-2026",
-   "why": "no PDF"
-  },
-  {
    "url": "https://mbhte.bangsamoro.gov.ph/media/documents/21",
    "label": "Annual Report — 2021: BFARS-2021-TDIF-for-2nd-Quarter-FY2026",
    "why": "no PDF"
   },
   {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/30",
-   "label": "Annual Report — 2021: MBHTE-BFARs-SDF-FY-2021-as-of-Q2-of-2026",
-   "why": "no PDF"
-  },
-  {
    "url": "https://mbhte.bangsamoro.gov.ph/media/documents/20",
    "label": "Annual Report — 2020: BFARS-2020-TDIF-for-2nd-Quarter-FY2026",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mbhte.bangsamoro.gov.ph/media/documents/29",
-   "label": "Annual Report — 2020: MBHTE-BFARs-SDF-FY-2020-as-of-Q2-of-2026",
    "why": "no PDF"
   }
  ]

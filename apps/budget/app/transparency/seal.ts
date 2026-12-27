@@ -16,7 +16,8 @@ import logos from '../../../../datasets/directory/logos.json'
    `offices/<acronym>.json` (scripts/merge_passes.py); MFBM's is read
    in full, the figures in its reports too, into `mfbm.json`
    (scripts/fetch_seal.py), and every other office's financial
-   reports into `figures/<acronym>.json` (scripts/fetch_figures.py).
+   reports into `figures/<acronym>.json` (scripts/fetch_figures.py),
+   the scanned ones by eye (`readings.txt`).
    ============================================================ */
 
 export type Status = 'read' | 'empty' | 'posted' | 'broken' | 'none' | 'building' | 'no-site'
@@ -60,7 +61,11 @@ export type Spending = {
 	unpaid: number
 	unobligated: number
 	source: string
+	/** Read by eye from a scanned page, and proved by the statement's own sums. */
+	scan?: boolean
 }
+/** Money reported apart from the yearly budget. */
+export type Fund = Spending & { fund: 'supplemental' | 'sdf' | 'contingent' }
 export type Expenses = { year: number; subsidy: number; groups: Record<string, number>; source: string }
 export type Treasury = {
 	collections: { period: string; rows: { source: string; amount: number }[]; total: number; source: string } | null
@@ -77,6 +82,7 @@ export type Seal = {
 	notes?: string[]
 	sections: Section[]
 	spending: Spending[]
+	funds: Fund[]
 	expenses: Expenses[]
 	treasury: Treasury | null
 }
@@ -93,18 +99,18 @@ const READ: Record<string, Seal> = {}
 for (const file of fs.existsSync(DIR) ? fs.readdirSync(DIR) : []) {
 	if (!file.endsWith('.json')) continue
 	const data = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'))
-	READ[file.slice(0, -5)] = { spending: [], expenses: [], treasury: null, ...data }
+	READ[file.slice(0, -5)] = { spending: [], funds: [], expenses: [], treasury: null, ...data }
 }
 /* The figures in every other office's reports (scripts/fetch_figures.py), on top of its merged reading. */
 const FIGURES = path.join(process.cwd(), '../../datasets/transparency-seal/figures')
 for (const file of fs.existsSync(FIGURES) ? fs.readdirSync(FIGURES) : []) {
 	const slug = file.slice(0, -5)
 	if (!READ[slug] || !file.endsWith('.json')) continue
-	const { spending, expenses } = JSON.parse(fs.readFileSync(path.join(FIGURES, file), 'utf8'))
-	READ[slug] = { ...READ[slug]!, spending, expenses }
+	const { spending, funds, expenses } = JSON.parse(fs.readFileSync(path.join(FIGURES, file), 'utf8'))
+	READ[slug] = { ...READ[slug]!, spending, funds, expenses }
 }
 // MFBM's full reading, with the reports it keeps elsewhere on its site from its merged file.
-READ.mfbm = { ...(mfbm as Seal), sections: [...(mfbm as Seal).sections, ...(READ.mfbm?.sections.filter((x) => x.no === 'E') ?? [])] }
+READ.mfbm = { funds: [], ...(mfbm as Omit<Seal, 'funds'>), sections: [...(mfbm.sections as Section[]), ...(READ.mfbm?.sections.filter((x) => x.no === 'E') ?? [])] }
 
 const docsIn = (seal: Seal) => seal.sections.reduce((n, s) => n + s.documents.length, 0)
 
@@ -173,9 +179,24 @@ export function paceByYear(seal: Seal) {
 	return [...years].map(([fy, reports]) => ({ fy, reports }))
 }
 
+/** The latest report on the newest yearly budget it has reported on. */
+export const latestYear = (seal: Seal | undefined) => (seal ? paceByYear(seal).at(-1)?.reports.at(-1) : undefined)
+
+/** The date its latest financial report of any kind closes. */
+export const reportedTo = (seal: Seal) => [...seal.spending, ...seal.funds].map((r) => r.asOf).sort().at(-1)
+
 /** The money a year left unspent and carried into the next, at the latest report on it. */
 export function carried(seal: Seal) {
 	const latest = new Map<number, Spending>()
 	for (const r of seal.spending.filter((r) => r.kind === 'continuing')) latest.set(r.fy, r)
 	return [...latest.values()]
+}
+
+export const FUND: Record<Fund['fund'], string> = { supplemental: 'Supplemental budget', sdf: 'Special Development Fund', contingent: 'Contingent fund' }
+
+/** Each other fund, a year of it to a row, at the latest report on it. */
+export function otherFunds(seal: Seal) {
+	const latest = new Map<string, Fund>()
+	for (const r of seal.funds) latest.set(r.fund + r.fy, r)
+	return [...latest.values()].sort((a, b) => b.fy - a.fy || a.fund.localeCompare(b.fund))
 }

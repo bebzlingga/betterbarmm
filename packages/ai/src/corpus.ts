@@ -47,6 +47,7 @@ import trends from '../../../datasets/budget/trends.json'
 import sealOffices from '../../../datasets/transparency-seal/offices.json'
 import mfbmSeal from '../../../datasets/transparency-seal/mfbm.json'
 import sealSummary from '../../../datasets/transparency-seal/summary.json'
+import sealLatest from '../../../datasets/transparency-seal/latest.json'
 import { joinRenames, type Line } from '@betterbarmm/budget-data/trends'
 import blgcFile from '../../../datasets/bills/blgc.json'
 import blgcIrrFile from '../../../datasets/bills/blgc-irr.json'
@@ -448,7 +449,7 @@ function officeYears(): Entry[] {
 		})
 }
 
-/** The Transparency Seal: which offices keep a page, and what MFBM's reports say. */
+/** The Transparency Seal: which offices keep a page, and what their financial reports say. */
 function seal(): Entry[] {
 	type Spend = { fy: number; asOf: string; kind: string; appropriations: number; obligations: number; disbursements: number; source: string }
 	const offices = (sealOffices as { offices: { name: string; acronym: string | null; status: string }[] }).offices
@@ -492,6 +493,13 @@ function seal(): Entry[] {
 			note: `${o.documents} documents: ${o.posted} of the 12 Transparency Seal items posted on its seal page${o.elsewhere ? `, and ${o.elsewhere} reports elsewhere on its website` : ''}${o.dead ? `; ${o.dead} of its links lead nowhere` : ''}.`,
 			href: `${href}/${o.slug}`, text: `${name} ${o.acronym} transparency seal bfar financial accountability reports procurement plan citizen charter accomplishment report documents`.toLowerCase(),
 		})
+		const r = (sealLatest as Record<string, Spend | undefined>)[o.slug]
+		if (r)
+			out.push({
+				space: 'budget', kind: 'Transparency Seal', title: `${name}'s FY ${r.fy} budget: committed and paid out to ${r.asOf}`,
+				note: `Of the ${peso(r.appropriations)} it was given for FY ${r.fy}, ${peso(r.obligations)} (${((r.obligations / r.appropriations) * 100).toFixed(1)}%) was committed and ${peso(r.disbursements)} (${((r.disbursements / r.appropriations) * 100).toFixed(1)}%) paid out by ${r.asOf}, per its FAR No. 1, the latest one that could be read.`,
+				href: `${href}/${o.slug}`, text: `${name} ${o.acronym} fy ${r.fy} utilization obligations disbursements committed paid spent bfar far transparency seal`.toLowerCase(),
+			})
 	}
 	const c = m.treasury.collections
 	if (c)

@@ -1,22 +1,49 @@
 {
- "spending": [],
- "expenses": [],
- "read": 0,
- "unreadable": [
+ "spending": [
   {
-   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf",
-   "label": "BFAR 3RD QUARTER FY 2026",
-   "why": "scan"
+   "fy": 2025,
+   "asOf": "2026-09-30",
+   "kind": "continuing",
+   "appropriations": 637099799.81,
+   "allotments": 637099799.81,
+   "obligations": 500405532.19,
+   "disbursements": 199347763.17,
+   "unpaid": 301057769.02,
+   "unobligated": 136694267.62,
+   "source": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf#page=2",
+   "scan": true
   },
   {
-   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Extended-FY2025_CzrVea_8MWkTd.pdf",
-   "label": "BFAR 3RD QUARTER EXTENDED FY 2025",
-   "why": "scan"
-  },
-  {
-   "url": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf",
-   "label": "BFAR 3RD QUARTER SUPPLEMENTAL FUND FY 2025",
-   "why": "scan"
+   "fy": 2026,
+   "asOf": "2026-09-30",
+   "kind": "current",
+   "appropriations": 3390758400.0,
+   "allotments": 3292184935.0,
+   "obligations": 1764028785.96,
+   "disbursements": 972262220.09,
+   "unpaid": 791766565.87,
+   "unobligated": 1528156149.04,
+   "source": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-FY2026_9Ia4Vh_aYhdED.pdf#page=2",
+   "scan": true
   }
- ]
+ ],
+ "funds": [
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-09-30",
+   "kind": "continuing",
+   "appropriations": 882983013.0,
+   "allotments": 882983013.0,
+   "obligations": 302569941.46,
+   "disbursements": 183285300.48,
+   "unpaid": 119284640.98,
+   "unobligated": 580413071.54,
+   "source": "https://www.milgbarmm.com/api/document?url=https%3A%2F%2Fmilg-intranet.s3.ap-south-1.amazonaws.com%2Fwebsite%2Fresources%2FBFARs-3rd-Qtr-Supplemental-Fund-FY2025_fTvX4P_xWtmKv.pdf#page=2",
+   "scan": true
+  }
+ ],
+ "expenses": [],
+ "read": 3,
+ "unreadable": []
 }

@@ -1,28 +1,62 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 3869327.2,
+   "allotments": 3869327.2,
+   "obligations": 2851073.0,
+   "disbursements": 2597200.84,
+   "unpaid": 253872.16,
+   "unobligated": 1018254.2,
+   "source": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_EXTENDED_FUNDS_2024_cHaw4mY.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 77413092.0,
+   "allotments": 70942269.0,
+   "obligations": 65700308.56,
+   "disbursements": 65497153.82,
+   "unpaid": 203154.74,
+   "unobligated": 5241960.44,
+   "source": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFAR_2025.pdf#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2026-09-30",
+   "kind": "continuing",
+   "appropriations": 4591887.39,
+   "allotments": 4591887.39,
+   "obligations": 454224.0,
+   "disbursements": 352224.0,
+   "unpaid": 102000.0,
+   "unobligated": 4137663.39,
+   "source": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_as_of_SEPTEMBER_Redacted.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 97563587.0,
+   "allotments": 91670055.0,
+   "obligations": 46476763.14,
+   "disbursements": 45977548.72,
+   "unpaid": 499214.42,
+   "unobligated": 45193291.86,
+   "source": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARs_2nd_Quarter_FY.2026_Redacted.pdf#page=6",
+   "scan": true
+  }
+ ],
+ "funds": [],
  "expenses": [],
- "read": 1,
+ "read": 5,
  "unreadable": [
-  {
-   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_as_of_SEPTEMBER_Redacted.pdf",
-   "label": "BFARs as of September 30, 2026 (F.Y. 2026)",
-   "why": "scan"
-  },
-  {
-   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARs_2nd_Quarter_FY.2026_Redacted.pdf",
-   "label": "BFARs for the Quarter Ending June 30, 2026 (F.Y. 2026)",
-   "why": "scan"
-  },
-  {
-   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFAR_2025.pdf",
-   "label": "BFARs for FY 2025",
-   "why": "scan"
-  },
-  {
-   "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/BFARS_EXTENDED_FUNDS_2024_cHaw4mY.pdf",
-   "label": "BFARs for 2024 Extended Funds (F.Y. 2024)",
-   "why": "scan"
-  },
   {
    "url": "https://bago.bangsamoro.gov.ph/media/Annual%20Financial%20Report/Audited_Financial_Statement_for_FY_2025.pdf",
    "label": "Financial Statements F.Y. 2025 — Audited Financial Statements",

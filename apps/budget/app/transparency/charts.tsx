@@ -91,7 +91,7 @@ export function Pace({ years }: { years: { fy: number; reports: Spending[] }[] }
 							<th scope='row' className='money text-[0.9375rem] font-semibold text-[var(--ink)]'>FY {fy}</th>
 							{['Q1', 'Q2', 'Q3', 'Q4'].map((q) => {
 								const r = reports.find((one) => quarterOf(one.asOf) === q)
-								if (!r) return <td key={q} className='rounded-[0.75rem] border border-dashed border-[color-mix(in_srgb,var(--accent)_25%,transparent)] px-3 py-3 text-[0.75rem] text-[var(--accent)]'>No report posted</td>
+								if (!r) return <td key={q} className='rounded-[0.75rem] border border-dashed border-[color-mix(in_srgb,var(--accent)_25%,transparent)] px-3 py-3 text-[0.75rem] text-[var(--accent)]'>No readable report</td>
 								const committed = (r.obligations / r.appropriations) * 100
 								const paid = (r.disbursements / r.appropriations) * 100
 								return (

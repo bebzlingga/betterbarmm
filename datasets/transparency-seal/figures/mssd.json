@@ -1,106 +1,259 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2024,
+   "asOf": "2025-03-31",
+   "kind": "continuing",
+   "appropriations": 1306501465.17,
+   "allotments": 1261120797.17,
+   "obligations": 303172463.2,
+   "disbursements": 70992647.11,
+   "unpaid": 232179816.09,
+   "unobligated": 957948333.97,
+   "source": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-1st-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-06-30",
+   "kind": "continuing",
+   "appropriations": 1306501463.17,
+   "allotments": 1261120795.17,
+   "obligations": 549497832.82,
+   "disbursements": 222393466.0,
+   "unpaid": 327104366.82,
+   "unobligated": 711622962.35,
+   "source": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-2nd-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-09-30",
+   "kind": "continuing",
+   "appropriations": 1306501463.17,
+   "allotments": 1261120795.17,
+   "obligations": 719923513.87,
+   "disbursements": 352151301.48,
+   "unpaid": 367772212.39,
+   "unobligated": 541197281.3,
+   "source": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-3rd-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 1307320463.17,
+   "allotments": 1307320463.17,
+   "obligations": 989653905.04,
+   "disbursements": 578141720.8,
+   "unpaid": 411512184.24,
+   "unobligated": 317666558.13,
+   "source": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-4th-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-03-31",
+   "kind": "current",
+   "appropriations": 3846563306.0,
+   "allotments": 2777733719.94,
+   "obligations": 227798076.61,
+   "disbursements": 93374394.14,
+   "unpaid": 134423682.47,
+   "unobligated": 2549935643.33,
+   "source": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-1st-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-06-30",
+   "kind": "current",
+   "appropriations": 3846944793.0,
+   "allotments": 3106600701.0,
+   "obligations": 776477758.59,
+   "disbursements": 469529149.52,
+   "unpaid": 306948609.07,
+   "unobligated": 2330122942.41,
+   "source": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-2nd-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-09-30",
+   "kind": "current",
+   "appropriations": 3852312238.0,
+   "allotments": 3264042830.0,
+   "obligations": 1230881702.21,
+   "disbursements": 776712063.15,
+   "unpaid": 454169639.06,
+   "unobligated": 2033161127.79,
+   "source": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-3rd-quarter/#page=7",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 3872056628.0,
+   "allotments": 3558968407.0,
+   "obligations": 2028169747.3,
+   "disbursements": 1517000559.96,
+   "unpaid": 511169187.34,
+   "unobligated": 1530798659.7,
+   "source": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-4th-quarter/#page=11",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2026-03-31",
+   "kind": "continuing",
+   "appropriations": 1763085331.43,
+   "allotments": 1522116490.43,
+   "obligations": 282410164.51,
+   "disbursements": 49785458.62,
+   "unpaid": 232624705.89,
+   "unobligated": 1239706325.92,
+   "source": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-1st-quarter/#page=7",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 1763205331.43,
+   "allotments": 1744105331.43,
+   "obligations": 717567566.75,
+   "disbursements": 172944231.62,
+   "unpaid": 544623335.13,
+   "unobligated": 1026537764.68,
+   "source": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-2nd-quarter/#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-03-31",
+   "kind": "current",
+   "appropriations": 3975019135.0,
+   "allotments": 3349210073.0,
+   "obligations": 168353031.2,
+   "disbursements": 111721677.89,
+   "unpaid": 56631353.31,
+   "unobligated": 3180857041.8,
+   "source": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-1st-quarter/#page=7",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 4446158480.58,
+   "allotments": 3820349418.58,
+   "obligations": 1363333733.94,
+   "disbursements": 691453033.75,
+   "unpaid": 671880700.19,
+   "unobligated": 2457015684.64,
+   "source": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-2nd-quarter/#page=6",
+   "scan": true
+  }
+ ],
+ "funds": [
+  {
+   "fund": "contingent",
+   "fy": 2024,
+   "asOf": "2024-12-27",
+   "kind": "current",
+   "appropriations": 110440589.0,
+   "allotments": 110440589.0,
+   "obligations": 106051449.94,
+   "disbursements": 62273863.69,
+   "unpaid": 43777586.25,
+   "unobligated": 4389139.06,
+   "source": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-erp-ao-dec-2024/#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2024,
+   "asOf": "2025-09-30",
+   "kind": "continuing",
+   "appropriations": 195002933.0,
+   "allotments": 195002933.0,
+   "obligations": 2664000.0,
+   "disbursements": 2664000.0,
+   "unpaid": 0.0,
+   "unobligated": 192338933.0,
+   "source": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-3rd-quarter/#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2024,
+   "asOf": "2025-12-31",
+   "kind": "continuing",
+   "appropriations": 195002933.0,
+   "allotments": 195002933.0,
+   "obligations": 175958484.27,
+   "disbursements": 30652037.14,
+   "unpaid": 145306447.13,
+   "unobligated": 19044448.73,
+   "source": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-4th-quarter/#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 242723100.0,
+   "allotments": 242723100.0,
+   "obligations": 15950000.0,
+   "disbursements": 0.0,
+   "unpaid": 15950000.0,
+   "unobligated": 226773100.0,
+   "source": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-4th-quarter/#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-03-31",
+   "kind": "continuing",
+   "appropriations": 226773100.0,
+   "allotments": 226773100.0,
+   "obligations": 31413944.06,
+   "disbursements": 25782094.65,
+   "unpaid": 5631849.41,
+   "unobligated": 195359155.94,
+   "source": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-1st-quarter/#page=2",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 226773100.0,
+   "allotments": 226773100.0,
+   "obligations": 97512424.08,
+   "disbursements": 39196866.73,
+   "unpaid": 58315557.35,
+   "unobligated": 129260675.92,
+   "source": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-2nd-quarter/#page=2",
+   "scan": true
+  }
+ ],
  "expenses": [],
- "read": 0,
+ "read": 18,
  "unreadable": [
   {
    "url": "https://mssd.barmm.gov.ph/download/mssd-2025-annual-financial-report/",
    "label": "MSSD 2025 Annual Financial Reports (Fiscal Year 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-1st-quarter/",
-   "label": "2026 General Appropriations Act – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-1st-quarter/",
-   "label": "2025 Supplemental Funds BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-1st-quarter/",
-   "label": "2025 General Appropriations Act CA – BFARS 1st Quarter (Fiscal Year 2026 BFARS › First Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2026-general-appropriations-act-bfars-2nd-quarter/",
-   "label": "2026 General Appropriations Act – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-2nd-quarter/",
-   "label": "2025 Supplemental Funds BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-general-appropriations-act-ca-bfars-2nd-quarter/",
-   "label": "2025 General Appropriations Act CA – BFARS 2nd Quarter (Fiscal Year 2026 BFARS › Second Quarter 2026)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-1st-quarter/",
-   "label": "2025 GAAB BFARS (1st Quarter) (Fiscal Year 2025 BFARS › First Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-2nd-quarter/",
-   "label": "2025 GAAB BFARS (2nd Quarter) (Fiscal Year 2025 BFARS › Second Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-3rd-quarter/",
-   "label": "2025 GAAB BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-3rd-quarter/",
-   "label": "2024 Supplemental Funds BFARS (3rd Quarter) (Fiscal Year 2025 BFARS › Third Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-erp-ao-dec-2024/",
-   "label": "Supplementary Report for Contingent Fund (ERP) (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
-   "why": "no PDF"
+   "why": "scan"
   },
   {
    "url": "https://mssd.barmm.gov.ph/download/supplementary-report-for-contingent-fund-ao-dec-2024/",
    "label": "Supplementary Report for Contingent Fund (ao Dec 2024) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-supplemental-funds-bfars-4th-quarter/",
-   "label": "2025 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2025-gaab-bfars-4th-quarter/",
-   "label": "2025 GAAB BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-supplemental-funds-bfars-4th-quarter/",
-   "label": "2024 Supplemental Funds BFARS (4th Quarter) (Fiscal Year 2025 BFARS › Fourth Quarter 2025)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-1st-quarter/",
-   "label": "2024 GAAB-CA BFARS (1st Quarter) (Fiscal Year 2024 BFARS › First Quarter 2024)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-2nd-quarter/",
-   "label": "2024 GAAB-CA BFARS (2nd Quarter) (Fiscal Year 2024 BFARS › Second Quarter 2024)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-3rd-quarter/",
-   "label": "2024 GAAB-CA BFARS (3rd Quarter) (Fiscal Year 2024 BFARS › Third Quarter 2024)",
-   "why": "no PDF"
-  },
-  {
-   "url": "https://mssd.barmm.gov.ph/download/2024-gaab-ca-bfars-4th-quarter/",
-   "label": "2024 GAAB-CA BFARS (4th Quarter) (Fiscal Year 2024 BFARS › Fourth Quarter 2024)",
    "why": "no PDF"
   }
  ]

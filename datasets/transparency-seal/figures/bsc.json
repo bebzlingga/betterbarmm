@@ -1,27 +1,63 @@
 {
- "spending": [],
- "expenses": [],
- "read": 0,
- "unreadable": [
+ "spending": [
   {
-   "url": "https://drive.google.com/file/d/1QrNWdJmrcBVoza86V5i2sPie7Xw3n2vg/view",
-   "label": "Current Year Appropriations F.Y. 2026 — FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances",
-   "why": "no FAR No. 1 total"
+   "fy": 2025,
+   "asOf": "2026-09-30",
+   "kind": "continuing",
+   "appropriations": 2625000.0,
+   "allotments": 2625000.0,
+   "obligations": 856275.0,
+   "disbursements": 606500.0,
+   "unpaid": 249775.0,
+   "unobligated": 1768725.0,
+   "source": "https://drive.google.com/file/d/1YIb98WnloVNDs3rOY8TdoweHITZQDVl1/view#page=1",
+   "scan": true
   },
   {
-   "url": "https://drive.google.com/file/d/1lxqyD_uCamdT2cOwv0PAHoPgLRNz4HdB/view",
-   "label": "Supplemental Appropriations F.Y. 2026 — FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1YIb98WnloVNDs3rOY8TdoweHITZQDVl1/view",
-   "label": "Extended Appropriations F.Y. 2025 — FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances",
-   "why": "no FAR No. 1 total"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1hqrv5966Jy5CnOGfKeH0k_9aEaqjGGO2/view",
-   "label": "Supplemental Appropriations F.Y. 2025 — FAR No. 1 – Statement of Appropriations, Allotments, Obligations, Disbursements and Balances",
-   "why": "no FAR No. 1 total"
+   "fy": 2026,
+   "asOf": "2026-09-30",
+   "kind": "current",
+   "appropriations": 123817456.0,
+   "allotments": 119678456.0,
+   "obligations": 60913306.44,
+   "disbursements": 55883789.74,
+   "unpaid": 5029516.7,
+   "unobligated": 58765149.56,
+   "source": "https://drive.google.com/file/d/1QrNWdJmrcBVoza86V5i2sPie7Xw3n2vg/view#page=2",
+   "scan": true
   }
- ]
+ ],
+ "funds": [
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2026-09-30",
+   "kind": "continuing",
+   "appropriations": 40137970.0,
+   "allotments": 40137970.0,
+   "obligations": 17808230.0,
+   "disbursements": 9736309.83,
+   "unpaid": 8071920.17,
+   "unobligated": 22329740.0,
+   "source": "https://drive.google.com/file/d/1hqrv5966Jy5CnOGfKeH0k_9aEaqjGGO2/view#page=1",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2026,
+   "asOf": "2026-09-30",
+   "kind": "current",
+   "appropriations": 21000000.0,
+   "allotments": 21000000.0,
+   "obligations": 0.0,
+   "disbursements": 0.0,
+   "unpaid": 0.0,
+   "unobligated": 21000000.0,
+   "source": "https://drive.google.com/file/d/1lxqyD_uCamdT2cOwv0PAHoPgLRNz4HdB/view#page=1",
+   "scan": true
+  }
+ ],
+ "expenses": [],
+ "read": 4,
+ "unreadable": []
 }

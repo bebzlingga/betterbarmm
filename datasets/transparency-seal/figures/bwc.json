@@ -1,86 +1,208 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2020,
+   "asOf": "2021-06-30",
+   "kind": "continuing",
+   "appropriations": 183784.9,
+   "allotments": 183784.9,
+   "obligations": 173000.0,
+   "disbursements": 92000.0,
+   "unpaid": 81000.0,
+   "unobligated": 10784.9,
+   "source": "https://drive.google.com/file/d/1fuQvvfFo68bPUOmNHFGngfAVuQKmKbu4/view#page=2",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-03-31",
+   "kind": "current",
+   "appropriations": 71644105.9,
+   "allotments": 11907852.25,
+   "obligations": 6749672.83,
+   "disbursements": 5979578.23,
+   "unpaid": 770094.6,
+   "unobligated": 5158179.42,
+   "source": "https://drive.google.com/file/d/14tcjjLi8cUl9zis0vS0cbgHL-fq1VmuC/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2021,
+   "asOf": "2021-09-30",
+   "kind": "current",
+   "appropriations": 71644105.9,
+   "allotments": 67509062.85,
+   "obligations": 32447701.01,
+   "disbursements": 30586557.48,
+   "unpaid": 1861143.53,
+   "unobligated": 35061361.84,
+   "source": "https://drive.google.com/file/d/16aiKeAhCsTyCgjoKjnytM8qYf-xIPhvB/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-03-31",
+   "kind": "current",
+   "appropriations": 81166604.0,
+   "allotments": 70399897.9,
+   "obligations": 15208850.76,
+   "disbursements": 15208850.76,
+   "unpaid": 0.0,
+   "unobligated": 55191047.14,
+   "source": "https://drive.google.com/file/d/1KyMQ6Q3zz3QfZgqW9DpxKInkib66q__q/view#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-06-30",
+   "kind": "current",
+   "appropriations": 81166604.0,
+   "allotments": 73267174.74,
+   "obligations": 39554092.99,
+   "disbursements": 39554092.99,
+   "unpaid": 0.0,
+   "unobligated": 33713081.75,
+   "source": "https://drive.google.com/file/d/1UKqwr8BDOhLN2CTRPIr3PoWkzaSaQAfy/view#page=3",
+   "scan": true
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-09-30",
+   "kind": "current",
+   "appropriations": 81166604.0,
+   "allotments": 73992022.57,
+   "obligations": 55464593.35,
+   "disbursements": 55464593.35,
+   "unpaid": 0.0,
+   "unobligated": 18527429.22,
+   "source": "https://drive.google.com/file/d/1aCRxf6w53xOqA08bC0Twa0Back8Gr0jd/view#page=7",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2024-03-31",
+   "kind": "current",
+   "appropriations": 94179265.0,
+   "allotments": 90481836.08,
+   "obligations": 17650580.42,
+   "disbursements": 17650580.42,
+   "unpaid": 0.0,
+   "unobligated": 72831255.66,
+   "source": "https://drive.google.com/file/d/1a2QxvYS8k6EeGLSViy9HIgPAGx0jBGlf/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2024-06-30",
+   "kind": "current",
+   "appropriations": 94991565.0,
+   "allotments": 91525536.08,
+   "obligations": 48024796.54,
+   "disbursements": 48024796.54,
+   "unpaid": 0.0,
+   "unobligated": 43500739.54,
+   "source": "https://drive.google.com/file/d/1AMemAvophDSKOfthrLKoJRWJQ0sa4D90/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2024-09-30",
+   "kind": "current",
+   "appropriations": 96187065.0,
+   "allotments": 93770136.08,
+   "obligations": 68710725.66,
+   "disbursements": 68710725.66,
+   "unpaid": 0.0,
+   "unobligated": 25059410.42,
+   "source": "https://drive.google.com/file/d/1R7Bm0Q25qDyH-lI8EveVZl3UaWVNQfW_/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2024-12-31",
+   "kind": "current",
+   "appropriations": 95592265.0,
+   "allotments": 94002336.08,
+   "obligations": 93981507.35,
+   "disbursements": 92044907.06,
+   "unpaid": 1936600.29,
+   "unobligated": 20828.73,
+   "source": "https://drive.google.com/file/d/1ZcvsC4jDXShPNXz7LcxXuJoKmPw16OuX/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-03-31",
+   "kind": "current",
+   "appropriations": 107687032.0,
+   "allotments": 104609493.0,
+   "obligations": 25093200.52,
+   "disbursements": 25093200.52,
+   "unpaid": 0.0,
+   "unobligated": 79516292.48,
+   "source": "https://drive.google.com/file/d/1rWUMEcEFHh1Ga9gaQFe95HJQuVdFitjG/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-12-31",
+   "kind": "current",
+   "appropriations": 108037032.0,
+   "allotments": 108037032.0,
+   "obligations": 108010214.01,
+   "disbursements": 105765492.03,
+   "unpaid": 2244721.98,
+   "unobligated": 26817.99,
+   "source": "https://drive.google.com/file/d/1WDjb1P-fmZnG6tZnhEqG8-pX-xf4r6wV/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-03-31",
+   "kind": "current",
+   "appropriations": 124244239.0,
+   "allotments": 118547491.0,
+   "obligations": 24699611.17,
+   "disbursements": 24699611.17,
+   "unpaid": 0.0,
+   "unobligated": 93847879.83,
+   "source": "https://drive.google.com/file/d/1QiU6VPnpgNPas29wIYCuJGboyVWNBGDA/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 126243739.0,
+   "allotments": 124158886.0,
+   "obligations": 66192064.65,
+   "disbursements": 63964711.88,
+   "unpaid": 2227352.77,
+   "unobligated": 57966821.35,
+   "source": "https://drive.google.com/file/d/1-L1OGlMgf-fmVYxdMw98cgqe3cuLPCZV/view#page=1",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-09-30",
+   "kind": "current",
+   "appropriations": 126243739.0,
+   "allotments": 124158886.0,
+   "obligations": 94726390.35,
+   "disbursements": 92499037.58,
+   "unpaid": 2227352.77,
+   "unobligated": 29432495.65,
+   "source": "https://drive.google.com/file/d/1noBR9oZVhMz1XqOGsRMNVr1fitq8PLeX/view#page=2",
+   "scan": true
+  }
+ ],
+ "funds": [],
  "expenses": [],
- "read": 0,
+ "read": 15,
  "unreadable": [
-  {
-   "url": "https://drive.google.com/file/d/1QiU6VPnpgNPas29wIYCuJGboyVWNBGDA/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2026 1st Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1-L1OGlMgf-fmVYxdMw98cgqe3cuLPCZV/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2026 2nd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1noBR9oZVhMz1XqOGsRMNVr1fitq8PLeX/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2026 3rd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1rWUMEcEFHh1Ga9gaQFe95HJQuVdFitjG/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2025 1st Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1WDjb1P-fmZnG6tZnhEqG8-pX-xf4r6wV/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2025 4th Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1a2QxvYS8k6EeGLSViy9HIgPAGx0jBGlf/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2024 1st Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1AMemAvophDSKOfthrLKoJRWJQ0sa4D90/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2024 2nd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1R7Bm0Q25qDyH-lI8EveVZl3UaWVNQfW_/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2024 3rd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1ZcvsC4jDXShPNXz7LcxXuJoKmPw16OuX/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2024 4th Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1KyMQ6Q3zz3QfZgqW9DpxKInkib66q__q/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2023 1st Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1UKqwr8BDOhLN2CTRPIr3PoWkzaSaQAfy/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2023 2nd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1aCRxf6w53xOqA08bC0Twa0Back8Gr0jd/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2023 3rd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/14tcjjLi8cUl9zis0vS0cbgHL-fq1VmuC/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2022 1st Quarter",
-   "why": "scan"
-  },
   {
    "url": "https://drive.google.com/file/d/1x_EgSkEY9n64U31vupRQledFfSsoy09G/view",
    "label": "FAR No. 2 — FY 2022 1st Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/1fuQvvfFo68bPUOmNHFGngfAVuQKmKbu4/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2021 2nd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://drive.google.com/file/d/16aiKeAhCsTyCgjoKjnytM8qYf-xIPhvB/view",
-   "label": "FAR No. 1 & 2: SAODB — FY 2021 3rd Quarter",
    "why": "scan"
   },
   {

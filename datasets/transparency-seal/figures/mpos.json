@@ -1,7 +1,155 @@
 {
- "spending": [],
+ "spending": [
+  {
+   "fy": 2023,
+   "asOf": "2023-03-31",
+   "kind": "current",
+   "appropriations": 135813143.69,
+   "allotments": 124607714.56,
+   "obligations": 20191054.62,
+   "disbursements": 19285394.72,
+   "unpaid": 905659.9,
+   "unobligated": 104416659.94,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-First-Quarter.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2023,
+   "asOf": "2023-09-30",
+   "kind": "current",
+   "appropriations": 139655493.36,
+   "allotments": 127640586.02,
+   "obligations": 80646462.21,
+   "disbursements": 79346746.88,
+   "unpaid": 1299715.33,
+   "unobligated": 46994123.81,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-Third-Quarter.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2024-12-31",
+   "kind": "current",
+   "appropriations": 313869020.77,
+   "allotments": 301209939.09,
+   "obligations": 246464799.65,
+   "disbursements": 231728359.82,
+   "unpaid": 14736439.83,
+   "unobligated": 54745139.44,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2024-Appropriations-FY-2024-4th-Quarter-Extended-Appropriations-2022-23-1.pdf#page=15",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-03-31",
+   "kind": "continuing",
+   "appropriations": 57018816.15,
+   "allotments": 57018816.15,
+   "obligations": 758083.0,
+   "disbursements": 411019.0,
+   "unpaid": 347064.0,
+   "unobligated": 56260733.15,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Extended-Appropriation-2024-1.pdf#page=8",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-06-30",
+   "kind": "continuing",
+   "appropriations": 57018816.15,
+   "allotments": 57018816.15,
+   "obligations": 11172182.0,
+   "disbursements": 1407105.5,
+   "unpaid": 9765076.5,
+   "unobligated": 45846634.15,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-Extended-Appropriations-2024-1.pdf#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2024,
+   "asOf": "2025-09-30",
+   "kind": "continuing",
+   "appropriations": 57018816.15,
+   "allotments": 57018816.15,
+   "obligations": 19260619.18,
+   "disbursements": 13440441.0,
+   "unpaid": 5820178.18,
+   "unobligated": 37758196.97,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Extended-Appropriations-2024-1.pdf#page=6",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2025-06-30",
+   "kind": "current",
+   "appropriations": 207992991.0,
+   "allotments": 201324374.0,
+   "obligations": 89774315.25,
+   "disbursements": 83576861.02,
+   "unpaid": 6197454.23,
+   "unobligated": 111550058.75,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-2025-Appropriations-1.pdf#page=15",
+   "scan": true
+  },
+  {
+   "fy": 2025,
+   "asOf": "2026-06-30",
+   "kind": "continuing",
+   "appropriations": 10813156.88,
+   "allotments": 10813156.88,
+   "obligations": 5346046.51,
+   "disbursements": 5180303.7,
+   "unpaid": 165742.81,
+   "unobligated": 5467110.37,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Extended-2025-Appropriations.pdf#page=4",
+   "scan": true
+  },
+  {
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 548203234.0,
+   "allotments": 427546974.0,
+   "obligations": 122469410.69,
+   "disbursements": 106084645.48,
+   "unpaid": 16384765.21,
+   "unobligated": 305077563.31,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Appropriations-2026.pdf#page=13",
+   "scan": true
+  }
+ ],
+ "funds": [
+  {
+   "fund": "supplemental",
+   "fy": 2025,
+   "asOf": "2025-09-30",
+   "kind": "current",
+   "appropriations": 396991632.0,
+   "allotments": 396991632.0,
+   "obligations": 0.0,
+   "disbursements": 0.0,
+   "unpaid": 0.0,
+   "unobligated": 396991632.0,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Supplemental-Approprications-2025-1.pdf#page=6",
+   "scan": true
+  },
+  {
+   "fund": "supplemental",
+   "fy": 2026,
+   "asOf": "2026-06-30",
+   "kind": "current",
+   "appropriations": 151450000.0,
+   "allotments": 151450000.0,
+   "obligations": 0.0,
+   "disbursements": 0.0,
+   "unpaid": 0.0,
+   "unobligated": 151450000.0,
+   "source": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Supplemental-Appropriation-2026.pdf#page=4",
+   "scan": true
+  }
+ ],
  "expenses": [],
- "read": 0,
+ "read": 11,
  "unreadable": [
   {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Extended-2025-Supplemental-Appropriations.pdf",
@@ -9,28 +157,8 @@
    "why": "scan"
   },
   {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Extended-2025-Appropriations.pdf",
-   "label": "BFAR FY 2026 2nd Quarter – Extended 2025 Appropriations",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Supplemental-Appropriation-2026.pdf",
-   "label": "BFAR FY 2026 2nd Quarter – Supplemental Appropriation 2026",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFAR-FY-2026-2nd-Quarter-Appropriations-2026.pdf",
-   "label": "BFAR FY 2026 2nd Quarter – Appropriations 2026",
-   "why": "scan"
-  },
-  {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Supplemental-Appropriations-2024-1.pdf",
    "label": "BFARs FY 2025 1st Quarter – Supplemental Appropriations 2024",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-1st-Quarter-Extended-Appropriation-2024-1.pdf",
-   "label": "BFARs FY 2025 1st Quarter – Extended Appropriation 2024",
    "why": "scan"
   },
   {
@@ -49,16 +177,6 @@
    "why": "scan"
   },
   {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-2025-Appropriations-1.pdf",
-   "label": "BFARs FY 2025 2nd Quarter – 2025 Appropriations",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-2nd-Quarter-Extended-Appropriations-2024-1.pdf",
-   "label": "BFARs FY 2025 2nd Quarter- Extended Appropriations 2024",
-   "why": "scan"
-  },
-  {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/FAR-FY-2025-1st-and-2nd-Quarter-1.pdf",
    "label": "FAR FY 2025 1st and 2nd Quarter",
    "why": "scan"
@@ -69,16 +187,6 @@
    "why": "scan"
   },
   {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Supplemental-Approprications-2025-1.pdf",
-   "label": "BFARs FY 2025 3rd Quarter – Supplemental Approprications 2025",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2025-3rd-Quarter-Extended-Appropriations-2024-1.pdf",
-   "label": "BFARs FY 2025 3rd Quarter Extended Appropriations 2024",
-   "why": "scan"
-  },
-  {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/MPOS_BFAR-Special-Development-Fund-SDF2021-as-of-2025-3rd-Quarter-1.pdf",
    "label": "MPOS_BFAR Special Development Fund SDF2021 as of 2025 3rd-Quarte",
    "why": "scan"
@@ -86,11 +194,6 @@
   {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/FARs-FY-2025-3rd-Quarter-1.pdf",
    "label": "FARs FY 2025 3rd Quarter",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/08/BFARs-FY-2024-Appropriations-FY-2024-4th-Quarter-Extended-Appropriations-2022-23-1.pdf",
-   "label": "BFARs FY 2024 Appropriations FY 2024 4th Quarter Extended Appropriations 2022 23",
    "why": "scan"
   },
   {
@@ -106,16 +209,6 @@
   {
    "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2026/04/BFARS-FY-2023-Appropriations-FY-2022-Extended-Appropriations-as-of-December-2023.pdf",
    "label": "BFARS FY 2023 Appropriations FY 2022 Extended Appropriations as of December 2023",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-Third-Quarter.pdf",
-   "label": "BFARs Regular Fund FY 2023 (Third Quarter)",
-   "why": "scan"
-  },
-  {
-   "url": "https://mpos.bangsamoro.gov.ph/wp-content/uploads/2024/02/BFARs-Regular-Fund-FY-2023-First-Quarter.pdf",
-   "label": "BFARs Regular Fund FY 2023 (First Quarter)",
    "why": "scan"
   },
   {
