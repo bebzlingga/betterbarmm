@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-27T15:13:21.143Z",
+ "generatedAt": "2026-12-27T21:13:09.569Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -823,8 +823,6 @@
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
-  "BusinessWeek Mindanao: BusinessWeek Mindanao: HTTP 522",
-  "Mindanao Daily News: Mindanao Daily News: HTTP 522",
   "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
