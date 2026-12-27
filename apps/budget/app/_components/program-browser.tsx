@@ -1,7 +1,8 @@
 'use client'
 
 import { MagnifyingGlassIcon, PlusIcon } from '@phosphor-icons/react'
-import { EXPENSE_CLASSES, percent, type ProgramRow, type Sector } from '@betterbarmm/budget-data'
+import type { ProgramRow, Sector } from '@betterbarmm/budget-data'
+import { EXPENSE_CLASSES, percent } from '@betterbarmm/budget-data/format'
 import { FilterMenu } from './filter-menu'
 import { useCarriedYear, YearLink } from './year-link'
 import { useRouter, useSearchParams } from 'next/navigation'

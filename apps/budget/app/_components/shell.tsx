@@ -1,4 +1,5 @@
 import { HandHeartIcon, SquaresFourIcon } from '@phosphor-icons/react/ssr'
+import { budget } from '@betterbarmm/budget-data'
 import { UtilityBar } from '@betterbarmm/editorial'
 import { Suspense } from 'react'
 import { BudgetFooter } from './budget-footer'
@@ -17,7 +18,16 @@ import { ThemeToggle } from './theme-toggle'
 export function Shell({ children }: { children: React.ReactNode }) {
 	return (
 		<div className='min-h-screen bg-[var(--paper)] text-[var(--ink)]'>
-			<BudgetFinder>
+			<BudgetFinder
+				counts={{
+					year: budget.fiscalYear,
+					sectors: budget.sectorCount,
+					offices: budget.officeCount + budget.fundCount,
+					programs: budget.programCount,
+					rules: budget.provisionCount,
+					projects: budget.projectCount,
+				}}
+			>
 				{/* The bar reads `?fy=` to say which year is showing and to keep the
 				    year on every link out of it, which makes it a client component that
 				    reads the query string. Next needs that behind a boundary, because

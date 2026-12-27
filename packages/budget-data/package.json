@@ -4,7 +4,11 @@
 	"private": true,
 	"type": "module",
 	"exports": {
-		".": "./src/index.ts",
+		".": {
+			"bun": "./src/index.ts",
+			"default": "./src/server.ts"
+		},
+		"./format": "./src/format.ts",
 		"./years": "./src/years.ts",
 		"./trends": "./src/trends.ts",
 		"./revenue": "./src/revenue.ts",

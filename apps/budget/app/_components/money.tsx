@@ -1,4 +1,4 @@
-import { peso, pesoShort } from '@betterbarmm/budget-data'
+import { peso, pesoShort } from '@betterbarmm/budget-data/format'
 
 /**
  * A peso figure in a list, rounded the way it is said: "₱49.1 billion".

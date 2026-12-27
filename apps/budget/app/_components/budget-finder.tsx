@@ -3,7 +3,7 @@
 import { MagnifyingGlassIcon } from '@phosphor-icons/react'
 import { AnimatePresence, motion } from 'motion/react'
 import { EASE } from '@betterbarmm/editorial'
-import { budget, searchBudget, type Hit } from '@betterbarmm/budget-data'
+import type { Hit } from '@betterbarmm/budget-data'
 import { useRouter } from 'next/navigation'
 import { carriedYearNow, withYear } from './year-link'
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
@@ -27,6 +27,8 @@ import { Money } from './money'
    ============================================================ */
 
 type FinderContext = { open: () => void }
+
+export type FinderCounts = { year: number; sectors: number; offices: number; programs: number; rules: number; projects: number }
 
 const Context = createContext<FinderContext | null>(null)
 
@@ -87,12 +89,13 @@ function HitRow({
 /**
  * The overlay, plus the context that lets any button open it.
  *
- * Results are recomputed on every keystroke over the whole Act, without an
- * index or a request. That is 555 rows of substring matching — small enough
- * that anything cleverer would take longer to download than it saves. Capped
- * at eight so the panel never runs past the fold on a phone.
+ * The search runs on the server (api/search): it once ran here, and carried all
+ * seven Acts, 12 MB unpacked, to every phone that opened any page. Capped at
+ * eight rows so the panel never runs past the fold on a phone.
+ *
+ * `counts` is what the newest Act holds, for the words under the field.
  */
-export function BudgetFinder({ children }: { children: React.ReactNode }) {
+export function BudgetFinder({ counts, children }: { counts: FinderCounts; children: React.ReactNode }) {
 	const router = useRouter()
 	const [isOpen, setIsOpen] = useState(false)
 	const [query, setQuery] = useState('')
@@ -106,7 +109,44 @@ export function BudgetFinder({ children }: { children: React.ReactNode }) {
 		setCursor(0)
 	}, [])
 
-	const hits = useMemo(() => searchBudget(query), [query])
+	const go = useCallback(
+		(hit: Hit) => {
+			close()
+			// The result opens in the year the reader is in, not the year the index
+			// happens to be built from.
+			router.push(withYear(hit.href, carriedYearNow()))
+		},
+		[close, router],
+	)
+
+	// The last answer, and the words it answers. While the next is on its way the old rows stay, so the panel does not blink.
+	const [found, setFound] = useState<{ term: string; hits: Hit[]; failed?: boolean }>({ term: '', hits: [] })
+	const term = query.trim()
+	const hits = useMemo(() => (term.length < 2 ? [] : found.hits), [term, found])
+	const answered = found.term === term
+	/** Enter pressed before the answer came: open its first row when it does. */
+	const enter = useRef(false)
+
+	useEffect(() => {
+		enter.current = false
+		if (term.length < 2) return
+		const stop = new AbortController()
+		const wait = setTimeout(async () => {
+			try {
+				const response = await fetch(`/api/search?q=${encodeURIComponent(term)}`, { signal: stop.signal })
+				if (!response.ok) throw new Error(String(response.status))
+				const rows = (await response.json()) as Hit[]
+				if (enter.current && rows[0]) return go(rows[0])
+				setFound({ term, hits: rows })
+			} catch {
+				if (!stop.signal.aborted) setFound({ term, hits: [], failed: true })
+			}
+		}, 120)
+		return () => {
+			clearTimeout(wait)
+			stop.abort()
+		}
+	}, [term, go])
 
 	// "/" opens the finder from anywhere, the way a search field on a reference
 	// site is expected to. Guarded so it does not steal the key from someone
@@ -141,13 +181,6 @@ export function BudgetFinder({ children }: { children: React.ReactNode }) {
 		}
 	}, [isOpen])
 
-	const go = (hit: Hit) => {
-		close()
-		// The result opens in the year the reader is in, not the year the index
-		// happens to be built from.
-		router.push(withYear(hit.href, carriedYearNow()))
-	}
-
 	const onFieldKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
 		if (event.key === 'Escape') return close()
 		if (event.key === 'ArrowDown') {
@@ -158,9 +191,10 @@ export function BudgetFinder({ children }: { children: React.ReactNode }) {
 			event.preventDefault()
 			return setCursor((c) => (hits.length ? (c - 1 + hits.length) % hits.length : 0))
 		}
-		if (event.key === 'Enter' && hits[cursor]) {
+		if (event.key === 'Enter') {
 			event.preventDefault()
-			go(hits[cursor])
+			if (!answered) enter.current = true
+			else if (hits[cursor]) go(hits[cursor])
 		}
 	}
 
@@ -235,18 +269,24 @@ export function BudgetFinder({ children }: { children: React.ReactNode }) {
 									/>
 								))}
 
-								{query.trim().length >= 2 && hits.length === 0 ? (
+								{term.length >= 2 && answered && found.failed ? (
+									<p role='status' className='px-5 py-8 text-center text-[0.84375rem] leading-6 text-[var(--ink-3)]'>
+										The search could not be reached. Check your connection and type again.
+									</p>
+								) : null}
+
+								{term.length >= 2 && answered && !found.failed && hits.length === 0 ? (
 									<p className='px-5 py-8 text-center text-[0.84375rem] leading-6 text-[var(--ink-3)]'>
-										Nothing in the FY {budget.fiscalYear} Act matches “{query.trim()}”. Only this
+										Nothing in the FY {counts.year} Act matches “{term}”. Only this
 										one fiscal year is here, and the Act names things in its own words — try
 										“scholarship” rather than “student aid”.
 									</p>
 								) : null}
 
-								{query.trim().length < 2 ? (
+								{term.length < 2 ? (
 									<p className='px-5 py-8 text-center text-[0.84375rem] leading-6 text-[var(--ink-3)]'>
 										Type two letters. Sectors, offices, programs, the rules attached to them
-										and the {budget.projectCount} named construction projects are all searched at
+										and the {counts.projects} named construction projects are all searched at
 										once — a province finds the projects in it, “bridge” finds every bridge.
 									</p>
 								) : null}
@@ -254,9 +294,8 @@ export function BudgetFinder({ children }: { children: React.ReactNode }) {
 
 							<div className='flex items-center justify-between gap-4 border-t border-[var(--rule)] px-5 py-3 font-mono text-[0.59375rem] font-semibold uppercase tracking-[0.14em] text-[var(--ink-mute)]'>
 								<span>
-									{budget.sectorCount} sectors · {budget.officeCount + budget.fundCount} offices ·{' '}
-									{budget.programCount} programs · {budget.provisionCount} rules ·{' '}
-									{budget.projectCount} projects
+									{counts.sectors} sectors · {counts.offices} offices · {counts.programs} programs · {counts.rules} rules ·{' '}
+									{counts.projects} projects
 								</span>
 								<span className='hidden sm:block'>↑↓ to move · ↵ to open</span>
 							</div>

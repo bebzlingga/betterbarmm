@@ -1,10 +1,11 @@
 'use client'
 
 import { ArrowUpRightIcon, MagnifyingGlassIcon } from '@phosphor-icons/react'
-import { percent, type Office } from '@betterbarmm/budget-data'
+import type { Office } from '@betterbarmm/budget-data'
+import { percent } from '@betterbarmm/budget-data/format'
 import { YearLink } from './year-link'
 import { useMemo, useState } from 'react'
-import { ExpenseSplit } from './budget-parts'
+import { ExpenseSplit } from './expense-split'
 import { Money } from './money'
 import { HEAD_ROW, ROW, SUB, TABLE, TD, TD_NUM, TH, TH_NUM } from './table'
 
