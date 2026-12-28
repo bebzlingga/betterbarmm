@@ -60,31 +60,68 @@ const incidents = read('accidents/accidents.json')
 		lon: i.lon ?? null,
 	}))
 
-/* ---- Legislation: bills (id changes with status, so a bill moving a stage counts as new) and acts. */
-const bills = read('bills/bangsamoro_registry/bills/_index.json')
-	.bills.sort((a, b) => b.bill_number - a.bill_number)
-	.map((b) => ({
-		id: `bill-${b.bill_number}-${id(b.status ?? '')}`,
-		number: b.bill_number,
-		title: b.short_title,
-		summary: b.one_liner ?? null,
+/* ---- Legislation: bills (id changes with status, so a bill moving a stage counts as new) and acts. The First Parliament
+   numbers its bills and acts from 1 again (24 November 2026), so its ids carry "1p" and its acts say which series they are. */
+const iso = (us) => us?.replace(/^(\d+)\/(\d+)\/(\d+)$/, (_, m, d, y) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`) ?? null
+const SMALL = /^(a|an|the|of|in|on|at|to|for|and|or|as|by|into|with|within|from|through)$/
+/** "AN ACT CREATING THE MINISTRY OF WATER SECURITY, CONSOLIDATING …" → "Creating the Ministry of Water Security" */
+const actTitle = (t) =>
+	t
+		.replace(/\s+/g, ' ')
+		.replace(/^an act /i, '')
+		.replace(/(, (and |thereby )?\w+ing| through the)\b.*$/i, '')
+		.replace(/\([A-Z-]+\)|[A-ZÑa-zñ’']+/g, (w) => (w[0] === '(' || /[a-z]/.test(w) ? w : SMALL.test(w.toLowerCase()) ? w.toLowerCase() : w[0] + w.slice(1).toLowerCase()))
+		.replace(/^./, (c) => c.toUpperCase())
+const firstBills = read('bills/bangsamoro_registry/bills/first_parliament_index.json').bills.sort((a, b) => b.number - a.number)
+const bills = [
+	...firstBills.map((b) => ({
+		id: `bill-1p-${b.number}-${id(b.status ?? '')}`,
+		number: b.number,
+		title: actTitle(b.title),
+		summary: null,
 		status: b.status ?? null,
-		asOf: b.as_of ?? null,
-		tags: b.tags ?? [],
-		url: `https://legislation.betterbarmm.com/bills/${b.bill_number}`,
-	}))
-const acts = read('bills/baa.min.json')
-	.records.sort((a, b) => b.baa_number - a.baa_number)
-	.map((a) => ({
-		id: `baa-${a.baa_number}`,
-		number: a.baa_number,
-		title: a.title_short,
-		officialTitle: a.title_official ?? null,
-		date: a.date_approved_or_enacted_iso ?? null,
-		category: a.category ?? null,
-		pdf: a.source_link ?? null,
-		url: `https://legislation.betterbarmm.com/acts/${a.baa_number}`,
-	}))
+		asOf: iso(b.as_of),
+		tags: [],
+		url: `https://legislation.betterbarmm.com/bills/first-parliament/${b.number}`,
+	})),
+	...read('bills/bangsamoro_registry/bills/_index.json')
+		.bills.sort((a, b) => b.bill_number - a.bill_number)
+		.map((b) => ({
+			id: `bill-${b.bill_number}-${id(b.status ?? '')}`,
+			number: b.bill_number,
+			title: b.short_title,
+			summary: b.one_liner ?? null,
+			status: b.status ?? null,
+			asOf: b.as_of ?? null,
+			tags: b.tags ?? [],
+			url: `https://legislation.betterbarmm.com/bills/${b.bill_number}`,
+		})),
+]
+// The registry's index lists every act; the older file adds a category and a PDF to the first 89.
+const older = new Map(read('bills/baa.min.json').records.map((a) => [a.baa_number, a]))
+const official = new Map(read('bills/bangsamoro_registry/baa/official_index.json').acts.map((a) => [a.number, a]))
+const acts = [
+	...firstBills.flatMap((b) => {
+		const number = Number(/Bangsamoro Parliament Act No\.? *(\d+)/i.exec(b.history?.join(' ') ?? '')?.[1])
+		return number ? [{ id: `bpa-${number}`, series: 'Bangsamoro Parliament Act', number, title: actTitle(b.title), officialTitle: b.title, date: iso(b.as_of), category: null, pdf: null, url: `https://legislation.betterbarmm.com/bills/first-parliament/${b.number}` }] : []
+	}),
+	...read('bills/bangsamoro_registry/baa/_index.json')
+		.acts.sort((a, b) => b.baa_number - a.baa_number)
+		.map((a) => {
+			const old = older.get(a.baa_number)
+			return {
+				id: `baa-${a.baa_number}`,
+				series: 'Bangsamoro Autonomy Act',
+				number: a.baa_number,
+				title: old?.title_short ?? a.short_title,
+				officialTitle: old?.title_official ?? official.get(a.baa_number)?.title ?? null,
+				date: old?.date_approved_or_enacted_iso ?? a.date_ratified ?? null,
+				category: old?.category ?? null,
+				pdf: old?.source_link ?? null,
+				url: `https://legislation.betterbarmm.com/acts/${a.baa_number}`,
+			}
+		}),
+]
 
 /* ---- Places, stays and eats. A place photo is served from www's own copy when it has one. */
 const local = new Set(fs.readdirSync(path.join(APP, 'public/places')))

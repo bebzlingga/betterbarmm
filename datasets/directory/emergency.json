@@ -1501,7 +1501,8 @@
      "kind": "health",
      "name": "GANASSI RHU",
      "phones": [
-      "09176205139/09282152694"
+      "09176205139",
+      "09282152694"
      ],
      "source": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf"
     }
@@ -1979,7 +1980,8 @@
      "kind": "health",
      "name": "DATU SALIBO RHU",
      "phones": [
-      "09176536743/09328538089"
+      "09176536743",
+      "09328538089"
      ],
      "source": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf"
     }
