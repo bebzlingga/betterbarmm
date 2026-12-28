@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-28T04:19:40.966Z",
+ "generatedAt": "2026-12-28T10:15:54.798Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -822,6 +822,16 @@
    "published_at": "2026-12-27T14:38:00.000Z",
    "image": null,
    "reason": "not a news report"
+  },
+  {
+   "url": "https://newsline.ph/seven-injured-as-40-kilos-of-firecrackers-explode-inside-tacurong-home/",
+   "title": "Seven injured as 40 kilos of firecrackers explode inside Tacurong home",
+   "source": "NewsLine Philippines",
+   "summary": "COTABATO CITY (December 28) — Seven people, including a couple and their two sons, were injured after about 40 kilos of firecrackers exploded inside a residential house in Barangay Calean, Tacurong City, Sultan Kudarat, on Saturday night,…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2026-12-28T06:48:34.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
