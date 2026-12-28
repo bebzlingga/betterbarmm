@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-27T21:13:09.569Z",
+ "generatedAt": "2026-12-28T04:19:40.966Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -800,6 +800,26 @@
    "summary": "A NEW cathedral to serve hundreds of Catholic faithful in the Prelature of Marawi will be consecrated on Nov. 20 in Lanao del Norte, marking a major step in the Church’s recovery from the destruction ...",
    "feed": "Bing News",
    "published_at": "2026-12-27T04:38:00.000Z",
+   "image": null,
+   "reason": "not a news report"
+  },
+  {
+   "url": "https://manilastandard.net/tag/bangsamoro-commission-for-the-preservation-of-cultural-heritage-(bcpch)-lanao-del-sur-provincial-office",
+   "title": "Tag: BANGSAMORO COMMISSION FOR THE PRESERVATION OF CULTURAL HERITAGE (BCPCH) LANAO DEL SUR PROVINCIAL OFFICE",
+   "source": "Manila Standard",
+   "summary": "Latest news articles tagged with Bangsamoro Commission For The Preservation Of Cultural Heritage (Bcpch) Lanao Del Sur Provincial Office from Manila Standard.",
+   "feed": "Bing News",
+   "published_at": "2026-12-27T15:37:00.000Z",
+   "image": null,
+   "reason": "not a news report"
+  },
+  {
+   "url": "https://manilastandard.net/tag/col.-roel-sermese",
+   "title": "Tag: COL. ROEL SERMESE",
+   "source": "Manila Standard",
+   "summary": "Col. Roel Sermese, Maguindanao del Sur Police director, said the South Upi municipal police is ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-27T14:38:00.000Z",
    "image": null,
    "reason": "not a news report"
   }
