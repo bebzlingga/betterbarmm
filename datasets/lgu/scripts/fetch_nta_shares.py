@@ -30,9 +30,10 @@ BY_CODE = {m['psgcCurrent'][:7]: f"{p['slug']}/{m['slug']}" for p in directory['
 OUT = ROOT / 'datasets/lgu/nta-shares.json'
 # The old compass-api.dbm.gov.ph host now redirects, and fy=2026 has no export of its own any more.
 URL = 'https://api.compass.gov.ph/api/v1/public/nta/export?fy=2027'
-# Whether each year's national budget is law. FY 2027's General Appropriations Bill was still in
-# bicameral conference on 30 November 2026; set it to 'enacted' once the Act is signed.
-BUDGET_STATUS = {'2026': 'enacted', '2027': 'proposed'}
+# Where each year's shares stand: 'proposed' under a budget not yet passed, 'final' once a DBM memo says so,
+# 'enacted' once the budget Act is law. LBM No. 94A (23 December 2026) made the FY 2027 shares final, unchanged
+# from the indicative ones of LBM No. 94 (10 June 2026).
+BUDGET_STATUS = {'2026': 'enacted', '2027': 'final'}
 NS = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
 
 
@@ -109,8 +110,11 @@ def main():
     OUT.write_text(json.dumps({
         'name': 'National Tax Allotment shares of BARMM local governments (DBM)',
         'generatedAt': date.today().isoformat(),
-        'source': [{'label': 'DBM COMPASS — National Tax Allotment', 'href': 'https://compass.dbm.gov.ph/nta'}],
-        'note': 'The NTA share DBM set for each BARMM LGU, in pesos: "province" is a province government\'s own share, "lgu" a city\'s or municipality\'s, "barangays" the total of its barangays\' shares. An allocation, not a receipt: what each treasurer reported receiving is BLGF\'s figure in finances.json. "region" is DBM\'s BARMM total, barangays included. Barangays are placed by their PSGC code; "barangaysListed" is how many DBM lists with a share. "budgetStatus" says whether the year\'s national budget is law yet: a "proposed" year is DBM\'s allocation under the budget it proposed.',
+        'source': [
+            {'label': 'DBM COMPASS — National Tax Allotment', 'href': 'https://compass.dbm.gov.ph/nta'},
+            {'label': 'DBM Local Budget Memorandum No. 94A, 23 December 2026', 'href': 'https://www.dbm.gov.ph/wp-content/uploads/Issuances/2026/Local-Budget-Memorandum/LOCAL-BUDGET-MEMORANDUM-NO.-94A.pdf'},
+        ],
+        'note': 'The NTA share DBM set for each BARMM LGU, in pesos: "province" is a province government\'s own share, "lgu" a city\'s or municipality\'s, "barangays" the total of its barangays\' shares. An allocation, not a receipt: what each treasurer reported receiving is BLGF\'s figure in finances.json. "region" is DBM\'s BARMM total, barangays included. Barangays are placed by their PSGC code; "barangaysListed" is how many DBM lists with a share. "budgetStatus" says where the year\'s shares stand: "proposed" is DBM\'s allocation under the budget it proposed, "final" is made final by a DBM memorandum, "enacted" is under a budget that is law.',
         'years': years[-2:],
         'budgetStatus': {str(y): BUDGET_STATUS.get(str(y), 'enacted') for y in years[-2:]},
         'region': figures(region, book['Regions'][0]),

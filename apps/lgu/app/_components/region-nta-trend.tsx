@@ -74,7 +74,7 @@ export function RegionNtaTrend() {
 					Reported to BLGF by {Math.min(...NTA_TREND.map((y) => y.units))}–{Math.max(...NTA_TREND.filter((y) => !y.allocated).map((y) => y.units))}{' '}
 					units a year; FY {finances.years.at(-1)} is preliminary. FY {ntaShares.years.join(' and ')}, lighter, are DBM&rsquo;s allocation to the{' '}
 					{NTA_TREND.at(-1)!.units} provinces, cities and municipalities with a share of their own
-					{ntaShares.budgetStatus[LAST] === 'proposed' ? ` (FY ${LAST} under the national budget it proposed)` : ''}. Barangays are left
+					{ntaShares.budgetStatus[LAST] === 'proposed' ? ` (FY ${LAST} under the national budget it proposed)` : ntaShares.budgetStatus[LAST] === 'final' ? ` (FY ${LAST} is final)` : ''}. Barangays are left
 					out, so these are smaller than the regional total on the{' '}
 					<a href='/nta' className='rule-link'>
 						NTA page

@@ -91,7 +91,7 @@ export default function LguHomePage() {
 	// DBM's NTA allocation to all of BARMM's local governments, barangays included, for the workspace's one NTA year.
 	const ntaYear = NTA_YEAR
 	const ntaTotal = ntaShares.region[ntaYear]!
-	const proposed = ntaShares.budgetStatus[ntaYear] === 'proposed'
+	const status = ntaShares.budgetStatus[ntaYear]
 
 	return (
 		<>
@@ -135,7 +135,7 @@ export default function LguHomePage() {
 						{
 							label: `NTA to its LGUs, FY ${ntaYear}`,
 							value: `₱${(ntaTotal / 1e9).toFixed(1)}B`,
-							detail: proposed ? 'DBM allocation, proposed national budget; barangays included' : 'DBM allocation; barangays included',
+							detail: `${status === 'proposed' ? 'DBM allocation, proposed national budget' : status === 'final' ? 'Final DBM shares' : 'DBM allocation'}; barangays included`,
 							icon: CoinsIcon,
 						},
 					]}

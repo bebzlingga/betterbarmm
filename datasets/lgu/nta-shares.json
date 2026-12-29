@@ -1,20 +1,24 @@
 {
 	"name": "National Tax Allotment shares of BARMM local governments (DBM)",
-	"generatedAt": "2026-11-30",
+	"generatedAt": "2026-12-29",
 	"source": [
 		{
 			"label": "DBM COMPASS — National Tax Allotment",
 			"href": "https://compass.dbm.gov.ph/nta"
+		},
+		{
+			"label": "DBM Local Budget Memorandum No. 94A, 23 December 2026",
+			"href": "https://www.dbm.gov.ph/wp-content/uploads/Issuances/2026/Local-Budget-Memorandum/LOCAL-BUDGET-MEMORANDUM-NO.-94A.pdf"
 		}
 	],
-	"note": "The NTA share DBM set for each BARMM LGU, in pesos: \"province\" is a province government's own share, \"lgu\" a city's or municipality's, \"barangays\" the total of its barangays' shares. An allocation, not a receipt: what each treasurer reported receiving is BLGF's figure in finances.json. \"region\" is DBM's BARMM total, barangays included. Barangays are placed by their PSGC code; \"barangaysListed\" is how many DBM lists with a share. \"budgetStatus\" says whether the year's national budget is law yet: a \"proposed\" year is DBM's allocation under the budget it proposed.",
+	"note": "The NTA share DBM set for each BARMM LGU, in pesos: \"province\" is a province government's own share, \"lgu\" a city's or municipality's, \"barangays\" the total of its barangays' shares. An allocation, not a receipt: what each treasurer reported receiving is BLGF's figure in finances.json. \"region\" is DBM's BARMM total, barangays included. Barangays are placed by their PSGC code; \"barangaysListed\" is how many DBM lists with a share. \"budgetStatus\" says where the year's shares stand: \"proposed\" is DBM's allocation under the budget it proposed, \"final\" is made final by a DBM memorandum, \"enacted\" is under a budget that is law.",
 	"years": [
 		2026,
 		2027
 	],
 	"budgetStatus": {
 		"2026": "enacted",
-		"2027": "proposed"
+		"2027": "final"
 	},
 	"region": {
 		"2022": 42868014985.0,
@@ -1331,6 +1335,24 @@
 				"2027": 15936912.0
 			}
 		},
+		"maguindanao-del-sur/datu-montawal": {
+			"lgu": {
+				"2022": 157860535.0,
+				"2023": 135018598.0,
+				"2024": 143492835.0,
+				"2025": 170233913.0,
+				"2026": 207710693.0,
+				"2027": 230437306.0
+			},
+			"barangays": {
+				"2022": 59582468.0,
+				"2023": 50881774.0,
+				"2024": 54083514.0,
+				"2025": 64241582.0,
+				"2026": 78469703.0,
+				"2027": 87018987.0
+			}
+		},
 		"maguindanao-del-sur/datu-paglas": {
 			"lgu": {
 				"2022": 176035041.0,
@@ -1491,24 +1513,6 @@
 				"2025": 45669613.0,
 				"2026": 54350034.0,
 				"2027": 60268137.0
-			}
-		},
-		"maguindanao-del-sur/datu-montawal": {
-			"lgu": {
-				"2022": 157860535.0,
-				"2023": 135018598.0,
-				"2024": 143492835.0,
-				"2025": 170233913.0,
-				"2026": 207710693.0,
-				"2027": 230437306.0
-			},
-			"barangays": {
-				"2022": 59582468.0,
-				"2023": 50881774.0,
-				"2024": 54083514.0,
-				"2025": 64241582.0,
-				"2026": 78469703.0,
-				"2027": 87018987.0
 			}
 		},
 		"maguindanao-del-sur/pagalungan": {

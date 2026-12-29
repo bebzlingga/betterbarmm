@@ -127,9 +127,9 @@ function nta(): Entry[] {
 			kind: 'NTA allocation',
 			rollup: true,
 			title: `BARMM National Tax Allotment, FY ${years.join(' and FY ')}`,
-			note: years.map((y) => `${ntaYearLabel(y)}: ${peso(ntaShares.region[y]!)} for all BARMM local governments, barangays included`).join('. ').concat('. DBM allocation, from its COMPASS portal.'),
+			note: years.map((y) => `${ntaYearLabel(y)}: ${peso(ntaShares.region[y]!)} for all BARMM local governments, barangays included`).join('. ').concat(`. DBM allocation, from its COMPASS portal. The FY 2027 shares were made final by ${ntaShares.source[1]!.label}.`),
 			href: `${LGU}/nta`,
-			text: 'nta national tax allotment ira total barmm region all local governments allocation dbm compass how much',
+			text: 'nta national tax allotment ira total barmm region all local governments allocation dbm compass how much final indicative local budget memorandum lbm 94a',
 		},
 	]
 	// Each area's whole allocation, barangays included, split by level.

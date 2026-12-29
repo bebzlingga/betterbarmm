@@ -60,8 +60,8 @@ export const ntaShares = sharesFile as {
 	source: { label: string; href: string }[]
 	note: string
 	years: number[]
-	/** Whether each year's national budget is law: "proposed" until the General Appropriations Act is signed. */
-	budgetStatus: Record<string, 'enacted' | 'proposed'>
+	/** Where each year's shares stand: "proposed" under a budget not yet passed, "final" by a DBM memorandum, "enacted" once the budget is law. */
+	budgetStatus: Record<string, 'enacted' | 'final' | 'proposed'>
 	/** DBM's BARMM total, barangays included. */
 	region: Record<string, number>
 	/** How many barangays DBM lists with a share, by year. */
@@ -100,9 +100,10 @@ export function areaNta(areaSlug: string, year: number) {
  */
 export const NTA_YEAR = ntaShares.years.at(-1)!
 
-/** "FY 2027, proposed national budget" or "FY 2026": how a figure for `year` is labelled. */
+/** "FY 2028, proposed national budget", "FY 2027, final" or "FY 2026": how a figure for `year` is labelled. */
 export function ntaYearLabel(year: number = NTA_YEAR): string {
-	return ntaShares.budgetStatus[String(year)] === 'proposed' ? `FY ${year}, proposed national budget` : `FY ${year}`
+	const status = ntaShares.budgetStatus[String(year)]
+	return `FY ${year}${status === 'proposed' ? ', proposed national budget' : status === 'final' ? ', final' : ''}`
 }
 
 /** What DBM's regional total for a year is made of: units with a share of their own, and barangays. */

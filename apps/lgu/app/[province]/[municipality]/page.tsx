@@ -118,9 +118,9 @@ export default async function UnitPage({
 		province.municipalities.length > 1 && unit.population != null && province.population
 			? Math.round((unit.population / province.population) * 1000) / 10
 			: null
-	// The workspace's one NTA year (NTA_YEAR), labelled when its national budget is only proposed.
+	// The workspace's one NTA year (NTA_YEAR), labelled when it is only proposed, or final.
 	const ntaYear = NTA_YEAR
-	const ntaProposed = ntaShares.budgetStatus[ntaYear] === 'proposed'
+	const ntaStatus = ntaShares.budgetStatus[ntaYear]
 	const nta = ntaShares.units[key]
 	const ntaOwn = nta?.lgu?.[String(ntaYear)] ?? null
 	const ntaBarangays = nta?.barangays?.[String(ntaYear)] ?? null
@@ -153,7 +153,7 @@ export default async function UnitPage({
 		},
 		...(share != null ? [{ label: `Share of ${province.name}`, value: `${share}%`, detail: 'Of its people' }] : []),
 		...(ntaOwn != null
-			? [{ label: `FY ${ntaYear} tax allotment`, value: peso(ntaOwn), detail: ntaProposed ? 'DBM allocation, proposed national budget' : 'DBM allocation', tone: 'brass' as const }]
+			? [{ label: `FY ${ntaYear} tax allotment`, value: peso(ntaOwn), detail: ntaStatus === 'proposed' ? 'DBM allocation, proposed national budget' : ntaStatus === 'final' ? 'Final DBM share' : 'DBM allocation', tone: 'brass' as const }]
 			: []),
 		{ label: 'PSGC code', value: unit.psgcCurrent ?? unit.psgc ?? 'Not yet assigned', detail: null },
 	]
@@ -251,7 +251,7 @@ export default async function UnitPage({
 					{ntaOwn != null ? (
 						<ChartCard
 							title={`National Tax Allotment, FY ${ntaYear}`}
-							note={`What DBM allocates to ${unit.name} and, separately, to its barangays${ntaProposed ? `, under the FY ${ntaYear} national budget it proposed` : ''}.`}
+							note={`What DBM allocates to ${unit.name} and, separately, to its barangays${ntaStatus === 'proposed' ? `, under the FY ${ntaYear} national budget it proposed` : ''}.${ntaStatus === 'final' ? ` DBM made the FY ${ntaYear} shares final on 23 December 2026.` : ''}`}
 							source={
 								<a href={ntaShares.source[0]?.href} target='_blank' rel='noreferrer' className='rule-link'>
 									{ntaShares.source[0]?.label}
