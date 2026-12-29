@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-29T10:15:43.961Z",
+ "generatedAt": "2026-12-29T15:15:33.813Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -873,6 +873,26 @@
    "published_at": "2026-12-29T03:23:00.000Z",
    "image": null,
    "reason": "not a news report: an automated earthquake listing"
+  },
+  {
+   "url": "https://manilastandard.net/tag/bangsamoro-camps-transformation-project-(bctp)",
+   "title": "Tag: BANGSAMORO CAMPS TRANSFORMATION PROJECT (BCTP)",
+   "source": "Manila Standard",
+   "summary": "Ex-MILF camps now part of peace process. COMMUNITIES in six recognized camps of the Moro Islamic Liberation Front (MILF) have been recipients of projects along the development tra ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-29T05:36:00.000Z",
+   "image": null,
+   "reason": "not a news report"
+  },
+  {
+   "url": "https://manilastandard.net/tag/bangsamoro-normalization-trust-fund-(bntf)",
+   "title": "Tag: BANGSAMORO NORMALIZATION TRUST FUND (BNTF)",
+   "source": "Manila Standard",
+   "summary": "COMMUNITIES in six recognized camps of the Moro Islamic Liberation Front (MILF) have been recipients of projects along the development track of the normalization process of the 2014 peace agreement, ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-29T05:36:00.000Z",
+   "image": null,
+   "reason": "not a news report"
   }
  ],
  "weeks": [
@@ -890,17 +910,11 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Rappler: Rappler: HTTP 403",
-  "Rappler Business: Rappler Business: HTTP 403",
-  "Rappler World: Rappler World: HTTP 403",
-  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
-  "Google News (PH outlets): Google News (PH outlets): HTTP 429",
-  "Google News: Google News: HTTP 429"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
