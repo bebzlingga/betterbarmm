@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-28T21:13:56.821Z",
+ "generatedAt": "2026-12-29T04:27:50.407Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -832,6 +832,37 @@
    "published_at": "2026-12-28T06:48:34.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://thechronicle.com.ph/doh-soccsksargen-logs-22-firecracker-related-injuries/",
+   "title": "DOH-Soccsksargen logs 22 firecracker-related injuries",
+   "source": "The Chronicle PH",
+   "summary": "COTABATO CITY – The Department of Health in Soccsksargen Region (DOH-12) has recorded 22 firecracker-related injuries as of Dec. 28, 15 percent lower than the figure for the same period in 2025. In a Tuesday statement, DOH-12 said South…",
+   "feed": "The Chronicle PH",
+   "published_at": "2026-12-29T03:58:59.000Z",
+   "image": "https://i0.wp.com/thechronicle.com.ph/wp-content/uploads/2026/12/image-273.png?resize=640%2C401&#038;ssl=1",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://www.abs-cbn.com/news/02/07/19/milf-taps-renegade-commander-to-join-new-bangsamoro-government",
+   "title": "MILF taps renegade commander to join new Bangsamoro government",
+   "source": "ABS-CBN",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-28T18:19:13.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1NKM1FCc3pCRU1qTDBkQVlsVXAzYWRDR2hxYWNLSk5jVDVGSTlrQ2k1RXBVa19VTnZ2emtpdS15VW5EQUNGNDdQSVlvdHZ1bEFPV252Nmg3YlJDcWJOZjFXRGQ2TzZYbzJVOFVNemFvc0JoMkllOTVjanJTUkhLeHNwMTZCSy1nYzNqV253amVPcnZhbEhMSjNYOGtFd1VySHc?oc=5",
+   "reason": "published 2019-02-07"
+  },
+  {
+   "url": "https://manilastandard.net/tag/vice-gov.-mohammad-khalid-raki-in-adiong",
+   "title": "Tag: VICE GOV. MOHAMMAD KHALID RAKI IN ADIONG",
+   "source": "Manila Standard",
+   "summary": "Lanao del Sur Vice Gov. Mohammad Khalid Raki-in Adiong broke the good news over a ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-28T18:08:00.000Z",
+   "image": null,
+   "reason": "not a news report"
   }
  ],
  "weeks": [
@@ -849,6 +880,7 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler Business: Rappler Business: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
