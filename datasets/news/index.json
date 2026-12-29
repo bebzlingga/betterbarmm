@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-29T04:27:50.407Z",
+ "generatedAt": "2026-12-29T10:15:43.961Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -863,6 +863,16 @@
    "published_at": "2026-12-28T18:08:00.000Z",
    "image": null,
    "reason": "not a news report"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUTQyTjdsTTVhZjVyekFRSDZnT1k0ZUFhMVBnS3NRd2dabTh0dkp3b293NTJvUXFXeG9HVUNuRFhKc3J1S1pTZE5oSmc4S2RwRFR5LU5BTWpNQUpscUl0c3Z6cmRSLV80LWJ5Y1NWeGlDYWdPR0lfUGVvWW93Y0plZ0pTaG03ell6aGtYQngyVTRBOVlULXpyUU9VZG9HRkpoZWRicDlsOGt1dFgzeG1nckY3dTZQcGVDX0V5U2xwWFRnWjdEZmlLWTdvU1VVQkZPckVPMWotdDEteWZwT0hRSlRZcw?oc=5",
+   "title": "Weak mag. 2.2 earthquake - Province of Lanao del Sur, 19 km northwest of Cotabato, Philippines, on Tuesday, Dec 29, 2026, at 11:12 am (Manila time)",
+   "source": "Volcano Discovery",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-29T03:23:00.000Z",
+   "image": null,
+   "reason": "not a news report: an automated earthquake listing"
   }
  ],
  "weeks": [
@@ -880,12 +890,17 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler: Rappler: HTTP 403",
   "Rappler Business: Rappler Business: HTTP 403",
+  "Rappler World: Rappler World: HTTP 403",
+  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
+  "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403",
+  "Google News (PH outlets): Google News (PH outlets): HTTP 429",
+  "Google News: Google News: HTTP 429"
  ]
 }
