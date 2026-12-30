@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-29T21:14:47.821Z",
+ "generatedAt": "2026-12-30T04:17:55.268Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -893,6 +893,17 @@
    "published_at": "2026-12-29T05:36:00.000Z",
    "image": null,
    "reason": "not a news report"
+  },
+  {
+   "url": "https://ptvnews.ph/barmm-tops-ph-fish-production-in-q2/mafar-barmm/",
+   "title": "mafar-barmm",
+   "source": "PTV News",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-29T06:00:28.000Z",
+   "image": null,
+   "via": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVbjU4M2tCY25VV1FURHh5OFZMaUJmaVJrdUU3THpqS3NBWEx1eDQwNEhwMktYdkdRTXVVNm53V1hiMkZYaG5WN3NkaF85MjhFLXJ5czVNVlRJOXFxdHhJVEU4SnlGYWJZMGNNY3ozRkhrTkF0X0E?oc=5",
+   "reason": "published 2022-08-26"
   }
  ],
  "weeks": [
@@ -910,15 +921,11 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Rappler Business: Rappler Business: HTTP 403",
-  "Rappler World: Rappler World: HTTP 403",
-  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
-  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
