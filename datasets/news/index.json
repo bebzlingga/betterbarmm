@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-30T04:17:55.268Z",
+ "generatedAt": "2026-12-30T10:14:53.451Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -904,6 +904,16 @@
    "image": null,
    "via": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVbjU4M2tCY25VV1FURHh5OFZMaUJmaVJrdUU3THpqS3NBWEx1eDQwNEhwMktYdkdRTXVVNm53V1hiMkZYaG5WN3NkaF85MjhFLXJ5czVNVlRJOXFxdHhJVEU4SnlGYWJZMGNNY3ozRkhrTkF0X0E?oc=5",
    "reason": "published 2022-08-26"
+  },
+  {
+   "url": "https://www.dzrh.com.ph/post/adiong-tells-sara-duterte-to-accept-impeachment-conviction",
+   "title": "Adiong tells Sara Duterte to accept impeachment conviction",
+   "source": "dzrh",
+   "summary": "Lanao del Sur 1st District Rep. Zia Alonto Adiong has called on former Vice President Sara Duterte to accept her removal from office following her recent claim ...",
+   "feed": "Bing News",
+   "published_at": "2026-12-29T15:39:00.000Z",
+   "image": null,
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
