@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2026-12-30T21:14:12.816Z",
+ "generatedAt": "2026-12-31T04:18:53.021Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -914,6 +914,16 @@
    "published_at": "2026-12-29T15:39:00.000Z",
    "image": null,
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjlnWlltWmI3ZFUxbVQ5Q3UtdzRMUEhSYlo1ajZvU2lJV1J1MDlKazZRY0FWNmllX1VwNVZ5b295aFZpQUZTWFJQMng5SkxGQXdQMEtVOWxINnY4NXdQYXVUSm1IbXVCcFBOcVJUenVCQmRDQUV0SVFmem1uVTRUbUprSWVKUk9qbmx3QktiWDJHazhVYTUwdnV3cUVjX0xQWnZ1NmxRSGFPWXo2Tnl4RHBZTTNjOTJXYWZyM1lWTkhLd1BORl9Na0ozSWxOMGRKMEhCNi1RMk1nWExrbHdj?oc=5",
+   "title": "Minor mag. 1.8 earthquake - Province of Maguindanao, 28 km southwest of Dinaig, Philippines, on Thursday, Dec 31, 2026, at 02:21 am (Manila time)",
+   "source": "Volcano Discovery",
+   "summary": "",
+   "feed": "Google News",
+   "published_at": "2026-12-30T18:34:00.000Z",
+   "image": null,
+   "reason": "not a news report: an automated earthquake listing"
   }
  ],
  "weeks": [
@@ -931,11 +941,15 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler Business: Rappler Business: HTTP 403",
+  "Rappler World: Rappler World: HTTP 403",
+  "Rappler Sports: Rappler Sports: HTTP 403",
   "Inquirer: Inquirer: HTTP 403",
   "Inquirer Regions: Inquirer Regions: HTTP 403",
   "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
+  "NewsLine Philippines: The operation timed out.",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
  ]
 }
