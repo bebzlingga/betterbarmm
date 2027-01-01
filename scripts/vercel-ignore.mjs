@@ -39,11 +39,18 @@ for (const group of ['apps', 'packages']) {
 	}
 }
 
+// The assistant (packages/ai) is in every app, and its corpus reads most of datasets/. While it is switched off
+// (JO in dock.tsx) that data shows nowhere, so neither it nor the data packages only the corpus uses build an app; each
+// app picks them up at its next build. Switching JO back on brings them back here by itself.
+const assistantOn = /export const JO = true\b/.test(fs.readFileSync(path.join(root, 'packages/ai/src/dock.tsx'), 'utf8'))
+
 // The app and the packages it is built from, transitively.
 const dirs = new Set([app])
 const queue = [app]
 while (queue.length) {
-	const manifest = JSON.parse(fs.readFileSync(path.join(root, queue.shift(), 'package.json'), 'utf8'))
+	const from = queue.shift()
+	if (from === 'packages/ai' && !assistantOn) continue
+	const manifest = JSON.parse(fs.readFileSync(path.join(root, from, 'package.json'), 'utf8'))
 	for (const name of Object.keys({ ...manifest.dependencies, ...manifest.devDependencies })) {
 		const dir = workspaces.get(name)
 		if (dir && !dirs.has(dir)) dirs.add(dir), queue.push(dir)
@@ -60,6 +67,7 @@ while (queue.length) {
 const code = [
 	...[...dirs].flatMap((d) => ['ts', 'tsx', 'js', 'mjs', 'cjs', 'json'].map((x) => `:(glob)${d}/**/*.${x}`)),
 	':(exclude,glob)packages/*/scripts/**',
+	...(assistantOn ? [] : [':(exclude)packages/ai']),
 ]
 const grep = (pattern) => {
 	try {
@@ -74,10 +82,8 @@ const grep = (pattern) => {
 const data = new Set(grep('datasets/[A-Za-z0-9_./-]+').map((hit) => hit.replace(/[./]+$/, '')))
 for (const hit of grep(`['"]datasets['"], *['"][A-Za-z0-9_-]+`)) data.add(`datasets/${hit.match(/([A-Za-z0-9_-]+)$/)[1]}`)
 if (grep("/datasets['\"`]").length) data.add('datasets')
-// The news changes four times a day, and most apps read it only through the assistant's corpus (packages/ai), which is
-// switched off. They pick it up at their next build instead of rebuilding for it; an app that shows news itself still builds.
-code.push(':(exclude)packages/ai')
-if (!grep('datasets/news').length) for (const d of data) if (d.startsWith('datasets/news')) data.delete(d)
+// The admin names datasets/news but reads it from GitHub when a page is opened (readRepoJson), never from its build.
+if (app === 'apps/admin') for (const d of data) if (d.startsWith('datasets/news')) data.delete(d)
 // Folders end in a slash, so apps/lgu is not taken for apps/lgu-old; data paths stay prefixes.
 const watched = [...[...dirs].map((d) => `${d}/`), ...(data.has('datasets') ? ['datasets/'] : [...data]), 'package.json', 'bun.lock', 'turbo.json']
 
@@ -97,11 +103,19 @@ try {
 	changed = sh(`git diff --name-only ${prev} HEAD`)
 		.split('\n')
 		.filter((file) => file && watched.some((w) => file === w || file.startsWith(w)))
+		// The assistant's list of news weeks, which the news job adds to every week.
+		.filter((file) => assistantOn || file !== 'packages/ai/src/news-weeks.ts')
 		.join('\n')
 } catch {
 	decide(true, 'git diff failed')
 }
 if (dry) console.log(`watching:\n  ${watched.join('\n  ')}`)
+// The news comes four times a day. www shows it each time; any other app with a few headlines takes it once a day, or at
+// once when an editor strikes a story. The day is the commit's own, which the jobs write in Manila time.
+if (changed && app !== 'apps/www' && changed.split('\n').every((file) => file.startsWith('datasets/news/'))) {
+	const commit = (format, sha) => sh(`git log -1 --date=format:%F --format=${format} ${sha}`)
+	if (commit('%cd', prev) === commit('%cd', 'HEAD') && !commit('%s', 'HEAD').includes("an editor's strike")) decide(false, 'only the news changed, and it already built today')
+}
 changed
 	? decide(true, `${changed.split('\n').length} changed file(s) since ${prev.slice(0, 7)}, e.g. ${changed.split('\n')[0]}`)
 	: decide(false, `nothing it is built from changed since ${prev.slice(0, 7)}`)

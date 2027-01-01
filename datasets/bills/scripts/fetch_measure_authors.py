@@ -327,6 +327,11 @@ def capture(name: str, limit: int = 0) -> None:
     }
 
     out: Path = config["out"]
+    # Nothing new: leave the file and its date alone. A new date by itself made a commit every night, and that rebuilt
+    # 11 sites. So `generated` is the day the listing last changed, not the day it was last read.
+    if out.exists() and {**json.loads(out.read_text(encoding="utf-8")), "generated": payload["generated"]} == payload:
+        print(f"{name}: nothing new since the last capture")
+        return
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {out}")

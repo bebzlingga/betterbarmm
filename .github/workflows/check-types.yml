@@ -1,0 +1,44 @@
+# On every push to main and every pull request: type-check all the apps. Vercel's
+# builds skip this (typescript.ignoreBuildErrors in each next.config.ts), where it
+# was half of every build and billed by the minute; here it is free. It does not
+# hold a deploy back: a failed run is GitHub's email that something needs a fix.
+#
+# The news and legislation jobs' own pushes do not start it (GitHub starts no
+# workflow for a push made with the job's own token).
+
+name: Check types
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-types-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      # package.json names bun 1.0.0, which cannot read the text bun.lock.
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.9'
+      - run: bun install --frozen-lockfile
+      # www imports files its prebuild writes.
+      - run: bun run prebuild
+        working-directory: apps/www
+      # Two at a time: each holds the datasets it imports in memory.
+      - name: Type-check every app
+        run: |
+          ls apps/*/next.config.ts | cut -d/ -f2 | xargs -P2 -I{} sh -c '
+            cd apps/{} && bunx next typegen > /dev/null && bunx tsc --noEmit && echo "ok {}" || { echo "::error::{} has type errors"; exit 1; }'

@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 /* ============================================================
    How devolution works
 
-   Read from the operative sections of the Code (datasets/bills/
-   blgc.json) and its implementing rules (blgc-irr.json), each
+   Read from the operative sections of the Code
+   (datasets/bills/blgc.json) and its implementing rules (blgc-irr.json), each
    cited. The services are what a level is responsible for under
    the Code, not an inventory of what any town runs today; the
    offices are what the Code requires, not who is in them.
