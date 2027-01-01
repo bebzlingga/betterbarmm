@@ -1,7 +1,517 @@
 {
- "generatedAt": "2027-01-01T10:15:40.925Z",
+ "generatedAt": "2027-01-01T15:15:21.261Z",
  "note": "The national pages of the news: what Philippine and international outlets’ own feeds carried in the past week that is not about the Bangsamoro, by the section of the feed it came from. Each links to the outlet; the headline and teaser are the outlet’s.",
  "items": [
+  {
+   "url": "https://mindanews.com/photo-of-the-day/2027/01/fising-together/",
+   "title": "Fising together",
+   "source": "MindaNews",
+   "summary": "Husband and wife spend the first day of 2027 fishing together at Silway Park in General Santos City on Friday, January 1. MindaNews photo by JUSTINE PAUL PARAZ",
+   "feed": "MindaNews",
+   "published_at": "2027-01-01T14:57:57.000Z",
+   "image": "https://mindanews.com/wp-content/uploads/2027/01/01fishing.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "source": "Al Jazeera",
+   "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T14:47:35.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://mindanews.com/top-stories/2027/01/new-year-fire-displaces-29-persons-in-gensan-16-days-after-earlier-blaze/",
+   "title": "New Year fire displaces 29 persons in GenSan, 16 days after earlier blaze",
+   "source": "MindaNews",
+   "summary": "GENERAL SANTOS CITY (MindaNews / 01 January 2027) — Eight households comprising 29 individuals were displaced after a fire razed houses in Purok Sta. Cruz in Silway on New Year’s Day, a few meters away from where a fire also destroyed…",
+   "feed": "MindaNews",
+   "published_at": "2027-01-01T14:44:43.000Z",
+   "image": "https://mindanews.com/wp-content/uploads/2027/01/01firegensan1.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/money/economy/1014333/experts-see-further-challenges-for-ph-economy-in-2027-but-recovery-remains-possible/story/",
+   "title": "Experts see further challenges for PH economy in 2027, but recovery remains possible",
+   "source": "GMA News",
+   "summary": "Experts warned that the Philippine economy could face further challenges in 2027, although a recovery remains possible.",
+   "feed": "GMA Money",
+   "published_at": "2027-01-01T14:44:13.000Z",
+   "image": "https://images.gmanews.tv/webpics/2022/06/ortigascenter_2022_06_11_09_51_48.JPG",
+   "section": "Business"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+   "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+   "source": "Al Jazeera",
+   "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T14:35:31.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://mindanaodailynews.com/klarex-among-top-five-city-mayors-new-survey-shows/",
+   "title": "Klarex among top five city mayors, new survey shows",
+   "source": "Mindanao Daily News",
+   "summary": "As year 2026 ends, the RP-Mission and Development Foundation (RPMD) has released the year-end results of its Boses ng Masa Survey, recognizing the Philippines’ Top Performing and Most Trusted City Mayors. The survey features several…",
+   "feed": "Mindanao Daily News",
+   "published_at": "2027-01-01T14:25:41.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "source": "Al Jazeera",
+   "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T14:16:47.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2027/01/01/bsp-binabalangkas-ang-mga-alituntunin-para-sa-maayos-na-pamamahala-sa-mga-bangkong-haharap-sa-matinding-problema-ayon-sa-imf/",
+   "title": "BSP, binabalangkas ang mga alituntunin para sa maayos na pamamahala sa mga bangkong haharap sa matinding problema ayon sa IMF",
+   "source": "Radyo Pilipinas",
+   "summary": "Kinumpirma ng International Monetary Fund (IMF) na natapos na ng Bangko Sentral ng Pilipinas (BSP) ang pagsusuri sa",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2027-01-01T14:16:23.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://mindanaodailynews.com/three-practical-ways-to-start-the-new-year-stronger/",
+   "title": "Three practical ways to start the New Year stronger",
+   "source": "Mindanao Daily News",
+   "summary": "From buying gifts for inaanaks and preparing Noche Buena, to traveling home for family reunions, the holiday season in the Philippines is filled with traditions that make giving especially meaningful. However, with celebrations often…",
+   "feed": "Mindanao Daily News",
+   "published_at": "2027-01-01T14:09:28.000Z",
+   "image": null,
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1014329/sandiganbayan-affirms-acquittal-of-ex-nlrc-cashier-in-malversation-graft-cases/story/",
+   "title": "Sandiganbayan affirms acquittal of ex-NLRC cashier in malversation, graft cases",
+   "source": "GMA News",
+   "summary": "The Sandiganbayan has affirmed the acquittal of a former cashier of the National Labor Relations Commission (NLRC) in three counts of malversation of public funds involving P10.5 million and three counts of graft over the alleged encashment…",
+   "feed": "GMA Nation",
+   "published_at": "2027-01-01T14:00:21.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/11/Sandiganbayan-3_2016_01_10_18_54_21_2025_11_17_11_09_56_2026_11_23_12_33_28.jpg",
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/topstories/world/1014328/in-new-year-s-day-homily-pope-warns-vs-worship-of-power/story/",
+   "title": "In New Year's Day homily, Pope warns vs. 'worship of power'",
+   "source": "GMA News",
+   "summary": "VATICAN CITY - Pope Leo warned against the \"worship of power\" in his New Year's Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity's longing for peace and freedom.",
+   "feed": "GMA World",
+   "published_at": "2027-01-01T13:55:17.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/12/pope_leo_1_2026_12_25_17_53_29.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "source": "Al Jazeera",
+   "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:54:17.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+   "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+   "source": "Al Jazeera",
+   "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:46:44.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+   "title": "Pope Leo warns against ‘worship of power’ in New Year address",
+   "source": "Al Jazeera",
+   "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:25:57.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+   "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "source": "Al Jazeera",
+   "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:22:14.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2027/01/01/world/ukraine-accuses-russia-of-ceasefire-violations-after-attacks-kill-6/2499865",
+   "title": "Ukraine accuses Russia of ceasefire violations after attacks kill 6",
+   "source": "The Manila Times",
+   "summary": "KYIV, Ukraine — Russian attacks across Ukraine killed six people and wounded 15 after the start of a U-brokered ceasefire to mark the New Year holiday, Ukraine’s General Staff said Friday. Both sides have accused each other of violating the…",
+   "feed": "Manila Times World",
+   "published_at": "2027-01-01T13:21:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2027/01/01/1412209.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+   "title": "2026: Al Jazeera’s year in numbers",
+   "source": "Al Jazeera",
+   "summary": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:20:49.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "source": "Al Jazeera",
+   "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T13:20:02.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "source": "BBC News",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "feed": "BBC Asia",
+   "published_at": "2027-01-01T13:10:09.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2027/01/01/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/2499860",
+   "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
+   "source": "The Manila Times",
+   "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including children and a mayor's son, health officials said. Meanwhile in Yemen, at least 17 people were killed by strikes, which the Houthi-run health ministry…",
+   "feed": "Manila Times World",
+   "published_at": "2027-01-01T12:58:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2027/01/01/1412204.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "source": "Al Jazeera",
+   "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T12:54:02.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "source": "Al Jazeera",
+   "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T12:52:59.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/354420/storm-eric-slams-france-snarling-holiday-travel-with-wind-rain-snow",
+   "title": "Storm Éric slams France, snarling holiday travel with wind, rain, snow",
+   "source": "Inquirer",
+   "summary": "PARIS — Storm Éric swept into France on Friday, disrupting New Year’s Day travel as forecasters warned of strong winds, heavy rain and snow, prompting train traffic suspension in western and northern parts of the country. France’s national…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2027-01-01T12:30:24.000Z",
+   "image": "https://globalnation.inquirer.net/files/2027/01/AP26365461886783-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/799045/duterte-icc-trial-additional-lawyers-tapped-for-2-witnesses",
+   "title": "Duterte ICC trial: Additional lawyers tapped for 2 witnesses",
+   "source": "Cebu Daily News",
+   "summary": "MANILA, Philippines — Under tribunal rules that provide security for those who testify and to protect them against self-incrimination, two lawyers have been assigned to separately assist two prosecution witnesses who are expected to testify…",
+   "feed": "Cebu Daily News",
+   "published_at": "2027-01-01T12:23:07.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2027/01/Thierry-Granturco-Nicolas-Pereyra-01January2027.jpg-1024x631.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://sports.inquirer.net/713409/iga-swiatek-eyes-childhood-dream-career-grand-slam-in-australia",
+   "title": "Iga Swiatek eyes ‘childhood dream’ career Grand Slam in Australia",
+   "source": "Inquirer",
+   "summary": "BRISBANE–Iga Swiatek says it is her “childhood dream” to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month’s Australian Open. The 25-year-old has won six tennis majors — four French Opens,…",
+   "feed": "Inquirer Sports",
+   "published_at": "2027-01-01T12:12:29.000Z",
+   "image": "https://sports.inquirer.net/files/2027/01/AP26360401350918-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://sports.inquirer.net/713405/nba-wembanyama-makes-spurs-history-in-win-over-hornets",
+   "title": "NBA: Wembanyama makes Spurs history in win over Hornets",
+   "source": "Inquirer",
+   "summary": "WASHINGTON–Victor Wembanyama closed out 2026 in dazzling style on Thursday, scoring 31 points in a record-breaking performance to lead the San Antonio Spurs to a 115-93 NBA victory over the Charlotte Hornets. French superstar Wembanyama…",
+   "feed": "Inquirer Sports",
+   "published_at": "2027-01-01T12:07:43.000Z",
+   "image": "https://sports.inquirer.net/files/2027/01/AP27001019834569-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "source": "Al Jazeera",
+   "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T12:01:22.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "source": "Rappler",
+   "summary": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
+   "feed": "Rappler",
+   "published_at": "2027-01-01T12:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+   "title": "Ethiopia’s elusive quest for regional hegemony",
+   "source": "Al Jazeera",
+   "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T11:59:41.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://newsline.ph/maa-resident-wounded-by-stray-bullet-three-arrested-for-violating-davao-firecracker-ban/",
+   "title": "Maa resident wounded by stray bullet; three arrested for violating Davao firecracker ban",
+   "source": "NewsLine Philippines",
+   "summary": "DAVAO CITY (January 1) —A resident of Barangay Maa was wounded after being hit by a stray bullet during New Year’s Eve celebrations, while three individuals were arrested for allegedly violating Davao City’s firecracker and pyrotechnics…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2027-01-01T11:53:42.000Z",
+   "image": "https://newsline.ph/wp-content/uploads/2027/01/Madria-1024x683.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "source": "Al Jazeera",
+   "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T11:50:58.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+   "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+   "source": "Al Jazeera",
+   "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T11:49:00.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2027/01/01/pgen-nartatez-pinuri-ang-mga-tauhan-ng-pnp-sa-pangkalahatang-mapayapang-pagdiriwang-ng-pasko-at-bagong-taon/",
+   "title": "PGEN Nartatez, pinuri ang mga tauhan ng PNP sa pangkalahatang mapayapang pagdiriwang ng Pasko at Bagong Taon",
+   "source": "Radyo Pilipinas",
+   "summary": "Pinuri ni Police General Jose Melencio C. Nartatez, Jr., Hepe ng Philippine National Police (PNP), ang lahat ng",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2027-01-01T11:43:34.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://radyopilipinas.ph/2027/01/01/pnp-nananatiling-nasa-pinakamataas-na-antas-ng-alerto-at-kahandaan-sa-inaasahang-dagsa-ng-mga-biyahero-matapos-ang-mga-holiday/",
+   "title": "PNP, nananatiling nasa pinakamataas na antas ng alerto at kahandaan sa inaasahang dagsa ng mga biyahero matapos ang mga holiday",
+   "source": "Radyo Pilipinas",
+   "summary": "Alinsunod sa direktiba ni Pangulong Ferdinand R. Marcos Jr. na tiyakin ang ligtas na paglalakbay ng mga Pilipino,",
+   "feed": "Radyo Pilipinas",
+   "published_at": "2027-01-01T11:41:41.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+   "title": "Who did New Year best? The world welcomes 2027",
+   "source": "Al Jazeera",
+   "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T11:37:19.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/799041/new-years-day-drownings-3-youths-die-in-ocana-carcar-city",
+   "title": "New Year’s Day drownings: 3 youths die in Ocaña, Carcar City",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — Three individuals died after drowning off the coast of Sitio Bon-bon, Barangay Ocaña, Carcar City, on New Year’s Day, Jan. 1, 2027. According to reports, the Carcar City Disaster Risk Reduction and Management Office…",
+   "feed": "Cebu Daily News",
+   "published_at": "2027-01-01T11:31:25.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2027/01/957151931_1185685051109389_9024603233312958031_n-1024x768.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://globalnation.inquirer.net/354416/pope-urges-peace-salvation-in-world-ruled-by-worship-of-power",
+   "title": "Pope urges peace, salvation in world ruled by ‘worship of power’",
+   "source": "Inquirer",
+   "summary": "ROME — Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power” and thirst for technological progress. Leo presided over Mass in St. Peter’s Basilica to mark what the…",
+   "feed": "Inquirer Global Nation",
+   "published_at": "2027-01-01T11:17:22.000Z",
+   "image": "https://globalnation.inquirer.net/files/2027/01/AP26365634435618-scaled.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "source": "Al Jazeera",
+   "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T11:15:34.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://newsline.ph/sunog-atol-bag-ong-tuig-milamon-sa-usa-ka-establisamento-sa-tagum-city/",
+   "title": "Sunog Atol Bag-ong Tuig, Milamon sa Usa ka Establisamento sa Tagum City",
+   "source": "NewsLine Philippines",
+   "summary": "DAVAO CITY (Enero 1) –Gilamoy sa kalayo ug nahurot ang usa ka establisemento nga nahimutang sa Arellano Street, Barangay Magugpo Poblacion, Tagum City, atol sa sunog nga mibuto sa bisperas sa Bag-ong Tuig. Wala pa matino ang hinungdan sa…",
+   "feed": "NewsLine Philippines",
+   "published_at": "2027-01-01T11:01:41.000Z",
+   "image": "https://newsline.ph/wp-content/uploads/2027/01/Fire-1024x1024.jpg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
+   "title": "Pope warns against ‘worship of power’ in New Year homily",
+   "source": "Rappler",
+   "summary": "'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says",
+   "feed": "Rappler",
+   "published_at": "2027-01-01T11:00:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/othersports/1014320/mboko-raring-to-go-after-recovering-from-knee-injury/story/",
+   "title": "Mboko raring to go after recovering from knee injury",
+   "source": "GMA News",
+   "summary": "Canada's Victoria Mboko said her knee is \"feeling great\" as she prepares to return to competition at the United Cup after almost seven months out injured.",
+   "feed": "GMA Sports",
+   "published_at": "2027-01-01T10:59:44.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/05/2026-05-22T173411Z_19214597_UP1EM5M1CSXR7_RTRMADP_3_TENNIS-STRASBOURG_2026_05_23_21_44_27.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://sports.inquirer.net/713402/nba-warriors-say-goodbye-to-draymond-green-as-trade-finalized",
+   "title": "NBA: Warriors say goodbye to Draymond Green as trade finalized",
+   "source": "Inquirer",
+   "summary": "LOS ANGELES–The Golden State Warriors bid a heartfelt farewell to longtime talisman Draymond Green on Thursday as the blockbuster NBA trade sending him to Washington in exchange for Anthony Davis was finalized. Davis, a 10-time All-Star and…",
+   "feed": "Inquirer Sports",
+   "published_at": "2027-01-01T10:53:08.000Z",
+   "image": "https://sports.inquirer.net/files/2027/01/AFP__20261123__2306420404__v1__HighRes__BostonCelticsVGoldenStateWarriors-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.gmanetwork.com/news/sports/othersports/1014319/where-is-alex-eala-expected-to-play-in-the-2027-australian-swing/story/",
+   "title": "Where is Alex Eala expected to play in the 2027 Australian Swing?",
+   "source": "GMA News",
+   "summary": "Following a historic season last year, Alexandra “Alex” Eala is set to kick off her 2027 WTA campaign with the Australian swing.",
+   "feed": "GMA Sports",
+   "published_at": "2027-01-01T10:49:50.000Z",
+   "image": "https://images.gmanews.tv/webpics/2026/10/2026-10-30T091006Z_1185514154_UP1EMAU0PGST2_RTRMADP_3_TENNIS-TOKYO_2026_10_30_17_20_44.jpeg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://sports.inquirer.net/713399/nba-lakers-sale-closer-to-completion",
+   "title": "NBA: Lakers sale closer to completion",
+   "source": "Inquirer",
+   "summary": "LOS ANGELES–The proposed $12.5 billion sale of the Los Angeles Lakers moved closer to completion on Thursday, the NBA team said, saying buyers Josh Kushner and Bob Iger had signed a final purchase agreement. “A final purchase agreement has…",
+   "feed": "Inquirer Sports",
+   "published_at": "2027-01-01T10:46:26.000Z",
+   "image": "https://sports.inquirer.net/files/2027/01/AFP__20261231__2312332407__v1__HighRes__HoustonRocketsVLosAngelesLakers-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://www.manilatimes.net/2027/01/01/world/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of-power/2499849",
+   "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+   "source": "The Manila Times",
+   "summary": "ROME — Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power” and thirst for technological progress. Leo presided over Mass in St. Peter’s Basilica to mark what the…",
+   "feed": "Manila Times World",
+   "published_at": "2027-01-01T10:45:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2027/01/01/1412159.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "title": "Ukraine reports six civilians killed during new year truce with Russia",
+   "source": "Al Jazeera",
+   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T10:43:59.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://sports.inquirer.net/713394/kazuto-ioka-retires-from-boxing-after-loss-to-reymart-gaballo",
+   "title": "Kazuto Ioka retires from boxing after loss to Reymart Gaballo",
+   "source": "Inquirer",
+   "summary": "MANILA, Philippines — Japanese boxer Kazuto Ioka announced his retirement following his shocking defeat to Reymart Gaballo on New Year’s Eve in Tokyo. The former four-division world champion suffered a first-round TKO loss to the Filipino…",
+   "feed": "Inquirer Sports",
+   "published_at": "2027-01-01T10:41:03.000Z",
+   "image": "https://sports.inquirer.net/files/2027/01/KD_kyodokws_20261231220616_image_2583514-scaled.jpg",
+   "section": "Sports"
+  },
+  {
+   "url": "https://cebudailynews.inquirer.net/799031/holiday-travel-cebu-ports-log-over-half-a-million-passengers",
+   "title": "Holiday travel: Cebu ports log over half a million passengers",
+   "source": "Cebu Daily News",
+   "summary": "CEBU CITY, Philippines — More than half a million travelers passed through Cebu’s ports during the last nine days of 2026, surpassing the Cebu Port Authority’s (CPA) holiday forecast from the previous year. Data from the CPA shows a…",
+   "feed": "Cebu Daily News",
+   "published_at": "2027-01-01T10:37:25.000Z",
+   "image": "https://cebudailynews.inquirer.net/files/2027/01/aee86b3b-ea61-421f-a772-3156dddf037c-1024x576.jpeg",
+   "section": "Regions"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "source": "Al Jazeera",
+   "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T10:37:01.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.manilatimes.net/2027/01/01/world/south-korean-voting-systems-exporter-probed-over-election-woes/2499846",
+   "title": "South Korean voting systems exporter probed over election woes",
+   "source": "The Manila Times",
+   "summary": "SEOUL — A South Korean company that exports voting systems globally is under investigation as part of a wider probe into the country's election watchdog after ballot shortages disrupted local elections, according to three sources and an…",
+   "feed": "Manila Times World",
+   "published_at": "2027-01-01T10:33:00.000Z",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2027/01/01/1412156.jpg",
+   "section": "World"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "source": "Al Jazeera",
+   "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T10:31:00.000Z",
+   "image": null,
+   "section": "World"
+  },
   {
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
@@ -43,6 +553,26 @@
    "section": "Nation"
   },
   {
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "title": "New Year protests erupt in Berlin over house evictions",
+   "source": "Al Jazeera",
+   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T09:57:56.000Z",
+   "image": null,
+   "section": "World"
+  },
+  {
+   "url": "https://www.philstar.com/headlines/2027/01/01/2580367/naia-handled-record-5232-million-passengers-2026",
+   "title": "NAIA handled record 52.32 million passengers in 2026",
+   "source": "Philstar",
+   "summary": "The country&#39;s busiest airport accommodated nearly 50% more passengers than its original design capacity in 2026.",
+   "feed": "Philstar Headlines",
+   "published_at": "2027-01-01T09:51:00.000Z",
+   "image": null,
+   "section": "Nation"
+  },
+  {
    "url": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
    "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
    "source": "Rappler",
@@ -61,6 +591,16 @@
    "published_at": "2027-01-01T09:41:34.000Z",
    "image": "https://images.gmanews.tv/webpics/2026/09/2026-09-06T023101Z_675999712_UP1EM9606ZNSU_RTRMADP_3_TENNIS-USOPEN_2026_09_06_12_12_58.jpeg",
    "section": "Sports"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "source": "Al Jazeera",
+   "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+   "feed": "Al Jazeera",
+   "published_at": "2027-01-01T09:41:06.000Z",
+   "image": null,
+   "section": "World"
   },
   {
    "url": "https://cebudailynews.inquirer.net/799022/doh-fireworks-injuries-rise-to-306-1-dead",
