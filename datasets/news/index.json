@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2027-01-02T04:16:46.369Z",
+ "generatedAt": "2027-01-02T10:13:15.071Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -944,6 +944,16 @@
    "published_at": "2027-01-01T10:38:07.000Z",
    "image": "https://newsinfo.inquirer.net/files/2023/04/soccsksargen-barmm-map-filephoto-04112023.jpg",
    "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://businessmirror.com.ph/2026/02/02/osap-mourns-basilan-ferry-tragedy-demands-full-accountability-as-death-toll-reaches-40/",
+   "title": "OSAP mourns Basilan ferry tragedy, demands full accountability as death toll reaches 40",
+   "source": "BusinessMirror",
+   "summary": "MANILA - The Office of the Special Assistant to the President has expressed profound grief and extended its deepest condolences to the families of those who perished in the sinking of passenger-cargo ...",
+   "feed": "Bing News",
+   "published_at": "2027-01-01T16:00:00.000Z",
+   "image": null,
+   "reason": "published 2026-02-02"
   }
  ],
  "weeks": [
@@ -961,6 +971,9 @@
   "2026-10-12"
  ],
  "feedErrors": [
+  "Rappler Business: Rappler Business: HTTP 403",
+  "Rappler World: Rappler World: HTTP 403",
+  "Rappler Sports: Rappler Sports: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
