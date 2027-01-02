@@ -1,6 +1,6 @@
 {
  "name": "Latest news",
- "generatedAt": "2027-01-01T15:15:21.274Z",
+ "generatedAt": "2027-01-02T04:16:46.369Z",
  "since": "2026-10-18",
  "note": "Headlines about the Bangsamoro from the region’s own offices and the national and international press, read from their RSS feeds, Google’s and Bing’s news indexes and the Facebook pages of local radio. Each links to the outlet that reported it; the headline and teaser are the outlet’s.",
  "dropped": [
@@ -924,6 +924,26 @@
    "published_at": "2026-12-30T18:34:00.000Z",
    "image": null,
    "reason": "not a news report: an automated earthquake listing"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2366357/militiaman-slain-in-new-years-day-gun-attack-in-cotabato",
+   "title": "Militiaman slain in New Year’s Day gun attack in Cotabato",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY — A member of the Citizen Armed Force Geographical Unit (CAFGU) was shot dead by two motorcycle-riding gunmen along the Sayre Highway in Carmen, Cotabato province, early Friday, the first day of 2027. The Carmen Municipal…",
+   "feed": "Inquirer",
+   "published_at": "2027-01-01T16:59:44.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2026/04/Cotabato-City-map-filephoto-091422-300x171-1.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
+  },
+  {
+   "url": "https://newsinfo.inquirer.net/2366266/soccsksargen-records-91-firecracker-injuries-24-cases-involving-eyes",
+   "title": "Soccsksargen records 91 firecracker injuries, 24 cases involving eyes",
+   "source": "Inquirer",
+   "summary": "COTABATO CITY — The Department of Health (DOH) in the Soccsksargen Region reported 91 firecracker-related injuries during the Yuletide revelry, including four cases that resulted in amputations and 24 victims who sustained eye injuries. In…",
+   "feed": "Inquirer",
+   "published_at": "2027-01-01T10:38:07.000Z",
+   "image": "https://newsinfo.inquirer.net/files/2023/04/soccsksargen-barmm-map-filephoto-04112023.jpg",
+   "reason": "not about the region: named only in the dateline or a representative’s title"
   }
  ],
  "weeks": [
@@ -941,9 +961,6 @@
   "2026-10-12"
  ],
  "feedErrors": [
-  "Inquirer: Inquirer: HTTP 403",
-  "Inquirer Regions: Inquirer Regions: HTTP 403",
-  "Inquirer Business: Inquirer Business: HTTP 403",
   "Malaya: Malaya: HTTP 403",
   "GenSan News Online: GenSan News Online: HTTP 502",
   "The Mindanao Sentinel: The Mindanao Sentinel: HTTP 403"
